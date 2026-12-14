@@ -1,0 +1,152 @@
+{
+  "keywords": [
+    "AI",
+    "人工智能",
+    "大模型",
+    "LLM",
+    "GPT",
+    "OpenAI",
+    "Claude",
+    "Gemini",
+    "Llama",
+    "Agent",
+    "智能体",
+    "RAG",
+    "AIGC",
+    "生成式",
+    "多模态",
+    "扩散模型",
+    "机器学习",
+    "深度学习",
+    "神经网络",
+    "Transformer",
+    "机器人",
+    "自动驾驶"
+  ],
+  "maxItems": 300,
+  "perSourceLimit": 30,
+  "pushLimit": 10,
+  "concurrency": 5,
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/rss.xml",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "url": "https://hnrss.org/newest?q=AI",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/feed",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "url": "https://www.jiqizhixin.com/rss",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "url": "https://36kr.com/feed",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "url": "https://www.ifanr.com/feed",
+      "lang": "zh",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "url": "https://www.infoq.cn/feed",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "url": "https://www.tmtpost.com/rss.xml",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    }
+  ]
+}

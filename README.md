@@ -1,0 +1,120 @@
+# AI Radar
+
+零服务器、零数据库的 AI 资讯聚合平台。定时抓取中英文 AI 资讯源，过滤去重后生成静态站点部署到 GitHub Pages，并把新增内容推送到 Telegram 与邮箱。
+
+## 功能
+
+- **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源，支持中英混合、按分类与语言组织
+- **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序
+- **增量推送**：只对本次新增条目发送 Telegram / 邮件，首次运行不推送历史
+- **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
+- **定时运行**：GitHub Actions cron（默认每 6 小时）或手动触发
+
+## 本地开发
+
+```bash
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm aggregate  # 抓一次数据，写入 public/data 与 data/seen.json
+pnpm run build  # 静态产物输出到 out/
+```
+
+复制 `.env.example` 为 `.env.local` 可本地测试推送渠道，该文件不会入库。
+
+## 部署到 GitHub Pages
+
+1. 把代码推送到 GitHub 仓库（当前分支 `main`）。
+2. 仓库 **Settings → Pages → Build and deployment** 中，Source 选择 **GitHub Actions**。
+3. 在 **Settings → Secrets and variables → Actions → New repository secret** 添加推送所需密钥（见下表）。
+4. 在 Actions 页面手动运行一次 `Aggregate AI News`，确认成功后访问 `https://<用户名>.github.io/<仓库名>/`。
+
+> 站点使用项目站点路径，`NEXT_PUBLIC_BASE_PATH` 由 workflow 自动注入为 `/${{ github.event.repository.name }}`。如果使用自定义域名，请把 workflow 中该行改为空字符串并重新构建。
+
+### Secrets
+
+| Secret               | 必填 | 说明                           |
+| -------------------- | ---- | ------------------------------ |
+| `TELEGRAM_BOT_TOKEN` | 否   | Telegram Bot Token             |
+| `TELEGRAM_CHAT_ID`   | 否   | 目标聊天/频道 ID               |
+| `SMTP_HOST`          | 否   | SMTP 服务器                    |
+| `SMTP_PORT`          | 否   | 端口，默认 587；465 使用 SSL   |
+| `SMTP_USER`          | 否   | 邮箱账号                       |
+| `SMTP_PASS`          | 否   | 邮箱密码或应用专用密码         |
+| `MAIL_FROM`          | 否   | 发件人，留空则等于 `SMTP_USER` |
+| `MAIL_TO`            | 否   | 收件人，多个用逗号分隔         |
+
+未配置的渠道会被跳过；配置方法见站点 `/docs/notify`。
+
+## 自定义资讯源
+
+编辑 `config/sources.json`：
+
+```json
+{
+  "id": "my-source",
+  "name": "我的资讯源",
+  "url": "https://example.com/feed.xml",
+  "lang": "zh",
+  "category": "技术前沿",
+  "enabled": true,
+  "keywords": ["AI", "大模型"]
+}
+```
+
+- `lang` 只能是 `zh` 或 `en`
+- `keywords` 可选，配置后覆盖全局关键词对该源的过滤规则
+- 把 `enabled` 设为 `false` 可临时停用某个源
+
+## 代码质量
+
+```bash
+pnpm run lint        # ESLint 检查（Next.js core-web-vitals 规则）
+pnpm run lint:fix    # 自动修复
+pnpm run format      # Prettier 格式化
+pnpm run check       # lint + 格式校验 + 类型检查
+```
+
+Husky 在 `pre-commit` 阶段运行 `lint-staged`（对暂存文件执行 ESLint 与 Prettier）和 `pnpm run types:check`。
+
+> 项目使用 TypeScript 6：Next 16 生成的脚手架默认带 TS 7，但 `typescript-eslint` 尚不支持 TS 7，会导致 ESLint 配置加载失败，因此固定为 6.0.x。
+
+## 提交规范
+
+提交信息必须通过 commitlint 校验（Angular / Conventional Commits 规范），并由 Husky 在 `commit-msg` 阶段执行：
+
+```
+<type>(<scope>): <subject>
+```
+
+例如：
+
+```
+feat(aggregator): 添加 RSS 并发抓取
+fix(notify): 修复 Telegram 消息未转义问题
+docs(readme): 补充部署说明
+ci: 添加 GitHub Pages 部署流程
+```
+
+允许的类型：`feat` `fix` `docs` `style` `refactor` `perf` `test` `build` `ci` `chore` `revert`。
+
+`pre-commit` 阶段会执行类型检查（`pnpm run types:check`）。
+
+## 目录结构
+
+```
+app/                 首页与 Fumadocs 路由
+components/          资讯流组件
+config/sources.json  资讯源配置
+content/docs/        文档内容（sources.mdx 自动生成）
+data/seen.json       已读状态（自动回写）
+public/data/         生成的 JSON 数据
+scripts/             聚合与推送脚本
+.github/workflows/   定时聚合与 Pages 部署
+docs/                SPEC / SDD / PLAN
+```
+
+## 设计与规格
+
+- [SPEC.md](./docs/SPEC.md) — 需求规格
+- [SDD.md](./docs/SDD.md) — 软件设计说明
+- [PLAN.md](./docs/PLAN.md) — SDLC 阶段与任务清单

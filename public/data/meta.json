@@ -1,0 +1,129 @@
+{
+  "lastRunAt": "2026-12-14T15:14:14.347Z",
+  "finishedAt": "2026-12-14T15:14:21.176Z",
+  "stats": {
+    "sources": 15,
+    "ok": 9,
+    "failed": 6,
+    "fetched": 167,
+    "filtered": 127,
+    "deduped": 126,
+    "kept": 126,
+    "new": 5,
+    "pushed": 5,
+    "firstRun": false
+  },
+  "sources": [
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 429"
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "lang": "zh",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 404"
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "lang": "zh",
+      "status": "ok",
+      "count": 17
+    }
+  ]
+}

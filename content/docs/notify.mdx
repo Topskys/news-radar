@@ -1,0 +1,50 @@
+---
+title: 推送配置
+description: 如何配置 Telegram Bot 与邮件推送渠道
+---
+
+推送只发送**本次新增**的资讯，首次运行不会推送历史数据。两个渠道互相独立：未配置凭证的渠道会自动跳过，某个渠道发送失败也不会影响站点构建与部署。
+
+## Telegram Bot
+
+1. 在 Telegram 中搜索 `@BotFather`，发送 `/newbot` 创建一个机器人，拿到 **Bot Token**。
+2. 获取聊天 ID：把机器人拉进目标聊天/频道，发送一条消息，然后访问
+   `https://api.telegram.org/bot<TOKEN>/getUpdates`，从返回的 JSON 中读取 `chat.id`。
+3. 在 GitHub 仓库 **Settings → Secrets and variables → Actions** 中添加：
+
+| Secret               | 说明                   |
+| -------------------- | ---------------------- |
+| `TELEGRAM_BOT_TOKEN` | BotFather 提供的 Token |
+| `TELEGRAM_CHAT_ID`   | 目标聊天或频道的 ID    |
+
+## 邮件
+
+在同样的 Secrets 页面添加：
+
+| Secret      | 说明                               |
+| ----------- | ---------------------------------- |
+| `SMTP_HOST` | SMTP 服务器，如 `smtp.gmail.com`   |
+| `SMTP_PORT` | 端口，默认 `587`；`465` 会使用 SSL |
+| `SMTP_USER` | 邮箱账号                           |
+| `SMTP_PASS` | 邮箱密码或应用专用密码             |
+| `MAIL_FROM` | 发件人地址，留空则等于 `SMTP_USER` |
+| `MAIL_TO`   | 收件人，多个地址用逗号分隔         |
+
+> Gmail 等邮箱需要使用「应用专用密码」，不能直接使用登录密码。
+
+## 本地测试
+
+把上述变量写入 `.env.local`（该文件已被 Git 忽略）：
+
+```bash
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM=
+MAIL_TO=
+```
+
+然后运行 `pnpm aggregate`。日志末尾会打印每个渠道的推送结果。

@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+build
+.source
+pnpm-lock.yaml
+public/data
+data/seen.json
+content/docs/sources.mdx

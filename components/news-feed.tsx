@@ -1,0 +1,190 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+
+type NewsItem = {
+  id: string;
+  title: string;
+  link: string;
+  summary: string;
+  sourceId: string;
+  sourceName: string;
+  lang: 'zh' | 'en';
+  category: string;
+  publishedAt: string;
+  keywords: string[];
+};
+
+type FeedData = { updatedAt: string; items: NewsItem[] };
+
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const LANG_LABELS: Record<string, string> = { zh: '中文', en: '英文' };
+
+function formatTime(value: string) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return '';
+  return new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+  }).format(date);
+}
+
+export default function NewsFeed() {
+  const [data, setData] = useState<FeedData>({ updatedAt: '', items: [] });
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
+  const [category, setCategory] = useState('all');
+  const [query, setQuery] = useState('');
+
+  useEffect(() => {
+    fetch(`${BASE_PATH}/data/news.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<FeedData>;
+      })
+      .then((payload) => setData(payload))
+      .catch((err: unknown) => setError(err instanceof Error ? err.message : '未知错误'))
+      .finally(() => setLoading(false));
+  }, []);
+
+  const categories = useMemo(
+    () => ['all', ...Array.from(new Set(data.items.map((item) => item.category)))],
+    [data.items],
+  );
+
+  const visible = useMemo(() => {
+    const keyword = query.trim().toLowerCase();
+    return data.items.filter((item) => {
+      if (lang !== 'all' && item.lang !== lang) return false;
+      if (category !== 'all' && item.category !== category) return false;
+      if (
+        keyword &&
+        !`${item.title} ${item.summary} ${item.sourceName}`.toLowerCase().includes(keyword)
+      ) {
+        return false;
+      }
+      return true;
+    });
+  }, [data.items, lang, category, query]);
+
+  const langOptions: { value: 'all' | 'zh' | 'en'; label: string }[] = [
+    { value: 'all', label: '全部' },
+    { value: 'zh', label: '中文' },
+    { value: 'en', label: '英文' },
+  ];
+
+  return (
+    <main className="mx-auto w-full max-w-6xl px-4 py-10">
+      <header>
+        <p className="text-sm text-fd-muted-foreground">AI 资讯聚合 · 自动订阅与推送</p>
+        <h1 className="mt-2 text-3xl font-bold tracking-tight">AI Radar</h1>
+        <p className="mt-2 text-sm text-fd-muted-foreground">
+          共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
+        </p>
+      </header>
+
+      <section className="mt-8 flex flex-wrap items-center gap-3">
+        <input
+          type="search"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder="搜索标题、摘要或来源…"
+          aria-label="搜索资讯"
+          className="min-w-56 flex-1 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary"
+        />
+        <div className="flex gap-1 rounded-lg border border-fd-border p-1">
+          {langOptions.map((option) => (
+            <button
+              key={option.value}
+              type="button"
+              onClick={() => setLang(option.value)}
+              className={`rounded-md px-3 py-1.5 text-sm transition-colors ${
+                lang === option.value
+                  ? 'bg-fd-primary text-fd-primary-foreground'
+                  : 'text-fd-muted-foreground hover:text-fd-foreground'
+              }`}
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+        <select
+          value={category}
+          onChange={(event) => setCategory(event.target.value)}
+          aria-label="筛选分类"
+          className="rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary"
+        >
+          {categories.map((item) => (
+            <option key={item} value={item}>
+              {item === 'all' ? '全部分类' : item}
+            </option>
+          ))}
+        </select>
+        <span className="text-sm text-fd-muted-foreground">{visible.length} 条结果</span>
+      </section>
+
+      {error && (
+        <p className="mt-6 rounded-lg border border-red-500/40 bg-red-500/10 p-4 text-sm text-red-500">
+          加载失败：{error}
+        </p>
+      )}
+
+      {loading && <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>}
+
+      {!loading && !error && visible.length === 0 && (
+        <p className="mt-10 text-center text-sm text-fd-muted-foreground">
+          暂无匹配资讯，可尝试调整筛选条件。
+        </p>
+      )}
+
+      <div className="mt-6 grid gap-4 md:grid-cols-2">
+        {visible.map((item) => (
+          <article
+            key={item.id}
+            className="rounded-xl border border-fd-border bg-fd-card p-5 transition-shadow hover:shadow-md"
+          >
+            <div className="flex flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
+              <span className="rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+                {item.sourceName}
+              </span>
+              <span>{LANG_LABELS[item.lang] || item.lang}</span>
+              <span>·</span>
+              <span>{item.category}</span>
+              <span className="ml-auto">{formatTime(item.publishedAt)}</span>
+            </div>
+            <h2 className="mt-3 text-base font-semibold leading-snug">
+              <a
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                {item.title}
+              </a>
+            </h2>
+            {item.summary && (
+              <p className="mt-2 line-clamp-3 text-sm text-fd-muted-foreground">{item.summary}</p>
+            )}
+            {item.keywords.length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {item.keywords.slice(0, 4).map((keyword) => (
+                  <span
+                    key={keyword}
+                    className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+                  >
+                    {keyword}
+                  </span>
+                ))}
+              </div>
+            )}
+          </article>
+        ))}
+      </div>
+    </main>
+  );
+}
