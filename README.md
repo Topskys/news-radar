@@ -74,7 +74,7 @@ pnpm run format      # Prettier 格式化
 pnpm run check       # lint + 格式校验 + 类型检查
 ```
 
-Husky 在 `pre-commit` 阶段运行 `lint-staged`（对暂存文件执行 ESLint 与 Prettier）和 `pnpm run types:check`。
+Husky 在 `pre-commit` 阶段只运行 `lint-staged`（对暂存文件执行 ESLint 与 Prettier），类型检查放到 CI 的 `pnpm run check`，避免每次提交都等 `tsc`。
 
 > 项目使用 TypeScript 6：Next 16 生成的脚手架默认带 TS 7，但 `typescript-eslint` 尚不支持 TS 7，会导致 ESLint 配置加载失败，因此固定为 6.0.x。
 
