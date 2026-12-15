@@ -97,22 +97,18 @@ export default function NewsFeed() {
           aria-label="搜索资讯"
           className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:min-w-56 sm:flex-1"
         />
-        <div className="flex gap-1 rounded-lg border border-fd-border p-1 sm:w-auto">
+        <select
+          value={lang}
+          onChange={(event) => setLang(event.target.value as 'all' | 'zh' | 'en')}
+          aria-label="筛选语言"
+          className="w-full rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary sm:w-auto"
+        >
           {langOptions.map((option) => (
-            <button
-              key={option.value}
-              type="button"
-              onClick={() => setLang(option.value)}
-              className={`flex-1 rounded-md px-3 py-1.5 text-sm transition-colors sm:flex-none ${
-                lang === option.value
-                  ? 'bg-fd-primary text-fd-primary-foreground'
-                  : 'text-fd-muted-foreground hover:text-fd-foreground'
-              }`}
-            >
-              {option.label}
-            </button>
+            <option key={option.value} value={option.value}>
+              {option.value === 'all' ? '全部语言' : option.label}
+            </option>
           ))}
-        </div>
+        </select>
         <select
           value={category}
           onChange={(event) => setCategory(event.target.value)}
