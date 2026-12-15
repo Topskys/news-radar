@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useState, type FormEvent } from 'react';
+import { SearchIcon } from 'lucide-react';
+import { Input } from '@/components/ui/input';
 import { getSubscribedDomains, searchTavily, type TavilyResult } from '@/lib/tavily';
 
 export default function AiSearch() {
@@ -47,25 +49,27 @@ export default function AiSearch() {
   }
 
   const form = (
-    <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row">
-      <input
+    <form onSubmit={onSubmit} className="relative">
+      <SearchIcon
+        aria-hidden
+        className={`pointer-events-none absolute top-1/2 -translate-y-1/2 text-fd-muted-foreground ${
+          idle ? 'left-4 size-5' : 'left-3.5 size-4'
+        }`}
+      />
+      <Input
+        type="search"
         value={query}
         onChange={(event) => setQuery(event.target.value)}
         placeholder="例如：本周 AI Agent 有哪些重要进展？"
         aria-label="AI 搜索问题"
-        className={`w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:flex-1 ${
-          idle ? 'py-3 text-base' : 'py-2.5 text-sm'
+        enterKeyHint="search"
+        disabled={loading}
+        className={`rounded-full ${
+          idle
+            ? 'h-12 pl-12 pr-5 text-base shadow-md sm:h-14 sm:pl-14 sm:text-lg'
+            : 'h-10 pl-10 pr-4'
         }`}
       />
-      <button
-        type="submit"
-        disabled={loading || !query.trim()}
-        className={`w-full rounded-lg bg-fd-primary px-5 font-medium text-fd-primary-foreground transition-opacity disabled:opacity-50 sm:w-auto ${
-          idle ? 'py-3 text-base' : 'py-2.5 text-sm'
-        }`}
-      >
-        {loading ? '搜索中…' : '提问'}
-      </button>
     </form>
   );
 
