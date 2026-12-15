@@ -79,9 +79,24 @@ async function main() {
     `${JSON.stringify({ updatedAt: startedAt.toISOString(), items }, null, 2)}\n`,
   );
 
+  const domains = [
+    ...new Set(
+      sources
+        .map((source) => {
+          try {
+            return new URL(source.url).hostname.replace(/^www\./, '');
+          } catch {
+            return '';
+          }
+        })
+        .filter(Boolean),
+    ),
+  ];
+
   const meta = {
     lastRunAt: startedAt.toISOString(),
     finishedAt: new Date().toISOString(),
+    domains,
     stats: {
       sources: sources.length,
       ok: results.filter((result) => !result.error).length,
@@ -120,4 +135,10 @@ async function main() {
   console.log('[aggregate] 完成');
 }
 
-main();
+// RSS 源可能留下未关闭的 socket，显式退出避免 CI 任务挂起。
+main()
+  .then(() => process.exit(process.exitCode ?? 0))
+  .catch((error) => {
+    console.error('[aggregate] 失败:', error);
+    process.exit(1);
+  });

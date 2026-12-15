@@ -1,16 +1,33 @@
 {
-  "lastRunAt": "2026-12-14T15:14:14.347Z",
-  "finishedAt": "2026-12-14T15:14:21.176Z",
+  "lastRunAt": "2026-12-15T13:53:25.463Z",
+  "finishedAt": "2026-12-15T13:53:38.329Z",
+  "domains": [
+    "openai.com",
+    "anthropic.com",
+    "deepmind.google",
+    "huggingface.co",
+    "techcrunch.com",
+    "theverge.com",
+    "arstechnica.com",
+    "venturebeat.com",
+    "hnrss.org",
+    "qbitai.com",
+    "jiqizhixin.com",
+    "36kr.com",
+    "ifanr.com",
+    "infoq.cn",
+    "tmtpost.com"
+  ],
   "stats": {
     "sources": 15,
     "ok": 9,
     "failed": 6,
     "fetched": 167,
-    "filtered": 127,
-    "deduped": 126,
-    "kept": 126,
-    "new": 5,
-    "pushed": 5,
+    "filtered": 134,
+    "deduped": 134,
+    "kept": 134,
+    "new": 20,
+    "pushed": 10,
     "firstRun": false
   },
   "sources": [
@@ -23,13 +40,6 @@
       "error": "unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
     },
     {
-      "id": "verge-ai",
-      "name": "The Verge AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "lang": "en",
@@ -37,12 +47,11 @@
       "count": 20
     },
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
+      "id": "verge-ai",
+      "name": "The Verge AI",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      "status": "ok",
+      "count": 10
     },
     {
       "id": "venturebeat-ai",
@@ -53,33 +62,19 @@
       "error": "Status code 429"
     },
     {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 404"
+    },
+    {
       "id": "qbitai",
       "name": "量子位",
       "lang": "zh",
       "status": "ok",
       "count": 10
-    },
-    {
-      "id": "openai",
-      "name": "OpenAI News",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
-    },
-    {
-      "id": "36kr",
-      "name": "36氪",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
-    },
-    {
-      "id": "ars-ai",
-      "name": "Ars Technica AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
     },
     {
       "id": "jiqizhixin",
@@ -90,11 +85,12 @@
       "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
     },
     {
-      "id": "infoq-cn",
-      "name": "InfoQ 中国",
+      "id": "36kr",
+      "name": "36氪",
       "lang": "zh",
-      "status": "ok",
-      "count": 20
+      "status": "error",
+      "count": 0,
+      "error": "Feed not recognized as RSS 1 or 2."
     },
     {
       "id": "hn-ai",
@@ -111,12 +107,25 @@
       "count": 20
     },
     {
-      "id": "anthropic",
-      "name": "Anthropic News",
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Status code 404"
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "tmtpost",
@@ -124,6 +133,14 @@
       "lang": "zh",
       "status": "ok",
       "count": 17
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Client network socket disconnected before secure TLS connection was established"
     }
   ]
 }

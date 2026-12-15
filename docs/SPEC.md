@@ -72,6 +72,12 @@
 - `public/data/meta.json` 记录最后更新时间与各源状态，便于排查。
 - 所有密钥通过 GitHub Secrets 注入，仓库中不得出现明文。
 
+### FR-08 AI 搜索
+
+- 首页提供自然语言搜索入口，返回 AI 生成的摘要与引用来源。
+- 使用 Tavily Search API（keyless 或可选 API Key），`topic=news`，优先匹配已订阅源域名。
+- Tavily 不可用时给出明确提示，本地筛选功能不受影响。
+
 ## 4. 非功能需求
 
 | 编号   | 要求                                                   |
