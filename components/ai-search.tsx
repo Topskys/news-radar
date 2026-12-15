@@ -3,12 +3,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { getSubscribedDomains, searchTavily, type TavilyResult } from '@/lib/tavily';
 
-const EXAMPLES = [
-  '最近有哪些大模型发布？',
-  'AI Agent 领域有什么新进展？',
-  '开源模型有哪些值得关注的新动态？',
-];
-
 export default function AiSearch() {
   const [query, setQuery] = useState('');
   const [domains, setDomains] = useState<string[]>([]);
@@ -17,6 +11,8 @@ export default function AiSearch() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [asked, setAsked] = useState('');
+
+  const idle = !asked;
 
   useEffect(() => {
     getSubscribedDomains()
@@ -50,65 +46,55 @@ export default function AiSearch() {
     void search(query);
   }
 
+  const form = (
+    <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row">
+      <input
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+        placeholder="例如：本周 AI Agent 有哪些重要进展？"
+        aria-label="AI 搜索问题"
+        className={`w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:flex-1 ${
+          idle ? 'py-3 text-base' : 'py-2.5 text-sm'
+        }`}
+      />
+      <button
+        type="submit"
+        disabled={loading || !query.trim()}
+        className={`w-full rounded-lg bg-fd-primary px-5 font-medium text-fd-primary-foreground transition-opacity disabled:opacity-50 sm:w-auto ${
+          idle ? 'py-3 text-base' : 'py-2.5 text-sm'
+        }`}
+      >
+        {loading ? '搜索中…' : '提问'}
+      </button>
+    </form>
+  );
+
+  if (idle) {
+    return (
+      <section className="mx-auto w-full max-w-6xl px-3 sm:px-4">
+        <div className="flex min-h-[60vh] items-center justify-center">
+          <div className="w-full max-w-2xl">{form}</div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section className="mx-auto w-full max-w-6xl px-3 sm:px-4">
       <div className="rounded-2xl border border-fd-border bg-fd-card p-4 sm:p-6">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xl" aria-hidden>
-            ✨
-          </span>
-          <h2 className="text-base font-semibold sm:text-lg">AI 搜索</h2>
-          <span className="rounded-md bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary">
-            Tavily
-          </span>
-        </div>
-        <p className="mt-1 text-xs text-fd-muted-foreground sm:text-sm">
-          用自然语言提问，AI 汇总答案并附上来源；优先检索本站订阅的资讯源。
-        </p>
-
-        <form onSubmit={onSubmit} className="mt-4 flex flex-col gap-2 sm:flex-row">
-          <input
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder="例如：本周 AI Agent 有哪些重要进展？"
-            aria-label="AI 搜索问题"
-            className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2.5 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:flex-1"
-          />
-          <button
-            type="submit"
-            disabled={loading || !query.trim()}
-            className="w-full rounded-lg bg-fd-primary px-5 py-2.5 text-sm font-medium text-fd-primary-foreground transition-opacity disabled:opacity-50 sm:w-auto"
-          >
-            {loading ? '搜索中…' : '提问'}
-          </button>
-        </form>
-
-        <div className="mt-3 flex flex-wrap gap-2">
-          {EXAMPLES.map((example) => (
-            <button
-              key={example}
-              type="button"
-              onClick={() => {
-                setQuery(example);
-                void search(example);
-              }}
-              disabled={loading}
-              className="rounded-full border border-fd-border px-3 py-1 text-xs text-fd-muted-foreground transition-colors hover:border-fd-primary hover:text-fd-primary disabled:opacity-50"
-            >
-              {example}
-            </button>
-          ))}
-        </div>
+        {form}
 
         {error && (
           <p className="mt-5 rounded-lg border border-amber-500/40 bg-amber-500/10 p-4 text-sm">
             AI 搜索暂时不可用：{error}
             <span className="mt-1 block text-xs text-fd-muted-foreground">
-              可稍后重试，或使用下方的本地筛选查找资讯。Keyless 额度用尽时可配置
+              可稍后重试，或使用首页的本地筛选查找资讯。Keyless 额度用尽时可配置
               <code className="mx-1">NEXT_PUBLIC_TAVILY_API_KEY</code>。
             </span>
           </p>
         )}
+
+        {loading && <p className="mt-5 text-sm text-fd-muted-foreground">正在向 Tavily 提问…</p>}
 
         {answer && (
           <div className="mt-5 rounded-lg border border-fd-primary/20 bg-fd-primary/5 p-4">

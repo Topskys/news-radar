@@ -5,7 +5,7 @@
 ## 功能
 
 - **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源，支持中英混合、按分类与语言组织
-- **AI 搜索**：首页内置 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
+- **AI 搜索**：独立页面 `/ai-search`，Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源；Ctrl+K 文档搜索框也集成该能力
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序
 - **增量推送**：只对本次新增条目发送 Telegram / 邮件，首次运行不推送历史
 - **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
@@ -48,7 +48,7 @@ pnpm run build  # 静态产物输出到 out/
 
 ## AI 搜索
 
-首页顶部的「AI 搜索」使用 [Tavily Search API](https://tavily.com)：输入自然语言问题，返回 AI 摘要和引用来源，`topic=news` 且优先匹配 `config/sources.json` 中的订阅源域名。
+独立页面 `/ai-search` 使用 [Tavily Search API](https://tavily.com)：输入自然语言问题，返回 AI 摘要和引用来源，`topic=news` 且优先匹配 `config/sources.json` 中的订阅源域名。Ctrl+K 搜索框中的「用 AI 搜索」按钮走同一套逻辑。
 
 - 默认用 **keyless** 模式（无需账号和密钥，但按请求 IP 限流）
 - 若额度不足，可设置 `NEXT_PUBLIC_TAVILY_API_KEY`（免费注册每月 1000 credits）。本地写入 `.env.local`，CI 写入同名 GitHub Secret，并在 workflow 的构建步骤注入
