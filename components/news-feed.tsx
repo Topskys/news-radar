@@ -106,24 +106,24 @@ export default function NewsFeed() {
         />
         <Select value={lang} onValueChange={(value) => setLang(value as 'all' | 'zh' | 'en')}>
           <SelectTrigger aria-label="筛选语言" className="w-full sm:w-32">
-            <SelectValue placeholder="全部语言" />
+            <SelectValue placeholder="全部" />
           </SelectTrigger>
           <SelectContent>
             {langOptions.map((option) => (
               <SelectItem key={option.value} value={option.value}>
-                {option.value === 'all' ? '全部语言' : option.label}
+                {option.value === 'all' ? '全部' : option.label}
               </SelectItem>
             ))}
           </SelectContent>
         </Select>
         <Select value={category} onValueChange={setCategory}>
           <SelectTrigger aria-label="筛选分类" className="w-full sm:w-36">
-            <SelectValue placeholder="全部分类" />
+            <SelectValue placeholder="全部" />
           </SelectTrigger>
           <SelectContent>
             {categories.map((item) => (
               <SelectItem key={item} value={item}>
-                {item === 'all' ? '全部分类' : item}
+                {item === 'all' ? '全部' : item}
               </SelectItem>
             ))}
           </SelectContent>

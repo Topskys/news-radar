@@ -1,24 +1,7 @@
 'use client';
 
 import { useEffect, useState, type FormEvent } from 'react';
-
-type TavilyResult = {
-  title: string;
-  url: string;
-  content: string;
-  score?: number;
-  published_date?: string | null;
-};
-
-type TavilyResponse = {
-  answer?: string;
-  results?: TavilyResult[];
-  error?: { message?: string };
-  detail?: { error?: string };
-};
-
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const API_KEY = process.env.NEXT_PUBLIC_TAVILY_API_KEY || '';
+import { getSubscribedDomains, searchTavily, type TavilyResult } from '@/lib/tavily';
 
 const EXAMPLES = [
   '最近有哪些大模型发布？',
@@ -36,9 +19,8 @@ export default function AiSearch() {
   const [asked, setAsked] = useState('');
 
   useEffect(() => {
-    fetch(`${BASE_PATH}/data/meta.json`)
-      .then((response) => (response.ok ? response.json() : Promise.reject()))
-      .then((meta: { domains?: string[] }) => setDomains(meta.domains || []))
+    getSubscribedDomains()
+      .then(setDomains)
       .catch(() => setDomains([]));
   }, []);
 
@@ -53,31 +35,9 @@ export default function AiSearch() {
     setLoading(true);
 
     try {
-      const headers: Record<string, string> = { 'Content-Type': 'application/json' };
-      if (API_KEY) headers.Authorization = `Bearer ${API_KEY}`;
-      else headers['X-Tavily-Access-Mode'] = 'keyless';
-
-      const response = await fetch('https://api.tavily.com/search', {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({
-          query: question,
-          topic: 'news',
-          search_depth: 'basic',
-          max_results: 6,
-          include_answer: true,
-          include_domains: domains,
-          include_domains_mode: 'prefer',
-        }),
-      });
-      const data = (await response.json()) as TavilyResponse;
-
-      if (!response.ok) {
-        const message = data.error?.message || data.detail?.error || `HTTP ${response.status}`;
-        throw new Error(message);
-      }
-      setAnswer(data.answer || '未生成摘要，请查看下方来源。');
-      setResults(data.results || []);
+      const data = await searchTavily(question, domains);
+      setAnswer(data.answer);
+      setResults(data.results);
     } catch (err) {
       setError(err instanceof Error ? err.message : '搜索失败，请稍后重试');
     } finally {
