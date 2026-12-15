@@ -79,31 +79,31 @@ export default function NewsFeed() {
   ];
 
   return (
-    <main className="mx-auto w-full max-w-6xl px-4 py-10">
+    <main className="mx-auto w-full max-w-6xl px-3 py-6 sm:px-4 sm:py-10">
       <header>
-        <p className="text-sm text-fd-muted-foreground">AI 资讯聚合 · 自动订阅与推送</p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight">News Radar</h1>
-        <p className="mt-2 text-sm text-fd-muted-foreground">
+        <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
+        <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
+        <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
           共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
         </p>
       </header>
 
-      <section className="mt-8 flex flex-wrap items-center gap-3">
+      <section className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <input
           type="search"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="搜索标题、摘要或来源…"
           aria-label="搜索资讯"
-          className="min-w-56 flex-1 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary"
+          className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:min-w-56 sm:flex-1"
         />
-        <div className="flex gap-1 rounded-lg border border-fd-border p-1">
+        <div className="flex gap-1 rounded-lg border border-fd-border p-1 sm:w-auto">
           {langOptions.map((option) => (
             <button
               key={option.value}
               type="button"
               onClick={() => setLang(option.value)}
-              className={`rounded-md px-3 py-1.5 text-sm transition-colors ${
+              className={`flex-1 rounded-md px-3 py-1.5 text-sm transition-colors sm:flex-none ${
                 lang === option.value
                   ? 'bg-fd-primary text-fd-primary-foreground'
                   : 'text-fd-muted-foreground hover:text-fd-foreground'
@@ -117,7 +117,7 @@ export default function NewsFeed() {
           value={category}
           onChange={(event) => setCategory(event.target.value)}
           aria-label="筛选分类"
-          className="rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary"
+          className="w-full rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary sm:w-auto"
         >
           {categories.map((item) => (
             <option key={item} value={item}>
@@ -125,7 +125,6 @@ export default function NewsFeed() {
             </option>
           ))}
         </select>
-        <span className="text-sm text-fd-muted-foreground">{visible.length} 条结果</span>
       </section>
 
       {error && (
@@ -142,11 +141,11 @@ export default function NewsFeed() {
         </p>
       )}
 
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
         {visible.map((item) => (
           <article
             key={item.id}
-            className="rounded-xl border border-fd-border bg-fd-card p-5 transition-shadow hover:shadow-md"
+            className="rounded-xl border border-fd-border bg-fd-card p-4 transition-shadow hover:shadow-md sm:p-5"
           >
             <div className="flex flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
               <span className="rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">

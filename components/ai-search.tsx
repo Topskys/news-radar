@@ -91,33 +91,33 @@ export default function AiSearch() {
   }
 
   return (
-    <section className="mx-auto w-full max-w-6xl px-4">
-      <div className="rounded-2xl border border-fd-border bg-fd-card p-6">
+    <section className="mx-auto w-full max-w-6xl px-3 sm:px-4">
+      <div className="rounded-2xl border border-fd-border bg-fd-card p-4 sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xl" aria-hidden>
             ✨
           </span>
-          <h2 className="text-lg font-semibold">AI 搜索</h2>
+          <h2 className="text-base font-semibold sm:text-lg">AI 搜索</h2>
           <span className="rounded-md bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary">
             Tavily
           </span>
         </div>
-        <p className="mt-1 text-sm text-fd-muted-foreground">
+        <p className="mt-1 text-xs text-fd-muted-foreground sm:text-sm">
           用自然语言提问，AI 汇总答案并附上来源；优先检索本站订阅的资讯源。
         </p>
 
-        <form onSubmit={onSubmit} className="mt-4 flex gap-2">
+        <form onSubmit={onSubmit} className="mt-4 flex flex-col gap-2 sm:flex-row">
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="例如：本周 AI Agent 有哪些重要进展？"
             aria-label="AI 搜索问题"
-            className="min-w-0 flex-1 rounded-lg border border-fd-border bg-fd-background px-3 py-2.5 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary"
+            className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2.5 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:flex-1"
           />
           <button
             type="submit"
             disabled={loading || !query.trim()}
-            className="rounded-lg bg-fd-primary px-5 py-2.5 text-sm font-medium text-fd-primary-foreground transition-opacity disabled:opacity-50"
+            className="w-full rounded-lg bg-fd-primary px-5 py-2.5 text-sm font-medium text-fd-primary-foreground transition-opacity disabled:opacity-50 sm:w-auto"
           >
             {loading ? '搜索中…' : '提问'}
           </button>
