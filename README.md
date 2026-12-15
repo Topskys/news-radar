@@ -1,4 +1,4 @@
-# AI Radar
+# News Radar
 
 零服务器、零数据库的 AI 资讯聚合平台。定时抓取中英文 AI 资讯源，过滤去重后生成静态站点部署到 GitHub Pages，并把新增内容推送到 Telegram 与邮箱。
 

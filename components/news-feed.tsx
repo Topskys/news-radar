@@ -82,7 +82,7 @@ export default function NewsFeed() {
     <main className="mx-auto w-full max-w-6xl px-4 py-10">
       <header>
         <p className="text-sm text-fd-muted-foreground">AI 资讯聚合 · 自动订阅与推送</p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight">AI Radar</h1>
+        <h1 className="mt-2 text-3xl font-bold tracking-tight">News Radar</h1>
         <p className="mt-2 text-sm text-fd-muted-foreground">
           共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
         </p>

@@ -1,6 +1,6 @@
 import { createGetUrl } from 'fumadocs-core/source';
 
-export const appName = 'AI Radar';
+export const appName = 'News Radar';
 export const docsRoute = '/docs';
 export const docsImageRoute = '/og/docs';
 
