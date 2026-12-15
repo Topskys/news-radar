@@ -1,6 +1,13 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
 
 type NewsItem = {
   id: string;
@@ -97,30 +104,30 @@ export default function NewsFeed() {
           aria-label="搜索资讯"
           className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:min-w-56 sm:flex-1"
         />
-        <select
-          value={lang}
-          onChange={(event) => setLang(event.target.value as 'all' | 'zh' | 'en')}
-          aria-label="筛选语言"
-          className="w-full rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary sm:w-auto"
-        >
-          {langOptions.map((option) => (
-            <option key={option.value} value={option.value}>
-              {option.value === 'all' ? '全部语言' : option.label}
-            </option>
-          ))}
-        </select>
-        <select
-          value={category}
-          onChange={(event) => setCategory(event.target.value)}
-          aria-label="筛选分类"
-          className="w-full rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none focus:border-fd-primary sm:w-auto"
-        >
-          {categories.map((item) => (
-            <option key={item} value={item}>
-              {item === 'all' ? '全部分类' : item}
-            </option>
-          ))}
-        </select>
+        <Select value={lang} onValueChange={(value) => setLang(value as 'all' | 'zh' | 'en')}>
+          <SelectTrigger aria-label="筛选语言" className="w-full sm:w-32">
+            <SelectValue placeholder="全部语言" />
+          </SelectTrigger>
+          <SelectContent>
+            {langOptions.map((option) => (
+              <SelectItem key={option.value} value={option.value}>
+                {option.value === 'all' ? '全部语言' : option.label}
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
+        <Select value={category} onValueChange={setCategory}>
+          <SelectTrigger aria-label="筛选分类" className="w-full sm:w-36">
+            <SelectValue placeholder="全部分类" />
+          </SelectTrigger>
+          <SelectContent>
+            {categories.map((item) => (
+              <SelectItem key={item} value={item}>
+                {item === 'all' ? '全部分类' : item}
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
       </section>
 
       {error && (
