@@ -2,8 +2,8 @@ name: Aggregate AI News
 
 on:
   schedule:
-    # 每 6 小时执行一次（UTC）
-    - cron: '0 */6 * * *'
+    # 每 30 分钟执行一次（UTC）
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:

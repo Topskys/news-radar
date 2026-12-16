@@ -9,7 +9,7 @@
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序
 - **增量推送**：只对本次新增条目发送 Telegram / 邮件，首次运行不推送历史
 - **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
-- **定时运行**：GitHub Actions cron（默认每 6 小时）或手动触发
+- **定时运行**：GitHub Actions cron（默认每 30 分钟）或手动触发
 
 ## 本地开发
 

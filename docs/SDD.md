@@ -189,7 +189,7 @@ news-radar/
 
 ## 8. GitHub Actions 设计
 
-- 触发：`schedule`（cron `0 */6 * * *`）+ `workflow_dispatch`。
+- 触发：`schedule`（cron `*/30 * * * *`）+ `workflow_dispatch`。
 - 权限：`contents: write`（回写状态）、`pages: write`、`id-token: write`。
 - 步骤：checkout → setup pnpm 12 → setup-node 24 + cache → `pnpm install --frozen-lockfile` → `pnpm aggregate` → `pnpm run build` → 上传 artifact → deploy-pages → 提交状态文件。
 - `concurrency` 组避免并发运行互相覆盖状态。
