@@ -50,6 +50,22 @@ function getLayoutServerSnapshot(): LayoutMode {
   return 'grid';
 }
 
+const MOBILE_QUERY = '(max-width: 639px)';
+
+function subscribeMobile(callback: () => void) {
+  const media = window.matchMedia(MOBILE_QUERY);
+  media.addEventListener('change', callback);
+  return () => media.removeEventListener('change', callback);
+}
+
+function getIsMobileSnapshot() {
+  return window.matchMedia(MOBILE_QUERY).matches;
+}
+
+function getIsMobileServerSnapshot() {
+  return false;
+}
+
 function changeLayout(next: LayoutMode) {
   try {
     window.localStorage.setItem(LAYOUT_STORAGE_KEY, next);
@@ -183,6 +199,12 @@ export default function NewsFeed() {
   const filterRef = useRef<HTMLElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
   const layout = useSyncExternalStore(subscribeLayout, getLayoutSnapshot, getLayoutServerSnapshot);
+  const isMobile = useSyncExternalStore(
+    subscribeMobile,
+    getIsMobileSnapshot,
+    getIsMobileServerSnapshot,
+  );
+  const effectiveLayout: LayoutMode = isMobile ? 'grid' : layout;
 
   function updateQuery(value: string) {
     setQuery(value);
@@ -406,17 +428,18 @@ export default function NewsFeed() {
         </div>
 
         <div
-          className="inline-flex h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm"
+          className="hidden h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm sm:inline-flex"
           role="group"
           aria-label="卡片布局"
         >
           <button
             type="button"
             onClick={() => changeLayout('grid')}
-            aria-pressed={layout === 'grid'}
+            aria-label="卡片视图：图片在上，两列"
+            aria-pressed={effectiveLayout === 'grid'}
             title="卡片视图：图片在上，两列"
-            className={`inline-flex h-full items-center gap-1 rounded-lg px-2 text-xs font-medium transition-colors sm:gap-1.5 sm:px-2.5 ${
-              layout === 'grid'
+            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
+              effectiveLayout === 'grid'
                 ? 'bg-fd-primary text-fd-primary-foreground'
                 : 'text-fd-muted-foreground hover:text-fd-foreground'
             }`}
@@ -428,7 +451,7 @@ export default function NewsFeed() {
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-3.5 shrink-0"
+              className="size-4 shrink-0"
               aria-hidden="true"
             >
               <rect width="7" height="7" x="3" y="3" rx="1" />
@@ -436,15 +459,15 @@ export default function NewsFeed() {
               <rect width="7" height="7" x="14" y="14" rx="1" />
               <rect width="7" height="7" x="3" y="14" rx="1" />
             </svg>
-            卡片
           </button>
           <button
             type="button"
             onClick={() => changeLayout('list')}
-            aria-pressed={layout === 'list'}
+            aria-label="列表视图：左图右文，单列"
+            aria-pressed={effectiveLayout === 'list'}
             title="列表视图：左图右文，单列"
-            className={`inline-flex h-full items-center gap-1 rounded-lg px-2 text-xs font-medium transition-colors sm:gap-1.5 sm:px-2.5 ${
-              layout === 'list'
+            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
+              effectiveLayout === 'list'
                 ? 'bg-fd-primary text-fd-primary-foreground'
                 : 'text-fd-muted-foreground hover:text-fd-foreground'
             }`}
@@ -456,13 +479,12 @@ export default function NewsFeed() {
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-3.5 shrink-0"
+              className="size-4 shrink-0"
               aria-hidden="true"
             >
               <rect width="6" height="6" x="3" y="4" rx="1" />
               <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
             </svg>
-            列表
           </button>
         </div>
 
@@ -527,19 +549,21 @@ export default function NewsFeed() {
 
       <div
         className={`mt-6 w-full ${
-          layout === 'grid' ? 'grid grid-cols-1 gap-4 sm:grid-cols-2' : 'flex flex-col gap-4'
+          effectiveLayout === 'grid'
+            ? 'grid grid-cols-1 gap-4 sm:grid-cols-2'
+            : 'flex flex-col gap-4'
         }`}
       >
         {displayed.map((item) => (
           <article
             key={item.id}
             className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
-              layout === 'list' ? 'sm:flex-row' : ''
+              effectiveLayout === 'list' ? 'sm:flex-row' : ''
             }`}
           >
             <div
               className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
-                layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
+                effectiveLayout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
               }`}
             >
               <NewsCover item={item} />
