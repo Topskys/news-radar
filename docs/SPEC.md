@@ -35,7 +35,7 @@
 
 ### FR-02 定时聚合
 
-- GitHub Actions 通过 `schedule` cron 定时触发（默认每 30 分钟），同时支持 `workflow_dispatch` 手动触发。
+- GitHub Actions 通过 `schedule` cron 定时触发（默认每小时一次），同时支持 `workflow_dispatch` 手动触发。
 - 流程：拉取配置 → 并发抓取各源 → 解析条目 → AI 相关性过滤 → 去重 → 写入数据文件。
 - 单个源超时/失败不影响其他源，整体任务继续并输出告警。
 

@@ -7,7 +7,7 @@ News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重�
 
 ## 工作流程
 
-1. GitHub Actions 按 cron 定时触发（默认每 30 分钟，也可手动触发）。
+1. GitHub Actions 按 cron 定时触发（默认每小时一次，也可手动触发）。
 2. 聚合脚本读取 `config/sources.json`，并发抓取所有启用的资讯源。
 3. 对条目做 AI 关键词过滤、URL 规范化去重、按时间排序。
 4. 与 `data/seen.json` 对比，算出本次新增条目。

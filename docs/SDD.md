@@ -178,7 +178,7 @@ news-radar/
 
 - 选静态导出而非 SSR：Pages 只托管静态文件；SSR 需要服务器，违背零运维目标。
 - 选仓库 JSON 作状态而非 Actions Cache：实现简单、可审计、手动触发也能正确工作；代价是每次运行产生一次状态提交。
-- 选“新增汇总推送”而非每次运行立即推送：避免 30 分钟一次的频繁打扰；代价是状态文件需多存 `pending` 队列与 `lastPushAt`，并依赖 `seen.json` 的准确性，因此首次运行特殊处理。
+- 选“新增汇总推送”而非每次运行立即推送：避免每小时一次的频繁打扰；代价是状态文件需多存 `pending` 队列与 `lastPushAt`，并依赖 `seen.json` 的准确性，因此首次运行特殊处理。
 
 ## 7. 配置与密钥
 
@@ -195,7 +195,7 @@ news-radar/
 
 ## 8. GitHub Actions 设计
 
-- 触发：`schedule`（cron `*/30 * * * *`）+ `workflow_dispatch`。
+- 触发：`schedule`（cron `0 * * * *`）+ `workflow_dispatch`。
 - 权限：`contents: write`（回写状态）、`pages: write`、`id-token: write`。
 - 步骤：checkout → setup pnpm 12 → setup-node 24 + cache → `pnpm install --frozen-lockfile` → `pnpm aggregate` → `pnpm run build` → 上传 artifact → deploy-pages → 提交状态文件。
 - `concurrency` 组避免并发运行互相覆盖状态。
