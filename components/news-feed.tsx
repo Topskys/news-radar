@@ -45,7 +45,7 @@ function NewsCover({ item }: { item: NewsItem }) {
   const showImage = Boolean(image) && !failed;
 
   return (
-    <div className="relative aspect-video w-full overflow-hidden bg-fd-secondary">
+    <div className="absolute inset-0 overflow-hidden bg-fd-secondary">
       <div
         className="flex h-full w-full items-center justify-center bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/15"
         aria-hidden="true"
@@ -413,21 +413,23 @@ export default function NewsFeed() {
         </p>
       )}
 
-      <div className="mt-6 grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="mt-6 flex w-full flex-col gap-4">
         {displayed.map((item) => (
           <article
             key={item.id}
-            className="group w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md"
+            className="group flex w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md"
           >
-            <NewsCover item={item} />
-            <div className="p-4 sm:p-5">
+            <div className="relative w-28 shrink-0 overflow-hidden bg-fd-secondary sm:w-48 md:w-56">
+              <NewsCover item={item} />
+            </div>
+            <div className="min-w-0 flex-1 p-3 sm:p-5">
               <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
                 <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
                   {item.sourceName}
                 </span>
                 <span className="ml-auto">{formatTime(item.publishedAt)}</span>
               </div>
-              <h2 className="mt-3 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere]">
+              <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
                 <a
                   href={item.link}
                   target="_blank"
@@ -438,12 +440,12 @@ export default function NewsFeed() {
                 </a>
               </h2>
               {item.summary && (
-                <p className="mt-2 line-clamp-3 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere]">
+                <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
                   {item.summary}
                 </p>
               )}
               {item.keywords.length > 0 && (
-                <div className="mt-3 flex flex-wrap gap-1.5">
+                <div className="mt-2 flex flex-wrap gap-1.5 sm:mt-3">
                   {item.keywords.slice(0, 4).map((keyword) => (
                     <span
                       key={keyword}
