@@ -491,9 +491,12 @@
     "63bd0b72cb04d148",
     "f5d9d73e6baad531",
     "418de61b1f0c3d67",
-    "09e0afba4943c19e"
+    "09e0afba4943c19e",
+    "7e5289944361396d",
+    "64813c3cf2ce3e47",
+    "fca811f27d3398f4"
   ],
-  "lastRunAt": "2026-12-16T16:08:10.104Z",
+  "lastRunAt": "2026-12-16T16:12:52.799Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
     {
@@ -512,6 +515,22 @@
       ]
     },
     {
+      "id": "7e5289944361396d",
+      "title": "Show HN: Hushfall – I directed AI agents to build a 68-map FPS for the browser",
+      "link": "https://sumosizedginger.github.io/Hushfall/",
+      "summary": "Article URL: https://sumosizedginger.github.io/Hushfall/ Comments URL: https://news.ycombinator.com/item?id=50921522 Points: 1 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:01:42.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "486cd75f8f63632e",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
@@ -527,6 +546,22 @@
       ]
     },
     {
+      "id": "64813c3cf2ce3e47",
+      "title": "Borrowed browser: AI agents got into at least 9 of 26 targets from a web archive",
+      "link": "https://cygient.com/research/what-ai-agents-got-into-web-archive",
+      "summary": "Article URL: https://cygient.com/research/what-ai-agents-got-into-web-archive Comments URL: https://news.ycombinator.com/item?id=50921496 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:00:04.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "63bd0b72cb04d148",
       "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
       "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
@@ -537,6 +572,21 @@
       "lang": "en",
       "category": "技术前沿",
       "publishedAt": "2026-12-16T16:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "fca811f27d3398f4",
+      "title": "Americans' Views of AI Turned More Negative in 2026",
+      "link": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "summary": "Article URL: https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/ Comments URL: https://news.ycombinator.com/item?id=50921481 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:58:36.000Z",
       "keywords": [
         "AI"
       ]
@@ -1908,51 +1958,6 @@
       "publishedAt": "2026-12-15T23:48:41.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "7bb051d5bf714afb",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T23:35:00.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "e89dc172097b740c",
-      "title": "把 AI 塞进原有的研发流程，就能提效吗？",
-      "link": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm",
-      "summary": "点击查看原文>",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中国",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-15T23:15:52.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8c4677a181316cba",
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog.",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T21:59:30.000Z",
-      "keywords": [
-        "AI",
-        "Claude",
-        "Agent"
       ]
     }
   ]
