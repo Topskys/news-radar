@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 
 type NewsItem = {
   id: string;
@@ -24,6 +24,40 @@ const LANG_OPTIONS = [
   { value: 'zh', label: '中文' },
   { value: 'en', label: '英文' },
 ];
+
+type LayoutMode = 'grid' | 'list';
+const LAYOUT_STORAGE_KEY = 'news-radar-layout';
+const LAYOUT_EVENT = 'news-radar-layout-change';
+
+function subscribeLayout(callback: () => void) {
+  window.addEventListener('storage', callback);
+  window.addEventListener(LAYOUT_EVENT, callback);
+  return () => {
+    window.removeEventListener('storage', callback);
+    window.removeEventListener(LAYOUT_EVENT, callback);
+  };
+}
+
+function getLayoutSnapshot(): LayoutMode {
+  try {
+    return window.localStorage.getItem(LAYOUT_STORAGE_KEY) === 'list' ? 'list' : 'grid';
+  } catch {
+    return 'grid';
+  }
+}
+
+function getLayoutServerSnapshot(): LayoutMode {
+  return 'grid';
+}
+
+function changeLayout(next: LayoutMode) {
+  try {
+    window.localStorage.setItem(LAYOUT_STORAGE_KEY, next);
+  } catch {
+    // 无痕模式等场景下无法写入时，仍然通过自定义事件即时切换。
+  }
+  window.dispatchEvent(new Event(LAYOUT_EVENT));
+}
 
 function formatTime(value: string) {
   const date = new Date(value);
@@ -148,6 +182,7 @@ export default function NewsFeed() {
   const [limit, setLimit] = useState(PAGE_SIZE);
   const filterRef = useRef<HTMLElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
+  const layout = useSyncExternalStore(subscribeLayout, getLayoutSnapshot, getLayoutServerSnapshot);
 
   function updateQuery(value: string) {
     setQuery(value);
@@ -248,7 +283,69 @@ export default function NewsFeed() {
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
       <header>
         <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
-        <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
+        <div className="mt-2 flex items-center justify-between gap-3">
+          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
+          <div
+            className="inline-flex shrink-0 items-center rounded-lg border border-fd-border bg-fd-background p-0.5"
+            role="group"
+            aria-label="卡片布局"
+          >
+            <button
+              type="button"
+              onClick={() => changeLayout('grid')}
+              aria-pressed={layout === 'grid'}
+              title="卡片视图：图片在上，两列"
+              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                layout === 'grid'
+                  ? 'bg-fd-primary text-fd-primary-foreground'
+                  : 'text-fd-muted-foreground hover:text-fd-foreground'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-3.5"
+                aria-hidden="true"
+              >
+                <rect width="7" height="7" x="3" y="3" rx="1" />
+                <rect width="7" height="7" x="14" y="3" rx="1" />
+                <rect width="7" height="7" x="14" y="14" rx="1" />
+                <rect width="7" height="7" x="3" y="14" rx="1" />
+              </svg>
+              卡片
+            </button>
+            <button
+              type="button"
+              onClick={() => changeLayout('list')}
+              aria-pressed={layout === 'list'}
+              title="列表视图：左图右文，单列"
+              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                layout === 'list'
+                  ? 'bg-fd-primary text-fd-primary-foreground'
+                  : 'text-fd-muted-foreground hover:text-fd-foreground'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-3.5"
+                aria-hidden="true"
+              >
+                <rect width="6" height="6" x="3" y="4" rx="1" />
+                <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
+              </svg>
+              列表
+            </button>
+          </div>
+        </div>
         <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
           共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
         </p>
@@ -429,13 +526,23 @@ export default function NewsFeed() {
         </p>
       )}
 
-      <div className="mt-6 flex w-full flex-col gap-4">
+      <div
+        className={`mt-6 w-full ${
+          layout === 'grid' ? 'grid grid-cols-1 gap-4 sm:grid-cols-2' : 'flex flex-col gap-4'
+        }`}
+      >
         {displayed.map((item) => (
           <article
             key={item.id}
-            className="group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md sm:flex-row"
+            className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
+              layout === 'list' ? 'sm:flex-row' : ''
+            }`}
           >
-            <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary sm:aspect-auto sm:w-48 md:w-56">
+            <div
+              className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
+                layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
+              }`}
+            >
               <NewsCover item={item} />
             </div>
             <div className="min-w-0 flex-1 p-4 sm:p-5">
