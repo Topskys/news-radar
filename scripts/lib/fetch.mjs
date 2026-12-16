@@ -2,6 +2,14 @@ import Parser from 'rss-parser';
 
 const parser = new Parser({
   timeout: 15000,
+  customFields: {
+    item: [
+      ['media:content', 'mediaContent', { keepArray: true }],
+      ['media:thumbnail', 'mediaThumbnail', { keepArray: true }],
+      ['media:group', 'mediaGroup', { keepArray: true }],
+      ['itunes:image', 'itunesImage'],
+    ],
+  },
   headers: {
     'User-Agent': 'news-radar/1.0 (+AI news aggregator)',
     Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*',
@@ -42,6 +50,128 @@ function hotSearchItems(list, build) {
     .slice(0, HOT_SEARCH_LIMIT)
     .map((entry, index) => build(entry, index, fetchedAt))
     .filter((item) => item.title);
+}
+
+const IMAGE_EXT = /\.(?:avif|bmp|gif|jpe?g|png|svg|webp)$/i;
+const TRACKING_IMAGE =
+  /(?:feedburner|feedproxy|doubleclick|googlesyndication|scorecardresearch|pixel\.wp|stats\.wordpress|quantserve)/i;
+
+function decodeHtmlEntities(value) {
+  return String(value ?? '')
+    .replace(/&amp;|&#0*38;|&#x0*26;/gi, '&')
+    .replace(/&quot;|&#0*34;/gi, '"')
+    .replace(/&#0*39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .trim();
+}
+
+function readHtmlAttr(tag, name) {
+  const match = tag.match(
+    new RegExp(`\\b${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s"'>]+))`, 'i'),
+  );
+  if (!match) return '';
+  return decodeHtmlEntities(match[1] ?? match[2] ?? match[3] ?? '');
+}
+
+function resolveImageUrl(raw, base) {
+  const value = decodeHtmlEntities(raw);
+  if (!value || /^data:/i.test(value)) return '';
+  const absolute = value.startsWith('//') ? `https:${value}` : value;
+  try {
+    const url = new URL(absolute, base || undefined);
+    if (url.protocol !== 'http:' && url.protocol !== 'https:') return '';
+    url.hash = '';
+    return url.toString();
+  } catch {
+    return '';
+  }
+}
+
+function isImageUrl(url, trusted = false) {
+  if (!url || TRACKING_IMAGE.test(url)) return false;
+  if (trusted) return true;
+  try {
+    return IMAGE_EXT.test(new URL(url).pathname);
+  } catch {
+    return false;
+  }
+}
+
+function collectMediaUrls(value, out) {
+  if (Array.isArray(value)) {
+    for (const entry of value) collectMediaUrls(entry, out);
+    return;
+  }
+  if (!value || typeof value !== 'object') return;
+
+  const attrs = value.$ && typeof value.$ === 'object' ? value.$ : value;
+  const rawUrl = typeof attrs.url === 'string' ? attrs.url : attrs.href;
+  if (typeof rawUrl === 'string') {
+    const medium = String(attrs.medium || '').toLowerCase();
+    const type = String(attrs.type || '').toLowerCase();
+    const trusted = medium === 'image' || type.startsWith('image/') || (!medium && !type);
+    out.push({ url: rawUrl, trusted });
+  }
+
+  for (const [key, nested] of Object.entries(value)) {
+    if (key === '$' || key === 'url' || key === 'href') continue;
+    collectMediaUrls(nested, out);
+  }
+}
+
+function extractMediaImage(item, base) {
+  const candidates = [];
+  for (const field of [
+    item.mediaThumbnail,
+    item.mediaContent,
+    item.mediaGroup,
+    item.itunesImage,
+    item.enclosure,
+  ]) {
+    collectMediaUrls(field, candidates);
+  }
+  for (const candidate of candidates) {
+    const url = resolveImageUrl(candidate.url, base);
+    if (url && isImageUrl(url, candidate.trusted)) return url;
+  }
+  return '';
+}
+
+function extractHtmlImage(html, base) {
+  const text = String(html || '');
+  if (!text) return '';
+  const candidates = [];
+
+  for (const match of text.matchAll(/<img\b[^>]*>/gi)) {
+    const tag = match[0];
+    for (const attr of ['src', 'data-src', 'data-original', 'data-lazy-src', 'data-url']) {
+      const value = readHtmlAttr(tag, attr);
+      if (value && !/^data:/i.test(value)) candidates.push(value);
+    }
+    const srcset = readHtmlAttr(tag, 'srcset');
+    if (srcset) {
+      const first = srcset.split(',')[0]?.trim().split(/\s+/)[0];
+      if (first && !/^data:/i.test(first)) candidates.push(first);
+    }
+  }
+  for (const match of text.matchAll(/<video\b[^>]*>/gi)) {
+    const poster = readHtmlAttr(match[0], 'poster');
+    if (poster && !/^data:/i.test(poster)) candidates.push(poster);
+  }
+
+  for (const raw of candidates) {
+    const url = resolveImageUrl(raw, base);
+    if (url && isImageUrl(url, true)) return url;
+  }
+  return '';
+}
+
+function pickImage(item, base) {
+  const media = extractMediaImage(item, base);
+  if (media) return media;
+  const html = item['content:encoded'] || item.content || item.summary || '';
+  return extractHtmlImage(html, base);
 }
 
 function cleanKeyword(value) {
@@ -93,12 +223,16 @@ async function fetchRssSource(source, limit) {
   for (const url of urls) {
     try {
       const feed = await withHardTimeout(parser.parseURL(url), 20000);
-      return (feed.items || []).slice(0, limit).map((item) => ({
-        title: item.title || '',
-        link: item.link || item.guid || '',
-        summary: item.contentSnippet || item.summary || item.content || '',
-        publishedAt: item.isoDate || item.pubDate || null,
-      }));
+      return (feed.items || []).slice(0, limit).map((item) => {
+        const link = item.link || item.guid || '';
+        return {
+          title: item.title || '',
+          link,
+          summary: item.contentSnippet || item.summary || item.content || '',
+          image: pickImage(item, link || feed.link || url),
+          publishedAt: item.isoDate || item.pubDate || null,
+        };
+      });
     } catch (error) {
       lastError = error;
     }

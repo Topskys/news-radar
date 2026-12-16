@@ -14,6 +14,7 @@ type NewsItem = {
   title: string;
   link: string;
   summary: string;
+  image?: string;
   sourceId: string;
   sourceName: string;
   lang: 'zh' | 'en';
@@ -38,6 +39,54 @@ function formatTime(value: string) {
     hour: '2-digit',
     minute: '2-digit',
   }).format(date);
+}
+
+function NewsCover({ item }: { item: NewsItem }) {
+  const [failed, setFailed] = useState(false);
+  const [loaded, setLoaded] = useState(false);
+  const image = item.image?.trim();
+  const showImage = Boolean(image) && !failed;
+
+  return (
+    <div className="relative aspect-video w-full overflow-hidden bg-fd-secondary">
+      <div
+        className="flex h-full w-full items-center justify-center bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/15"
+        aria-hidden="true"
+      >
+        <div className="flex flex-col items-center gap-1.5 text-fd-muted-foreground">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="size-7 opacity-60"
+          >
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+            <circle cx="9" cy="9" r="2" />
+            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+          </svg>
+          <span className="text-[11px]">暂无封面</span>
+        </div>
+      </div>
+      {showImage && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={image}
+          alt={item.title}
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
+            loaded ? 'opacity-100' : 'opacity-0'
+          }`}
+          onLoad={() => setLoaded(true)}
+          onError={() => setFailed(true)}
+        />
+      )}
+    </div>
+  );
 }
 
 export default function NewsFeed() {
@@ -148,44 +197,47 @@ export default function NewsFeed() {
         {visible.map((item) => (
           <article
             key={item.id}
-            className="w-full min-w-0 max-w-full rounded-xl border border-fd-border bg-fd-card p-4 transition-shadow hover:shadow-md sm:p-5"
+            className="group w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md"
           >
-            <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
-              <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
-                {item.sourceName}
-              </span>
-              <span>{LANG_LABELS[item.lang] || item.lang}</span>
-              <span>·</span>
-              <span>{item.category}</span>
-              <span className="ml-auto">{formatTime(item.publishedAt)}</span>
-            </div>
-            <h2 className="mt-3 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere]">
-              <a
-                href={item.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:underline"
-              >
-                {item.title}
-              </a>
-            </h2>
-            {item.summary && (
-              <p className="mt-2 line-clamp-3 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere]">
-                {item.summary}
-              </p>
-            )}
-            {item.keywords.length > 0 && (
-              <div className="mt-3 flex flex-wrap gap-1.5">
-                {item.keywords.slice(0, 4).map((keyword) => (
-                  <span
-                    key={keyword}
-                    className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-                  >
-                    {keyword}
-                  </span>
-                ))}
+            <NewsCover item={item} />
+            <div className="p-4 sm:p-5">
+              <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
+                <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+                  {item.sourceName}
+                </span>
+                <span>{LANG_LABELS[item.lang] || item.lang}</span>
+                <span>·</span>
+                <span>{item.category}</span>
+                <span className="ml-auto">{formatTime(item.publishedAt)}</span>
               </div>
-            )}
+              <h2 className="mt-3 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere]">
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  {item.title}
+                </a>
+              </h2>
+              {item.summary && (
+                <p className="mt-2 line-clamp-3 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere]">
+                  {item.summary}
+                </p>
+              )}
+              {item.keywords.length > 0 && (
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {item.keywords.slice(0, 4).map((keyword) => (
+                    <span
+                      key={keyword}
+                      className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+                    >
+                      {keyword}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </div>
           </article>
         ))}
       </div>

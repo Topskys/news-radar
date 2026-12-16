@@ -63,6 +63,7 @@ export function toNewsItem(feedItem, source, keywords) {
     title,
     link,
     summary,
+    image: typeof feedItem.image === 'string' ? feedItem.image : '',
     sourceId: source.id,
     sourceName: source.name,
     lang: source.lang === 'zh' ? 'zh' : 'en',
