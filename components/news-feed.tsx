@@ -147,6 +147,7 @@ export default function NewsFeed() {
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [limit, setLimit] = useState(PAGE_SIZE);
   const filterRef = useRef<HTMLElement>(null);
+  const sentinelRef = useRef<HTMLDivElement>(null);
 
   function updateQuery(value: string) {
     setQuery(value);
@@ -227,6 +228,21 @@ export default function NewsFeed() {
   const activeFilterCount = Number(lang !== 'all') + Number(category !== 'all');
   const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
   const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
+
+  useEffect(() => {
+    const sentinel = sentinelRef.current;
+    if (!sentinel || visible.length <= limit) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setLimit((current) => Math.min(current + PAGE_SIZE, visible.length));
+        }
+      },
+      { rootMargin: '300px 0px' },
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [visible.length, limit]);
 
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
@@ -417,12 +433,12 @@ export default function NewsFeed() {
         {displayed.map((item) => (
           <article
             key={item.id}
-            className="group flex w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md"
+            className="group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md sm:flex-row"
           >
-            <div className="relative w-28 shrink-0 overflow-hidden bg-fd-secondary sm:w-48 md:w-56">
+            <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary sm:aspect-auto sm:w-48 md:w-56">
               <NewsCover item={item} />
             </div>
-            <div className="min-w-0 flex-1 p-3 sm:p-5">
+            <div className="min-w-0 flex-1 p-4 sm:p-5">
               <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
                 <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
                   {item.sourceName}
@@ -462,14 +478,13 @@ export default function NewsFeed() {
       </div>
 
       {visible.length > limit && (
-        <div className="mt-8 flex justify-center">
-          <button
-            type="button"
-            onClick={() => setLimit((current) => current + PAGE_SIZE)}
-            className="rounded-full border border-fd-border bg-fd-card px-5 py-2 text-sm font-medium text-fd-foreground transition-colors hover:border-fd-primary/50 hover:bg-fd-secondary"
-          >
-            加载更多（剩余 {visible.length - limit} 条）
-          </button>
+        <div
+          ref={sentinelRef}
+          className="mt-6 flex h-10 items-center justify-center gap-2 text-xs text-fd-muted-foreground"
+          aria-hidden="true"
+        >
+          <span className="size-3.5 animate-spin rounded-full border-2 border-fd-border border-t-fd-primary" />
+          正在加载更多…
         </div>
       )}
     </main>
