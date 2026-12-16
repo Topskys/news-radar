@@ -500,11 +500,31 @@
     "85e46afb51ef57dd",
     "a86a87e2bac1d83d",
     "bc9e82c2ed0c54f0",
-    "1fc079af03ed6aac"
+    "1fc079af03ed6aac",
+    "b58f395e0bf10354",
+    "0d974d8fbf550481",
+    "49d14c1f92e54aec"
   ],
-  "lastRunAt": "2026-12-16T16:40:25.393Z",
+  "lastRunAt": "2026-12-16T16:53:07.174Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "b58f395e0bf10354",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibau",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "Agent"
+      ]
+    },
     {
       "id": "84af6f5dfe070810",
       "title": "Sleuths sicced AI on a million papers, a Nobel laureate's work is in question",
@@ -598,6 +618,22 @@
       ]
     },
     {
+      "id": "0d974d8fbf550481",
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+      "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. It",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T16:19:42.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
       "id": "4f7bee33e1b32942",
       "title": "从复联5看AI对电影行业的影响",
       "link": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%A4%8D%E8%81%945%E7%9C%8BAI%E5%AF%B9%E7%94%B5%E5%BD%B1%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%B1%E5%93%8D",
@@ -672,6 +708,21 @@
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "49d14c1f92e54aec",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI Blog",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "keywords": [
+        "Gemini"
       ]
     },
     {
@@ -1928,48 +1979,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "1be180f4e74e27c6",
-      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T09:08:30.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bb7f59da8d3602bd",
-      "title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
-      "link": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e",
-      "summary": "点击查看原文>",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中国",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T09:00:00.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "bdbf3bef21229869",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T03:42:00.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]

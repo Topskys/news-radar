@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-16T16:40:25.393Z",
-  "finishedAt": "2026-12-16T16:40:55.082Z",
+  "lastRunAt": "2026-12-16T16:53:07.174Z",
+  "finishedAt": "2026-12-16T16:53:11.383Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -32,13 +32,13 @@
   ],
   "stats": {
     "sources": 28,
-    "ok": 23,
-    "failed": 5,
-    "fetched": 471,
-    "filtered": 273,
-    "deduped": 267,
-    "kept": 267,
-    "new": 6,
+    "ok": 22,
+    "failed": 6,
+    "fetched": 431,
+    "filtered": 254,
+    "deduped": 250,
+    "kept": 250,
+    "new": 3,
     "pushed": 0,
     "pending": 100,
     "digestDue": false,
@@ -53,13 +53,6 @@
       "count": 20
     },
     {
-      "id": "verge-ai",
-      "name": "The Verge AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
       "id": "openai",
       "name": "OpenAI News",
       "lang": "en",
@@ -70,15 +63,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "lang": "en",
-      "status": "ok",
-      "count": 30
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
+      "status": "error",
+      "count": 0,
+      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
     },
     {
       "id": "anthropic",
@@ -87,6 +74,20 @@
       "status": "error",
       "count": 0,
       "error": "Status code 404"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "venturebeat-ai",
@@ -104,45 +105,9 @@
       "count": 20
     },
     {
-      "id": "hn-ai",
-      "name": "Hacker News · AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "36kr",
-      "name": "36氪",
+      "id": "qbitai",
+      "name": "量子位",
       "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
-    },
-    {
-      "id": "ifanr",
-      "name": "爱范儿",
-      "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "github-ai",
-      "name": "GitHub AI & ML",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "github-changelog",
-      "name": "GitHub Changelog",
-      "lang": "en",
       "status": "ok",
       "count": 10
     },
@@ -155,6 +120,49 @@
       "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
     },
     {
+      "id": "36kr",
+      "name": "36氪",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Feed not recognized as RSS 1 or 2."
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "github-ai",
+      "name": "GitHub AI & ML",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "id": "microsoft-ai",
       "name": "Microsoft AI Blog",
       "lang": "en",
@@ -162,9 +170,23 @@
       "count": 10
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "lang": "zh",
+      "id": "nvidia-genai",
+      "name": "NVIDIA Generative AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "lang": "en",
       "status": "ok",
       "count": 10
     },
@@ -176,25 +198,11 @@
       "count": 20
     },
     {
-      "id": "wired-ai",
-      "name": "Wired AI",
+      "id": "the-decoder",
+      "name": "The Decoder",
       "lang": "en",
       "status": "ok",
       "count": 10
-    },
-    {
-      "id": "marktechpost",
-      "name": "MarkTechPost",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "nvidia-genai",
-      "name": "NVIDIA Generative AI Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
     },
     {
       "id": "claude-code",
@@ -211,25 +219,19 @@
       "count": 50
     },
     {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
+    },
+    {
       "id": "tiktok-openai",
       "name": "TikTok · OpenAI",
       "lang": "en",
       "status": "ok",
       "count": 12
-    },
-    {
-      "id": "juejin",
-      "name": "稀土掘金",
-      "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "douyin-hot",
-      "name": "抖音热搜",
-      "lang": "zh",
-      "status": "ok",
-      "count": 50
     },
     {
       "id": "tmtpost",
@@ -239,12 +241,11 @@
       "count": 19
     },
     {
-      "id": "the-decoder",
-      "name": "The Decoder",
-      "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Request timed out after 15000ms"
+      "id": "douyin-hot",
+      "name": "抖音热搜",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
     }
   ]
 }
