@@ -485,11 +485,108 @@
     "9b031e1fcb310784",
     "53e6cd446005b5c5",
     "abd11cb3bd40f8e3",
-    "ffc1b9c0ba23677c"
+    "ffc1b9c0ba23677c",
+    "4f7bee33e1b32942",
+    "486cd75f8f63632e",
+    "63bd0b72cb04d148",
+    "f5d9d73e6baad531",
+    "418de61b1f0c3d67",
+    "09e0afba4943c19e"
   ],
-  "lastRunAt": "2026-12-16T15:53:35.960Z",
+  "lastRunAt": "2026-12-16T16:03:13.022Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "4f7bee33e1b32942",
+      "title": "从复联5看AI对电影行业的影响",
+      "link": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%A4%8D%E8%81%945%E7%9C%8BAI%E5%AF%B9%E7%94%B5%E5%BD%B1%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%B1%E5%93%8D",
+      "summary": "Bilibili 热搜第 47 位 · 热度 336135",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T16:03:17.751Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "486cd75f8f63632e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "image": "",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "63bd0b72cb04d148",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind these applications. And NVIDIA Jetson bring",
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png",
+      "sourceId": "nvidia-genai",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f5d9d73e6baad531",
+      "title": "AI in Banking Faces a Tipping Point on Agent Access",
+      "link": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "summary": "Article URL: https://spectrum.ieee.org/agentic-ai-in-banking-finance Comments URL: https://news.ycombinator.com/item?id=50921453 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:56:47.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "418de61b1f0c3d67",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 4 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "09e0afba4943c19e",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "image": "",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T15:54:58.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "abd11cb3bd40f8e3",
       "title": "Photoshop and Lightroom will let you disable generative AI",
@@ -1856,91 +1953,6 @@
         "AI",
         "Claude",
         "Agent"
-      ]
-    },
-    {
-      "id": "940236a6ee9b6f58",
-      "title": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms a",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "keywords": [
-        "AI",
-        "Gemini"
-      ]
-    },
-    {
-      "id": "43f118581d7a1387",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T21:34:10.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "21a455ad16cef536",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T21:31:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "48bb0f525d19d4eb",
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appe",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T21:10:27.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "4c8e7aa07bec6362",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks ",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T21:09:49.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "025f8b29dc50adf1",
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog.",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T20:55:08.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]
