@@ -13,6 +13,7 @@
     "format:check": "prettier --check .",
     "types:check": "next typegen && tsc --noEmit",
     "check": "pnpm run lint && pnpm run format:check && pnpm run types:check",
+    "changelog": "conventional-changelog -n changelog.config.mjs -r 0 -o CHANGELOG.md && prettier --write CHANGELOG.md",
     "prepare": "husky"
   },
   "dependencies": {
@@ -37,6 +38,8 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "conventional-changelog": "^8.1.3",
+    "conventional-changelog-conventionalcommits": "^10.4.1",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.1",
     "eslint-config-prettier": "^10.2.0",

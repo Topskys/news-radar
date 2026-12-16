@@ -107,7 +107,17 @@ ci: 添加 GitHub Pages 部署流程
 
 允许的类型：`feat` `fix` `docs` `style` `refactor` `perf` `test` `build` `ci` `chore` `revert`。
 
-`pre-commit` 阶段会执行类型检查（`pnpm run types:check`）。
+`pre-commit` 阶段由 lint-staged 对暂存文件执行 ESLint 与 Prettier；类型检查在 CI 的 `pnpm run check` 中执行。
+
+## 更新日志
+
+`CHANGELOG.md` 由 [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) 根据 Conventional Commits 提交记录自动生成，中文分组标题与类型映射配置在 `changelog.config.mjs`。
+
+```bash
+pnpm changelog  # 按 Git 提交历史重新生成并格式化 CHANGELOG.md
+```
+
+发布新版本时，先更新 `package.json` 的 `version` 并提交，再执行 `pnpm changelog` 生成对应版本的记录，最后提交 `CHANGELOG.md` 并打上 `vX.Y.Z` 标签。
 
 ## 目录结构
 
@@ -119,6 +129,7 @@ content/docs/        文档内容（sources.mdx 自动生成）
 data/seen.json       已读状态（自动回写）
 public/data/         生成的 JSON 数据
 scripts/             聚合与推送脚本
+changelog.config.mjs CHANGELOG 生成配置
 .github/workflows/   定时聚合与 Pages 部署
 docs/                SPEC / SDD / PLAN
 ```
