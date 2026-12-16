@@ -476,11 +476,61 @@
     "4f9dc1620ff2788c",
     "ee9ef27ca2fbe9cb",
     "1e8ab6b5be12f020",
-    "e0f768085b83be12"
+    "e0f768085b83be12",
+    "95a34dc9ef9eba3b",
+    "bd65472a203372a3",
+    "f4ffbb6ad48d129f",
+    "c082269cff0e940c",
+    "ff2380d1c0771a9f"
   ],
-  "lastRunAt": "2026-12-16T15:28:52.436Z",
+  "lastRunAt": "2026-12-16T15:40:12.020Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "95a34dc9ef9eba3b",
+      "title": "实测GPT6.3 Astra全球图寻能力",
+      "link": "https://search.bilibili.com/all?keyword=%E5%AE%9E%E6%B5%8BGPT6.3%20Astra%E5%85%A8%E7%90%83%E5%9B%BE%E5%AF%BB%E8%83%BD%E5%8A%9B",
+      "summary": "Bilibili 热搜第 47 位 · 热度 384789",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T15:40:16.125Z",
+      "keywords": [
+        "GPT"
+      ]
+    },
+    {
+      "id": "bd65472a203372a3",
+      "title": "A day in my life: Pre-AI vs. Post-AI",
+      "link": "https://dcaulfield.com/pre-ai-post-ai-thought",
+      "summary": "Article URL: https://dcaulfield.com/pre-ai-post-ai-thought Comments URL: https://news.ycombinator.com/item?id=50921041 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:28:10.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f4ffbb6ad48d129f",
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPo",
+      "image": "",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T15:27:54.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
     {
       "id": "ee9ef27ca2fbe9cb",
       "title": "AI Crawlers Are Stupid",
@@ -1882,53 +1932,6 @@
       "lang": "en",
       "category": "行业资讯",
       "publishedAt": "2026-12-15T19:48:51.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "10637463227e97e3",
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 perc",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T19:27:47.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "0e42f2c1452f56d3",
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's ",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T19:20:13.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Gemini"
-      ]
-    },
-    {
-      "id": "4afa42db7b1f7a2c",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T19:00:00.000Z",
       "keywords": [
         "AI",
         "Agent"

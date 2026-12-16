@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-16T15:28:52.436Z",
-  "finishedAt": "2026-12-16T15:29:09.548Z",
+  "lastRunAt": "2026-12-16T15:40:12.020Z",
+  "finishedAt": "2026-12-16T15:40:17.079Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -32,26 +32,19 @@
   ],
   "stats": {
     "sources": 28,
-    "ok": 21,
-    "failed": 7,
-    "fetched": 412,
-    "filtered": 253,
-    "deduped": 248,
-    "kept": 248,
-    "new": 3,
+    "ok": 23,
+    "failed": 5,
+    "fetched": 461,
+    "filtered": 276,
+    "deduped": 269,
+    "kept": 269,
+    "new": 5,
     "pushed": 0,
     "pending": 100,
     "digestDue": false,
     "firstRun": false
   },
   "sources": [
-    {
-      "id": "openai",
-      "name": "OpenAI News",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
-    },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
@@ -60,16 +53,8 @@
       "count": 20
     },
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
-      "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
+      "id": "openai",
+      "name": "OpenAI News",
       "lang": "en",
       "status": "ok",
       "count": 30
@@ -80,6 +65,13 @@
       "lang": "en",
       "status": "ok",
       "count": 10
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "anthropic",
@@ -105,6 +97,13 @@
       "count": 20
     },
     {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
       "id": "36kr",
       "name": "36氪",
       "lang": "zh",
@@ -124,13 +123,6 @@
       "id": "ifanr",
       "name": "爱范儿",
       "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "lang": "en",
       "status": "ok",
       "count": 20
     },
@@ -156,6 +148,13 @@
       "count": 10
     },
     {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "id": "microsoft-ai",
       "name": "Microsoft AI Blog",
       "lang": "en",
@@ -170,15 +169,22 @@
       "count": 30
     },
     {
-      "id": "marktechpost",
-      "name": "MarkTechPost",
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
       "lang": "en",
       "status": "ok",
       "count": 10
     },
     {
-      "id": "wired-ai",
-      "name": "Wired AI",
+      "id": "marktechpost",
+      "name": "MarkTechPost",
       "lang": "en",
       "status": "ok",
       "count": 10
@@ -191,13 +197,6 @@
       "count": 10
     },
     {
-      "id": "infoq-cn",
-      "name": "InfoQ 中国",
-      "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "id": "claude-code",
       "name": "Claude Code Releases",
       "lang": "en",
@@ -205,18 +204,18 @@
       "count": 10
     },
     {
-      "id": "bilibili-hot",
-      "name": "Bilibili 热搜",
-      "lang": "zh",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "id": "hn-ai",
       "name": "Hacker News · AI",
       "lang": "en",
       "status": "ok",
       "count": 20
+    },
+    {
+      "id": "bilibili-hot",
+      "name": "Bilibili 热搜",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "juejin",
@@ -227,13 +226,6 @@
       "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
     },
     {
-      "id": "tiktok-openai",
-      "name": "TikTok · OpenAI",
-      "lang": "en",
-      "status": "ok",
-      "count": 12
-    },
-    {
       "id": "douyin-hot",
       "name": "抖音热搜",
       "lang": "zh",
@@ -241,12 +233,18 @@
       "count": 50
     },
     {
+      "id": "tiktok-openai",
+      "name": "TikTok · OpenAI",
+      "lang": "en",
+      "status": "ok",
+      "count": 12
+    },
+    {
       "id": "tmtpost",
       "name": "钛媒体",
       "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Request timed out after 15000ms"
+      "status": "ok",
+      "count": 19
     }
   ]
 }
