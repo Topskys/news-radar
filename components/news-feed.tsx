@@ -193,6 +193,7 @@ export default function NewsFeed() {
   const [error, setError] = useState('');
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
+  const [source, setSource] = useState('all');
   const [query, setQuery] = useState('');
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -221,10 +222,16 @@ export default function NewsFeed() {
     setLimit(PAGE_SIZE);
   }
 
+  function updateSource(value: string) {
+    setSource(value);
+    setLimit(PAGE_SIZE);
+  }
+
   function clearAll() {
     setQuery('');
     setLang('all');
     setCategory('all');
+    setSource('all');
     setLimit(PAGE_SIZE);
   }
 
@@ -266,11 +273,20 @@ export default function NewsFeed() {
     [data.items],
   );
 
+  const sourceOptions = useMemo(() => {
+    const names = new Map<string, string>();
+    for (const item of data.items) names.set(item.sourceId, item.sourceName);
+    return [...names.entries()]
+      .map(([value, label]) => ({ value, label }))
+      .sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'));
+  }, [data.items]);
+
   const visible = useMemo(() => {
     const keyword = query.trim().toLowerCase();
     return data.items.filter((item) => {
       if (lang !== 'all' && item.lang !== lang) return false;
       if (category !== 'all' && item.category !== category) return false;
+      if (source !== 'all' && item.sourceId !== source) return false;
       if (
         keyword &&
         !`${item.title} ${item.summary} ${item.sourceName}`.toLowerCase().includes(keyword)
@@ -279,12 +295,14 @@ export default function NewsFeed() {
       }
       return true;
     });
-  }, [data.items, lang, category, query]);
+  }, [data.items, lang, category, source, query]);
 
   const displayed = visible.slice(0, limit);
-  const activeFilterCount = Number(lang !== 'all') + Number(category !== 'all');
+  const activeFilterCount =
+    Number(lang !== 'all') + Number(category !== 'all') + Number(source !== 'all');
   const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
   const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
+  const selectedSourceLabel = sourceOptions.find((option) => option.value === source)?.label;
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -423,6 +441,17 @@ export default function NewsFeed() {
                   <span aria-hidden="true">×</span>
                 </button>
               )}
+              {source !== 'all' && selectedSourceLabel && (
+                <button
+                  type="button"
+                  onClick={() => updateSource('all')}
+                  aria-label={`移除订阅源筛选：${selectedSourceLabel}`}
+                  className="inline-flex max-w-full items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs break-words text-fd-primary transition-colors [overflow-wrap:anywhere] hover:bg-fd-primary/15"
+                >
+                  {selectedSourceLabel}
+                  <span aria-hidden="true">×</span>
+                </button>
+              )}
             </div>
           )}
         </div>
@@ -514,6 +543,13 @@ export default function NewsFeed() {
                 onChange={updateCategory}
                 allLabel="全部分类"
               />
+              <FilterGroup
+                label="订阅源"
+                options={sourceOptions}
+                value={source}
+                onChange={updateSource}
+                allLabel="全部订阅源"
+              />
             </div>
             {activeFilterCount > 0 && (
               <div className="mt-3 flex justify-end border-t border-fd-border pt-3">
@@ -522,6 +558,7 @@ export default function NewsFeed() {
                   onClick={() => {
                     updateLang('all');
                     updateCategory('all');
+                    updateSource('all');
                   }}
                   className="text-xs text-fd-primary hover:underline"
                 >
