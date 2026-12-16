@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-15T13:53:25.463Z",
-  "finishedAt": "2026-12-15T13:53:38.329Z",
+  "lastRunAt": "2026-12-16T14:10:08.340Z",
+  "finishedAt": "2026-12-16T14:10:16.277Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -16,28 +16,42 @@
     "36kr.com",
     "ifanr.com",
     "infoq.cn",
-    "tmtpost.com"
+    "tmtpost.com",
+    "blog.google",
+    "github.blog",
+    "news.microsoft.com",
+    "developer.nvidia.com",
+    "the-decoder.com",
+    "marktechpost.com",
+    "wired.com",
+    "github.com",
+    "rsshub.woodland.cafe",
+    "juejin.cn",
+    "api.bilibili.com",
+    "iesdouyin.com"
   ],
   "stats": {
-    "sources": 15,
-    "ok": 9,
+    "sources": 28,
+    "ok": 22,
     "failed": 6,
-    "fetched": 167,
-    "filtered": 134,
-    "deduped": 134,
-    "kept": 134,
-    "new": 20,
+    "fetched": 431,
+    "filtered": 260,
+    "deduped": 257,
+    "kept": 257,
+    "new": 194,
     "pushed": 10,
+    "pending": 90,
+    "digestDue": true,
     "firstRun": false
   },
   "sources": [
     {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
+      "id": "deepmind",
+      "name": "Google DeepMind",
       "lang": "en",
       "status": "error",
       "count": 0,
-      "error": "unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
     },
     {
       "id": "techcrunch-ai",
@@ -45,6 +59,28 @@
       "lang": "en",
       "status": "ok",
       "count": 20
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 404"
     },
     {
       "id": "verge-ai",
@@ -62,27 +98,11 @@
       "error": "Status code 429"
     },
     {
-      "id": "anthropic",
-      "name": "Anthropic News",
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Status code 404"
-    },
-    {
-      "id": "qbitai",
-      "name": "量子位",
-      "lang": "zh",
       "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "jiqizhixin",
-      "name": "机器之心",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
+      "count": 20
     },
     {
       "id": "36kr",
@@ -90,14 +110,15 @@
       "lang": "zh",
       "status": "error",
       "count": 0,
-      "error": "Feed not recognized as RSS 1 or 2."
+      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
     },
     {
-      "id": "hn-ai",
-      "name": "Hacker News · AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Feed not recognized as RSS 1 or 2."
     },
     {
       "id": "ifanr",
@@ -107,6 +128,69 @@
       "count": 20
     },
     {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "lang": "zh",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "github-ai",
+      "name": "GitHub AI & ML",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "microsoft-ai",
+      "name": "Microsoft AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "nvidia-genai",
+      "name": "NVIDIA Generative AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "id": "infoq-cn",
       "name": "InfoQ 中国",
       "lang": "zh",
@@ -114,33 +198,54 @@
       "count": 20
     },
     {
-      "id": "ars-ai",
-      "name": "Ars Technica AI",
+      "id": "the-decoder",
+      "name": "The Decoder",
       "lang": "en",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
-      "id": "openai",
-      "name": "OpenAI News",
+      "id": "bilibili-hot",
+      "name": "Bilibili 热搜",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
+    },
+    {
+      "id": "tiktok-openai",
+      "name": "TikTok · OpenAI",
       "lang": "en",
       "status": "ok",
-      "count": 30
+      "count": 12
+    },
+    {
+      "id": "douyin-hot",
+      "name": "抖音热搜",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "tmtpost",
       "name": "钛媒体",
       "lang": "zh",
       "status": "ok",
-      "count": 17
+      "count": 19
     },
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
+      "id": "claude-code",
+      "name": "Claude Code Releases",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "status": "ok",
+      "count": 10
     }
   ]
 }
