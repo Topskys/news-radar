@@ -74,7 +74,7 @@
 
 ### FR-08 AI 搜索
 
-- 首页提供自然语言搜索入口，返回 AI 生成的摘要与引用来源。
+- 站点右上角搜索框（Ctrl+K）提供自然语言 AI 搜索入口，返回 AI 生成的摘要与引用来源。
 - 使用 Tavily Search API（keyless 或可选 API Key），`topic=news`，优先匹配已订阅源域名。
 - Tavily 不可用时给出明确提示，本地筛选功能不受影响。
 
