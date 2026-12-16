@@ -494,11 +494,109 @@
     "09e0afba4943c19e",
     "7e5289944361396d",
     "64813c3cf2ce3e47",
-    "fca811f27d3398f4"
+    "fca811f27d3398f4",
+    "84af6f5dfe070810",
+    "b924398e1fc1ece9",
+    "85e46afb51ef57dd",
+    "a86a87e2bac1d83d",
+    "bc9e82c2ed0c54f0",
+    "1fc079af03ed6aac"
   ],
-  "lastRunAt": "2026-12-16T16:12:52.799Z",
+  "lastRunAt": "2026-12-16T16:40:25.393Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "84af6f5dfe070810",
+      "title": "Sleuths sicced AI on a million papers, a Nobel laureate's work is in question",
+      "link": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "summary": "Article URL: https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/ Comments URL: https://news.ycombinator.com/item?id=50921928 Points: 1 # Comments: 1",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2188693605-1024x576.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:31:33.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b924398e1fc1ece9",
+      "title": "Nativ, Local AI on your Apple device from the team behind mlx-VLM",
+      "link": "https://runnativ.ai/",
+      "summary": "Article URL: https://runnativ.ai Comments URL: https://news.ycombinator.com/item?id=50921871 Points: 1 # Comments: 0",
+      "image": "https://runnativ.ai/opengraph-image.png?5e35489b48d0744e",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:27:04.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "85e46afb51ef57dd",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 2 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:24:50.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a86a87e2bac1d83d",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 2 # Comments: 0",
+      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bc9e82c2ed0c54f0",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1fc079af03ed6aac",
+      "title": "Ask HN: Any trick to get AI Bots to pronounce an unusual first name correctly",
+      "link": "https://news.ycombinator.com/item?id=50921765",
+      "summary": "Have tried the offerings from OpenAI, Muse, and Gemini with no success. Did get Alexa+ to do it correctly, but the same tricks that worked with it didn't work with anything else. Tried phonetic and using voice input, but that would just continuously cycle through three different bad pronunciations. ",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T16:20:22.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "Gemini"
+      ]
+    },
     {
       "id": "4f7bee33e1b32942",
       "title": "从复联5看AI对电影行业的影响",
@@ -1870,92 +1968,6 @@
       "lang": "en",
       "category": "行业资讯",
       "publishedAt": "2026-12-16T03:42:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "0db11677f1c845d4",
-      "title": "Built with GPT-6.3 ASTRA.",
-      "link": "https://www.tiktok.com/@openai/video/7719738051655748895",
-      "summary": "",
-      "sourceId": "tiktok-openai",
-      "sourceName": "TikTok · OpenAI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T03:26:19.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "08dca12ebae5d27e",
-      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-      "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
-      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens appea",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T02:12:42.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8d580650b007512c",
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog.",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-16T02:12:13.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "59e8352edf03351b",
-      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Ga",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T01:13:58.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "bab42aca1526c7eb",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "244b9197c2f15eb2",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T23:48:41.000Z",
       "keywords": [
         "AI"
       ]
