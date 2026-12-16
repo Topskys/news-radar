@@ -86,7 +86,7 @@ export default function NewsFeed() {
   ];
 
   return (
-    <main className="mx-auto w-full max-w-6xl px-3 py-6 sm:px-4 sm:py-10">
+    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
       <header>
         <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
         <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
@@ -144,14 +144,14 @@ export default function NewsFeed() {
         </p>
       )}
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+      <div className="mt-6 grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
         {visible.map((item) => (
           <article
             key={item.id}
-            className="rounded-xl border border-fd-border bg-fd-card p-4 transition-shadow hover:shadow-md sm:p-5"
+            className="w-full min-w-0 max-w-full rounded-xl border border-fd-border bg-fd-card p-4 transition-shadow hover:shadow-md sm:p-5"
           >
-            <div className="flex flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
-              <span className="rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+            <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
+              <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
                 {item.sourceName}
               </span>
               <span>{LANG_LABELS[item.lang] || item.lang}</span>
@@ -159,7 +159,7 @@ export default function NewsFeed() {
               <span>{item.category}</span>
               <span className="ml-auto">{formatTime(item.publishedAt)}</span>
             </div>
-            <h2 className="mt-3 text-base font-semibold leading-snug">
+            <h2 className="mt-3 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere]">
               <a
                 href={item.link}
                 target="_blank"
@@ -170,7 +170,9 @@ export default function NewsFeed() {
               </a>
             </h2>
             {item.summary && (
-              <p className="mt-2 line-clamp-3 text-sm text-fd-muted-foreground">{item.summary}</p>
+              <p className="mt-2 line-clamp-3 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere]">
+                {item.summary}
+              </p>
             )}
             {item.keywords.length > 0 && (
               <div className="mt-3 flex flex-wrap gap-1.5">
