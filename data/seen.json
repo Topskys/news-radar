@@ -473,11 +473,29 @@
     "2fa3989acb1db7f7",
     "c93067d5a135fe11",
     "10799ba794ce177a",
-    "4f9dc1620ff2788c"
+    "4f9dc1620ff2788c",
+    "ee9ef27ca2fbe9cb",
+    "1e8ab6b5be12f020",
+    "e0f768085b83be12"
   ],
-  "lastRunAt": "2026-12-16T15:12:17.367Z",
+  "lastRunAt": "2026-12-16T15:28:52.436Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "ee9ef27ca2fbe9cb",
+      "title": "AI Crawlers Are Stupid",
+      "link": "https://nadreck.me/2026/12/ai-crawlers-are-stupid/",
+      "summary": "Article URL: https://nadreck.me/2026/12/ai-crawlers-are-stupid/ Comments URL: https://news.ycombinator.com/item?id=50920984 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:24:35.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "940ffc41e1fa1c1e",
       "title": "UP主用AI重编同济高数教材",
@@ -502,6 +520,37 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2026-12-16T15:12:21.573Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1e8ab6b5be12f020",
+      "title": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
+      "link": "https://github.com/varsh11/agent-mousetrap",
+      "summary": "Article URL: https://github.com/varsh11/agent-mousetrap Comments URL: https://news.ycombinator.com/item?id=50920826 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:12:18.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "e0f768085b83be12",
+      "title": "Show HN: Phone Coding – build a project directly in the AI apps on your phone",
+      "link": "https://polyhelper.ai/phone-coding/",
+      "summary": "Article URL: https://polyhelper.ai/phone-coding/ Comments URL: https://news.ycombinator.com/item?id=50920812 Points: 1 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:11:25.000Z",
       "keywords": [
         "AI"
       ]
@@ -1880,49 +1929,6 @@
       "lang": "en",
       "category": "行业资讯",
       "publishedAt": "2026-12-15T19:00:00.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "901a18ca3a600a7f",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "sourceId": "ars-ai",
-      "sourceName": "Ars Technica AI",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-15T18:49:20.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9b0139c980638f3d",
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The a",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T18:47:30.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "3765540da7d1ce82",
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That ",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
       "keywords": [
         "AI",
         "Agent"
