@@ -1,13 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 type NewsItem = {
   id: string;
@@ -26,7 +19,11 @@ type NewsItem = {
 type FeedData = { updatedAt: string; items: NewsItem[] };
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const LANG_LABELS: Record<string, string> = { zh: '中文', en: '英文' };
+const PAGE_SIZE = 20;
+const LANG_OPTIONS = [
+  { value: 'zh', label: '中文' },
+  { value: 'en', label: '英文' },
+];
 
 function formatTime(value: string) {
   const date = new Date(value);
@@ -89,6 +86,57 @@ function NewsCover({ item }: { item: NewsItem }) {
   );
 }
 
+type FilterOption = { value: string; label: string };
+
+function FilterGroup({
+  label,
+  options,
+  value,
+  onChange,
+  allLabel = '全部',
+}: {
+  label: string;
+  options: FilterOption[];
+  value: string;
+  onChange: (value: string) => void;
+  allLabel?: string;
+}) {
+  const base =
+    'rounded-full border px-2.5 py-1 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40';
+  const active = 'border-fd-primary bg-fd-primary text-fd-primary-foreground';
+  const inactive =
+    'border-fd-border bg-fd-background text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-foreground';
+
+  return (
+    <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
+      <span className="shrink-0 pt-1 text-xs font-medium text-fd-muted-foreground sm:w-10">
+        {label}
+      </span>
+      <div className="flex flex-wrap gap-1.5">
+        <button
+          type="button"
+          aria-pressed={value === 'all'}
+          onClick={() => onChange('all')}
+          className={`${base} ${value === 'all' ? active : inactive}`}
+        >
+          {allLabel}
+        </button>
+        {options.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            aria-pressed={value === option.value}
+            onClick={() => onChange(option.value)}
+            className={`${base} ${value === option.value ? active : inactive}`}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function NewsFeed() {
   const [data, setData] = useState<FeedData>({ updatedAt: '', items: [] });
   const [loading, setLoading] = useState(true);
@@ -96,6 +144,31 @@ export default function NewsFeed() {
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
   const [query, setQuery] = useState('');
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  const filterRef = useRef<HTMLElement>(null);
+
+  function updateQuery(value: string) {
+    setQuery(value);
+    setLimit(PAGE_SIZE);
+  }
+
+  function updateLang(value: 'all' | 'zh' | 'en') {
+    setLang(value);
+    setLimit(PAGE_SIZE);
+  }
+
+  function updateCategory(value: string) {
+    setCategory(value);
+    setLimit(PAGE_SIZE);
+  }
+
+  function clearAll() {
+    setQuery('');
+    setLang('all');
+    setCategory('all');
+    setLimit(PAGE_SIZE);
+  }
 
   useEffect(() => {
     fetch(`${BASE_PATH}/data/news.json`)
@@ -108,8 +181,30 @@ export default function NewsFeed() {
       .finally(() => setLoading(false));
   }, []);
 
-  const categories = useMemo(
-    () => ['all', ...Array.from(new Set(data.items.map((item) => item.category)))],
+  useEffect(() => {
+    if (!filtersOpen) return;
+    function handlePointerDown(event: PointerEvent) {
+      if (filterRef.current && !filterRef.current.contains(event.target as Node)) {
+        setFiltersOpen(false);
+      }
+    }
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') setFiltersOpen(false);
+    }
+    document.addEventListener('pointerdown', handlePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [filtersOpen]);
+
+  const categoryOptions = useMemo(
+    () =>
+      Array.from(new Set(data.items.map((item) => item.category))).map((value) => ({
+        value,
+        label: value,
+      })),
     [data.items],
   );
 
@@ -128,11 +223,10 @@ export default function NewsFeed() {
     });
   }, [data.items, lang, category, query]);
 
-  const langOptions: { value: 'all' | 'zh' | 'en'; label: string }[] = [
-    { value: 'all', label: '全部' },
-    { value: 'zh', label: '中文' },
-    { value: 'en', label: '英文' },
-  ];
+  const displayed = visible.slice(0, limit);
+  const activeFilterCount = Number(lang !== 'all') + Number(category !== 'all');
+  const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
+  const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
 
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
@@ -144,39 +238,165 @@ export default function NewsFeed() {
         </p>
       </header>
 
-      <section className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-        <input
-          type="search"
-          value={query}
-          onChange={(event) => setQuery(event.target.value)}
-          placeholder="搜索标题、摘要或来源…"
-          aria-label="搜索资讯"
-          className="w-full min-w-0 rounded-lg border border-fd-border bg-fd-background px-3 py-2 text-sm outline-none placeholder:text-fd-muted-foreground focus:border-fd-primary sm:w-auto sm:min-w-56 sm:flex-1"
-        />
-        <Select value={lang} onValueChange={(value) => setLang(value as 'all' | 'zh' | 'en')}>
-          <SelectTrigger aria-label="筛选语言" className="w-full sm:w-32">
-            <SelectValue placeholder="全部" />
-          </SelectTrigger>
-          <SelectContent>
-            {langOptions.map((option) => (
-              <SelectItem key={option.value} value={option.value}>
-                {option.value === 'all' ? '全部' : option.label}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
-        <Select value={category} onValueChange={setCategory}>
-          <SelectTrigger aria-label="筛选分类" className="w-full sm:w-36">
-            <SelectValue placeholder="全部" />
-          </SelectTrigger>
-          <SelectContent>
-            {categories.map((item) => (
-              <SelectItem key={item} value={item}>
-                {item === 'all' ? '全部' : item}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
+      <section ref={filterRef} className="relative mt-6">
+        <div
+          className={`w-full rounded-xl border bg-fd-background shadow-sm transition-colors ${
+            filtersOpen
+              ? 'border-fd-primary ring-2 ring-fd-primary/15'
+              : 'border-fd-border hover:border-fd-primary/40'
+          }`}
+        >
+          <div className="flex items-center gap-2 px-3 py-2">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="size-4 shrink-0 text-fd-muted-foreground"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              value={query}
+              onChange={(event) => updateQuery(event.target.value)}
+              onFocus={() => setFiltersOpen(true)}
+              onClick={() => setFiltersOpen(true)}
+              onKeyDown={(event) => {
+                if (event.key === 'Escape') setFiltersOpen(false);
+              }}
+              placeholder="搜索标题、摘要或来源…"
+              aria-label="搜索资讯"
+              aria-controls="news-filter-panel"
+              className="min-w-0 flex-1 bg-transparent py-1 text-sm outline-none placeholder:text-fd-muted-foreground"
+            />
+            {hasAnyCondition && (
+              <button
+                type="button"
+                onClick={clearAll}
+                aria-label="清除搜索和筛选"
+                className="rounded-md p-1 text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  className="size-3.5"
+                  aria-hidden="true"
+                >
+                  <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setFiltersOpen((open) => !open)}
+              aria-expanded={filtersOpen}
+              aria-controls="news-filter-panel"
+              aria-label={
+                activeFilterCount > 0 ? `筛选，已选 ${activeFilterCount} 项` : '打开筛选条件'
+              }
+              className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors ${
+                filtersOpen || activeFilterCount > 0
+                  ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
+                  : 'border-fd-border text-fd-muted-foreground hover:text-fd-foreground'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                className="size-4"
+                aria-hidden="true"
+              >
+                <path d="M4 6h16M7 12h10M10 18h4" />
+              </svg>
+              {activeFilterCount > 0 && (
+                <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
+                  {activeFilterCount}
+                </span>
+              )}
+            </button>
+          </div>
+          {activeFilterCount > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 border-t border-fd-border/70 px-3 py-2">
+              {lang !== 'all' && selectedLangLabel && (
+                <button
+                  type="button"
+                  onClick={() => updateLang('all')}
+                  aria-label={`移除语言筛选：${selectedLangLabel}`}
+                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                >
+                  {selectedLangLabel}
+                  <span aria-hidden="true">×</span>
+                </button>
+              )}
+              {category !== 'all' && (
+                <button
+                  type="button"
+                  onClick={() => updateCategory('all')}
+                  aria-label={`移除分类筛选：${category}`}
+                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                >
+                  {category}
+                  <span aria-hidden="true">×</span>
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+
+        {filtersOpen && (
+          <div
+            id="news-filter-panel"
+            className="absolute left-0 right-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-xl border border-fd-border bg-fd-card p-4 shadow-xl"
+          >
+            <div className="flex items-center justify-between gap-3 pb-3">
+              <span className="text-xs font-medium text-fd-muted-foreground">筛选条件</span>
+              <span className="text-xs text-fd-muted-foreground" aria-live="polite">
+                找到 {visible.length} 条
+              </span>
+            </div>
+            <div className="space-y-3 border-t border-fd-border pt-3">
+              <FilterGroup
+                label="语言"
+                options={LANG_OPTIONS}
+                value={lang}
+                onChange={(value) => updateLang(value as 'all' | 'zh' | 'en')}
+                allLabel="全部语言"
+              />
+              <FilterGroup
+                label="分类"
+                options={categoryOptions}
+                value={category}
+                onChange={updateCategory}
+                allLabel="全部分类"
+              />
+            </div>
+            {activeFilterCount > 0 && (
+              <div className="mt-3 flex justify-end border-t border-fd-border pt-3">
+                <button
+                  type="button"
+                  onClick={() => {
+                    updateLang('all');
+                    updateCategory('all');
+                  }}
+                  className="text-xs text-fd-primary hover:underline"
+                >
+                  清除筛选
+                </button>
+              </div>
+            )}
+          </div>
+        )}
       </section>
 
       {error && (
@@ -194,7 +414,7 @@ export default function NewsFeed() {
       )}
 
       <div className="mt-6 grid w-full grid-cols-1 gap-4 sm:grid-cols-2">
-        {visible.map((item) => (
+        {displayed.map((item) => (
           <article
             key={item.id}
             className="group w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md"
@@ -205,9 +425,6 @@ export default function NewsFeed() {
                 <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
                   {item.sourceName}
                 </span>
-                <span>{LANG_LABELS[item.lang] || item.lang}</span>
-                <span>·</span>
-                <span>{item.category}</span>
                 <span className="ml-auto">{formatTime(item.publishedAt)}</span>
               </div>
               <h2 className="mt-3 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere]">
@@ -241,6 +458,18 @@ export default function NewsFeed() {
           </article>
         ))}
       </div>
+
+      {visible.length > limit && (
+        <div className="mt-8 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setLimit((current) => current + PAGE_SIZE)}
+            className="rounded-full border border-fd-border bg-fd-card px-5 py-2 text-sm font-medium text-fd-foreground transition-colors hover:border-fd-primary/50 hover:bg-fd-secondary"
+          >
+            加载更多（剩余 {visible.length - limit} 条）
+          </button>
+        </div>
+      )}
     </main>
   );
 }
