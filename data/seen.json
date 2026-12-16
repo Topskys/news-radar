@@ -483,11 +483,28 @@
     "c082269cff0e940c",
     "ff2380d1c0771a9f",
     "9b031e1fcb310784",
-    "53e6cd446005b5c5"
+    "53e6cd446005b5c5",
+    "abd11cb3bd40f8e3",
+    "ffc1b9c0ba23677c"
   ],
-  "lastRunAt": "2026-12-16T15:48:39.158Z",
+  "lastRunAt": "2026-12-16T15:53:35.960Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "abd11cb3bd40f8e3",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T15:45:27.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "95a34dc9ef9eba3b",
       "title": "实测GPT6.3 Astra全球图寻能力",
@@ -501,6 +518,21 @@
       "publishedAt": "2026-12-16T15:40:16.125Z",
       "keywords": [
         "GPT"
+      ]
+    },
+    {
+      "id": "ffc1b9c0ba23677c",
+      "title": "The AI Search Volatility Study: 30,790 live answers across five engines",
+      "link": "https://www.whyiq.ai/research/ai-search-volatility-study",
+      "summary": "Article URL: https://www.whyiq.ai/research/ai-search-volatility-study Comments URL: https://news.ycombinator.com/item?id=50921216 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T15:38:40.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -1907,35 +1939,6 @@
       "lang": "en",
       "category": "产品应用",
       "publishedAt": "2026-12-15T20:55:08.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "14dc9c22096096ac",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T20:49:47.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "5525b8f1937c569e",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
       "keywords": [
         "AI"
       ]
