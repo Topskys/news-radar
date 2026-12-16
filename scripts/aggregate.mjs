@@ -71,7 +71,24 @@ async function main() {
   const { items, stats } = processFeeds(results, config);
   const state = await readState();
   const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
-  const toPush = newItems.slice(0, config.pushLimit || 10);
+
+  // 汇总推送：新增条目先进入待推送队列，达到推送间隔后一次性发送最新 pushLimit 条
+  const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 180);
+  const pushLimit = Number(config.pushLimit) || 10;
+  const pendingById = new Map();
+  for (const item of [...state.pending, ...newItems]) pendingById.set(item.id, item);
+  const pending = [...pendingById.values()]
+    .sort((a, b) => (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0))
+    .slice(0, 100);
+
+  const lastPushMs = state.lastPushAt ? Date.parse(state.lastPushAt) : Number.NaN;
+  const digestDue =
+    state.firstRun ||
+    Number.isNaN(lastPushMs) ||
+    startedAt.getTime() - lastPushMs >= pushIntervalMinutes * 60_000;
+  const toPush = state.firstRun || !digestDue ? [] : pending.slice(0, pushLimit);
+  const pendingRemaining =
+    state.firstRun || digestDue ? Math.max(0, pending.length - toPush.length) : pending.length;
 
   await mkdir(DATA_DIR, { recursive: true });
   await writeFile(
@@ -104,6 +121,8 @@ async function main() {
       ...stats,
       new: newItems.length,
       pushed: toPush.length,
+      pending: pendingRemaining,
+      digestDue,
       firstRun: state.firstRun,
     },
     sources: results.map((result) => ({
@@ -124,11 +143,32 @@ async function main() {
   );
 
   const allIds = new Set([...state.seen, ...items.map((item) => item.id)]);
-  const savedCount = await writeState(allIds, startedAt.toISOString());
 
-  const notifications = state.firstRun
-    ? [{ channel: 'all', status: 'skipped (first run)' }]
-    : await notifyAll(toPush, process.env, config.pushLimit || 10);
+  let pendingAfterPush = pending;
+  let lastPushAt = state.lastPushAt;
+  let notifications;
+
+  if (state.firstRun) {
+    notifications = [{ channel: 'all', status: 'skipped (first run)' }];
+    pendingAfterPush = [];
+    lastPushAt = startedAt.toISOString();
+  } else if (digestDue) {
+    if (toPush.length > 0) {
+      notifications = await notifyAll(toPush, process.env, pushLimit);
+      pendingAfterPush = pending.slice(pushLimit);
+      lastPushAt = startedAt.toISOString();
+    } else {
+      notifications = [{ channel: 'all', status: 'empty' }];
+      pendingAfterPush = [];
+    }
+  } else {
+    notifications = [{ channel: 'all', status: 'buffered', count: pending.length }];
+  }
+
+  const savedCount = await writeState(allIds, startedAt.toISOString(), {
+    pending: pendingAfterPush,
+    lastPushAt,
+  });
 
   console.log('[aggregate] 摘要:', JSON.stringify({ ...meta.stats, savedCount }));
   console.log('[aggregate] 推送:', JSON.stringify(notifications));

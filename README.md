@@ -1,13 +1,13 @@
 # News Radar
 
-零服务器、零数据库的 AI 资讯聚合平台。定时抓取中英文 AI 资讯源，过滤去重后生成静态站点部署到 GitHub Pages，并把新增内容推送到 Telegram 与邮箱。
+零服务器、零数据库的 AI 资讯聚合平台。定时抓取中英文 AI 资讯源，过滤去重后生成静态站点部署到 GitHub Pages，并定期把新增内容汇总推送到 Telegram 与邮箱。
 
 ## 功能
 
 - **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源，支持中英混合、按分类与语言组织
 - **AI 搜索**：Ctrl+K 搜索框集成 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序
-- **增量推送**：只对本次新增条目发送 Telegram / 邮件，首次运行不推送历史
+- **汇总推送**：新增条目先进入待推送队列，默认每 180 分钟汇总发送一次 Telegram / 邮件（`pushIntervalMinutes` 可调，单次最多 `pushLimit` 条），首次运行不推送历史
 - **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
 - **定时运行**：GitHub Actions cron（默认每 30 分钟）或手动触发
 
@@ -48,7 +48,7 @@ pnpm run build  # 静态产物输出到 out/
 
 ## AI 搜索
 
-Ctrl+K 搜索框使用 [Tavily Search API](https://tavily.com)：输入关键词后点击「用 AI 搜索」，返回 AI 摘要和引用来源，`topic=news` 且优先匹配 `config/sources.json` 中的订阅源域名。
+Ctrl+K 搜索框使用 [Tavily Search API](https://tavily.com)：勾选「使用 AI 搜索」后输入问题会自动请求，返回跟随提问语言的 AI 摘要和引用来源（最多 3 条），`topic=news` 且优先匹配 `config/sources.json` 中的订阅源域名。勾选状态会记住，无需每次重选。
 
 - 默认用 **keyless** 模式（无需账号和密钥，但按请求 IP 限流）
 - 若额度不足，可设置 `NEXT_PUBLIC_TAVILY_API_KEY`（免费注册每月 1000 credits）。本地写入 `.env.local`，CI 写入同名 GitHub Secret，并在 workflow 的构建步骤注入

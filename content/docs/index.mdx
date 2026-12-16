@@ -3,7 +3,7 @@ title: 概览
 description: News Radar 是一个基于 GitHub Actions 的零服务器 AI 资讯聚合平台
 ---
 
-News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重后，在首页展示聚合结果，并把**本次新增**的内容推送到 Telegram 与邮箱。整个平台没有服务器和数据库，站点由 GitHub Pages 托管。
+News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重后，在首页展示聚合结果，并定期把新增内容**汇总**推送到 Telegram 与邮箱。整个平台没有服务器和数据库，站点由 GitHub Pages 托管。
 
 ## 工作流程
 
@@ -12,13 +12,13 @@ News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重�
 3. 对条目做 AI 关键词过滤、URL 规范化去重、按时间排序。
 4. 与 `data/seen.json` 对比，算出本次新增条目。
 5. 生成 `public/data/news.json`、`meta.json` 与订阅源文档。
-6. 把新增条目推送到 Telegram / 邮箱（未配置则跳过）。
+6. 新增条目进入待推送队列，达到推送间隔后汇总推送到 Telegram / 邮箱（未配置则跳过）。
 7. 构建 Next.js 静态站点并部署到 GitHub Pages。
 
 ## 快速开始
 
 - 浏览聚合资讯：返回[首页](/)
-- 用自然语言提问：按 Ctrl+K 打开搜索框，点击「用 AI 搜索」
+- 用自然语言提问：按 Ctrl+K 打开搜索框，勾选「使用 AI 搜索」后输入问题
 - 查看当前订阅的源：[订阅源](/docs/sources)
 - 配置推送渠道：[推送配置](/docs/notify)
 

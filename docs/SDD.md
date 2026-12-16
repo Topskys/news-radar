@@ -82,6 +82,7 @@ interface NewsItem {
   "keywords": ["AI", "大模型", "LLM", "OpenAI", "Agent", "RAG", "扩散模型"],
   "maxItems": 300,
   "pushLimit": 10,
+  "pushIntervalMinutes": 180,
   "sources": [
     {
       "id": "openai",
@@ -117,8 +118,13 @@ sequenceDiagram
     alt 首次运行
       AGG->>ST: 写入全部 id，不推送
     else 非首次
-      AGG->>NT: 推送新增（限量）
-      AGG->>ST: 追加新 id
+      AGG->>AGG: 新增加入 pending 队列
+      alt 到达推送间隔
+        AGG->>NT: 汇总推送最新 N 条
+        AGG->>ST: 追加新 id、移除已推送的 pending、记录 lastPushAt
+      else 未到间隔
+        AGG->>ST: 追加新 id（保留 pending）
+      end
     end
     AGG->>FS: 写 news.json / meta.json / sources.mdx
     GH->>GH: next build → out/
@@ -172,7 +178,7 @@ news-radar/
 
 - 选静态导出而非 SSR：Pages 只托管静态文件；SSR 需要服务器，违背零运维目标。
 - 选仓库 JSON 作状态而非 Actions Cache：实现简单、可审计、手动触发也能正确工作；代价是每次运行产生一次状态提交。
-- 选“仅推新增”而非“全量日报”：避免重复打扰；代价是依赖 `seen.json` 的准确性，因此首次运行特殊处理。
+- 选“新增汇总推送”而非每次运行立即推送：避免 30 分钟一次的频繁打扰；代价是状态文件需多存 `pending` 队列与 `lastPushAt`，并依赖 `seen.json` 的准确性，因此首次运行特殊处理。
 
 ## 7. 配置与密钥
 
@@ -200,7 +206,7 @@ news-radar/
 - 单源抓取失败：记录 `status: error`，跳过该源，继续其他源。
 - XML 解析失败：视为该源失败；不写入半截数据。
 - 通知失败：`try/catch` 包裹，记录日志，不影响 `meta.json` 与构建。
-- 空新增：不发送推送，仍更新 `meta.json` 与 `lastRunAt`。
+- 空新增或未到推送间隔：不发送推送，仍更新 `meta.json` 与 `lastRunAt`，新增留在 `pending` 队列。
 - `seen.json` 损坏：回退为空数组并告警（宁可多推一次，不可全盘失败）。
 
 ## 10. 安全
@@ -217,7 +223,7 @@ news-radar/
 | 状态存仓库 JSON                        | Actions Cache / 外部 KV | 简单可审计；仓库小文件可接受                                                             |
 | 每日摘要用首页动态筛选，不生成每日 MDX | 每天生成 MDX 页面       | 避免 Fumadocs 页面树频繁变动，稳定性优先                                                 |
 | 源清单放 JSON                          | 硬编码 TS               | 用户无需改代码即可订阅                                                                   |
-| 推送只发新增                           | 每次发全量日报          | 降低打扰，符合“订阅”语义                                                                 |
+| 推送汇总新增（默认每 180 分钟）        | 每次运行立即推送        | 兼顾时效与避免刷屏，符合“订阅”语义                                                       |
 | basePath 由 Actions 注入               | 写死仓库名              | 换仓库/自定义域名时零改代码                                                              |
 | pnpm + commitlint + Husky              | npm / 无提交校验        | 依赖安装确定性强；提交信息统一 Angular/Conventional 规范，pre-commit 自动类型检查        |
 | ESLint 10 + Prettier + lint-staged     | 仅 tsc / Biome          | 官方 `eslint-config-next` 规则集，Prettier 负责格式化，`eslint-config-prettier` 消除冲突 |
