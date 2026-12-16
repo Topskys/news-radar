@@ -82,7 +82,7 @@ interface NewsItem {
   "keywords": ["AI", "大模型", "LLM", "OpenAI", "Agent", "RAG", "扩散模型"],
   "maxItems": 300,
   "pushLimit": 10,
-  "pushIntervalMinutes": 180,
+  "pushIntervalMinutes": 1440,
   "sources": [
     {
       "id": "openai",
@@ -178,7 +178,7 @@ news-radar/
 
 - 选静态导出而非 SSR：Pages 只托管静态文件；SSR 需要服务器，违背零运维目标。
 - 选仓库 JSON 作状态而非 Actions Cache：实现简单、可审计、手动触发也能正确工作；代价是每次运行产生一次状态提交。
-- 选“新增汇总推送”而非每次运行立即推送：避免每小时一次的频繁打扰；代价是状态文件需多存 `pending` 队列与 `lastPushAt`，并依赖 `seen.json` 的准确性，因此首次运行特殊处理。
+- 选“新增汇总推送”而非每次运行立即推送：避免每小时一次的频繁打扰，默认每天汇总一次；代价是状态文件需多存 `pending` 队列与 `lastPushAt`，并依赖 `seen.json` 的准确性，因此首次运行特殊处理。
 
 ## 7. 配置与密钥
 
@@ -218,13 +218,13 @@ news-radar/
 
 ## 11. 关键设计决策记录
 
-| 决策                                   | 备选                    | 结论与理由                                                                               |
-| -------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------- |
-| 状态存仓库 JSON                        | Actions Cache / 外部 KV | 简单可审计；仓库小文件可接受                                                             |
-| 每日摘要用首页动态筛选，不生成每日 MDX | 每天生成 MDX 页面       | 避免 Fumadocs 页面树频繁变动，稳定性优先                                                 |
-| 源清单放 JSON                          | 硬编码 TS               | 用户无需改代码即可订阅                                                                   |
-| 推送汇总新增（默认每 180 分钟）        | 每次运行立即推送        | 兼顾时效与避免刷屏，符合“订阅”语义                                                       |
-| basePath 由 Actions 注入               | 写死仓库名              | 换仓库/自定义域名时零改代码                                                              |
-| pnpm + commitlint + Husky              | npm / 无提交校验        | 依赖安装确定性强；提交信息统一 Angular/Conventional 规范，pre-commit 自动类型检查        |
-| ESLint 10 + Prettier + lint-staged     | 仅 tsc / Biome          | 官方 `eslint-config-next` 规则集，Prettier 负责格式化，`eslint-config-prettier` 消除冲突 |
-| TypeScript 6.0.x                       | 脚手架默认 TS 7         | `typescript-eslint` 8.x 不支持 TS 7，会导致 ESLint 配置加载失败；TS 6 同时满足 Next 16   |
+| 决策                                    | 备选                    | 结论与理由                                                                               |
+| --------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------- |
+| 状态存仓库 JSON                         | Actions Cache / 外部 KV | 简单可审计；仓库小文件可接受                                                             |
+| 每日摘要用首页动态筛选，不生成每日 MDX  | 每天生成 MDX 页面       | 避免 Fumadocs 页面树频繁变动，稳定性优先                                                 |
+| 源清单放 JSON                           | 硬编码 TS               | 用户无需改代码即可订阅                                                                   |
+| 推送汇总新增（默认每 1440 分钟 / 每天） | 每次运行立即推送        | 兼顾时效与避免刷屏，符合“订阅”语义                                                       |
+| basePath 由 Actions 注入                | 写死仓库名              | 换仓库/自定义域名时零改代码                                                              |
+| pnpm + commitlint + Husky               | npm / 无提交校验        | 依赖安装确定性强；提交信息统一 Angular/Conventional 规范，pre-commit 自动类型检查        |
+| ESLint 10 + Prettier + lint-staged      | 仅 tsc / Biome          | 官方 `eslint-config-next` 规则集，Prettier 负责格式化，`eslint-config-prettier` 消除冲突 |
+| TypeScript 6.0.x                        | 脚手架默认 TS 7         | `typescript-eslint` 8.x 不支持 TS 7，会导致 ESLint 配置加载失败；TS 6 同时满足 Next 16   |

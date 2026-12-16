@@ -73,7 +73,7 @@ async function main() {
   const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
 
   // 汇总推送：新增条目先进入待推送队列，达到推送间隔后一次性发送最新 pushLimit 条
-  const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 180);
+  const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 1440);
   const pushLimit = Number(config.pushLimit) || 10;
   const pendingById = new Map();
   for (const item of [...state.pending, ...newItems]) pendingById.set(item.id, item);

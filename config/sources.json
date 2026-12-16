@@ -26,7 +26,7 @@
   "maxItems": 300,
   "perSourceLimit": 30,
   "pushLimit": 10,
-  "pushIntervalMinutes": 180,
+  "pushIntervalMinutes": 1440,
   "concurrency": 5,
   "sources": [
     {
