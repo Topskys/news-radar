@@ -6,7 +6,7 @@ export const docsImageRoute = '/og/docs';
 
 // 填写你的 GitHub 信息，用于文档页的「在 GitHub 上编辑」链接。
 export const gitConfig = {
-  user: 'your-name',
+  user: 'Topskys',
   repo: 'news-radar',
   branch: 'main',
 };
