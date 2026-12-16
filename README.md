@@ -7,6 +7,7 @@
 - **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源与 JSON 热搜源（Bilibili、抖音），支持中英混合、按分类与语言组织
 - **AI 搜索**：Ctrl+K 搜索框集成 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序；封面优先取订阅源媒体，缺失时抓取原文解析 `og:image` 或正文配图
+- **站内筛选**：搜索框支持按语言、分类与订阅源过滤，订阅源可多选并支持逐项移除
 - **汇总推送**：新增条目先进入待推送队列，默认每天汇总发送一次 Telegram / 邮件（`pushIntervalMinutes: 1440`，可调；单次最多 `pushLimit` 条），首次运行不推送历史
 - **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
 - **定时运行**：GitHub Actions cron（默认每小时一次）或手动触发

@@ -147,7 +147,7 @@ function FilterGroup({
 }: {
   label: string;
   options: FilterOption[];
-  value: string;
+  value: string | string[];
   onChange: (value: string) => void;
   allLabel?: string;
 }) {
@@ -156,6 +156,8 @@ function FilterGroup({
   const active = 'border-fd-primary bg-fd-primary text-fd-primary-foreground';
   const inactive =
     'border-fd-border bg-fd-background text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-foreground';
+  const selected = Array.isArray(value) ? value : value === 'all' ? [] : [value];
+  const isAll = selected.length === 0;
 
   return (
     <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
@@ -165,9 +167,9 @@ function FilterGroup({
       <div className="flex flex-wrap gap-1.5">
         <button
           type="button"
-          aria-pressed={value === 'all'}
+          aria-pressed={isAll}
           onClick={() => onChange('all')}
-          className={`${base} ${value === 'all' ? active : inactive}`}
+          className={`${base} ${isAll ? active : inactive}`}
         >
           {allLabel}
         </button>
@@ -175,9 +177,9 @@ function FilterGroup({
           <button
             key={option.value}
             type="button"
-            aria-pressed={value === option.value}
+            aria-pressed={selected.includes(option.value)}
             onClick={() => onChange(option.value)}
-            className={`${base} ${value === option.value ? active : inactive}`}
+            className={`${base} ${selected.includes(option.value) ? active : inactive}`}
           >
             {option.label}
           </button>
@@ -193,7 +195,7 @@ export default function NewsFeed() {
   const [error, setError] = useState('');
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
-  const [source, setSource] = useState('all');
+  const [sources, setSources] = useState<string[]>([]);
   const [query, setQuery] = useState('');
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -223,7 +225,10 @@ export default function NewsFeed() {
   }
 
   function updateSource(value: string) {
-    setSource(value);
+    setSources((prev) => {
+      if (value === 'all') return [];
+      return prev.includes(value) ? prev.filter((item) => item !== value) : [...prev, value];
+    });
     setLimit(PAGE_SIZE);
   }
 
@@ -231,7 +236,7 @@ export default function NewsFeed() {
     setQuery('');
     setLang('all');
     setCategory('all');
-    setSource('all');
+    setSources([]);
     setLimit(PAGE_SIZE);
   }
 
@@ -286,7 +291,7 @@ export default function NewsFeed() {
     return data.items.filter((item) => {
       if (lang !== 'all' && item.lang !== lang) return false;
       if (category !== 'all' && item.category !== category) return false;
-      if (source !== 'all' && item.sourceId !== source) return false;
+      if (sources.length > 0 && !sources.includes(item.sourceId)) return false;
       if (
         keyword &&
         !`${item.title} ${item.summary} ${item.sourceName}`.toLowerCase().includes(keyword)
@@ -295,14 +300,14 @@ export default function NewsFeed() {
       }
       return true;
     });
-  }, [data.items, lang, category, source, query]);
+  }, [data.items, lang, category, sources, query]);
 
   const displayed = visible.slice(0, limit);
   const activeFilterCount =
-    Number(lang !== 'all') + Number(category !== 'all') + Number(source !== 'all');
+    Number(lang !== 'all') + Number(category !== 'all') + Number(sources.length > 0);
   const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
   const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
-  const selectedSourceLabel = sourceOptions.find((option) => option.value === source)?.label;
+  const selectedSources = sourceOptions.filter((option) => sources.includes(option.value));
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -441,17 +446,18 @@ export default function NewsFeed() {
                   <span aria-hidden="true">×</span>
                 </button>
               )}
-              {source !== 'all' && selectedSourceLabel && (
+              {selectedSources.map((option) => (
                 <button
+                  key={option.value}
                   type="button"
-                  onClick={() => updateSource('all')}
-                  aria-label={`移除订阅源筛选：${selectedSourceLabel}`}
+                  onClick={() => updateSource(option.value)}
+                  aria-label={`移除订阅源筛选：${option.label}`}
                   className="inline-flex max-w-full items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs break-words text-fd-primary transition-colors [overflow-wrap:anywhere] hover:bg-fd-primary/15"
                 >
-                  {selectedSourceLabel}
+                  {option.label}
                   <span aria-hidden="true">×</span>
                 </button>
-              )}
+              ))}
             </div>
           )}
         </div>
@@ -546,7 +552,7 @@ export default function NewsFeed() {
               <FilterGroup
                 label="订阅源"
                 options={sourceOptions}
-                value={source}
+                value={sources}
                 onChange={updateSource}
                 allLabel="全部订阅源"
               />
