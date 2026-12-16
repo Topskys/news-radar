@@ -29,7 +29,7 @@
 ### FR-01 资讯源订阅管理
 
 - 通过 `config/sources.json` 维护 RSS/Atom 源清单。
-- 每个源字段：`id`、`name`、`url`、`lang`（`zh`/`en`）、`category`、`enabled`、`keywords`（可选）。
+- 每个源字段：`id`、`name`、`url`、`lang`（`zh`/`en`）、`category`、`enabled`、`type`（可选，JSON 热搜适配器）、`fallbackUrls`（可选，备用地址）、`keywords`（可选）。
 - 支持中英混合；可单独启用/禁用某个源。
 - 人工编辑配置文件即可增删订阅源，无需改代码。
 

@@ -148,6 +148,113 @@
       "lang": "zh",
       "category": "行业资讯",
       "enabled": true
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "github-ai",
+      "name": "GitHub AI & ML",
+      "url": "https://github.blog/ai-and-ml/feed/",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "url": "https://github.blog/changelog/feed/",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "microsoft-ai",
+      "name": "Microsoft AI Blog",
+      "url": "https://news.microsoft.com/source/topics/ai/feed/",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "nvidia-genai",
+      "name": "NVIDIA Generative AI Blog",
+      "url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "url": "https://www.marktechpost.com/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code Releases",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "tiktok-openai",
+      "name": "TikTok · OpenAI",
+      "url": "https://rsshub.woodland.cafe/tiktok/user/@openai",
+      "fallbackUrls": ["https://rsshub.bestblogs.dev/tiktok/user/@openai"],
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "url": "https://juejin.cn/rss",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "bilibili-hot",
+      "name": "Bilibili 热搜",
+      "type": "bilibili-hot",
+      "url": "https://api.bilibili.com/x/web-interface/search/square?limit=50&platform=web",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "douyin-hot",
+      "name": "抖音热搜",
+      "type": "douyin-hot",
+      "url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
     }
   ]
 }

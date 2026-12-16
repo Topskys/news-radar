@@ -4,7 +4,7 @@
 
 ## 功能
 
-- **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源，支持中英混合、按分类与语言组织
+- **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源与 JSON 热搜源（Bilibili、抖音），支持中英混合、按分类与语言组织
 - **AI 搜索**：Ctrl+K 搜索框集成 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序
 - **汇总推送**：新增条目先进入待推送队列，默认每天汇总发送一次 Telegram / 邮件（`pushIntervalMinutes: 1440`，可调；单次最多 `pushLimit` 条），首次运行不推送历史
@@ -72,6 +72,8 @@ Ctrl+K 搜索框使用 [Tavily Search API](https://tavily.com)：勾选「使用
 ```
 
 - `lang` 只能是 `zh` 或 `en`
+- `type` 可选，默认按 RSS/Atom 抓取；设为 `bilibili-hot` 或 `douyin-hot` 时使用内置 JSON 热搜适配器
+- `fallbackUrls` 可选，主地址失败时按顺序尝试的备用 RSS/Atom 地址
 - `keywords` 可选，配置后覆盖全局关键词对该源的过滤规则
 - 把 `enabled` 设为 `false` 可临时停用某个源
 

@@ -26,7 +26,7 @@ function renderSourcesDoc(config, now) {
     .filter((source) => source.enabled !== false)
     .map(
       (source) =>
-        `| ${escapeCell(source.name)} | ${source.lang === 'zh' ? '中文' : '英文'} | ${escapeCell(source.category || '未分类')} | [RSS](${source.url}) |`,
+        `| ${escapeCell(source.name)} | ${source.lang === 'zh' ? '中文' : '英文'} | ${escapeCell(source.category || '未分类')} | [${source.type && source.type !== 'rss' ? 'JSON' : 'RSS'}](${source.url}) |`,
     )
     .join('\n');
 

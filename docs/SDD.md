@@ -96,6 +96,8 @@ interface NewsItem {
 }
 ```
 
+源条目可选字段：`type`（如 `bilibili-hot`、`douyin-hot`，使用内置 JSON 热搜适配器，默认按 RSS/Atom 抓取）、`fallbackUrls`（备用 RSS/Atom 地址列表）、`keywords`（覆盖全局关键词）。
+
 ## 4. 关键流程（单次运行时序）
 
 ```mermaid
