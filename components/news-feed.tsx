@@ -283,77 +283,15 @@ export default function NewsFeed() {
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
       <header>
         <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
-        <div className="mt-2 flex items-center justify-between gap-3">
-          <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
-          <div
-            className="inline-flex shrink-0 items-center rounded-lg border border-fd-border bg-fd-background p-0.5"
-            role="group"
-            aria-label="卡片布局"
-          >
-            <button
-              type="button"
-              onClick={() => changeLayout('grid')}
-              aria-pressed={layout === 'grid'}
-              title="卡片视图：图片在上，两列"
-              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
-                layout === 'grid'
-                  ? 'bg-fd-primary text-fd-primary-foreground'
-                  : 'text-fd-muted-foreground hover:text-fd-foreground'
-              }`}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="size-3.5"
-                aria-hidden="true"
-              >
-                <rect width="7" height="7" x="3" y="3" rx="1" />
-                <rect width="7" height="7" x="14" y="3" rx="1" />
-                <rect width="7" height="7" x="14" y="14" rx="1" />
-                <rect width="7" height="7" x="3" y="14" rx="1" />
-              </svg>
-              卡片
-            </button>
-            <button
-              type="button"
-              onClick={() => changeLayout('list')}
-              aria-pressed={layout === 'list'}
-              title="列表视图：左图右文，单列"
-              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors ${
-                layout === 'list'
-                  ? 'bg-fd-primary text-fd-primary-foreground'
-                  : 'text-fd-muted-foreground hover:text-fd-foreground'
-              }`}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="size-3.5"
-                aria-hidden="true"
-              >
-                <rect width="6" height="6" x="3" y="4" rx="1" />
-                <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
-              </svg>
-              列表
-            </button>
-          </div>
-        </div>
+        <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
         <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
           共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
         </p>
       </header>
 
-      <section ref={filterRef} className="relative mt-6">
+      <section ref={filterRef} className="relative mt-6 flex items-start gap-2">
         <div
-          className={`w-full rounded-xl border bg-fd-background shadow-sm transition-colors ${
+          className={`min-w-0 flex-1 rounded-xl border bg-fd-background shadow-sm transition-colors ${
             filtersOpen
               ? 'border-fd-primary ring-2 ring-fd-primary/15'
               : 'border-fd-border hover:border-fd-primary/40'
@@ -465,6 +403,67 @@ export default function NewsFeed() {
               )}
             </div>
           )}
+        </div>
+
+        <div
+          className="inline-flex h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm"
+          role="group"
+          aria-label="卡片布局"
+        >
+          <button
+            type="button"
+            onClick={() => changeLayout('grid')}
+            aria-pressed={layout === 'grid'}
+            title="卡片视图：图片在上，两列"
+            className={`inline-flex h-full items-center gap-1 rounded-lg px-2 text-xs font-medium transition-colors sm:gap-1.5 sm:px-2.5 ${
+              layout === 'grid'
+                ? 'bg-fd-primary text-fd-primary-foreground'
+                : 'text-fd-muted-foreground hover:text-fd-foreground'
+            }`}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="size-3.5 shrink-0"
+              aria-hidden="true"
+            >
+              <rect width="7" height="7" x="3" y="3" rx="1" />
+              <rect width="7" height="7" x="14" y="3" rx="1" />
+              <rect width="7" height="7" x="14" y="14" rx="1" />
+              <rect width="7" height="7" x="3" y="14" rx="1" />
+            </svg>
+            卡片
+          </button>
+          <button
+            type="button"
+            onClick={() => changeLayout('list')}
+            aria-pressed={layout === 'list'}
+            title="列表视图：左图右文，单列"
+            className={`inline-flex h-full items-center gap-1 rounded-lg px-2 text-xs font-medium transition-colors sm:gap-1.5 sm:px-2.5 ${
+              layout === 'list'
+                ? 'bg-fd-primary text-fd-primary-foreground'
+                : 'text-fd-muted-foreground hover:text-fd-foreground'
+            }`}
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="size-3.5 shrink-0"
+              aria-hidden="true"
+            >
+              <rect width="6" height="6" x="3" y="4" rx="1" />
+              <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
+            </svg>
+            列表
+          </button>
         </div>
 
         {filtersOpen && (
