@@ -48,7 +48,7 @@ export async function searchTavily(question: string, domains: string[]): Promise
       query: question,
       topic: 'news',
       search_depth: 'basic',
-      max_results: 6,
+      max_results: 3,
       // advanced 摘要会跟随提问语言生成（中文提问返回中文摘要，英文提问返回英文摘要）
       include_answer: 'advanced',
       include_domains: domains,
