@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fetchAllSources } from './lib/fetch.mjs';
+import { enrichCoverImages } from './lib/cover.mjs';
 import { processFeeds } from './lib/process.mjs';
 import { readState, writeState } from './lib/state.mjs';
 import { notifyAll } from './lib/notify.mjs';
@@ -69,6 +70,14 @@ async function main() {
   });
 
   const { items, stats } = processFeeds(results, config);
+  const coverStats = await enrichCoverImages(items, {
+    cachePath: path.join(ROOT, 'data/image-cache.json'),
+    concurrency: 6,
+    skipSourceIds: new Set(
+      sources.filter((source) => source.type && source.type !== 'rss').map((source) => source.id),
+    ),
+  });
+  console.log('[aggregate] 封面:', JSON.stringify(coverStats));
   const state = await readState();
   const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
 
