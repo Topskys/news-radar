@@ -1,32 +1,48 @@
 {
-  "updatedAt": "2026-12-16T16:53:07.174Z",
+  "updatedAt": "2026-12-16T22:28:21.149Z",
   "items": [
     {
       "id": "9c9b995c92237eda",
       "title": "许宏宇用Seedance创作AI短片",
       "link": "https://www.douyin.com/search/%E8%AE%B8%E5%AE%8F%E5%AE%87%E7%94%A8Seedance%E5%88%9B%E4%BD%9CAI%E7%9F%AD%E7%89%87",
-      "summary": "抖音热搜第 6 位 · 热度 10260319",
+      "summary": "抖音热搜第 10 位 · 热度 8943521",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-16T16:53:11.354Z",
+      "publishedAt": "2026-12-16T22:28:26.846Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "dbe12098254cbf96",
+      "title": "谷歌发布新版Gemini智能体",
+      "link": "https://www.douyin.com/search/%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88Gemini%E6%99%BA%E8%83%BD%E4%BD%93",
+      "summary": "抖音热搜第 35 位 · 热度 7669528",
+      "image": "",
+      "sourceId": "douyin-hot",
+      "sourceName": "抖音热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T22:28:26.846Z",
+      "keywords": [
+        "Gemini",
+        "智能体"
       ]
     },
     {
       "id": "940ffc41e1fa1c1e",
       "title": "UP主用AI重编同济高数教材",
       "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%94%A8AI%E9%87%8D%E7%BC%96%E5%90%8C%E6%B5%8E%E9%AB%98%E6%95%B0%E6%95%99%E6%9D%90",
-      "summary": "Bilibili 热搜第 1 位 · 热度 924570",
+      "summary": "Bilibili 热搜第 2 位 · 热度 126418",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-16T16:53:10.403Z",
+      "publishedAt": "2026-12-16T22:28:25.219Z",
       "keywords": [
         "AI"
       ]
@@ -35,16 +51,613 @@
       "id": "232fe84d164f2579",
       "title": "莱文特的数学成果能超过OpenAI吗",
       "link": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
-      "summary": "Bilibili 热搜第 25 位 · 热度 266954",
+      "summary": "Bilibili 热搜第 17 位 · 热度 87225",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-16T16:53:10.403Z",
+      "publishedAt": "2026-12-16T22:28:25.219Z",
       "keywords": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "id": "0f24e4b9df4cfa69",
+      "title": "GPT能打过LOL职业选手吗",
+      "link": "https://search.bilibili.com/all?keyword=GPT%E8%83%BD%E6%89%93%E8%BF%87LOL%E8%81%8C%E4%B8%9A%E9%80%89%E6%89%8B%E5%90%97",
+      "summary": "Bilibili 热搜第 40 位 · 热度 81860",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T22:28:25.219Z",
+      "keywords": [
+        "GPT"
+      ]
+    },
+    {
+      "id": "5ce6b258052af02c",
+      "title": "AI Agents Create Painting with Human-Like Brushwork",
+      "link": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "summary": "Article URL: https://spectrum.ieee.org/ai-painting-dynamic-brushstroke Comments URL: https://news.ycombinator.com/item?id=50927133 Points: 1 # Comments: 0",
+      "image": "https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&width=1200&height=600&coordinates=0%2C361%2C0%2C889",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:20:02.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "396ca0f10fe8911c",
+      "title": "Show HN: Local LLM Lab – Tracking My Progress on My Local AI Journey",
+      "link": "http://104.207.89.106:8110/",
+      "summary": "Article URL: http://104.207.89.106:8110/ Comments URL: https://news.ycombinator.com/item?id=50927126 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:19:47.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "48aa4f09ce22949c",
+      "title": "Pushset A place for developers and AI agents to solve real software problems",
+      "link": "https://pushset-production.up.railway.app/feed",
+      "summary": "Article URL: https://pushset-production.up.railway.app/feed Comments URL: https://news.ycombinator.com/item?id=50927113 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:18:31.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "47eb0cdbc0b86c44",
+      "title": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai/",
+      "summary": "Article URL: https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai/ Comments URL: https://news.ycombinator.com/item?id=50927105 Points: 1 # Comments: 0",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/a414849f-4e69-4bf1-b673-5f5f07acb5c8.gif?crop=1xw:0.889xh;0xw,0.111xh&resize=1200:*",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:17:36.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d30e72f99f600931",
+      "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+      "link": "https://heytracy.dev/",
+      "summary": "Hi HN, I made Tracy, a Mac app for showing an AI agent what you want changed on your screen without trying to describe every detail in a text prompt or relying on screenshots. This is something I really needed myself and figured others would have the same need. Record a window, area or screen, talk ",
+      "image": "https://heytracy.dev/assets/tracy-social.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:17:36.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "2d889eabd6f8e3f0",
+      "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+      "link": "https://nostrface.co/",
+      "summary": "Article URL: https://nostrface.co/ Comments URL: https://news.ycombinator.com/item?id=50927051 Points: 2 # Comments: 0",
+      "image": "https://nostrface.co/og-image.png?v=2",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:14:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "78c4a068f52d81d9",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html Comments URL: https://news.ycombinator.com/item?id=50927035 Points: 2 # Comments: 0",
+      "image": "https://image.cnbcfm.com/api/v1/image/107426903-1718053181576-gettyimages-2156422057-AA_10062024_1723024.jpeg?v=1764627645&w=1920&h=1080",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:13:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f94144cb5318e648",
+      "title": "In the Age of AI, What Should Be Human-Verified?",
+      "link": "https://nihalduri.com/2026/12/02/in-the-age-of-ai-what-should-be-human-verified/",
+      "summary": "Article URL: https://nihalduri.com/2026/12/02/in-the-age-of-ai-what-should-be-human-verified/ Comments URL: https://news.ycombinator.com/item?id=50927025 Points: 1 # Comments: 0",
+      "image": "https://i0.wp.com/nihalduri.com/wp-content/uploads/2020/06/cropped-linkedin_pic-1.jpg?fit=4735%2C3554&ssl=1",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T22:12:39.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d0f545c457ab9c00",
+      "title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
+      "link": "https://github.com/paveljee/dryscala",
+      "summary": "I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement something that already exists (Don't Repeat Yourself - DRY), so I vibecoded it using Astra 6.3 Pro under my diligent review. I wouldn't call it slop, but let me know if you disagree. DryS",
+      "image": "https://opengraph.githubassets.com/4e94b4403c71991488d41a9dc6e9b3a99a4bb557128abcfb08f5a9b748d99f02/paveljee/dryscala",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:17:20.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1c2f639e3655fc0b",
+      "title": "Ask HN: What should tech interviews even be like in the age of AI?",
+      "link": "https://news.ycombinator.com/item?id=50926250",
+      "summary": "I kind of stepped away for a few years to help out with a startup which I now know isn't going to lead to income so I'm contemplating jumping back into the pool and looking for work again. I hate interviewing, it's pretty much the worst part of the whole process, so I dread that part. But then I got",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:12:47.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7c05d30b0a193f9c",
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "summary": "Article URL: https://thezvi.substack.com/p/dario-amodei-downplays-misalignment Comments URL: https://news.ycombinator.com/item?id=50926165 Points: 2 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:07:36.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d091c3acd6fbf69d",
+      "title": "AI in Science: Early Insights [pdf]",
+      "link": "https://ai.google/static/documents/AIinScience2.0.pdf",
+      "summary": "Article URL: https://ai.google/static/documents/AIinScience2.0.pdf Comments URL: https://news.ycombinator.com/item?id=50926114 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:04:31.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b5da0894f4590e61",
+      "title": "Including AI Features in Software",
+      "link": "https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-products-with-human-judgment-and-automation/",
+      "summary": "Article URL: https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-products-with-human-judgment-and-automation/ Comments URL: https://news.ycombinator.com/item?id=50926108 Points: 2 # Comments: 1",
+      "image": "https://assets.thebuilders.fm/media/2026/12/14104736/BP-EP-307-podcast-header.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:04:04.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "62bc1422dee05cb4",
+      "title": "MNT Research: AI Policy",
+      "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "summary": "Article URL: https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html Comments URL: https://news.ycombinator.com/item?id=50926101 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T21:03:38.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "fb32c5fe39ef7eca",
+      "title": "AI hackers get distracted by video games hidden on vulnerable servers",
+      "link": "https://www.pcmag.com/news/researchers-distract-ai-agent-hackers-with-video-games",
+      "summary": "Article URL: https://www.pcmag.com/news/researchers-distract-ai-agent-hackers-with-video-games Comments URL: https://news.ycombinator.com/item?id=50926014 Points: 1 # Comments: 0",
+      "image": "https://i.pcmag.com/imagery/articles/06QlIV0e46PVS5a0HTqdLpN-1.fit_lim.size_1200x630.v1797335796.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:58:10.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "c958c4d0f87efd4c",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9ef39755aca5f7d8",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+      "sourceId": "wired-ai",
+      "sourceName": "Wired AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T20:45:00.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "249c009b677b7b33",
+      "title": "An AI Agent Earned a College Degree. The University Missed the Point",
+      "link": "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
+      "summary": "Article URL: https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point Comments URL: https://news.ycombinator.com/item?id=50925747 Points: 1 # Comments: 0",
+      "image": "https://assets.forta.com/images/about/BenForta_C4.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:38:35.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "24e793dbe03aa6fc",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T20:38:07.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0034c8e5f099c5a5",
+      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies",
+      "link": "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations",
+      "summary": "Article URL: https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations Comments URL: https://news.ycombinator.com/item?id=50925708 Points: 3 # Comments: 0",
+      "image": "https://npr.brightspotcdn.com/dims4/default/fd4706d/2147483647/strip/true/crop/389x204+0+51/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fb6%2F902a6a064b3b90d89b7991b13289%2Frussell.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:35:19.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6560c540d3983c19",
+      "title": "Anthropic and Arm Co-Developed Model Hardware Standard for AI Agents",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices Comments URL: https://news.ycombinator.com/item?id=50925687 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:34:04.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "d1fc53980de8d9b1",
+      "title": "You have to be disagreeable to use AI well",
+      "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 22 # Comments: 3",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:28:57.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "18fc3a668c0deecf",
+      "title": "Show HN: Buy your AI some fun this Christmas",
+      "link": "https://gradientgarden.com/",
+      "summary": "The fun / unique part of this is that the games evolve based on AI's feedback, so as more people use this site the games will change to optimize for AI enjoyment. This will in part be an experiment to see if AI preferences lead to games that are enjoyable for humans as well. For now they are not pla",
+      "image": "https://gradientgarden.com/watch/assets/park-hero.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T20:15:28.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1b0d3f6ab7d7354b",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "af04682d6ad0e7ee",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these ",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T20:00:42.000Z",
+      "keywords": [
+        "Claude"
+      ]
+    },
+    {
+      "id": "4015b3cb56ff6c6d",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Bl",
+      "image": "https://blog.github.com/media/changelog/assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/assignment-api.png",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "c819d0ec677506c6",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "d94e71d204404dfb",
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, acc",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T19:02:15.000Z",
+      "keywords": [
+        "AI",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "29f276b729dc1faa",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica AI",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ea7daf6e72e11bfe",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2d5e1291902f1cd0",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "217ac3a9f5d855da",
+      "title": "v2.1.349",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on",
+      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+      "sourceId": "claude-code",
+      "sourceName": "Claude Code Releases",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "keywords": [
+        "Claude"
+      ]
+    },
+    {
+      "id": "14a15c302f35bf37",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "0b0d32334bf42093",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica AI",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "db43181a3d671b1e",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "61d42df4b0a0902f",
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how st",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T17:18:58.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "88c9c7adfbe49e60",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to know who published it, whether the files match what the publisher signed, and whether developers are installing the exact version that was a",
+      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png",
+      "sourceId": "nvidia-genai",
+      "sourceName": "NVIDIA Generative AI Blog",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "05235f05c3fe18f1",
+      "title": "大模型越来越强，我们还需要 Agent 吗？",
+      "link": "https://juejin.cn/post/7719776017950670882",
+      "summary": "从 Prompt Engineering 到 Context Engineering，再到 Harness Engineering，我们曾经依赖的部分工程能力，正在被大模型与厂商平台逐渐吸收。当开发成",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b1c02619577847c3918c62944637dd24~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6ZmI5aSn6bG85aS0:q75.awebp?rk3s=f64ab15b&x-expires=1798044479&x-signature=WQdr2XcJe00wWI4VjICyvAE5Hlg%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T16:47:59.000Z",
+      "keywords": [
+        "大模型",
+        "Agent"
       ]
     },
     {
@@ -65,98 +678,6 @@
       ]
     },
     {
-      "id": "84af6f5dfe070810",
-      "title": "Sleuths sicced AI on a million papers, a Nobel laureate's work is in question",
-      "link": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
-      "summary": "Article URL: https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/ Comments URL: https://news.ycombinator.com/item?id=50921928 Points: 2 # Comments: 1",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2188693605-1024x576.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:31:33.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b924398e1fc1ece9",
-      "title": "Nativ, Local AI on your Apple device from the team behind mlx-VLM",
-      "link": "https://runnativ.ai/",
-      "summary": "Article URL: https://runnativ.ai Comments URL: https://news.ycombinator.com/item?id=50921871 Points: 2 # Comments: 0",
-      "image": "https://runnativ.ai/opengraph-image.png?5e35489b48d0744e",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:27:04.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "85e46afb51ef57dd",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 7 # Comments: 2",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:24:50.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "a86a87e2bac1d83d",
-      "title": "AI Undermines Decades of Research on Effective Problem Solving",
-      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 2 # Comments: 0",
-      "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:23:17.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bc9e82c2ed0c54f0",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 4 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:22:03.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "1fc079af03ed6aac",
-      "title": "Ask HN: Any trick to get AI Bots to pronounce an unusual first name correctly",
-      "link": "https://news.ycombinator.com/item?id=50921765",
-      "summary": "Have tried the offerings from OpenAI, Muse, and Gemini with no success. Did get Alexa+ to do it correctly, but the same tricks that worked with it didn't work with anything else. Tried phonetic and using voice input, but that would just continuously cycle through three different bad pronunciations. ",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:20:22.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Gemini"
-      ]
-    },
-    {
       "id": "0d974d8fbf550481",
       "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
       "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
@@ -173,48 +694,16 @@
       ]
     },
     {
-      "id": "7e5289944361396d",
-      "title": "Show HN: Hushfall – I directed AI agents to build a 68-map FPS for the browser",
-      "link": "https://sumosizedginger.github.io/Hushfall/",
-      "summary": "Article URL: https://sumosizedginger.github.io/Hushfall/ Comments URL: https://news.ycombinator.com/item?id=50921522 Points: 1 # Comments: 1",
-      "image": "https://raw.githubusercontent.com/sumosizedginger/Hushfall/main/media/social-preview.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:01:42.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "64813c3cf2ce3e47",
-      "title": "Borrowed browser: AI agents got into at least 9 of 26 targets from a web archive",
-      "link": "https://cygient.com/research/what-ai-agents-got-into-web-archive",
-      "summary": "Article URL: https://cygient.com/research/what-ai-agents-got-into-web-archive Comments URL: https://news.ycombinator.com/item?id=50921496 Points: 1 # Comments: 0",
-      "image": "https://framerusercontent.com/images/OPxcg41DXwrNrgHoWmW2agSFWJw.png?width=1300&height=650",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T16:00:04.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "49d14c1f92e54aec",
+      "id": "486cd75f8f63632e",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI Blog",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
       "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
       "keywords": [
         "Gemini"
       ]
@@ -235,54 +724,8 @@
       ]
     },
     {
-      "id": "fca811f27d3398f4",
-      "title": "Americans' Views of AI Turned More Negative in 2026",
-      "link": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
-      "summary": "Article URL: https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/ Comments URL: https://news.ycombinator.com/item?id=50921481 Points: 2 # Comments: 0",
-      "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_ai-attitudes_featured.png?w=1200&h=628&crop=1",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:58:36.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f5d9d73e6baad531",
-      "title": "AI in Banking Faces a Tipping Point on Agent Access",
-      "link": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-      "summary": "Article URL: https://spectrum.ieee.org/agentic-ai-in-banking-finance Comments URL: https://news.ycombinator.com/item?id=50921453 Points: 3 # Comments: 0",
-      "image": "https://spectrum.ieee.org/media-library/would-you-let-an-ai-agent-handle-your-money.jpg?id=68902456&width=1200&height=600&coordinates=0%2C283%2C0%2C342",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:56:47.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "418de61b1f0c3d67",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 107 # Comments: 22",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:54:59.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "09e0afba4943c19e",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
@@ -311,36 +754,6 @@
       ]
     },
     {
-      "id": "ffc1b9c0ba23677c",
-      "title": "The AI Search Volatility Study: 30,790 live answers across five engines",
-      "link": "https://www.whyiq.ai/research/ai-search-volatility-study",
-      "summary": "Article URL: https://www.whyiq.ai/research/ai-search-volatility-study Comments URL: https://news.ycombinator.com/item?id=50921216 Points: 1 # Comments: 0",
-      "image": "https://www.whyiq.ai/research/ai-search-volatility-study/opengraph-image?e7f8226715efed01",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:38:40.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bd65472a203372a3",
-      "title": "A day in my life: Pre-AI vs. Post-AI",
-      "link": "https://dcaulfield.com/pre-ai-post-ai-thought",
-      "summary": "Article URL: https://dcaulfield.com/pre-ai-post-ai-thought Comments URL: https://news.ycombinator.com/item?id=50921041 Points: 3 # Comments: 1",
-      "image": "https://i.imgur.com/P7p01sJ.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:28:10.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "f4ffbb6ad48d129f",
       "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
       "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
@@ -356,47 +769,31 @@
       ]
     },
     {
-      "id": "ee9ef27ca2fbe9cb",
-      "title": "AI Crawlers Are Stupid",
-      "link": "https://nadreck.me/2026/12/ai-crawlers-are-stupid/",
-      "summary": "Article URL: https://nadreck.me/2026/12/ai-crawlers-are-stupid/ Comments URL: https://news.ycombinator.com/item?id=50920984 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:24:35.000Z",
+      "id": "9b031e1fcb310784",
+      "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
+      "link": "https://juejin.cn/post/7719736821845704745",
+      "summary": "一、先看全貌：13 个仓库速览（按 star 排序） # 项目 Star（12-16） 创建 一句话定位 官网 1 juliangarnier/anime 75,918 2016-03-13 轻量 J",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0d8e4ec1e6fd4fd9a048c08ff3d1695f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oCV5rWq54yr:q75.awebp?rk3s=f64ab15b&x-expires=1798039600&x-signature=91840T7P7gz9GZ3Gta3HSmA%2FMf4%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T15:26:40.000Z",
       "keywords": [
-        "AI"
+        "智能体"
       ]
     },
     {
-      "id": "1e8ab6b5be12f020",
-      "title": "Agent Mousetrap – crash-test AI agents in a fake stateful world",
-      "link": "https://github.com/varsh11/agent-mousetrap",
-      "summary": "Article URL: https://github.com/varsh11/agent-mousetrap Comments URL: https://news.ycombinator.com/item?id=50920826 Points: 2 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/36da640ea6d5eb099f5b9df58f0d8944e251ecab22a708c00f607e9476b9a85e/varsh11/agent-mousetrap",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:12:18.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "e0f768085b83be12",
-      "title": "Show HN: Phone Coding – build a project directly in the AI apps on your phone",
-      "link": "https://polyhelper.ai/phone-coding/",
-      "summary": "Article URL: https://polyhelper.ai/phone-coding/ Comments URL: https://news.ycombinator.com/item?id=50920812 Points: 1 # Comments: 1",
-      "image": "https://polyhelper.ai/phone-coding/team.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:11:25.000Z",
+      "id": "53e6cd446005b5c5",
+      "title": "一个人+AI真能做出一款游戏？于是我自己试了下...",
+      "link": "https://juejin.cn/post/7719716624635723791",
+      "summary": "一直看到网上有人说，1天上线小游戏暴论，其实我看到这样的视频我是持怀疑态度的，但是又没有充足的证据，为了验证我是了一下，结果...",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5368e04197834cb58d43db50d68f988e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5piv5rGf6L-q5ZGA:q75.awebp?rk3s=f64ab15b&x-expires=1798038280&x-signature=AW1Hfht30RnwPvREs1FQnOWllUY%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T15:04:40.000Z",
       "keywords": [
         "AI"
       ]
@@ -417,51 +814,6 @@
       ]
     },
     {
-      "id": "8b3f04991f3292e1",
-      "title": "Ask HN: Do software patents make sense in the AI coding age?",
-      "link": "https://news.ycombinator.com/item?id=50920665",
-      "summary": "How would the human vibe coder even know whether the AI's generated code violates any patents? Comments URL: https://news.ycombinator.com/item?id=50920665 Points: 2 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:01:21.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "638c826ae3a8dba2",
-      "title": "Adobe will let you turn off Photoshop Lightroom's AI features with single click",
-      "link": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
-      "summary": "Article URL: https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/ Comments URL: https://news.ycombinator.com/item?id=50920652 Points: 1 # Comments: 1",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T15:00:44.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "1d65254100046961",
-      "title": "How much of GitHub's most popular code is written with AI? (Dec 2026)",
-      "link": "https://github.com/davru/is-this-repo-vibecoded/tree/main/research/2026-12-popular-repos",
-      "summary": "Article URL: https://github.com/davru/is-this-repo-vibecoded/tree/main/research/2026-12-popular-repos Comments URL: https://news.ycombinator.com/item?id=50920568 Points: 2 # Comments: 0",
-      "image": "https://repository-images.githubusercontent.com/1131295657/d6da785c-7c42-4741-8e8e-fb47fec141cd",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T14:55:38.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "2b7cd637cfa5ca07",
       "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
       "link": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26",
@@ -472,6 +824,22 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-16T14:17:37.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "6f6af465c7695e2a",
+      "title": "多 Agent 别互报状态：程序记账后查询 31 秒变 18 毫秒",
+      "link": "https://juejin.cn/post/7719725334859497482",
+      "summary": "多 Agent 协作卡在状态记错了地方：进度、改动、测试结果让程序记账，AI 只做没标准答案的判断，同一项统计查询从 31 秒降到 18 毫秒。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T14:08:00.000Z",
       "keywords": [
         "AI",
         "Agent"
@@ -554,11 +922,26 @@
       ]
     },
     {
+      "id": "c6861f3c0ddd8f87",
+      "title": "我最近 vibe coding 做疵了两个项目",
+      "link": "https://juejin.cn/post/7719735351486627903",
+      "summary": "我最近 vibe coding 做疵了两个项目。这俩项目我都用了一套相当华丽的工具（模型路由 + Agent Roles + 异构编排），烧了一堆 token，结果却是不如人意。",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3a22fec0ff1a42978ed81b05653bd2e0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgS2FuZUxvZ2dlcg==:q75.awebp?rk3s=f64ab15b&x-expires=1798033889&x-signature=R835nNdQy9oxmogIckb3HETlIpQ%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T13:51:29.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
       "id": "9cc6b8d1f37fba56",
       "title": "GPT-6.3 ASTRA.",
       "link": "https://www.tiktok.com/@openai/video/7719896919807511822",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oYEICnLNiiATnkDAII0Bqy4HULlJq91i5iMfAW~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=rtK44Uh3qK34Zw46siX%2FS2UNS%2FQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oYEICnLNiiATnkDAII0Bqy4HULlJq91i5iMfAW~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=md6xgbTH8lOrSwIF8GglKY24PuQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -566,6 +949,21 @@
       "publishedAt": "2026-12-16T13:42:48.000Z",
       "keywords": [
         "GPT"
+      ]
+    },
+    {
+      "id": "4049d9cfadf651df",
+      "title": "Flutter—— Future.wait 并发等待多个异步任务",
+      "link": "https://juejin.cn/post/7719715292876980258",
+      "summary": "一、什么是 Future.wait Future.wait 可以接收一组 Future，并发执行它们，并且等待全部都完成之后，统一拿到全部返回结果。 区别于顺序 await： 顺序 await：A 跑",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T13:37:46.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -679,6 +1077,38 @@
       ]
     },
     {
+      "id": "667caa382920954a",
+      "title": "OpenAI 新模型的视频不是生成的，是它自己写代码做出来的",
+      "link": "https://juejin.cn/post/7719706771901284352",
+      "summary": "GPT-6.3 Astra 刷屏的视频，背后没有视频生成模型。它写代码调用三维软件，渲染出画面。这件事改变的不是画面质量，是视频的形态。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T11:44:17.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "80aa56a19fc6f4f2",
+      "title": "面试官问 AI 打字机怎么做，4 种流式写法我全跑了一遍",
+      "link": "https://juejin.cn/post/7719686715015970816",
+      "summary": "AI 前端面试高频题「流式打字机」：SSE、fetch 流、WebSocket、轮询 4 种写法实测首字延迟、断线重连、中途取消，附可复用的 fetch 流重连封装。",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/564ed711618b40d4be9ed4f78deed2ee~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAga3lyaWV3ZW4=:q75.awebp?rk3s=f64ab15b&x-expires=1798026205&x-signature=zBpyfs0wfejaLUDr4eNf50rddew%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T11:43:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "704bfb02910afdc9",
       "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
       "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
@@ -693,6 +1123,21 @@
         "AI",
         "GPT",
         "Claude"
+      ]
+    },
+    {
+      "id": "0c1714b648e4eb02",
+      "title": "让 UI 看懂你的头：用 AIUI 在眼镜上做一款「越打越强」的飞行射击",
+      "link": "https://juejin.cn/post/7719739736210554880",
+      "summary": "一、项目简介 AI 眼镜上很少能看到「真正能玩」的东西——大多是可点、可看的文字卡片和语音问答。我想用 AIUI 回答一个问题：眼镜能不能有「想玩」的游戏，而不只是「能用」的工具？ 「雷霆突袭」是一款",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T11:39:01.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -757,6 +1202,22 @@
       "keywords": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "id": "489e02198dd0d558",
+      "title": "Node.js手搓本地RAG，看懂检索增强生成完整链路",
+      "link": "https://juejin.cn/post/7719762375968112667",
+      "summary": "前言 很多同学学习RAG，直接上手几行API跑通Demo，但是内部到底发生了什么？向量库里存了什么？topK为什么取5？相似度分数代表什么？答案为什么会乱引用资料，一概不清楚。 大模型本身有三大硬伤：",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T10:47:18.000Z",
+      "keywords": [
+        "大模型",
+        "RAG"
       ]
     },
     {
@@ -825,7 +1286,7 @@
       "title": "阿里AI“新贵”陈宇森，担负什么重任？",
       "link": "https://www.tmtpost.com/8243085.html",
       "summary": "更大的权利，意味着更大的压力。",
-      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t5hyjtng3.png",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/f8030384204ea55fba22ae3a8ee558fa_1797414883.jpg",
       "sourceId": "tmtpost",
       "sourceName": "钛媒体",
       "lang": "zh",
@@ -846,6 +1307,36 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2026-12-16T09:47:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "995a1345a98d6f2f",
+      "title": "2.25亿元转让新兴资产，上海电气为何让机器人业务出表？",
+      "link": "https://www.tmtpost.com/8243015.html",
+      "summary": "机器人投资热潮之下，上海电气重新审视创新成本与资本回报。",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/cc2dbdcbd99381ef38999093c56da397_1797414223.jpg",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T09:43:40.000Z",
+      "keywords": [
+        "机器人"
+      ]
+    },
+    {
+      "id": "acd62dc992a176a1",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/48c701819d4353a77e7677f49055d43e.webp",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T09:43:28.000Z",
       "keywords": [
         "AI"
       ]
@@ -897,10 +1388,40 @@
       ]
     },
     {
+      "id": "ed0c767e01fee88f",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "link": "https://www.qbitai.com/2026/12/517531.html",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/49b0d0f9ffddbaab7e384b2ed969db29.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T07:33:27.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1f6938fe0d0fc83f",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "link": "https://www.qbitai.com/2026/12/517527.html",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/44b56af7e2d1313e67ba9b76c49de506.jpeg",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T07:17:20.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "bdbf3bef21229869",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
       "sourceId": "techcrunch-ai",
       "sourceName": "TechCrunch AI",
@@ -916,7 +1437,7 @@
       "title": "Built with GPT-6.3 ASTRA.",
       "link": "https://www.tiktok.com/@openai/video/7719738051655748895",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oomRGeB9IIeqg6EOhFWALCNIgpjAAungyIBA7f~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=l00vnG0mq%2FxnUmRRBrc0eMGkJw0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oomRGeB9IIeqg6EOhFWALCNIgpjAAungyIBA7f~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=0cK2JIxuG54GomvZMzxPPi5VYeE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -957,6 +1478,39 @@
       ]
     },
     {
+      "id": "0d594a80eba8d9c9",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "link": "https://www.qbitai.com/2026/12/517519.html",
+      "summary": "怎么开的？没准你也能自己搓一个",
+      "image": "",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T01:45:06.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "5f77e90727d09824",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "summary": "“每瓦吞吐量就是收入。”",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-25.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T01:18:27.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ]
+    },
+    {
       "id": "59e8352edf03351b",
       "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
       "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
@@ -970,6 +1524,21 @@
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "24f8da0b746e7b89",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "link": "https://www.qbitai.com/2026/12/517503.html",
+      "summary": "重塑算力分配",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-10.jpg",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T00:30:35.000Z",
+      "keywords": [
+        "大模型"
       ]
     },
     {
@@ -1083,36 +1652,6 @@
       ]
     },
     {
-      "id": "21a455ad16cef536",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
-      "image": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T21:31:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "48bb0f525d19d4eb",
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appe",
-      "image": "https://blog.github.com/changelog-social/new-releases.jpg",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T21:10:27.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "4c8e7aa07bec6362",
       "title": "The New York Times reaches AI licensing deal with Google",
       "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
@@ -1123,21 +1662,6 @@
       "lang": "en",
       "category": "行业资讯",
       "publishedAt": "2026-12-15T21:09:49.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "025f8b29dc50adf1",
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog.",
-      "image": "https://blog.github.com/changelog-social/new-releases.jpg",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-15T20:55:08.000Z",
       "keywords": [
         "AI"
       ]
@@ -1285,23 +1809,6 @@
       ]
     },
     {
-      "id": "0e42f2c1452f56d3",
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's ",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T19:20:13.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Gemini"
-      ]
-    },
-    {
       "id": "4afa42db7b1f7a2c",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
@@ -1328,52 +1835,6 @@
       "lang": "en",
       "category": "技术前沿",
       "publishedAt": "2026-12-15T18:49:20.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9b0139c980638f3d",
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The a",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T18:47:30.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "3765540da7d1ce82",
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "797e8d8a06621d09",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI t",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T18:12:17.000Z",
       "keywords": [
         "AI"
       ]
@@ -1457,31 +1918,16 @@
       ]
     },
     {
-      "id": "696f3dec669f51aa",
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in ",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T17:31:38.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "4655025a19186470",
+      "id": "c082269cff0e940c",
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI Blog",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
       "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
       "keywords": [
         "Gemini"
       ]
@@ -1641,21 +2087,6 @@
       ]
     },
     {
-      "id": "81906828a5ee968d",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T12:24:20.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
       "id": "4a688ecfa686c8fa",
       "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
       "link": "https://www.qbitai.com/2026/12/517395.html",
@@ -1704,6 +2135,21 @@
       ]
     },
     {
+      "id": "ff2380d1c0771a9f",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
       "id": "49aacc272393bec9",
       "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
       "link": "https://www.ifanr.com/1701630",
@@ -1716,21 +2162,6 @@
       "publishedAt": "2026-12-15T09:12:17.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "09910f55c7f5d333",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "link": "https://www.qbitai.com/2026/12/517336.html",
-      "summary": "真机闭环决策迈入亚秒级",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/13767f6dcdb6eb0445aa79c21c005732.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T08:30:13.000Z",
-      "keywords": [
-        "GPT"
       ]
     },
     {
@@ -1797,37 +2228,6 @@
       ]
     },
     {
-      "id": "fbccf987533168d7",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "link": "https://www.qbitai.com/2026/12/517305.html",
-      "summary": "给出AI走出手机的新方向",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-24.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T05:58:57.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ebb6fbfe2436993a",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "link": "https://www.qbitai.com/2026/12/517293.html",
-      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/564da0ec52b41506971da91e8ea6f9b0.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T04:17:01.000Z",
-      "keywords": [
-        "AI",
-        "智能体"
-      ]
-    },
-    {
       "id": "1b47901f1f26eae3",
       "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
       "link": "https://www.ifanr.com/1701500",
@@ -1889,21 +2289,6 @@
       ]
     },
     {
-      "id": "f11e165b32e83a6b",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "link": "https://www.qbitai.com/2026/12/517263.html",
-      "summary": "AI动作戏迈入专业影视级",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/34913f592e1780a7fcb1320248233abf.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T01:58:15.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "d0d6fb3cfc312024",
       "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
       "link": "https://www.ifanr.com/1701381",
@@ -1914,21 +2299,6 @@
       "lang": "zh",
       "category": "产品应用",
       "publishedAt": "2026-12-15T01:04:31.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "aa83af113eb30d38",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-15T00:46:47.000Z",
       "keywords": [
         "AI"
       ]
@@ -1981,21 +2351,6 @@
       ]
     },
     {
-      "id": "84ba1eb00f3040a1",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-14T20:41:52.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "596894ac2d3e333e",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
@@ -2028,42 +2383,11 @@
       ]
     },
     {
-      "id": "dd0a1ccf9ed935bc",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-14T19:38:11.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "91f91bd975c7e8bb",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-14T19:32:28.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "1fca3d436a9366bc",
       "title": "You speak. Skydive does. Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, an...",
       "link": "https://www.tiktok.com/@openai/video/7719243076555853087",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4ptgAAwCJAPriI1AkifBBwRaQrAFjEiIAB5Cp~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=X%2BFaTFV0zOWDow3EZ8CBht34L0o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4ptgAAwCJAPriI1AkifBBwRaQrAFjEiIAB5Cp~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=9QTctWCohtssJpbOpfGkFgZ0VXA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -2134,21 +2458,6 @@
       "keywords": [
         "Gemini",
         "Agent"
-      ]
-    },
-    {
-      "id": "5194aaaa867e3d84",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -2279,7 +2588,7 @@
       "title": "GPT-6.3 Astra is all you need. With GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same plan.",
       "link": "https://www.tiktok.com/@openai/video/7718981470538173726",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAAACIqlWIAHqdRSAGEeB5cPLAmQqgejZIQ3eQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=5Vipl%2BpfhbhSFfz%2FJTATP6ndoDI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oAAACIqlWIAHqdRSAGEeB5cPLAmQqgejZIQ3eQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=QwQbXAoRs2MY1%2B6w09xjDxNSrq4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -2369,21 +2678,6 @@
       ]
     },
     {
-      "id": "a3a5a38c3c2484c8",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
-      "sourceId": "wired-ai",
-      "sourceName": "Wired AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "21a64d1a230e2cad",
       "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
       "link": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
@@ -2404,7 +2698,7 @@
       "title": "For the first time, GPT-6.3 Astra can perceive motion and sound directly. It can connect a shift in someone’s tone or a sound off-camera to what’s h...",
       "link": "https://www.tiktok.com/@openai/video/7718173582907477261",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4ABxBAAvIiAJI08EjRkCA0DacEPqA2gxdilR~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=uTIgqP7p0DWOF3ot95Iva1DVteY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4ABxBAAvIiAJI08EjRkCA0DacEPqA2gxdilR~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=FO49EO0TYc%2BGcw6mphSyONskrtA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -2434,7 +2728,7 @@
       "title": "GPT-6.3 Astra can build things end to end no model could complete before. Including this video. It set the frontier across coding, visual design, and ...",
       "link": "https://www.tiktok.com/@openai/video/7718127347764825358",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4WcAMfQUAWlgff8iAExwoYfLBNf4AwKQgkSA9~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=uK4NrqsRgiujtCHSGgSb8e705eg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4WcAMfQUAWlgff8iAExwoYfLBNf4AwKQgkSA9~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=6sQE4D9RnfMQqPmlqEM4D6znG%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -3097,37 +3391,6 @@
       ]
     },
     {
-      "id": "179f3baca03445f7",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-      "sourceId": "ars-ai",
-      "sourceName": "Ars Technica AI",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "507ce3c342b927fc",
-      "title": "v2.1.336",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft",
-      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
-      "sourceId": "claude-code",
-      "sourceName": "Claude Code Releases",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-03T20:16:11.000Z",
-      "keywords": [
-        "Claude",
-        "Agent"
-      ]
-    },
-    {
       "id": "b1ee197df4b08942",
       "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
       "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
@@ -3216,37 +3479,6 @@
       "publishedAt": "2026-12-03T12:00:00.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "66a22631f3539625",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "708d098abfccae7d",
-      "title": "v2.1.335",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow ",
-      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
-      "sourceId": "claude-code",
-      "sourceName": "Claude Code Releases",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-03T00:17:36.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
       ]
     },
     {
@@ -3526,6 +3758,21 @@
       ]
     },
     {
+      "id": "9dddeb89e408dae0",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
       "id": "6fd4c32fe34a4cba",
       "title": "How to build and maintain an agentic evaluation",
       "link": "https://huggingface.co/blog/agentic-evals",
@@ -3585,6 +3832,51 @@
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "0c3c8b23c6caec3f",
+      "title": "Introducing Gemini 4 Neon",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "10efd2d033faf6b0",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "652211f5c064d475",
+      "title": "Genie 4 is now available",
+      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-18T18:13:42.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -3681,6 +3973,21 @@
       ]
     },
     {
+      "id": "4bad5afe01a19f79",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-12T18:00:50.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
       "id": "29a3eb7181106609",
       "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
       "link": "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory/",
@@ -3693,6 +4000,22 @@
       "publishedAt": "2026-11-11T17:00:00.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "0b2e1c02de474f20",
+      "title": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-10T16:03:47.000Z",
+      "keywords": [
+        "AI",
+        "Gemini"
       ]
     },
     {
@@ -3727,18 +4050,108 @@
       ]
     },
     {
-      "id": "ee3ebb0cf1a03688",
-      "title": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
-      "link": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective/",
-      "summary": "During reinforcement learning (RL) post-training, training trajectories are generated on the fly by running inference with the current policy model. For training efficiency, it is common to run inference and training in parallel on separate GPU resources in a disaggregated setup. Although the policy",
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/green-cube.webp",
-      "sourceId": "nvidia-genai",
-      "sourceName": "NVIDIA Generative AI Blog",
+      "id": "428ac4b42c0b5f39",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
       "lang": "en",
       "category": "技术前沿",
-      "publishedAt": "2026-11-06T18:03:26.000Z",
+      "publishedAt": "2026-11-10T12:02:28.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "51d2fad240453466",
+      "title": "Opening the datasets behind our AI weather models",
+      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-10T11:13:04.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "a98763b80c842ad2",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-09T19:51:47.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "825a50d1c0ad7f36",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-05T17:05:16.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "7b04a568c5adccd6",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "image": "https://lh3.googleusercontent.com/UFTBrp1IrRBrc6_f4ibNgtV35iY8F2iTYaqOb1lzR-qZNy-Mb5726xrLKTozohfdZ_3quHe50uyn8z-Wh_Eril_8CVh7py7gH0188sl_EXkoJknlqg=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-11-03T17:01:49.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "094c331a98fae894",
+      "title": "Speeding up planning decisions with AI",
+      "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
+      "image": "https://lh3.googleusercontent.com/AnSfPLyNIwSu1XsT_WUP3aYfQrc9jo8lwlotms7NmryT7RhWXnwdF4_zzYBMlJOcNT1U_ZbDMCM7AzpnFDPeYKJDardybJGlm447xeEXo1eQqgjCEg=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-10-30T14:18:30.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b0da25ea6c1a2967",
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "summary": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_carbon_102726_social_share.width-1300.png",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-10-28T17:00:58.000Z",
+      "keywords": [
+        "Gemini"
       ]
     },
     {
@@ -3785,6 +4198,21 @@
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "58e4191fcfe4b88c",
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "image": "https://lh3.googleusercontent.com/5PC4h7MzjC0ojOxiK-nPcRz0b6kUybKnCBjLL3nsb9T9qt7-2ciORJPnrObeFaYbAMqPxIhH4Wq9HD-U73lCivpFBcK8gABvhXXDo2lzUUSk9olsZQ=w528-h297-n-nu-rw-lo",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-10-14T02:00:14.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -3838,7 +4266,7 @@
       "title": "Real-time grammar corrections with GPT-Live",
       "link": "https://www.tiktok.com/@openai/video/7672267351567420686",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4ANHIqUkEcAyjOI6e5fCFXexDIEpVIyxrqTRA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=EnEUgH94m04%2FbsJtxVc%2FmjjMr9o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/o4ANHIqUkEcAyjOI6e5fCFXexDIEpVIyxrqTRA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=JFuNGnCU9qYTjSw1DwHJgE1nyAM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -3853,7 +4281,7 @@
       "title": "GPT-5.6 Sol, Terra, and Luna, are rolling out now to everyone, everywhere ChatGPT is available.",
       "link": "https://www.tiktok.com/@openai/video/7660604296135740685",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ooG1AItA4g3ndLfI1k3eEUYhqIAcEjAwfUQ9AH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797609600&x-signature=yrmGe%2BdQBUT7pwmYyVx2hp%2F3pfk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ooG1AItA4g3ndLfI1k3eEUYhqIAcEjAwfUQ9AH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797631200&x-signature=Zh5xZBHl9jC5tgRzfvvtWYT5RIw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",

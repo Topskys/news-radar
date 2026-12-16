@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-16T16:53:07.174Z",
-  "finishedAt": "2026-12-16T16:53:11.383Z",
+  "lastRunAt": "2026-12-16T22:28:21.149Z",
+  "finishedAt": "2026-12-16T22:28:30.845Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -32,13 +32,13 @@
   ],
   "stats": {
     "sources": 28,
-    "ok": 22,
-    "failed": 6,
-    "fetched": 431,
-    "filtered": 254,
-    "deduped": 250,
-    "kept": 250,
-    "new": 3,
+    "ok": 24,
+    "failed": 4,
+    "fetched": 481,
+    "filtered": 283,
+    "deduped": 278,
+    "kept": 278,
+    "new": 42,
     "pushed": 0,
     "pending": 100,
     "digestDue": false,
@@ -53,19 +53,18 @@
       "count": 20
     },
     {
-      "id": "openai",
-      "name": "OpenAI News",
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
       "lang": "en",
       "status": "ok",
       "count": 30
     },
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
+      "id": "openai",
+      "name": "OpenAI News",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "anthropic",
@@ -76,18 +75,18 @@
       "error": "Status code 404"
     },
     {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
       "id": "verge-ai",
       "name": "The Verge AI",
       "lang": "en",
       "status": "ok",
       "count": 10
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
     },
     {
       "id": "venturebeat-ai",
@@ -105,11 +104,19 @@
       "count": 20
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
+      "id": "36kr",
+      "name": "36氪",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
       "lang": "zh",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "id": "jiqizhixin",
@@ -120,23 +127,8 @@
       "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
     },
     {
-      "id": "36kr",
-      "name": "36氪",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Feed not recognized as RSS 1 or 2."
-    },
-    {
-      "id": "ifanr",
-      "name": "爱范儿",
-      "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "id": "hn-ai",
-      "name": "Hacker News · AI",
+      "id": "google-ai",
+      "name": "Google AI Blog",
       "lang": "en",
       "status": "ok",
       "count": 20
@@ -149,13 +141,6 @@
       "count": 10
     },
     {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "id": "github-changelog",
       "name": "GitHub Changelog",
       "lang": "en",
@@ -166,6 +151,13 @@
       "id": "microsoft-ai",
       "name": "Microsoft AI Blog",
       "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "lang": "zh",
       "status": "ok",
       "count": 10
     },
@@ -191,18 +183,18 @@
       "count": 10
     },
     {
-      "id": "infoq-cn",
-      "name": "InfoQ 中国",
-      "lang": "zh",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "id": "the-decoder",
       "name": "The Decoder",
       "lang": "en",
       "status": "ok",
       "count": 10
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
     },
     {
       "id": "claude-code",
@@ -219,19 +211,25 @@
       "count": 50
     },
     {
-      "id": "juejin",
-      "name": "稀土掘金",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
-    },
-    {
       "id": "tiktok-openai",
       "name": "TikTok · OpenAI",
       "lang": "en",
       "status": "ok",
       "count": 12
+    },
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
     },
     {
       "id": "tmtpost",
