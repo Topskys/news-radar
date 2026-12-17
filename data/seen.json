@@ -561,11 +561,44 @@
     "26d0393cd0d21f43",
     "2ec4fe86c1d0b755",
     "1cc45c82941c97dc",
-    "864b0d8314acf96c"
+    "864b0d8314acf96c",
+    "3dd62f66b513c832",
+    "8e1b66492a4051b3"
   ],
-  "lastRunAt": "2026-12-17T00:33:06.800Z",
+  "lastRunAt": "2026-12-17T00:39:05.374Z",
   "lastPushAt": "2026-12-16T14:10:08.340Z",
   "pending": [
+    {
+      "id": "3dd62f66b513c832",
+      "title": "央视曝光AI短剧培训乱象",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89AI%E7%9F%AD%E5%89%A7%E5%9F%B9%E8%AE%AD%E4%B9%B1%E8%B1%A1",
+      "summary": "Bilibili 热搜第 8 位 · 热度 645676",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-17T00:39:08.958Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8e1b66492a4051b3",
+      "title": "谷歌进军消费级AI智能体市场",
+      "link": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E8%BF%9B%E5%86%9B%E6%B6%88%E8%B4%B9%E7%BA%A7AI%E6%99%BA%E8%83%BD%E4%BD%93%E5%B8%82%E5%9C%BA",
+      "summary": "Bilibili 热搜第 20 位 · 热度 333655",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-17T00:39:08.958Z",
+      "keywords": [
+        "AI",
+        "智能体"
+      ]
+    },
     {
       "id": "89e5c34f5b2b599d",
       "title": "Meta planned to scan and destroy books to train AI systems, documents show",
@@ -2048,34 +2081,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "76d68e0ca665b0fb",
-      "title": "张忠谋谈 AI：不是泡沫，但要控制",
-      "link": "https://www.tmtpost.com/8242853.html",
-      "summary": "“全球化已死”，如今几乎没有人再否认。",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T14:07:56.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5d04a7a2f92abd27",
-      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
-      "link": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs",
-      "summary": "点击查看原文>",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中国",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "keywords": [
-        "智能体"
       ]
     }
   ]
