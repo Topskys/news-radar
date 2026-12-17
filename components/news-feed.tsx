@@ -30,6 +30,52 @@ const LANG_OPTIONS = [
 type LayoutMode = 'grid' | 'list';
 const LAYOUT_STORAGE_KEY = 'news-radar-layout';
 const LAYOUT_EVENT = 'news-radar-layout-change';
+const FAVORITES_STORAGE_KEY = 'news-radar:favorites';
+const FAVORITES_EVENT = 'news-radar:favorites-change';
+
+function subscribeFavorites(callback: () => void) {
+  window.addEventListener('storage', callback);
+  window.addEventListener(FAVORITES_EVENT, callback);
+  return () => {
+    window.removeEventListener('storage', callback);
+    window.removeEventListener(FAVORITES_EVENT, callback);
+  };
+}
+
+function getFavoritesSnapshot(): string {
+  try {
+    return window.localStorage.getItem(FAVORITES_STORAGE_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+function getFavoritesServerSnapshot(): string {
+  return '';
+}
+
+function parseFavoriteIds(raw: string): Set<string> {
+  if (!raw) return new Set();
+  try {
+    const parsed = JSON.parse(raw) as unknown;
+    if (!Array.isArray(parsed)) return new Set();
+    return new Set(parsed.filter((value): value is string => typeof value === 'string'));
+  } catch {
+    return new Set();
+  }
+}
+
+function toggleFavorite(id: string) {
+  const ids = parseFavoriteIds(getFavoritesSnapshot());
+  if (ids.has(id)) ids.delete(id);
+  else ids.add(id);
+  try {
+    window.localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify([...ids]));
+  } catch {
+    // 无痕模式等场景下写入失败时忽略，仅影响持久化。
+  }
+  window.dispatchEvent(new Event(FAVORITES_EVENT));
+}
 
 function subscribeLayout(callback: () => void) {
   window.addEventListener('storage', callback);
@@ -200,9 +246,16 @@ export default function NewsFeed() {
   const [sources, setSources] = useState<string[]>([]);
   const [query, setQuery] = useState('');
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [limit, setLimit] = useState(PAGE_SIZE);
   const filterRef = useRef<HTMLElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
+  const favoritesRaw = useSyncExternalStore(
+    subscribeFavorites,
+    getFavoritesSnapshot,
+    getFavoritesServerSnapshot,
+  );
+  const favoriteIds = useMemo(() => parseFavoriteIds(favoritesRaw), [favoritesRaw]);
   const layout = useSyncExternalStore(subscribeLayout, getLayoutSnapshot, getLayoutServerSnapshot);
   const isMobile = useSyncExternalStore(
     subscribeMobile,
@@ -239,6 +292,7 @@ export default function NewsFeed() {
     setLang('all');
     setCategory('all');
     setSources([]);
+    setFavoritesOnly(false);
     setLimit(PAGE_SIZE);
   }
 
@@ -291,6 +345,7 @@ export default function NewsFeed() {
   const visible = useMemo(() => {
     const keyword = query.trim().toLowerCase();
     const filtered = data.items.filter((item) => {
+      if (favoritesOnly && !favoriteIds.has(item.id)) return false;
       if (lang !== 'all' && item.lang !== lang) return false;
       if (category !== 'all' && item.category !== category) return false;
       if (sources.length > 0 && !sources.includes(item.sourceId)) return false;
@@ -308,11 +363,14 @@ export default function NewsFeed() {
         Number(HOT_SEARCH_SOURCE_IDS.has(a.sourceId)) -
         Number(HOT_SEARCH_SOURCE_IDS.has(b.sourceId)),
     );
-  }, [data.items, lang, category, sources, query]);
+  }, [data.items, lang, category, sources, query, favoritesOnly, favoriteIds]);
 
   const displayed = visible.slice(0, limit);
   const activeFilterCount =
-    Number(lang !== 'all') + Number(category !== 'all') + Number(sources.length > 0);
+    Number(lang !== 'all') +
+    Number(category !== 'all') +
+    Number(sources.length > 0) +
+    Number(favoritesOnly);
   const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
   const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
   const selectedSources = sourceOptions.filter((option) => sources.includes(option.value));
@@ -429,9 +487,56 @@ export default function NewsFeed() {
                 </span>
               )}
             </button>
+            <button
+              type="button"
+              onClick={() => {
+                setFavoritesOnly((only) => !only);
+                setLimit(PAGE_SIZE);
+              }}
+              aria-pressed={favoritesOnly}
+              aria-label={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
+              title={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
+              className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                favoritesOnly
+                  ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
+                  : 'border-fd-border text-fd-muted-foreground hover:text-fd-foreground'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill={favoritesOnly ? 'currentColor' : 'none'}
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-4"
+                aria-hidden="true"
+              >
+                <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+              </svg>
+              {favoriteIds.size > 0 && (
+                <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
+                  {favoriteIds.size > 99 ? '99+' : favoriteIds.size}
+                </span>
+              )}
+            </button>
           </div>
           {activeFilterCount > 0 && (
             <div className="flex flex-wrap items-center gap-1.5 border-t border-fd-border/70 px-3 py-2">
+              {favoritesOnly && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFavoritesOnly(false);
+                    setLimit(PAGE_SIZE);
+                  }}
+                  aria-label="移除筛选：仅看收藏"
+                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                >
+                  仅看收藏
+                  <span aria-hidden="true">×</span>
+                </button>
+              )}
               {lang !== 'all' && selectedLangLabel && (
                 <button
                   type="button"
@@ -573,6 +678,8 @@ export default function NewsFeed() {
                     updateLang('all');
                     updateCategory('all');
                     updateSource('all');
+                    setFavoritesOnly(false);
+                    setLimit(PAGE_SIZE);
                   }}
                   className="text-xs text-fd-primary hover:underline"
                 >
@@ -594,7 +701,11 @@ export default function NewsFeed() {
 
       {!loading && !error && visible.length === 0 && (
         <p className="mt-10 text-center text-sm text-fd-muted-foreground">
-          暂无匹配资讯，可尝试调整筛选条件。
+          {favoritesOnly
+            ? favoriteIds.size === 0
+              ? '还没有收藏的资讯，点击卡片上的星标即可收藏。'
+              : '收藏的资讯与当前筛选条件不匹配。'
+            : '暂无匹配资讯，可尝试调整筛选条件。'}
         </p>
       )}
 
@@ -625,6 +736,31 @@ export default function NewsFeed() {
                   {item.sourceName}
                 </span>
                 <span className="ml-auto">{formatTime(item.publishedAt)}</span>
+                <button
+                  type="button"
+                  onClick={() => toggleFavorite(item.id)}
+                  aria-pressed={favoriteIds.has(item.id)}
+                  aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
+                  title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
+                  className={`inline-flex size-7 items-center justify-center rounded-md border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                    favoriteIds.has(item.id)
+                      ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
+                      : 'border-fd-border text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-primary'
+                  }`}
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-4"
+                    aria-hidden="true"
+                  >
+                    <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                  </svg>
+                </button>
               </div>
               <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
                 <a
