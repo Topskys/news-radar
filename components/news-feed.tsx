@@ -144,35 +144,8 @@ function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
   // 没有封面时不再渲染大块占位，卡片改为紧凑文字卡。
   if (!image) return null;
 
-  // 只有封面加载失败时才回退到小占位，避免首屏出现大片空白。
-  if (failed) {
-    return (
-      <div
-        className={`flex shrink-0 items-center justify-center gap-1.5 bg-fd-secondary/50 text-[11px] text-fd-muted-foreground ${
-          layout === 'list'
-            ? 'h-12 w-full border-b border-fd-border/60 sm:h-auto sm:w-28 sm:flex-col sm:border-r sm:border-b-0'
-            : 'h-12 w-full border-b border-fd-border/60'
-        }`}
-      >
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          className="size-4 shrink-0 opacity-70"
-          aria-hidden="true"
-        >
-          <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-          <path d="m3 16 5-5 4 4 3-3 6 6" />
-          <circle cx="9" cy="9" r="1.5" />
-          <path d="M3 3l18 18" />
-        </svg>
-        <span>封面加载失败</span>
-      </div>
-    );
-  }
+  // 封面加载失败时直接收起封面区域，像无图卡片一样压缩高度。
+  if (failed) return null;
 
   return (
     <div
