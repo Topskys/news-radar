@@ -407,6 +407,86 @@ export default function NewsFeed() {
     return () => observer.disconnect();
   }, [visible.length, limit]);
 
+  function renderCard(item: NewsItem) {
+    const hasImage = Boolean(item.image?.trim());
+    return (
+      <article
+        key={item.id}
+        className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
+          effectiveLayout === 'list' ? 'sm:flex-row' : ''
+        }`}
+      >
+        <NewsCover item={item} layout={effectiveLayout} />
+        <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
+          <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
+            <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+              {item.sourceName}
+            </span>
+            <span className="ml-auto">{formatTime(item.publishedAt)}</span>
+          </div>
+          <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
+            <a
+              href={item.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline"
+            >
+              {item.title}
+            </a>
+          </h2>
+          {item.summary && (
+            <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
+              {item.summary}
+            </p>
+          )}
+          <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
+            {item.keywords.slice(0, 4).map((keyword) => (
+              <span
+                key={keyword}
+                className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+              >
+                {keyword}
+              </span>
+            ))}
+            <button
+              type="button"
+              onClick={() => toggleFavorite(item.id)}
+              aria-pressed={favoriteIds.has(item.id)}
+              aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
+              title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
+              className={`inline-flex shrink-0 items-center justify-center border-0 bg-transparent p-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                favoriteIds.has(item.id)
+                  ? 'text-fd-primary'
+                  : 'text-fd-muted-foreground hover:text-fd-primary'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-3.5"
+                aria-hidden="true"
+              >
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+    );
+  }
+
+  const useTwoColumns = effectiveLayout === 'grid' && !isMobile;
+  const cardColumns = useTwoColumns
+    ? [
+        displayed.filter((_, index) => index % 2 === 0),
+        displayed.filter((_, index) => index % 2 === 1),
+      ]
+    : [displayed];
+
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
       <header>
@@ -720,97 +800,23 @@ export default function NewsFeed() {
         <p className="mt-10 text-center text-sm text-fd-muted-foreground">
           {favoritesOnly
             ? favoriteIds.size === 0
-              ? '还没有收藏的资讯，点击卡片底部的爱心即可收藏。'
+              ? '还没有收藏的资讯，点击卡片中的爱心即可收藏。'
               : '收藏的资讯与当前筛选条件不匹配。'
             : '暂无匹配资讯，可尝试调整筛选条件。'}
         </p>
       )}
 
-      <div
-        className={`mt-6 w-full ${
-          effectiveLayout === 'grid'
-            ? 'grid grid-cols-1 items-start gap-4 sm:grid-cols-2'
-            : 'flex flex-col gap-4'
-        }`}
-      >
-        {displayed.map((item) => {
-          const hasImage = Boolean(item.image?.trim());
-          return (
-            <article
-              key={item.id}
-              className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
-                effectiveLayout === 'list' ? 'sm:flex-row' : ''
-              }`}
-            >
-              <NewsCover item={item} layout={effectiveLayout} />
-              <div
-                className={`relative min-w-0 flex-1 ${
-                  hasImage
-                    ? 'p-4 sm:p-5'
-                    : 'p-4 before:absolute before:inset-x-0 before:top-0 before:h-0.5 before:bg-gradient-to-r before:from-fd-primary/60 before:via-fd-primary/20 before:to-transparent'
-                }`}
-              >
-                <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
-                  <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
-                    {item.sourceName}
-                  </span>
-                  <span className="ml-auto">{formatTime(item.publishedAt)}</span>
-                </div>
-                <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:underline"
-                  >
-                    {item.title}
-                  </a>
-                </h2>
-                {item.summary && (
-                  <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
-                    {item.summary}
-                  </p>
-                )}
-                <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
-                  {item.keywords.slice(0, 4).map((keyword) => (
-                    <span
-                      key={keyword}
-                      className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-                    >
-                      {keyword}
-                    </span>
-                  ))}
-                  <button
-                    type="button"
-                    onClick={() => toggleFavorite(item.id)}
-                    aria-pressed={favoriteIds.has(item.id)}
-                    aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
-                    title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
-                    className={`inline-flex shrink-0 items-center justify-center border-0 bg-transparent p-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
-                      favoriteIds.has(item.id)
-                        ? 'text-fd-primary'
-                        : 'text-fd-muted-foreground hover:text-fd-primary'
-                    }`}
-                  >
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="size-3.5"
-                      aria-hidden="true"
-                    >
-                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-                    </svg>
-                  </button>
-                </div>
-              </div>
-            </article>
-          );
-        })}
-      </div>
+      {useTwoColumns ? (
+        <div className="mt-6 grid grid-cols-2 items-start gap-4">
+          {cardColumns.map((column, columnIndex) => (
+            <div key={columnIndex} className="flex min-w-0 flex-col gap-4">
+              {column.map(renderCard)}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className="mt-6 flex w-full flex-col gap-4">{displayed.map(renderCard)}</div>
+      )}
 
       {visible.length > limit && (
         <div
