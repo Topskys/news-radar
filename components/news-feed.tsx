@@ -306,11 +306,6 @@ export default function NewsFeed() {
               <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
             </svg>
             阅读历史
-            {historyEntries.length > 0 && (
-              <span className="rounded-full bg-fd-secondary px-1.5 py-0.5 text-[10px] leading-none tabular-nums text-fd-muted-foreground">
-                {historyEntries.length > 99 ? '99+' : historyEntries.length}
-              </span>
-            )}
           </button>
           <a
             href={`${BASE_PATH}/stats/`}
