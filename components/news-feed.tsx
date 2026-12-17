@@ -399,7 +399,7 @@ export default function NewsFeed() {
           <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
             <span
               title={item.sourceName}
-              className="min-w-0 shrink truncate rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground"
+              className="min-w-0 shrink truncate text-fd-muted-foreground"
             >
               {item.sourceName}
             </span>
