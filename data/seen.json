@@ -905,11 +905,28 @@
     "9065a70328c83b40",
     "3ddba36792eff91c",
     "85bd36b807d2571a",
-    "01566a70f3a428be"
+    "01566a70f3a428be",
+    "be97b2321d524fe6"
   ],
-  "lastRunAt": "2026-12-17T15:45:10.750Z",
+  "lastRunAt": "2026-12-17T15:49:01.528Z",
   "lastPushAt": "2026-12-17T14:53:27.955Z",
   "pending": [
+    {
+      "id": "be97b2321d524fe6",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "link": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "summary": "",
+      "image": "https://static001.infoq.cn/resource/image/6c/f8/6c6e1a7e8cb6cc4e17bbe1eb936a71f8.png",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-17T23:39:47.000Z",
+      "keywords": [
+        "大模型",
+        "Gemini"
+      ]
+    },
     {
       "id": "9065a70328c83b40",
       "title": "Show HN: I matched SEC filings for 174 SPVs selling stakes in private AI labs",
@@ -2439,21 +2456,6 @@
       "keywords": [
         "AI",
         "生成式"
-      ]
-    },
-    {
-      "id": "361327182c64aece",
-      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
-      "sourceId": "wired-ai",
-      "sourceName": "Wired AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-17T10:00:00.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]
