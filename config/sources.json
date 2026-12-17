@@ -799,6 +799,214 @@
       "lang": "en",
       "category": "产品应用",
       "enabled": true
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "xinzhiyuan-wechat",
+      "name": "新智元",
+      "url": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "aihot-daily",
+      "name": "AIHOT 日报",
+      "url": "https://aihot.news/feed/daily.xml",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "vllm-blog",
+      "name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/rss.xml",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "sean-goedecke",
+      "name": "Sean Goedecke",
+      "url": "https://www.seangoedecke.com/rss.xml",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending - Daily",
+      "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/feed",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "lwn",
+      "name": "LWN.net",
+      "url": "https://lwn.net/headlines/rss",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "brendan-gregg",
+      "name": "Brendan Gregg",
+      "url": "https://www.brendangregg.com/blog/rss.xml",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "krebs-security",
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "schneier-security",
+      "name": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "css-tricks",
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "hackaday",
+      "name": "Hackaday",
+      "url": "https://hackaday.com/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta Magazine",
+      "url": "https://api.quantamagazine.org/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "cnbc-finance",
+      "name": "CNBC Finance",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "lang": "en",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "nvidia-cuda",
+      "name": "NVIDIA CUDA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/tag/cuda/feed/",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "github-karpathy",
+      "name": "Andrej Karpathy · GitHub",
+      "url": "https://github.com/karpathy.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "github-torvalds",
+      "name": "Linus Torvalds · GitHub",
+      "url": "https://github.com/torvalds.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "vllm-releases",
+      "name": "vLLM Releases",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "uv-releases",
+      "name": "uv Releases",
+      "url": "https://github.com/astral-sh/uv/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "sglang-releases",
+      "name": "SGLang Releases",
+      "url": "https://github.com/sgl-project/sglang/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "triton-releases",
+      "name": "Triton Releases",
+      "url": "https://github.com/triton-lang/triton/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "neovim-releases",
+      "name": "Neovim Releases",
+      "url": "https://github.com/neovim/neovim/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "rust-releases",
+      "name": "Rust Releases",
+      "url": "https://github.com/rust-lang/rust/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
+    },
+    {
+      "id": "zig-releases",
+      "name": "Zig Releases",
+      "url": "https://github.com/ziglang/zig/releases.atom",
+      "lang": "en",
+      "category": "开源社区",
+      "enabled": true
     }
   ]
 }
