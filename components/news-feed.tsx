@@ -391,11 +391,11 @@ export default function NewsFeed() {
       >
         <NewsCover item={item} layout={effectiveLayout} />
         <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
-          <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
-            <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+          <div className="flex min-w-0 flex-nowrap items-center gap-2 text-xs text-fd-muted-foreground">
+            <span className="min-w-0 flex-1 truncate rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
               {item.sourceName}
             </span>
-            <span className="ml-auto">{formatTime(item.publishedAt)}</span>
+            <span className="shrink-0 whitespace-nowrap">{formatTime(item.publishedAt)}</span>
           </div>
           <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
             <a
