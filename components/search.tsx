@@ -191,7 +191,7 @@ export default function DefaultSearchDialog(props: SharedProps) {
             <span>✨ 使用 AI 搜索</span>
           </label>
           <span className="hidden text-xs text-fd-muted-foreground sm:inline">
-            Ctrl K 搜文档 · AI 由 Tavily 提供
+            Ctrl K 打开搜索 / AI 问答 · AI 由 Tavily 提供
           </span>
         </SearchDialogFooter>
       </SearchDialogContent>

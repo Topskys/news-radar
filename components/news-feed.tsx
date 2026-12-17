@@ -136,50 +136,67 @@ function formatTime(value: string) {
   }).format(date);
 }
 
-function NewsCover({ item }: { item: NewsItem }) {
+function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
-  const showImage = Boolean(image) && !failed;
+
+  // 没有封面时不再渲染大块占位，卡片改为紧凑文字卡。
+  if (!image) return null;
+
+  // 只有封面加载失败时才回退到小占位，避免首屏出现大片空白。
+  if (failed) {
+    return (
+      <div
+        className={`flex shrink-0 items-center justify-center gap-1.5 bg-fd-secondary/50 text-[11px] text-fd-muted-foreground ${
+          layout === 'list'
+            ? 'h-12 w-full border-b border-fd-border/60 sm:h-auto sm:w-28 sm:flex-col sm:border-r sm:border-b-0'
+            : 'h-12 w-full border-b border-fd-border/60'
+        }`}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="size-4 shrink-0 opacity-70"
+          aria-hidden="true"
+        >
+          <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+          <path d="m3 16 5-5 4 4 3-3 6 6" />
+          <circle cx="9" cy="9" r="1.5" />
+          <path d="M3 3l18 18" />
+        </svg>
+        <span>封面加载失败</span>
+      </div>
+    );
+  }
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-fd-secondary">
+    <div
+      className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
+        layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
+      }`}
+    >
       <div
-        className="flex h-full w-full items-center justify-center bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/15"
+        className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
         aria-hidden="true"
-      >
-        <div className="flex flex-col items-center gap-1.5 text-fd-muted-foreground">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className="size-7 opacity-60"
-          >
-            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-            <circle cx="9" cy="9" r="2" />
-            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
-          </svg>
-          <span className="text-[11px]">暂无封面</span>
-        </div>
-      </div>
-      {showImage && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={image}
-          alt={item.title}
-          loading="lazy"
-          decoding="async"
-          referrerPolicy="no-referrer"
-          className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
-            loaded ? 'opacity-100' : 'opacity-0'
-          }`}
-          onLoad={() => setLoaded(true)}
-          onError={() => setFailed(true)}
-        />
-      )}
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={image}
+        alt={item.title}
+        loading="lazy"
+        decoding="async"
+        referrerPolicy="no-referrer"
+        className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
+          loaded ? 'opacity-100' : 'opacity-0'
+        }`}
+        onLoad={() => setLoaded(true)}
+        onError={() => setFailed(true)}
+      />
     </div>
   );
 }
@@ -431,8 +448,8 @@ export default function NewsFeed() {
               onKeyDown={(event) => {
                 if (event.key === 'Escape') setFiltersOpen(false);
               }}
-              placeholder="搜索标题、摘要或来源…"
-              aria-label="搜索资讯"
+              placeholder="筛选资讯标题、摘要或来源…"
+              aria-label="筛选资讯标题、摘要或来源"
               aria-controls="news-filter-panel"
               className="min-w-0 flex-1 bg-transparent py-1 text-sm outline-none placeholder:text-fd-muted-foreground"
             />
@@ -512,7 +529,7 @@ export default function NewsFeed() {
                 className="size-4"
                 aria-hidden="true"
               >
-                <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
               </svg>
               {favoriteIds.size > 0 && (
                 <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
@@ -703,7 +720,7 @@ export default function NewsFeed() {
         <p className="mt-10 text-center text-sm text-fd-muted-foreground">
           {favoritesOnly
             ? favoriteIds.size === 0
-              ? '还没有收藏的资讯，点击卡片上的星标即可收藏。'
+              ? '还没有收藏的资讯，点击卡片底部的爱心即可收藏。'
               : '收藏的资讯与当前筛选条件不匹配。'
             : '暂无匹配资讯，可尝试调整筛选条件。'}
         </p>
@@ -712,86 +729,92 @@ export default function NewsFeed() {
       <div
         className={`mt-6 w-full ${
           effectiveLayout === 'grid'
-            ? 'grid grid-cols-1 gap-4 sm:grid-cols-2'
+            ? 'grid grid-cols-1 items-start gap-4 sm:grid-cols-2'
             : 'flex flex-col gap-4'
         }`}
       >
-        {displayed.map((item) => (
-          <article
-            key={item.id}
-            className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
-              effectiveLayout === 'list' ? 'sm:flex-row' : ''
-            }`}
-          >
-            <div
-              className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
-                effectiveLayout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
+        {displayed.map((item) => {
+          const hasImage = Boolean(item.image?.trim());
+          return (
+            <article
+              key={item.id}
+              className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
+                effectiveLayout === 'list' ? 'sm:flex-row' : ''
               }`}
             >
-              <NewsCover item={item} />
-            </div>
-            <div className="min-w-0 flex-1 p-4 sm:p-5">
-              <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
-                <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
-                  {item.sourceName}
-                </span>
-                <span className="ml-auto">{formatTime(item.publishedAt)}</span>
-                <button
-                  type="button"
-                  onClick={() => toggleFavorite(item.id)}
-                  aria-pressed={favoriteIds.has(item.id)}
-                  aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
-                  title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
-                  className={`inline-flex size-7 items-center justify-center rounded-md border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
-                    favoriteIds.has(item.id)
-                      ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
-                      : 'border-fd-border text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-primary'
-                  }`}
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="size-4"
-                    aria-hidden="true"
-                  >
-                    <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" />
-                  </svg>
-                </button>
-              </div>
-              <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
-                <a
-                  href={item.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                >
-                  {item.title}
-                </a>
-              </h2>
-              {item.summary && (
-                <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
-                  {item.summary}
-                </p>
-              )}
-              {item.keywords.length > 0 && (
-                <div className="mt-2 flex flex-wrap gap-1.5 sm:mt-3">
-                  {item.keywords.slice(0, 4).map((keyword) => (
-                    <span
-                      key={keyword}
-                      className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-                    >
-                      {keyword}
-                    </span>
-                  ))}
+              <NewsCover item={item} layout={effectiveLayout} />
+              <div
+                className={`relative min-w-0 flex-1 ${
+                  hasImage
+                    ? 'p-4 sm:p-5'
+                    : 'p-4 before:absolute before:inset-x-0 before:top-0 before:h-0.5 before:bg-gradient-to-r before:from-fd-primary/60 before:via-fd-primary/20 before:to-transparent'
+                }`}
+              >
+                <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs text-fd-muted-foreground">
+                  <span className="max-w-full break-words rounded-md bg-fd-secondary px-2 py-0.5 text-fd-secondary-foreground">
+                    {item.sourceName}
+                  </span>
+                  <span className="ml-auto">{formatTime(item.publishedAt)}</span>
                 </div>
-              )}
-            </div>
-          </article>
-        ))}
+                <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline"
+                  >
+                    {item.title}
+                  </a>
+                </h2>
+                {item.summary && (
+                  <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
+                    {item.summary}
+                  </p>
+                )}
+                {item.keywords.length > 0 && (
+                  <div className="mt-2 flex flex-wrap gap-1.5 sm:mt-3">
+                    {item.keywords.slice(0, 4).map((keyword) => (
+                      <span
+                        key={keyword}
+                        className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+                      >
+                        {keyword}
+                      </span>
+                    ))}
+                  </div>
+                )}
+                <div className="mt-3 flex items-center justify-end border-t border-fd-border/60 pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() => toggleFavorite(item.id)}
+                    aria-pressed={favoriteIds.has(item.id)}
+                    aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
+                    title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                      favoriteIds.has(item.id)
+                        ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
+                        : 'border-fd-border text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-primary'
+                    }`}
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="size-3.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                    {favoriteIds.has(item.id) ? '已收藏' : '收藏'}
+                  </button>
+                </div>
+              </div>
+            </article>
+          );
+        })}
       </div>
 
       {visible.length > limit && (
