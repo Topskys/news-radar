@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-16T22:28:21.149Z",
-  "finishedAt": "2026-12-16T22:28:30.845Z",
+  "lastRunAt": "2026-12-17T00:33:06.800Z",
+  "finishedAt": "2026-12-17T00:33:40.757Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -32,26 +32,19 @@
   ],
   "stats": {
     "sources": 28,
-    "ok": 24,
-    "failed": 4,
-    "fetched": 481,
-    "filtered": 283,
-    "deduped": 278,
-    "kept": 278,
-    "new": 42,
+    "ok": 21,
+    "failed": 7,
+    "fetched": 430,
+    "filtered": 258,
+    "deduped": 255,
+    "kept": 255,
+    "new": 16,
     "pushed": 0,
     "pending": 100,
     "digestDue": false,
     "firstRun": false
   },
   "sources": [
-    {
-      "id": "techcrunch-ai",
-      "name": "TechCrunch AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
     {
       "id": "huggingface",
       "name": "Hugging Face Blog",
@@ -67,19 +60,26 @@
       "count": 30
     },
     {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "id": "anthropic",
       "name": "Anthropic News",
       "lang": "en",
       "status": "error",
       "count": 0,
       "error": "Status code 404"
-    },
-    {
-      "id": "deepmind",
-      "name": "Google DeepMind",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
     },
     {
       "id": "verge-ai",
@@ -104,6 +104,13 @@
       "count": 20
     },
     {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "id": "36kr",
       "name": "36氪",
       "lang": "zh",
@@ -112,11 +119,11 @@
       "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
     },
     {
-      "id": "ifanr",
-      "name": "爱范儿",
+      "id": "qbitai",
+      "name": "量子位",
       "lang": "zh",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
       "id": "jiqizhixin",
@@ -127,13 +134,6 @@
       "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
     },
     {
-      "id": "google-ai",
-      "name": "Google AI Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "id": "github-ai",
       "name": "GitHub AI & ML",
       "lang": "en",
@@ -141,11 +141,11 @@
       "count": 10
     },
     {
-      "id": "github-changelog",
-      "name": "GitHub Changelog",
+      "id": "google-ai",
+      "name": "Google AI Blog",
       "lang": "en",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "id": "microsoft-ai",
@@ -155,9 +155,9 @@
       "count": 10
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "lang": "zh",
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "lang": "en",
       "status": "ok",
       "count": 10
     },
@@ -211,18 +211,12 @@
       "count": 50
     },
     {
-      "id": "tiktok-openai",
-      "name": "TikTok · OpenAI",
-      "lang": "en",
-      "status": "ok",
-      "count": 12
-    },
-    {
       "id": "juejin",
       "name": "稀土掘金",
       "lang": "zh",
-      "status": "ok",
-      "count": 20
+      "status": "error",
+      "count": 0,
+      "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
     },
     {
       "id": "hn-ai",
@@ -232,18 +226,27 @@
       "count": 20
     },
     {
-      "id": "tmtpost",
-      "name": "钛媒体",
-      "lang": "zh",
-      "status": "ok",
-      "count": 19
-    },
-    {
       "id": "douyin-hot",
       "name": "抖音热搜",
       "lang": "zh",
       "status": "ok",
       "count": 50
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Request timed out after 15000ms"
+    },
+    {
+      "id": "tiktok-openai",
+      "name": "TikTok · OpenAI",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Request timed out after 15000ms"
     }
   ]
 }
