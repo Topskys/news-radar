@@ -48,11 +48,18 @@ function toIsoDate(value) {
   return Number.isNaN(date.getTime()) ? new Date().toISOString() : date.toISOString();
 }
 
+/** 清理摘要中的站点引导文案等噪音。 */
+function cleanSummary(value) {
+  return stripHtml(value)
+    .replace(/点击查看原文\s*>?/g, '')
+    .trim();
+}
+
 /** 将 RSS 条目转换为统一的 NewsItem。 */
 export function toNewsItem(feedItem, source, keywords) {
   const title = stripHtml(feedItem.title);
   const link = normalizeUrl(feedItem.link);
-  const summary = stripHtml(feedItem.summary).slice(0, 300);
+  const summary = cleanSummary(feedItem.summary).slice(0, 300);
   const matched = matchKeywords(`${title} ${summary}`, keywords);
 
   return {

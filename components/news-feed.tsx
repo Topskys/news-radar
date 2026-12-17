@@ -123,6 +123,10 @@ function changeLayout(next: LayoutMode) {
   window.dispatchEvent(new Event(LAYOUT_EVENT));
 }
 
+function cleanSummary(value: string) {
+  return value.replace(/点击查看原文\s*>?/g, '').trim();
+}
+
 function formatTime(value: string) {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return '';
@@ -382,6 +386,7 @@ export default function NewsFeed() {
 
   function renderCard(item: NewsItem) {
     const hasImage = Boolean(item.image?.trim());
+    const summary = cleanSummary(item.summary);
     return (
       <article
         key={item.id}
@@ -410,9 +415,9 @@ export default function NewsFeed() {
               {item.title}
             </a>
           </h2>
-          {item.summary && (
+          {summary && (
             <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
-              {item.summary}
+              {summary}
             </p>
           )}
           <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
