@@ -20,6 +20,8 @@ type FeedData = { updatedAt: string; items: NewsItem[] };
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const PAGE_SIZE = 20;
+/** 热搜类订阅源：内容时效性弱、会挤占首屏，列表默认排在普通资讯之后。 */
+const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 const LANG_OPTIONS = [
   { value: 'zh', label: '中文' },
   { value: 'en', label: '英文' },
@@ -288,7 +290,7 @@ export default function NewsFeed() {
 
   const visible = useMemo(() => {
     const keyword = query.trim().toLowerCase();
-    return data.items.filter((item) => {
+    const filtered = data.items.filter((item) => {
       if (lang !== 'all' && item.lang !== lang) return false;
       if (category !== 'all' && item.category !== category) return false;
       if (sources.length > 0 && !sources.includes(item.sourceId)) return false;
@@ -300,6 +302,12 @@ export default function NewsFeed() {
       }
       return true;
     });
+    // 普通资讯优先，热搜条目置后；组内保持原有发布时间顺序（sort 稳定）。
+    return filtered.sort(
+      (a, b) =>
+        Number(HOT_SEARCH_SOURCE_IDS.has(a.sourceId)) -
+        Number(HOT_SEARCH_SOURCE_IDS.has(b.sourceId)),
+    );
   }, [data.items, lang, category, sources, query]);
 
   const displayed = visible.slice(0, limit);
