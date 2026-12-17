@@ -1,24 +1,26 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import {
+  BASE_PATH,
+  formatTime,
+  type FeedData,
+  type LayoutMode,
+  type NewsItem,
+  type NewsMeta,
+} from '@/lib/news-data';
+import {
+  clearHistory,
+  recordRead,
+  removeHistoryEntry,
+  toggleFavorite,
+  useFavoriteIds,
+  useHistoryEntries,
+} from '@/lib/news-storage';
+import { NewsCard } from './news-card';
+import { NewsHistory } from './news-history';
+import { NewsStats } from './news-stats';
 
-type NewsItem = {
-  id: string;
-  title: string;
-  link: string;
-  summary: string;
-  image?: string;
-  sourceId: string;
-  sourceName: string;
-  lang: 'zh' | 'en';
-  category: string;
-  publishedAt: string;
-  keywords: string[];
-};
-
-type FeedData = { updatedAt: string; items: NewsItem[] };
-
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const PAGE_SIZE = 20;
 /** 热搜类订阅源：内容时效性弱、会挤占首屏，列表默认排在普通资讯之后。 */
 const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
@@ -27,55 +29,67 @@ const LANG_OPTIONS = [
   { value: 'en', label: '英文' },
 ];
 
-type LayoutMode = 'grid' | 'list';
+type ViewMode = 'feed' | 'history' | 'stats';
+
+const VIEW_OPTIONS: Array<{ value: ViewMode; label: string; icon: ReactNode }> = [
+  {
+    value: 'feed',
+    label: '资讯',
+    icon: (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="size-3.5"
+        aria-hidden="true"
+      >
+        <path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5" />
+      </svg>
+    ),
+  },
+  {
+    value: 'history',
+    label: '阅读历史',
+    icon: (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="size-3.5"
+        aria-hidden="true"
+      >
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
+      </svg>
+    ),
+  },
+  {
+    value: 'stats',
+    label: '数据统计',
+    icon: (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="size-3.5"
+        aria-hidden="true"
+      >
+        <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+      </svg>
+    ),
+  },
+];
+
 const LAYOUT_STORAGE_KEY = 'news-radar-layout';
 const LAYOUT_EVENT = 'news-radar-layout-change';
-const FAVORITES_STORAGE_KEY = 'news-radar:favorites';
-const FAVORITES_EVENT = 'news-radar:favorites-change';
-
-function subscribeFavorites(callback: () => void) {
-  window.addEventListener('storage', callback);
-  window.addEventListener(FAVORITES_EVENT, callback);
-  return () => {
-    window.removeEventListener('storage', callback);
-    window.removeEventListener(FAVORITES_EVENT, callback);
-  };
-}
-
-function getFavoritesSnapshot(): string {
-  try {
-    return window.localStorage.getItem(FAVORITES_STORAGE_KEY) || '';
-  } catch {
-    return '';
-  }
-}
-
-function getFavoritesServerSnapshot(): string {
-  return '';
-}
-
-function parseFavoriteIds(raw: string): Set<string> {
-  if (!raw) return new Set();
-  try {
-    const parsed = JSON.parse(raw) as unknown;
-    if (!Array.isArray(parsed)) return new Set();
-    return new Set(parsed.filter((value): value is string => typeof value === 'string'));
-  } catch {
-    return new Set();
-  }
-}
-
-function toggleFavorite(id: string) {
-  const ids = parseFavoriteIds(getFavoritesSnapshot());
-  if (ids.has(id)) ids.delete(id);
-  else ids.add(id);
-  try {
-    window.localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify([...ids]));
-  } catch {
-    // 无痕模式等场景下写入失败时忽略，仅影响持久化。
-  }
-  window.dispatchEvent(new Event(FAVORITES_EVENT));
-}
 
 function subscribeLayout(callback: () => void) {
   window.addEventListener('storage', callback);
@@ -121,61 +135,6 @@ function changeLayout(next: LayoutMode) {
     // 无痕模式等场景下无法写入时，仍然通过自定义事件即时切换。
   }
   window.dispatchEvent(new Event(LAYOUT_EVENT));
-}
-
-function cleanSummary(value: string) {
-  return value.replace(/点击查看原文\s*>?/g, '').trim();
-}
-
-function formatTime(value: string) {
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return '';
-  return new Intl.DateTimeFormat('zh-CN', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-  }).format(date);
-}
-
-function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
-  const [failed, setFailed] = useState(false);
-  const [loaded, setLoaded] = useState(false);
-  const image = item.image?.trim();
-
-  // 没有封面时不再渲染大块占位，卡片改为紧凑文字卡。
-  if (!image) return null;
-
-  // 封面加载失败时直接收起封面区域，像无图卡片一样压缩高度。
-  if (failed) return null;
-
-  return (
-    <div
-      className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
-        layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
-      }`}
-    >
-      <div
-        className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
-        aria-hidden="true"
-      />
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={image}
-        alt={item.title}
-        loading="lazy"
-        decoding="async"
-        referrerPolicy="no-referrer"
-        className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
-          loaded ? 'opacity-100' : 'opacity-0'
-        }`}
-        onLoad={() => setLoaded(true)}
-        onError={() => setFailed(true)}
-      />
-    </div>
-  );
 }
 
 type FilterOption = { value: string; label: string };
@@ -233,8 +192,10 @@ function FilterGroup({
 
 export default function NewsFeed() {
   const [data, setData] = useState<FeedData>({ updatedAt: '', items: [] });
+  const [meta, setMeta] = useState<NewsMeta | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+  const [view, setView] = useState<ViewMode>('feed');
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
   const [sources, setSources] = useState<string[]>([]);
@@ -244,12 +205,8 @@ export default function NewsFeed() {
   const [limit, setLimit] = useState(PAGE_SIZE);
   const filterRef = useRef<HTMLElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
-  const favoritesRaw = useSyncExternalStore(
-    subscribeFavorites,
-    getFavoritesSnapshot,
-    getFavoritesServerSnapshot,
-  );
-  const favoriteIds = useMemo(() => parseFavoriteIds(favoritesRaw), [favoritesRaw]);
+  const favoriteIds = useFavoriteIds();
+  const historyEntries = useHistoryEntries();
   const layout = useSyncExternalStore(subscribeLayout, getLayoutSnapshot, getLayoutServerSnapshot);
   const isMobile = useSyncExternalStore(
     subscribeMobile,
@@ -257,6 +214,11 @@ export default function NewsFeed() {
     getIsMobileServerSnapshot,
   );
   const effectiveLayout: LayoutMode = isMobile ? 'grid' : layout;
+
+  function changeView(next: ViewMode) {
+    setView(next);
+    setFiltersOpen(false);
+  }
 
   function updateQuery(value: string) {
     setQuery(value);
@@ -291,14 +253,34 @@ export default function NewsFeed() {
   }
 
   useEffect(() => {
+    let cancelled = false;
     fetch(`${BASE_PATH}/data/news.json`)
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json() as Promise<FeedData>;
       })
-      .then((payload) => setData(payload))
-      .catch((err: unknown) => setError(err instanceof Error ? err.message : '未知错误'))
-      .finally(() => setLoading(false));
+      .then((payload) => {
+        if (!cancelled) setData(payload);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) setError(err instanceof Error ? err.message : '未知错误');
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+
+    fetch(`${BASE_PATH}/data/meta.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<NewsMeta>) : null))
+      .then((payload) => {
+        if (!cancelled && payload) setMeta(payload);
+      })
+      .catch(() => {
+        // 统计数据加载失败不影响资讯流展示。
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   useEffect(() => {
@@ -371,7 +353,7 @@ export default function NewsFeed() {
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
-    if (!sentinel || visible.length <= limit) return;
+    if (view !== 'feed' || !sentinel || visible.length <= limit) return;
     const observer = new IntersectionObserver(
       (entries) => {
         if (entries.some((entry) => entry.isIntersecting)) {
@@ -382,86 +364,10 @@ export default function NewsFeed() {
     );
     observer.observe(sentinel);
     return () => observer.disconnect();
-  }, [visible.length, limit]);
-
-  function renderCard(item: NewsItem) {
-    const hasImage = Boolean(item.image?.trim());
-    const summary = cleanSummary(item.summary);
-    return (
-      <article
-        key={item.id}
-        className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
-          effectiveLayout === 'list' ? 'sm:flex-row' : ''
-        }`}
-      >
-        <NewsCover item={item} layout={effectiveLayout} />
-        <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
-          <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
-            <span
-              title={item.sourceName}
-              className="min-w-0 shrink truncate text-fd-muted-foreground"
-            >
-              {item.sourceName}
-            </span>
-            <span className="shrink-0 whitespace-nowrap">{formatTime(item.publishedAt)}</span>
-          </div>
-          <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
-            <a
-              href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:underline"
-            >
-              {item.title}
-            </a>
-          </h2>
-          {summary && (
-            <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
-              {summary}
-            </p>
-          )}
-          <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
-            {item.keywords.slice(0, 4).map((keyword) => (
-              <span
-                key={keyword}
-                className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-              >
-                {keyword}
-              </span>
-            ))}
-            <button
-              type="button"
-              onClick={() => toggleFavorite(item.id)}
-              aria-pressed={favoriteIds.has(item.id)}
-              aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
-              title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
-              className={`inline-flex shrink-0 items-center justify-center border-0 bg-transparent p-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
-                favoriteIds.has(item.id)
-                  ? 'text-fd-primary'
-                  : 'text-fd-muted-foreground hover:text-fd-primary'
-              }`}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill={favoriteIds.has(item.id) ? 'currentColor' : 'none'}
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="size-3.5"
-                aria-hidden="true"
-              >
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-              </svg>
-            </button>
-          </div>
-        </div>
-      </article>
-    );
-  }
+  }, [view, visible.length, limit]);
 
   const useTwoColumns = effectiveLayout === 'grid' && !isMobile;
-  const cardColumns = useTwoColumns
+  const displayedColumns = useTwoColumns
     ? [
         displayed.filter((_, index) => index % 2 === 0),
         displayed.filter((_, index) => index % 2 === 1),
@@ -470,273 +376,54 @@ export default function NewsFeed() {
 
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
-      <header>
-        <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
-        <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
-        <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
-          共 {data.items.length} 条{data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
-        </p>
-      </header>
-
-      <section ref={filterRef} className="relative mt-6 flex items-start gap-2">
-        <div
-          className={`min-w-0 flex-1 rounded-xl border bg-fd-background shadow-sm transition-colors ${
-            filtersOpen
-              ? 'border-fd-primary ring-2 ring-fd-primary/15'
-              : 'border-fd-border hover:border-fd-primary/40'
-          }`}
-        >
-          <div className="flex items-center gap-2 px-3 py-2">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4 shrink-0 text-fd-muted-foreground"
-              aria-hidden="true"
-            >
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.3-4.3" />
-            </svg>
-            <input
-              type="search"
-              value={query}
-              onChange={(event) => updateQuery(event.target.value)}
-              onFocus={() => setFiltersOpen(true)}
-              onClick={() => setFiltersOpen(true)}
-              onKeyDown={(event) => {
-                if (event.key === 'Escape') setFiltersOpen(false);
-              }}
-              placeholder="筛选资讯标题、摘要或来源…"
-              aria-label="筛选资讯标题、摘要或来源"
-              aria-controls="news-filter-panel"
-              className="min-w-0 flex-1 bg-transparent py-1 text-sm outline-none placeholder:text-fd-muted-foreground"
-            />
-            {hasAnyCondition && (
-              <button
-                type="button"
-                onClick={clearAll}
-                aria-label="清除搜索和筛选"
-                className="rounded-md p-1 text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  className="size-3.5"
-                  aria-hidden="true"
-                >
-                  <path d="M18 6 6 18M6 6l12 12" />
-                </svg>
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={() => {
-                setFavoritesOnly((only) => !only);
-                setLimit(PAGE_SIZE);
-              }}
-              aria-pressed={favoritesOnly}
-              aria-label={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
-              title={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
-              className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
-                favoritesOnly
-                  ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
-                  : 'border-fd-border text-fd-muted-foreground hover:text-fd-foreground'
-              }`}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill={favoritesOnly ? 'currentColor' : 'none'}
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="size-4"
-                aria-hidden="true"
-              >
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-              </svg>
-              {favoriteIds.size > 0 && (
-                <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
-                  {favoriteIds.size > 99 ? '99+' : favoriteIds.size}
-                </span>
-              )}
-            </button>
-          </div>
-          {activeFilterCount > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5 border-t border-fd-border/70 px-3 py-2">
-              {favoritesOnly && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFavoritesOnly(false);
-                    setLimit(PAGE_SIZE);
-                  }}
-                  aria-label="移除筛选：仅看收藏"
-                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
-                >
-                  仅看收藏
-                  <span aria-hidden="true">×</span>
-                </button>
-              )}
-              {lang !== 'all' && selectedLangLabel && (
-                <button
-                  type="button"
-                  onClick={() => updateLang('all')}
-                  aria-label={`移除语言筛选：${selectedLangLabel}`}
-                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
-                >
-                  {selectedLangLabel}
-                  <span aria-hidden="true">×</span>
-                </button>
-              )}
-              {category !== 'all' && (
-                <button
-                  type="button"
-                  onClick={() => updateCategory('all')}
-                  aria-label={`移除分类筛选：${category}`}
-                  className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
-                >
-                  {category}
-                  <span aria-hidden="true">×</span>
-                </button>
-              )}
-              {selectedSources.map((option) => (
-                <button
-                  key={option.value}
-                  type="button"
-                  onClick={() => updateSource(option.value)}
-                  aria-label={`移除订阅源筛选：${option.label}`}
-                  className="inline-flex max-w-full items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs break-words text-fd-primary transition-colors [overflow-wrap:anywhere] hover:bg-fd-primary/15"
-                >
-                  {option.label}
-                  <span aria-hidden="true">×</span>
-                </button>
-              ))}
-            </div>
-          )}
+      <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p className="text-xs text-fd-muted-foreground sm:text-sm">
+            AI 资讯聚合 · 自动订阅与推送
+          </p>
+          <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
+          <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
+            共 {data.items.length} 条
+            {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
+          </p>
         </div>
-
         <div
-          className="hidden h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm sm:inline-flex"
           role="group"
-          aria-label="卡片布局"
+          aria-label="页面视图"
+          className="inline-flex w-full shrink-0 rounded-xl border border-fd-border bg-fd-background p-1 shadow-sm sm:w-auto"
         >
-          <button
-            type="button"
-            onClick={() => changeLayout('grid')}
-            aria-label="卡片视图：图片在上，两列"
-            aria-pressed={effectiveLayout === 'grid'}
-            title="卡片视图：图片在上，两列"
-            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
-              effectiveLayout === 'grid'
-                ? 'bg-fd-primary text-fd-primary-foreground'
-                : 'text-fd-muted-foreground hover:text-fd-foreground'
-            }`}
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4 shrink-0"
-              aria-hidden="true"
-            >
-              <rect width="7" height="7" x="3" y="3" rx="1" />
-              <rect width="7" height="7" x="14" y="3" rx="1" />
-              <rect width="7" height="7" x="14" y="14" rx="1" />
-              <rect width="7" height="7" x="3" y="14" rx="1" />
-            </svg>
-          </button>
-          <button
-            type="button"
-            onClick={() => changeLayout('list')}
-            aria-label="列表视图：左图右文，单列"
-            aria-pressed={effectiveLayout === 'list'}
-            title="列表视图：左图右文，单列"
-            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
-              effectiveLayout === 'list'
-                ? 'bg-fd-primary text-fd-primary-foreground'
-                : 'text-fd-muted-foreground hover:text-fd-foreground'
-            }`}
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4 shrink-0"
-              aria-hidden="true"
-            >
-              <rect width="6" height="6" x="3" y="4" rx="1" />
-              <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
-            </svg>
-          </button>
+          {VIEW_OPTIONS.map((option) => {
+            const active = view === option.value;
+            return (
+              <button
+                key={option.value}
+                type="button"
+                onClick={() => changeView(option.value)}
+                aria-pressed={active}
+                className={`inline-flex flex-1 items-center justify-center gap-1 whitespace-nowrap rounded-lg px-2 py-2 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:flex-none sm:gap-1.5 sm:px-4 ${
+                  active
+                    ? 'bg-fd-primary text-fd-primary-foreground'
+                    : 'text-fd-muted-foreground hover:text-fd-foreground'
+                }`}
+              >
+                <span className="hidden shrink-0 sm:inline-flex">{option.icon}</span>
+                {option.label}
+                {option.value === 'history' && historyEntries.length > 0 && (
+                  <span
+                    className={`rounded-full px-1.5 py-0.5 text-[10px] leading-none tabular-nums ${
+                      active
+                        ? 'bg-fd-primary-foreground/20 text-fd-primary-foreground'
+                        : 'bg-fd-secondary text-fd-muted-foreground'
+                    }`}
+                  >
+                    {historyEntries.length > 99 ? '99+' : historyEntries.length}
+                  </span>
+                )}
+              </button>
+            );
+          })}
         </div>
-
-        {filtersOpen && (
-          <div
-            id="news-filter-panel"
-            className="absolute left-0 right-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-xl border border-fd-border bg-fd-card p-4 shadow-xl"
-          >
-            <div className="flex items-center justify-between gap-3 pb-3">
-              <span className="text-xs font-medium text-fd-muted-foreground">筛选条件</span>
-              <span className="text-xs text-fd-muted-foreground" aria-live="polite">
-                找到 {visible.length} 条
-              </span>
-            </div>
-            <div className="space-y-3 border-t border-fd-border pt-3">
-              <FilterGroup
-                label="语言"
-                options={LANG_OPTIONS}
-                value={lang}
-                onChange={(value) => updateLang(value as 'all' | 'zh' | 'en')}
-                allLabel="全部语言"
-              />
-              <FilterGroup
-                label="分类"
-                options={categoryOptions}
-                value={category}
-                onChange={updateCategory}
-                allLabel="全部分类"
-              />
-              <FilterGroup
-                label="订阅源"
-                options={sourceOptions}
-                value={sources}
-                onChange={updateSource}
-                allLabel="全部订阅源"
-              />
-            </div>
-            {activeFilterCount > 0 && (
-              <div className="mt-3 flex justify-end border-t border-fd-border pt-3">
-                <button
-                  type="button"
-                  onClick={() => {
-                    updateLang('all');
-                    updateCategory('all');
-                    updateSource('all');
-                    setFavoritesOnly(false);
-                    setLimit(PAGE_SIZE);
-                  }}
-                  className="text-xs text-fd-primary hover:underline"
-                >
-                  清除筛选
-                </button>
-              </div>
-            )}
-          </div>
-        )}
-      </section>
+      </header>
 
       {error && (
         <p className="mt-6 rounded-lg border border-red-500/40 bg-red-500/10 p-4 text-sm text-red-500">
@@ -744,40 +431,349 @@ export default function NewsFeed() {
         </p>
       )}
 
-      {loading && <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>}
-
-      {!loading && !error && visible.length === 0 && (
-        <p className="mt-10 text-center text-sm text-fd-muted-foreground">
-          {favoritesOnly
-            ? favoriteIds.size === 0
-              ? '还没有收藏的资讯，点击卡片中的爱心即可收藏。'
-              : '收藏的资讯与当前筛选条件不匹配。'
-            : '暂无匹配资讯，可尝试调整筛选条件。'}
-        </p>
-      )}
-
-      {useTwoColumns ? (
-        <div className="mt-6 grid grid-cols-2 items-start gap-4">
-          {cardColumns.map((column, columnIndex) => (
-            <div key={columnIndex} className="flex min-w-0 flex-col gap-4">
-              {column.map(renderCard)}
+      {view === 'feed' && (
+        <>
+          <section ref={filterRef} className="relative mt-6 flex items-start gap-2">
+            <div
+              className={`min-w-0 flex-1 rounded-xl border bg-fd-background shadow-sm transition-colors ${
+                filtersOpen
+                  ? 'border-fd-primary ring-2 ring-fd-primary/15'
+                  : 'border-fd-border hover:border-fd-primary/40'
+              }`}
+            >
+              <div className="flex items-center gap-2 px-3 py-2">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="size-4 shrink-0 text-fd-muted-foreground"
+                  aria-hidden="true"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(event) => updateQuery(event.target.value)}
+                  onFocus={() => setFiltersOpen(true)}
+                  onClick={() => setFiltersOpen(true)}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Escape') setFiltersOpen(false);
+                  }}
+                  placeholder="筛选资讯标题、摘要或来源…"
+                  aria-label="筛选资讯标题、摘要或来源"
+                  aria-controls="news-filter-panel"
+                  className="min-w-0 flex-1 bg-transparent py-1 text-sm outline-none placeholder:text-fd-muted-foreground"
+                />
+                {hasAnyCondition && (
+                  <button
+                    type="button"
+                    onClick={clearAll}
+                    aria-label="清除搜索和筛选"
+                    className="rounded-md p-1 text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      className="size-3.5"
+                      aria-hidden="true"
+                    >
+                      <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFavoritesOnly((only) => !only);
+                    setLimit(PAGE_SIZE);
+                  }}
+                  aria-pressed={favoritesOnly}
+                  aria-label={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
+                  title={favoritesOnly ? '显示全部资讯' : '仅看收藏'}
+                  className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                    favoritesOnly
+                      ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
+                      : 'border-fd-border text-fd-muted-foreground hover:text-fd-foreground'
+                  }`}
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill={favoritesOnly ? 'currentColor' : 'none'}
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-4"
+                    aria-hidden="true"
+                  >
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                  {favoriteIds.size > 0 && (
+                    <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
+                      {favoriteIds.size > 99 ? '99+' : favoriteIds.size}
+                    </span>
+                  )}
+                </button>
+              </div>
+              {activeFilterCount > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 border-t border-fd-border/70 px-3 py-2">
+                  {favoritesOnly && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setFavoritesOnly(false);
+                        setLimit(PAGE_SIZE);
+                      }}
+                      aria-label="移除筛选：仅看收藏"
+                      className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                    >
+                      仅看收藏
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  )}
+                  {lang !== 'all' && selectedLangLabel && (
+                    <button
+                      type="button"
+                      onClick={() => updateLang('all')}
+                      aria-label={`移除语言筛选：${selectedLangLabel}`}
+                      className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                    >
+                      {selectedLangLabel}
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  )}
+                  {category !== 'all' && (
+                    <button
+                      type="button"
+                      onClick={() => updateCategory('all')}
+                      aria-label={`移除分类筛选：${category}`}
+                      className="inline-flex items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs text-fd-primary transition-colors hover:bg-fd-primary/15"
+                    >
+                      {category}
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  )}
+                  {selectedSources.map((option) => (
+                    <button
+                      key={option.value}
+                      type="button"
+                      onClick={() => updateSource(option.value)}
+                      aria-label={`移除订阅源筛选：${option.label}`}
+                      className="inline-flex max-w-full items-center gap-1 rounded-full bg-fd-primary/10 px-2 py-0.5 text-xs break-words text-fd-primary transition-colors [overflow-wrap:anywhere] hover:bg-fd-primary/15"
+                    >
+                      {option.label}
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
-          ))}
-        </div>
-      ) : (
-        <div className="mt-6 flex w-full flex-col gap-4">{displayed.map(renderCard)}</div>
+
+            <div
+              className="hidden h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm sm:inline-flex"
+              role="group"
+              aria-label="卡片布局"
+            >
+              <button
+                type="button"
+                onClick={() => changeLayout('grid')}
+                aria-label="卡片视图：图片在上，两列"
+                aria-pressed={effectiveLayout === 'grid'}
+                title="卡片视图：图片在上，两列"
+                className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
+                  effectiveLayout === 'grid'
+                    ? 'bg-fd-primary text-fd-primary-foreground'
+                    : 'text-fd-muted-foreground hover:text-fd-foreground'
+                }`}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="size-4 shrink-0"
+                  aria-hidden="true"
+                >
+                  <rect width="7" height="7" x="3" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="14" rx="1" />
+                  <rect width="7" height="7" x="3" y="14" rx="1" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                onClick={() => changeLayout('list')}
+                aria-label="列表视图：左图右文，单列"
+                aria-pressed={effectiveLayout === 'list'}
+                title="列表视图：左图右文，单列"
+                className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
+                  effectiveLayout === 'list'
+                    ? 'bg-fd-primary text-fd-primary-foreground'
+                    : 'text-fd-muted-foreground hover:text-fd-foreground'
+                }`}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="size-4 shrink-0"
+                  aria-hidden="true"
+                >
+                  <rect width="6" height="6" x="3" y="4" rx="1" />
+                  <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
+                </svg>
+              </button>
+            </div>
+
+            {filtersOpen && (
+              <div
+                id="news-filter-panel"
+                className="absolute left-0 right-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-xl border border-fd-border bg-fd-card p-4 shadow-xl"
+              >
+                <div className="flex items-center justify-between gap-3 pb-3">
+                  <span className="text-xs font-medium text-fd-muted-foreground">筛选条件</span>
+                  <span className="text-xs text-fd-muted-foreground" aria-live="polite">
+                    找到 {visible.length} 条
+                  </span>
+                </div>
+                <div className="space-y-3 border-t border-fd-border pt-3">
+                  <FilterGroup
+                    label="语言"
+                    options={LANG_OPTIONS}
+                    value={lang}
+                    onChange={(value) => updateLang(value as 'all' | 'zh' | 'en')}
+                    allLabel="全部语言"
+                  />
+                  <FilterGroup
+                    label="分类"
+                    options={categoryOptions}
+                    value={category}
+                    onChange={updateCategory}
+                    allLabel="全部分类"
+                  />
+                  <FilterGroup
+                    label="订阅源"
+                    options={sourceOptions}
+                    value={sources}
+                    onChange={updateSource}
+                    allLabel="全部订阅源"
+                  />
+                </div>
+                {activeFilterCount > 0 && (
+                  <div className="mt-3 flex justify-end border-t border-fd-border pt-3">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        updateLang('all');
+                        updateCategory('all');
+                        updateSource('all');
+                        setFavoritesOnly(false);
+                        setLimit(PAGE_SIZE);
+                      }}
+                      className="text-xs text-fd-primary hover:underline"
+                    >
+                      清除筛选
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+          </section>
+
+          {loading && <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>}
+
+          {!loading && !error && visible.length === 0 && (
+            <p className="mt-10 text-center text-sm text-fd-muted-foreground">
+              {favoritesOnly
+                ? favoriteIds.size === 0
+                  ? '还没有收藏的资讯，点击卡片中的爱心即可收藏。'
+                  : '收藏的资讯与当前筛选条件不匹配。'
+                : '暂无匹配资讯，可尝试调整筛选条件。'}
+            </p>
+          )}
+
+          {!loading && useTwoColumns ? (
+            <div className="mt-6 grid grid-cols-2 items-start gap-4">
+              {displayedColumns.map((column, columnIndex) => (
+                <div key={columnIndex} className="flex min-w-0 flex-col gap-4">
+                  {column.map((item) => (
+                    <NewsCard
+                      key={item.id}
+                      item={item}
+                      layout={effectiveLayout}
+                      favorite={favoriteIds.has(item.id)}
+                      onToggleFavorite={toggleFavorite}
+                      onOpen={recordRead}
+                    />
+                  ))}
+                </div>
+              ))}
+            </div>
+          ) : (
+            !loading && (
+              <div className="mt-6 flex w-full flex-col gap-4">
+                {displayed.map((item) => (
+                  <NewsCard
+                    key={item.id}
+                    item={item}
+                    layout={effectiveLayout}
+                    favorite={favoriteIds.has(item.id)}
+                    onToggleFavorite={toggleFavorite}
+                    onOpen={recordRead}
+                  />
+                ))}
+              </div>
+            )
+          )}
+
+          {!loading && visible.length > limit && (
+            <div
+              ref={sentinelRef}
+              className="mt-6 flex h-10 items-center justify-center gap-2 text-xs text-fd-muted-foreground"
+              aria-hidden="true"
+            >
+              <span className="size-3.5 animate-spin rounded-full border-2 border-fd-border border-t-fd-primary" />
+              正在加载更多…
+            </div>
+          )}
+        </>
       )}
 
-      {visible.length > limit && (
-        <div
-          ref={sentinelRef}
-          className="mt-6 flex h-10 items-center justify-center gap-2 text-xs text-fd-muted-foreground"
-          aria-hidden="true"
-        >
-          <span className="size-3.5 animate-spin rounded-full border-2 border-fd-border border-t-fd-primary" />
-          正在加载更多…
-        </div>
+      {view === 'history' && (
+        <NewsHistory
+          entries={historyEntries}
+          favoriteIds={favoriteIds}
+          onToggleFavorite={toggleFavorite}
+          onOpen={recordRead}
+          onRemove={removeHistoryEntry}
+          onClear={clearHistory}
+        />
       )}
+
+      {view === 'stats' &&
+        (loading ? (
+          <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>
+        ) : (
+          <NewsStats
+            items={data.items}
+            meta={meta}
+            history={historyEntries}
+            favoriteIds={favoriteIds}
+          />
+        ))}
     </main>
   );
 }
