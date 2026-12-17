@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { formatHistoryDate, formatTime, type HistoryEntry, type NewsItem } from '@/lib/news-data';
 
@@ -20,13 +20,20 @@ export function NewsHistoryDialog({
   onClear: () => void;
 }) {
   const [confirmingClear, setConfirmingClear] = useState(false);
+  const [closing, setClosing] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const onCloseRef = useRef(onClose);
+  const closeTimerRef = useRef<number | null>(null);
+  const closingRef = useRef(closing);
 
   useEffect(() => {
     onCloseRef.current = onClose;
   }, [onClose]);
+
+  useEffect(() => {
+    closingRef.current = closing;
+  }, [closing]);
 
   useEffect(() => {
     if (!confirmingClear) return;
@@ -34,10 +41,24 @@ export function NewsHistoryDialog({
     return () => window.clearTimeout(timer);
   }, [confirmingClear]);
 
-  function handleClose() {
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current !== null) window.clearTimeout(closeTimerRef.current);
+    };
+  }, []);
+
+  const handleClose = useCallback(() => {
+    if (closingRef.current) return;
+    closingRef.current = true;
     setConfirmingClear(false);
-    onClose();
-  }
+    setClosing(true);
+    closeTimerRef.current = window.setTimeout(() => {
+      closeTimerRef.current = null;
+      closingRef.current = false;
+      setClosing(false);
+      onCloseRef.current();
+    }, 160);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -50,8 +71,7 @@ export function NewsHistoryDialog({
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') {
         event.preventDefault();
-        setConfirmingClear(false);
-        onCloseRef.current();
+        handleClose();
         return;
       }
       if (event.key !== 'Tab' || !dialogRef.current) return;
@@ -76,7 +96,7 @@ export function NewsHistoryDialog({
       document.body.style.overflow = previousOverflow;
       previousActive?.focus();
     };
-  }, [open]);
+  }, [open, handleClose]);
 
   const groups = useMemo(() => {
     const now = new Date();
@@ -95,7 +115,8 @@ export function NewsHistoryDialog({
   return createPortal(
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-6">
       <div
-        className="absolute inset-0 bg-black/45 backdrop-blur-[2px]"
+        className="history-dialog-overlay absolute inset-0 bg-black/45 backdrop-blur-[2px]"
+        data-state={closing ? 'closing' : 'open'}
         onClick={handleClose}
         aria-hidden="true"
       />
@@ -104,7 +125,8 @@ export function NewsHistoryDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="history-dialog-title"
-        className="relative flex max-h-[85vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-fd-border bg-fd-background shadow-2xl"
+        data-state={closing ? 'closing' : 'open'}
+        className="history-dialog-panel relative flex max-h-[85vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-fd-border bg-fd-background/80 shadow-2xl backdrop-blur-lg"
       >
         <header className="flex items-start justify-between gap-3 border-b border-fd-border px-4 py-3.5 sm:px-5">
           <div className="min-w-0">
