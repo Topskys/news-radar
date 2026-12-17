@@ -536,37 +536,6 @@ export default function NewsFeed() {
             )}
             <button
               type="button"
-              onClick={() => setFiltersOpen((open) => !open)}
-              aria-expanded={filtersOpen}
-              aria-controls="news-filter-panel"
-              aria-label={
-                activeFilterCount > 0 ? `筛选，已选 ${activeFilterCount} 项` : '打开筛选条件'
-              }
-              className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-colors ${
-                filtersOpen || activeFilterCount > 0
-                  ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
-                  : 'border-fd-border text-fd-muted-foreground hover:text-fd-foreground'
-              }`}
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                className="size-4"
-                aria-hidden="true"
-              >
-                <path d="M4 6h16M7 12h10M10 18h4" />
-              </svg>
-              {activeFilterCount > 0 && (
-                <span className="absolute -right-1.5 -top-1.5 flex size-4 items-center justify-center rounded-full bg-fd-primary text-[10px] font-medium text-fd-primary-foreground">
-                  {activeFilterCount}
-                </span>
-              )}
-            </button>
-            <button
-              type="button"
               onClick={() => {
                 setFavoritesOnly((only) => !only);
                 setLimit(PAGE_SIZE);
