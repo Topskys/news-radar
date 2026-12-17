@@ -901,11 +901,30 @@
     "552279a4cffa5ce4",
     "51d5cdcbcbeb8b74",
     "ef4a7b41035e3f12",
-    "51f390086dffdb53"
+    "51f390086dffdb53",
+    "9065a70328c83b40",
+    "3ddba36792eff91c",
+    "85bd36b807d2571a",
+    "01566a70f3a428be"
   ],
-  "lastRunAt": "2026-12-17T15:33:08.326Z",
+  "lastRunAt": "2026-12-17T15:45:10.750Z",
   "lastPushAt": "2026-12-17T14:53:27.955Z",
   "pending": [
+    {
+      "id": "9065a70328c83b40",
+      "title": "Show HN: I matched SEC filings for 174 SPVs selling stakes in private AI labs",
+      "link": "https://www.boorix.com/research/spv-check/",
+      "summary": "Article URL: https://www.boorix.com/research/spv-check/ Comments URL: https://news.ycombinator.com/item?id=50937438 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-17T15:37:46.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "2df8df67d9e5642c",
       "title": "jamwithai/production-agentic-rag-course",
@@ -1187,6 +1206,36 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2026-12-17T15:33:12.114Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "3ddba36792eff91c",
+      "title": "Formal verification for AI-written code",
+      "link": "https://agensus.ai/blog/formal-verification-for-ai-written-code/",
+      "summary": "Article URL: https://agensus.ai/blog/formal-verification-for-ai-written-code/ Comments URL: https://news.ycombinator.com/item?id=50937339 Points: 1 # Comments: 1",
+      "image": "https://agensus.ai/blog/formal-verification-for-ai-written-code/card.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-17T15:32:50.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "85bd36b807d2571a",
+      "title": "We're About to Find Out Whether AI Companies Believe Their Own Warnings",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/",
+      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/ Comments URL: https://news.ycombinator.com/item?id=50937326 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-17T15:32:06.000Z",
       "keywords": [
         "AI"
       ]
@@ -2405,52 +2454,6 @@
       "publishedAt": "2026-12-17T10:00:00.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "5f7827736b870596",
-      "title": "港大开源 Game-Anything，把想学的知识做成小游戏",
-      "link": "https://juejin.cn/post/7720093764676911104",
-      "summary": "一车货箱到了仓库，机器人要在耗光电量前把货箱排好。你手里有插入排序、归并排序和快速排序几张牌。要出哪张，得先看看货箱原来有多乱、仓库还有多少空位，因为每比较一次重量就扣一格电。 这是港大 HKUDS",
-      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/909dda3d82794f66ae7a18a26eb1d95b~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgTW9tZW50:q75.awebp?rk3s=f64ab15b&x-expires=1798106155&x-signature=HA1ADfTBTZ4Ma8qc%2FTjxNwAQBpQ%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-17T09:55:55.000Z",
-      "keywords": [
-        "机器人"
-      ]
-    },
-    {
-      "id": "295a645e1b85c53b",
-      "title": "护城河正在论分钟蒸发：从 OpenAI Skydive 被 30 分钟开源复刻说起",
-      "link": "https://juejin.cn/post/7719961911341809698",
-      "summary": "在 AI 已经能用半小时逆向复刻另一个 AI 产品的今天，单纯靠“我先做出了某个功能”已经构不成任何壁垒。所有停留在应用层表面、缺乏底层算力协同、又无法在端侧建立可验证安全边界的创新，都会成为下一场",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c94ba693ffd34108ac8fd77521a95664~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg56iL5bqP5ZGYX-Wwj-mbqA==:q75.awebp?rk3s=f64ab15b&x-expires=1798105449&x-signature=%2B9a1IRdnryfCTGbP4Cgig%2FfLobM%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-17T09:44:10.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "cb7a6a3e0ec56619",
-      "title": "当 Agent 成为主流负载：Kubernetes 的“双模编排”答案",
-      "link": "https://juejin.cn/post/7720105079424450598",
-      "summary": "VKE 在 FORCE'26 提出双模编排 ——Agent Sandbox 一沙箱一 Pod，Agent Substrate 多沙箱共享 Worker，快照挂起释放闲置算力。",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/89831b47d8194b519087ff8e3da51a6c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg54Gr5bGx5byV5pOOQWdlbnTnpL7ljLo=:q75.awebp?rk3s=f64ab15b&x-expires=1798105374&x-signature=M0DTtL7leXKZgOC2PnH05Ec%2FaU4%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-17T09:42:55.000Z",
-      "keywords": [
-        "Agent"
       ]
     }
   ]
