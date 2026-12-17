@@ -660,8 +660,6 @@ export default function NewsFeed() {
         open={historyOpen}
         onClose={() => setHistoryOpen(false)}
         entries={historyEntries}
-        favoriteIds={favoriteIds}
-        onToggleFavorite={toggleFavorite}
         onOpen={recordRead}
         onRemove={removeHistoryEntry}
         onClear={clearHistory}

@@ -3,15 +3,7 @@
 import { useState } from 'react';
 import { cleanSummary, formatTime, type LayoutMode, type NewsItem } from '@/lib/news-data';
 
-function NewsCover({
-  item,
-  layout,
-  hideMobile,
-}: {
-  item: NewsItem;
-  layout: LayoutMode;
-  hideMobile?: boolean;
-}) {
+function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
@@ -26,7 +18,7 @@ function NewsCover({
     <div
       className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
         layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
-      } ${hideMobile ? 'hidden sm:block' : ''}`}
+      }`}
     >
       <div
         className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
@@ -55,18 +47,12 @@ export function NewsCard({
   favorite,
   onToggleFavorite,
   onOpen,
-  readAt,
-  onRemoveHistory,
-  hideMobileCover,
 }: {
   item: NewsItem;
   layout: LayoutMode;
   favorite: boolean;
   onToggleFavorite: (id: string) => void;
   onOpen: (item: NewsItem) => void;
-  readAt?: string;
-  onRemoveHistory?: (id: string) => void;
-  hideMobileCover?: boolean;
 }) {
   const hasImage = Boolean(item.image?.trim());
   const summary = cleanSummary(item.summary);
@@ -77,7 +63,7 @@ export function NewsCard({
         layout === 'list' ? 'sm:flex-row' : ''
       }`}
     >
-      <NewsCover item={item} layout={layout} hideMobile={hideMobileCover} />
+      <NewsCover item={item} layout={layout} />
       <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span
@@ -137,34 +123,6 @@ export function NewsCard({
             </svg>
           </button>
         </div>
-        {readAt && (
-          <div className="mt-3 flex items-center justify-between gap-2 border-t border-fd-border/70 pt-2 text-xs text-fd-muted-foreground">
-            <span className="min-w-0 truncate">阅读于 {formatTime(readAt)}</span>
-            {onRemoveHistory && (
-              <button
-                type="button"
-                onClick={() => onRemoveHistory(item.id)}
-                aria-label={`从阅读历史移除：${item.title}`}
-                title="从阅读历史移除"
-                className="inline-flex shrink-0 items-center gap-1 rounded-md px-1.5 py-0.5 transition-colors hover:bg-fd-secondary hover:text-red-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="size-3.5"
-                  aria-hidden="true"
-                >
-                  <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v5M14 11v5" />
-                </svg>
-                移除
-              </button>
-            )}
-          </div>
-        )}
       </div>
     </article>
   );

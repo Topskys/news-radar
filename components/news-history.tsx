@@ -2,15 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { formatHistoryDate, type HistoryEntry, type NewsItem } from '@/lib/news-data';
-import { NewsCard } from './news-card';
+import { formatHistoryDate, formatTime, type HistoryEntry, type NewsItem } from '@/lib/news-data';
 
 export function NewsHistoryDialog({
   open,
   onClose,
   entries,
-  favoriteIds,
-  onToggleFavorite,
   onOpen,
   onRemove,
   onClear,
@@ -18,8 +15,6 @@ export function NewsHistoryDialog({
   open: boolean;
   onClose: () => void;
   entries: HistoryEntry[];
-  favoriteIds: Set<string>;
-  onToggleFavorite: (id: string) => void;
   onOpen: (item: NewsItem) => void;
   onRemove: (id: string) => void;
   onClear: () => void;
@@ -194,17 +189,51 @@ export function NewsHistoryDialog({
                   </h3>
                   <div className="flex flex-col gap-3">
                     {group.items.map((entry) => (
-                      <NewsCard
+                      <article
                         key={entry.item.id}
-                        item={entry.item}
-                        layout="list"
-                        favorite={favoriteIds.has(entry.item.id)}
-                        onToggleFavorite={onToggleFavorite}
-                        onOpen={onOpen}
-                        readAt={entry.readAt}
-                        onRemoveHistory={onRemove}
-                        hideMobileCover
-                      />
+                        className="group flex items-start gap-3 rounded-xl border border-fd-border bg-fd-card px-3.5 py-3 transition-colors hover:border-fd-primary/30 hover:bg-fd-secondary/30 sm:px-4"
+                      >
+                        <div className="min-w-0 flex-1">
+                          <a
+                            href={entry.item.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => onOpen(entry.item)}
+                            className="line-clamp-2 text-sm font-medium leading-snug break-words [overflow-wrap:anywhere] hover:underline"
+                          >
+                            {entry.item.title}
+                          </a>
+                          <div className="mt-1.5 flex min-w-0 items-center gap-1.5 text-xs text-fd-muted-foreground">
+                            <span className="min-w-0 truncate" title={entry.item.sourceName}>
+                              {entry.item.sourceName}
+                            </span>
+                            <span aria-hidden="true">·</span>
+                            <span className="shrink-0 whitespace-nowrap">
+                              阅读于 {formatTime(entry.readAt)}
+                            </span>
+                          </div>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => onRemove(entry.item.id)}
+                          aria-label={`从阅读历史移除：${entry.item.title}`}
+                          title="从阅读历史移除"
+                          className="-mr-1 inline-flex size-7 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-red-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+                        >
+                          <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="1.8"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="size-3.5"
+                            aria-hidden="true"
+                          >
+                            <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v5M14 11v5" />
+                          </svg>
+                        </button>
+                      </article>
                     ))}
                   </div>
                 </div>

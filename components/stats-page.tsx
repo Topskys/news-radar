@@ -6,7 +6,6 @@ import {
   clearHistory,
   recordRead,
   removeHistoryEntry,
-  toggleFavorite,
   useFavoriteIds,
   useHistoryEntries,
 } from '@/lib/news-storage';
@@ -100,8 +99,6 @@ export default function StatsPage() {
         open={historyOpen}
         onClose={() => setHistoryOpen(false)}
         entries={historyEntries}
-        favoriteIds={favoriteIds}
-        onToggleFavorite={toggleFavorite}
         onOpen={recordRead}
         onRemove={removeHistoryEntry}
         onClear={clearHistory}
