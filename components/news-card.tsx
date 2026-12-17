@@ -3,7 +3,15 @@
 import { useState } from 'react';
 import { cleanSummary, formatTime, type LayoutMode, type NewsItem } from '@/lib/news-data';
 
-function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
+function NewsCover({
+  item,
+  layout,
+  hideMobile,
+}: {
+  item: NewsItem;
+  layout: LayoutMode;
+  hideMobile?: boolean;
+}) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
@@ -18,7 +26,7 @@ function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
     <div
       className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
         layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
-      }`}
+      } ${hideMobile ? 'hidden sm:block' : ''}`}
     >
       <div
         className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
@@ -49,6 +57,7 @@ export function NewsCard({
   onOpen,
   readAt,
   onRemoveHistory,
+  hideMobileCover,
 }: {
   item: NewsItem;
   layout: LayoutMode;
@@ -57,6 +66,7 @@ export function NewsCard({
   onOpen: (item: NewsItem) => void;
   readAt?: string;
   onRemoveHistory?: (id: string) => void;
+  hideMobileCover?: boolean;
 }) {
   const hasImage = Boolean(item.image?.trim());
   const summary = cleanSummary(item.summary);
@@ -67,7 +77,7 @@ export function NewsCard({
         layout === 'list' ? 'sm:flex-row' : ''
       }`}
     >
-      <NewsCover item={item} layout={layout} />
+      <NewsCover item={item} layout={layout} hideMobile={hideMobileCover} />
       <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span

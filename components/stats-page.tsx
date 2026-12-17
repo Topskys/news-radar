@@ -1,0 +1,111 @@
+'use client';
+
+import { useState } from 'react';
+import { BASE_PATH, formatTime } from '@/lib/news-data';
+import {
+  clearHistory,
+  recordRead,
+  removeHistoryEntry,
+  toggleFavorite,
+  useFavoriteIds,
+  useHistoryEntries,
+} from '@/lib/news-storage';
+import { useNewsData } from '@/lib/use-news-data';
+import { NewsHistoryDialog } from './news-history';
+import { NewsStats } from './news-stats';
+
+export default function StatsPage() {
+  const { data, meta, loading, error } = useNewsData();
+  const favoriteIds = useFavoriteIds();
+  const historyEntries = useHistoryEntries();
+  const [historyOpen, setHistoryOpen] = useState(false);
+
+  return (
+    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
+      <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 数据概览</p>
+          <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">数据统计</h1>
+          <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
+            基于当前资讯数据与本地阅读、收藏记录实时统计
+            {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
+          </p>
+        </div>
+        <div className="flex w-full items-center gap-2 sm:w-auto">
+          <button
+            type="button"
+            onClick={() => setHistoryOpen(true)}
+            className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-fd-border bg-fd-background px-3 py-2 text-xs font-medium text-fd-muted-foreground shadow-sm transition-colors hover:border-fd-primary/50 hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:flex-none sm:px-4"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="size-3.5 shrink-0"
+              aria-hidden="true"
+            >
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
+            </svg>
+            阅读历史
+            {historyEntries.length > 0 && (
+              <span className="rounded-full bg-fd-secondary px-1.5 py-0.5 text-[10px] leading-none tabular-nums text-fd-muted-foreground">
+                {historyEntries.length > 99 ? '99+' : historyEntries.length}
+              </span>
+            )}
+          </button>
+          <a
+            href={`${BASE_PATH}/`}
+            className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-fd-primary bg-fd-primary px-3 py-2 text-xs font-medium text-fd-primary-foreground shadow-sm transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:flex-none sm:px-4"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="size-3.5 shrink-0"
+              aria-hidden="true"
+            >
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+            返回资讯
+          </a>
+        </div>
+      </header>
+
+      {error && (
+        <p className="mt-6 rounded-lg border border-red-500/40 bg-red-500/10 p-4 text-sm text-red-500">
+          加载失败：{error}
+        </p>
+      )}
+
+      {loading ? (
+        <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>
+      ) : (
+        <div className="mt-6">
+          <NewsStats
+            items={data.items}
+            meta={meta}
+            history={historyEntries}
+            favoriteIds={favoriteIds}
+          />
+        </div>
+      )}
+
+      <NewsHistoryDialog
+        open={historyOpen}
+        onClose={() => setHistoryOpen(false)}
+        entries={historyEntries}
+        favoriteIds={favoriteIds}
+        onToggleFavorite={toggleFavorite}
+        onOpen={recordRead}
+        onRemove={removeHistoryEntry}
+        onClear={clearHistory}
+      />
+    </main>
+  );
+}

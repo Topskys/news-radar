@@ -224,14 +224,7 @@ export function NewsStats({
     : '来自 public/data/meta.json';
 
   return (
-    <section aria-label="数据统计" className="mt-6 space-y-4">
-      <div>
-        <h2 className="text-lg font-semibold tracking-tight">数据统计</h2>
-        <p className="mt-1 text-xs text-fd-muted-foreground sm:text-sm">
-          基于当前资讯数据与本地阅读、收藏记录实时统计
-        </p>
-      </div>
-
+    <section aria-label="数据统计" className="space-y-4">
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <StatCard
           label="当前资讯"
