@@ -771,29 +771,25 @@ export default function NewsFeed() {
                     {item.summary}
                   </p>
                 )}
-                {item.keywords.length > 0 && (
-                  <div className="mt-2 flex flex-wrap gap-1.5 sm:mt-3">
-                    {item.keywords.slice(0, 4).map((keyword) => (
-                      <span
-                        key={keyword}
-                        className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-                      >
-                        {keyword}
-                      </span>
-                    ))}
-                  </div>
-                )}
-                <div className="mt-3 flex items-center justify-end border-t border-fd-border/60 pt-2.5">
+                <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
+                  {item.keywords.slice(0, 4).map((keyword) => (
+                    <span
+                      key={keyword}
+                      className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+                    >
+                      {keyword}
+                    </span>
+                  ))}
                   <button
                     type="button"
                     onClick={() => toggleFavorite(item.id)}
                     aria-pressed={favoriteIds.has(item.id)}
                     aria-label={favoriteIds.has(item.id) ? '取消收藏' : '收藏这条资讯'}
                     title={favoriteIds.has(item.id) ? '取消收藏' : '收藏'}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                    className={`inline-flex shrink-0 items-center justify-center border-0 bg-transparent p-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
                       favoriteIds.has(item.id)
-                        ? 'border-fd-primary/50 bg-fd-primary/10 text-fd-primary'
-                        : 'border-fd-border text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-primary'
+                        ? 'text-fd-primary'
+                        : 'text-fd-muted-foreground hover:text-fd-primary'
                     }`}
                   >
                     <svg
@@ -808,7 +804,6 @@ export default function NewsFeed() {
                     >
                       <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
                     </svg>
-                    {favoriteIds.has(item.id) ? '已收藏' : '收藏'}
                   </button>
                 </div>
               </div>
