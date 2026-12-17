@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-17T09:18:55.098Z",
-  "finishedAt": "2026-12-17T09:19:09.385Z",
+  "lastRunAt": "2026-12-17T14:53:27.955Z",
+  "finishedAt": "2026-12-17T14:53:38.788Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -32,26 +32,25 @@
   ],
   "stats": {
     "sources": 28,
-    "ok": 23,
-    "failed": 5,
-    "fetched": 449,
-    "filtered": 264,
-    "deduped": 261,
-    "kept": 261,
-    "new": 47,
-    "pushed": 0,
-    "pending": 100,
-    "digestDue": false,
+    "ok": 24,
+    "failed": 4,
+    "fetched": 481,
+    "filtered": 285,
+    "deduped": 280,
+    "kept": 280,
+    "new": 61,
+    "pushed": 10,
+    "pending": 90,
+    "digestDue": true,
     "firstRun": false
   },
   "sources": [
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
+      "id": "openai",
+      "name": "OpenAI News",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      "status": "ok",
+      "count": 30
     },
     {
       "id": "techcrunch-ai",
@@ -61,8 +60,23 @@
       "count": 20
     },
     {
-      "id": "openai",
-      "name": "OpenAI News",
+      "id": "anthropic",
+      "name": "Anthropic News",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 404"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
       "lang": "en",
       "status": "ok",
       "count": 30
@@ -73,21 +87,6 @@
       "lang": "en",
       "status": "ok",
       "count": 10
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 30
-    },
-    {
-      "id": "anthropic",
-      "name": "Anthropic News",
-      "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Status code 404"
     },
     {
       "id": "venturebeat-ai",
@@ -111,13 +110,6 @@
       "status": "error",
       "count": 0,
       "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
-    },
-    {
-      "id": "hn-ai",
-      "name": "Hacker News · AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
     },
     {
       "id": "ifanr",
@@ -163,18 +155,18 @@
       "count": 10
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "lang": "zh",
-      "status": "ok",
-      "count": 10
-    },
-    {
       "id": "nvidia-genai",
       "name": "NVIDIA Generative AI Blog",
       "lang": "en",
       "status": "ok",
       "count": 30
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中国",
+      "lang": "zh",
+      "status": "ok",
+      "count": 20
     },
     {
       "id": "marktechpost",
@@ -205,18 +197,11 @@
       "count": 10
     },
     {
-      "id": "infoq-cn",
-      "name": "InfoQ 中国",
-      "lang": "zh",
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
       "status": "ok",
       "count": 20
-    },
-    {
-      "id": "bilibili-hot",
-      "name": "Bilibili 热搜",
-      "lang": "zh",
-      "status": "ok",
-      "count": 50
     },
     {
       "id": "tiktok-openai",
@@ -226,11 +211,25 @@
       "count": 12
     },
     {
+      "id": "bilibili-hot",
+      "name": "Bilibili 热搜",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
       "id": "juejin",
       "name": "稀土掘金",
       "lang": "zh",
       "status": "ok",
       "count": 20
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "lang": "zh",
+      "status": "ok",
+      "count": 10
     },
     {
       "id": "douyin-hot",
@@ -244,7 +243,7 @@
       "name": "钛媒体",
       "lang": "zh",
       "status": "ok",
-      "count": 17
+      "count": 19
     }
   ]
 }
