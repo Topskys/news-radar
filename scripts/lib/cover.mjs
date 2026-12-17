@@ -6,6 +6,7 @@ const NEGATIVE_TTL_MS = 24 * 60 * 60 * 1000;
 const CACHE_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 const PAGE_USER_AGENT =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const SKIP_COVER_HOST = /(?:^|\.)(?:x\.com|twitter\.com)$/i;
 
 const TRACKING_IMAGE =
   /(?:feedburner|feedproxy|doubleclick|googlesyndication|scorecardresearch|quantserve|google-analytics|facebook\.com\/tr)/i;
@@ -320,6 +321,7 @@ export async function enrichCoverImages(
   for (const item of items) {
     if (item.image) continue;
     if (skipSourceIds.has(item.sourceId)) continue;
+    if (SKIP_COVER_HOST.test(hostOf(item.link))) continue;
 
     const cached = cache[item.id];
     if (cached && typeof cached === 'object') {

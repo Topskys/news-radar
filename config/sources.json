@@ -255,6 +255,550 @@
       "lang": "zh",
       "category": "行业资讯",
       "enabled": true
+    },
+    {
+      "id": "baoyu-blog",
+      "name": "宝玉的分享",
+      "url": "https://baoyu.io/feed.xml",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "ruanyifeng",
+      "name": "阮一峰的网络日志",
+      "url": "http://feeds.feedburner.com/ruanyifeng",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "meituan-tech",
+      "name": "美团技术团队",
+      "url": "https://tech.meituan.com/feed/",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "supertechfans",
+      "name": "SuperTechFans",
+      "url": "https://www.supertechfans.com/cn/index.xml",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "juejin-weekly",
+      "name": "掘金本周最热",
+      "url": "https://rsshub.bestblogs.dev/juejin/trending/all/weekly",
+      "lang": "zh",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-lijigang-com",
+      "name": "李继刚(@lijigang_com)",
+      "url": "https://api.xgo.ing/rss/user/ca2fa444b6ea4b8b974fe148056e497a",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-dotey",
+      "name": "宝玉(@dotey)",
+      "url": "https://api.xgo.ing/rss/user/97f1484ae48c430fbbf3438099743674",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-op7418",
+      "name": "歸藏(guizang.ai)(@op7418)",
+      "url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-imxiaohu",
+      "name": "小互(@imxiaohu)",
+      "url": "https://api.xgo.ing/rss/user/74e542992cf7441390c708f5601071d4",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-vista8",
+      "name": "向阳乔木(@vista8)",
+      "url": "https://api.xgo.ing/rss/user/9de19c78f7454ad08c956c1a00d237fe",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-pmbackttfuture",
+      "name": "AI产品黄叔(@PMbackttfuture)",
+      "url": "https://api.xgo.ing/rss/user/5b632b7fba274f62928cdcc9d3db4c5e",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-idoubicc",
+      "name": "idoubi(@idoubicc)",
+      "url": "https://api.xgo.ing/rss/user/3d72acd51d21414ea39871fc01982a65",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-vikingmute",
+      "name": "Viking(@vikingmute)",
+      "url": "https://api.xgo.ing/rss/user/aab44cb2665a49258cd81f63b0b55192",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-geekbb",
+      "name": "Geek(@geekbb)",
+      "url": "https://api.xgo.ing/rss/user/9cb3b60e689e4445a7fbdfd0be144126",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-hitw93",
+      "name": "Tw93(@HiTw93)",
+      "url": "https://api.xgo.ing/rss/user/665fc88440fd4436acbc2e630d824926",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-yangyixxxx",
+      "name": "Yangyi(@Yangyixxxx)",
+      "url": "https://api.xgo.ing/rss/user/66c40de71a9842fda4853b7d9d1d20da",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-hidecloud",
+      "name": "hidecloud(@hidecloud)",
+      "url": "https://api.xgo.ing/rss/user/23d41992b29340788aa3d09d8364c5f5",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-catwu",
+      "name": "cat(@_catwu)",
+      "url": "https://api.xgo.ing/rss/user/66a6b39ddcfa42e39621e0ab293c1bdd",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-shao-meng",
+      "name": "meng shao(@shao__meng)",
+      "url": "https://api.xgo.ing/rss/user/48aae530e0bf413aa7d44380f418e2e3",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-ericjing-ai",
+      "name": "Eric Jing(@ericjing_ai)",
+      "url": "https://api.xgo.ing/rss/user/ddfdcdd4e390495c942f0b5da62af0fb",
+      "lang": "zh",
+      "category": "行业资讯",
+      "enabled": true
+    },
+    {
+      "id": "x-alibaba-qwen",
+      "name": "Qwen(@Alibaba_Qwen)",
+      "url": "https://api.xgo.ing/rss/user/80032d016d654eb4afe741ff34b7643d",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-deepseek-ai",
+      "name": "DeepSeek(@deepseek_ai)",
+      "url": "https://api.xgo.ing/rss/user/68b610deb24b47ae9a236811563cda86",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-txhunyuan",
+      "name": "Hunyuan(@TXhunyuan)",
+      "url": "https://api.xgo.ing/rss/user/6e8e7b42cb434818810f87bcf77d86fb",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-skywork-ai",
+      "name": "Skywork(@Skywork_ai)",
+      "url": "https://api.xgo.ing/rss/user/6d7d398dd80b48d79669c92745d32cf6",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-kling-ai",
+      "name": "Kling AI(@Kling_ai)",
+      "url": "https://api.xgo.ing/rss/user/564237c3de274d58a04f064920817888",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-hailuo-ai",
+      "name": "Hailuo AI (MiniMax)(@Hailuo_AI)",
+      "url": "https://api.xgo.ing/rss/user/e65b5e59fcb544918c1ba17f5758f0f8",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-fishaudio",
+      "name": "Fish Audio(@FishAudio)",
+      "url": "https://api.xgo.ing/rss/user/4900b3dcd592424687582ff9e0f148ea",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-hey-im-monica",
+      "name": "Monica_IM(@hey_im_monica)",
+      "url": "https://api.xgo.ing/rss/user/5d749cc613ec4069bb2a47334739e1b6",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-dify-ai",
+      "name": "Dify(@dify_ai)",
+      "url": "https://api.xgo.ing/rss/user/0be252fedbe84ad7bea21be44b18da89",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-jinaai",
+      "name": "Jina AI(@JinaAI_)",
+      "url": "https://api.xgo.ing/rss/user/f510f6e7eecf456ca7e2895a46752888",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-milvusio",
+      "name": "Milvus(@milvusio)",
+      "url": "https://api.xgo.ing/rss/user/424e67b19eed4500b7a440976bbd2ade",
+      "lang": "zh",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-drfeifei",
+      "name": "Fei-Fei Li(@drfeifei)",
+      "url": "https://api.xgo.ing/rss/user/a4bfe44bfc0d4c949da21ebd3f5f42a5",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-justinlin610",
+      "name": "Junyang Lin(@JustinLin610)",
+      "url": "https://api.xgo.ing/rss/user/082097117b4543e9a741cd2580f936d3",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-huybery",
+      "name": "Binyuan Hui(@huybery)",
+      "url": "https://api.xgo.ing/rss/user/f54b2b40185943ce8f48a880110b7bc2",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-drjimfan",
+      "name": "Jim Fan(@DrJimFan)",
+      "url": "https://api.xgo.ing/rss/user/c6cfe7c0d6b74849997073233fdea840",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-jerryjliu0",
+      "name": "Jerry Liu(@jerryjliu0)",
+      "url": "https://api.xgo.ing/rss/user/b3d904c0d7c446558ef3a1e7f2eb362b",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-lilianweng",
+      "name": "Lilian Weng(@lilianweng)",
+      "url": "https://api.xgo.ing/rss/user/a8f7e2238039461cbc8bf55f5f194498",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-andrewyng",
+      "name": "Andrew Ng(@AndrewYNg)",
+      "url": "https://api.xgo.ing/rss/user/08b5488b20bc437c8bfc317a52e5c26d",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "youtube-hungyilee",
+      "name": "Hung-yi Lee",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2ggjtuuWvxrHHHiaDH1dlQ",
+      "lang": "en",
+      "category": "技术前沿",
+      "enabled": true
+    },
+    {
+      "id": "x-openai",
+      "name": "OpenAI(@OpenAI)",
+      "url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-openaidevs",
+      "name": "OpenAI Developers(@OpenAIDevs)",
+      "url": "https://api.xgo.ing/rss/user/971dc1fc90da449bac23e5fad8a33d55",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-chatgptapp",
+      "name": "ChatGPT(@ChatGPTapp)",
+      "url": "https://api.xgo.ing/rss/user/f7992687b8d74b14bf2341eb3a0a5ec4",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-anthropicai",
+      "name": "Anthropic(@AnthropicAI)",
+      "url": "https://api.xgo.ing/rss/user/fc28a211471b496682feff329ec616e5",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-claudeai",
+      "name": "Claude(@claudeai)",
+      "url": "https://api.xgo.ing/rss/user/01f60d63a61b44d692cc35c7feb0b4a4",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-googleai",
+      "name": "Google AI(@GoogleAI)",
+      "url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-googledeepmind",
+      "name": "Google DeepMind(@GoogleDeepMind)",
+      "url": "https://api.xgo.ing/rss/user/a99538443a484fcc846bdcc8f50745ec",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-geminiapp",
+      "name": "Google Gemini App(@GeminiApp)",
+      "url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-xai",
+      "name": "xAI(@xai)",
+      "url": "https://api.xgo.ing/rss/user/3953aa71e87a422eb9d7bf6ff1c7c43e",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-huggingface",
+      "name": "Hugging Face(@huggingface)",
+      "url": "https://api.xgo.ing/rss/user/fc16750ce50741f1b1f05ea1fb29436f",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-nvidiaai",
+      "name": "NVIDIA AI(@NVIDIAAI)",
+      "url": "https://api.xgo.ing/rss/user/05f1492e43514dc3862a076d3697c390",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-aiatmeta",
+      "name": "AI at Meta(@AIatMeta)",
+      "url": "https://api.xgo.ing/rss/user/ef7c70f9568d45f4915169fef4ce90b4",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-msftresearch",
+      "name": "Microsoft Research(@MSFTResearch)",
+      "url": "https://api.xgo.ing/rss/user/61f4b78554fb4b8fa5653ec5d924d15a",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-groqinc",
+      "name": "Groq Inc(@GroqInc)",
+      "url": "https://api.xgo.ing/rss/user/771b32075fe54a83bdb6966de9647b4f",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-cursor-ai",
+      "name": "Cursor(@cursor_ai)",
+      "url": "https://api.xgo.ing/rss/user/5287b4e0e13a4ab7ab7b1d56f9d88960",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-windsurf-ai",
+      "name": "Windsurf(@windsurf_ai)",
+      "url": "https://api.xgo.ing/rss/user/4a8273800ed34a069eecdb6c5c1b9ccf",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-boltdotnew",
+      "name": "bolt.new(@boltdotnew)",
+      "url": "https://api.xgo.ing/rss/user/760ab7cd9708452c9ce1f9144b92a430",
+      "lang": "en",
+      "category": "厂商动态",
+      "enabled": true
+    },
+    {
+      "id": "x-langchainai",
+      "name": "LangChain(@LangChainAI)",
+      "url": "https://api.xgo.ing/rss/user/862fee50a745423c87e2633b274caf1d",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-llama-index",
+      "name": "LlamaIndex(@llama_index)",
+      "url": "https://api.xgo.ing/rss/user/67e259bd5be544ce84bbc867eace54c2",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-ollama",
+      "name": "ollama(@ollama)",
+      "url": "https://api.xgo.ing/rss/user/6326c63a2dfa445bbde88bea0c3112c2",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-firecrawl-dev",
+      "name": "Firecrawl(@firecrawl_dev)",
+      "url": "https://api.xgo.ing/rss/user/c04abb206bbf4f91b22795024d6c0614",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-browser-use",
+      "name": "Browser Use(@browser_use)",
+      "url": "https://api.xgo.ing/rss/user/b8d7530f0b294405825013bbc1cc198f",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-openrouterai",
+      "name": "OpenRouter(@OpenRouterAI)",
+      "url": "https://api.xgo.ing/rss/user/e503a90c035c4b1d8f8dd34907d15bf4",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-aisdk",
+      "name": "AI SDK(@aisdk)",
+      "url": "https://api.xgo.ing/rss/user/22af005b21ec45b1a4503acca777b7f0",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-deeplearningai",
+      "name": "DeepLearning.AI(@DeepLearningAI)",
+      "url": "https://api.xgo.ing/rss/user/42e6b4901b97498eab2ab64c07d56177",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-github",
+      "name": "GitHub(@github)",
+      "url": "https://api.xgo.ing/rss/user/fa5b15f68a2e4df1ab301e26a4ab9190",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-figma",
+      "name": "Figma(@figma)",
+      "url": "https://api.xgo.ing/rss/user/f8a106a09a7d404fb8de7eb0c5ddd2a2",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-notionhq",
+      "name": "Notion(@NotionHQ)",
+      "url": "https://api.xgo.ing/rss/user/f97a26863aec4425b021720d4f8e4ede",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
+    },
+    {
+      "id": "x-notebooklm",
+      "name": "NotebookLM(@NotebookLM)",
+      "url": "https://api.xgo.ing/rss/user/221a88341acb475db221a12fed8208d0",
+      "lang": "en",
+      "category": "产品应用",
+      "enabled": true
     }
   ]
 }
