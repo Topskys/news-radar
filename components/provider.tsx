@@ -9,8 +9,8 @@ export function Provider({ children }: { children: ReactNode }) {
       search={{ SearchDialog }}
       i18n={{
         translations: {
-          'Search(search trigger)': '搜索 / AI 问答',
-          'Search(search dialog)': '搜索 / AI 问答',
+          'Search(search trigger)': 'Search',
+          'Search(search dialog)': 'Search',
         },
       }}
     >
