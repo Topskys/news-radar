@@ -23,16 +23,23 @@ type TavilyResponse = {
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const API_KEY = process.env.NEXT_PUBLIC_TAVILY_API_KEY || '';
 
-/** 从聚合脚本生成的 meta.json 读取已订阅源域名。 */
-export async function getSubscribedDomains(): Promise<string[]> {
-  try {
-    const response = await fetch(`${BASE_PATH}/data/meta.json`);
-    if (!response.ok) return [];
-    const meta = (await response.json()) as { domains?: string[] };
-    return meta.domains || [];
-  } catch {
-    return [];
+let domainsPromise: Promise<string[]> | null = null;
+
+/** 从聚合脚本生成的 meta.json 读取已订阅源域名；首次真正发起 AI 搜索时再懒加载并缓存。 */
+export function getSubscribedDomains(): Promise<string[]> {
+  if (!domainsPromise) {
+    domainsPromise = fetch(`${BASE_PATH}/data/meta.json`)
+      .then(async (response) => {
+        if (!response.ok) return [];
+        const meta = (await response.json()) as { domains?: string[] };
+        return meta.domains || [];
+      })
+      .catch(() => {
+        domainsPromise = null;
+        return [];
+      });
   }
+  return domainsPromise;
 }
 
 /** 调用 Tavily Search：优先匹配订阅源，失败时抛出可直接展示的错误。 */

@@ -51,18 +51,11 @@ export default function DefaultSearchDialog(props: SharedProps) {
     getPreferenceSnapshot,
     getServerPreferenceSnapshot,
   );
-  const [domains, setDomains] = useState<string[]>([]);
   const [aiLoading, setAiLoading] = useState(false);
   const [aiAnswer, setAiAnswer] = useState('');
   const [aiResults, setAiResults] = useState<TavilyResult[]>([]);
   const [aiError, setAiError] = useState('');
   const requestId = useRef(0);
-
-  useEffect(() => {
-    getSubscribedDomains()
-      .then(setDomains)
-      .catch(() => setDomains([]));
-  }, []);
 
   function toggleAi(enabled: boolean) {
     try {
@@ -113,6 +106,7 @@ export default function DefaultSearchDialog(props: SharedProps) {
       setAiResults([]);
 
       try {
+        const domains = await getSubscribedDomains();
         const data = await searchTavily(current, domains);
         if (id !== requestId.current) return;
         setAiAnswer(data.answer);
@@ -129,7 +123,7 @@ export default function DefaultSearchDialog(props: SharedProps) {
       clearTimeout(timer);
       if (id === requestId.current) requestId.current += 1;
     };
-  }, [props.open, aiEnabled, search.search, domains]);
+  }, [props.open, aiEnabled, search.search]);
 
   return (
     <SearchDialog {...search} {...props}>

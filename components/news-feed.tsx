@@ -125,7 +125,7 @@ function FilterGroup({
 }
 
 export default function NewsFeed() {
-  const { data, loading, error } = useNewsData();
+  const { data, loading, error } = useNewsData({ includeMeta: false });
   const [historyOpen, setHistoryOpen] = useState(false);
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
@@ -612,7 +612,7 @@ export default function NewsFeed() {
         <div className="mt-6 grid grid-cols-2 items-start gap-4">
           {displayedColumns.map((column, columnIndex) => (
             <div key={columnIndex} className="flex min-w-0 flex-col gap-4">
-              {column.map((item) => (
+              {column.map((item, index) => (
                 <NewsCard
                   key={item.id}
                   item={item}
@@ -620,6 +620,7 @@ export default function NewsFeed() {
                   favorite={favoriteIds.has(item.id)}
                   onToggleFavorite={toggleFavorite}
                   onOpen={recordRead}
+                  priority={index < 2}
                 />
               ))}
             </div>
@@ -628,7 +629,7 @@ export default function NewsFeed() {
       ) : (
         !loading && (
           <div className="mt-6 flex w-full flex-col gap-4">
-            {displayed.map((item) => (
+            {displayed.map((item, index) => (
               <NewsCard
                 key={item.id}
                 item={item}
@@ -636,6 +637,7 @@ export default function NewsFeed() {
                 favorite={favoriteIds.has(item.id)}
                 onToggleFavorite={toggleFavorite}
                 onOpen={recordRead}
+                priority={index < 2}
               />
             ))}
           </div>

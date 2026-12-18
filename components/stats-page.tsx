@@ -79,7 +79,25 @@ export default function StatsPage() {
       )}
 
       {loading ? (
-        <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>
+        <div className="mt-6 space-y-4" role="status" aria-label="正在加载统计数据">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {Array.from({ length: 4 }).map((_, index) => (
+              <div
+                key={index}
+                className="h-[88px] animate-pulse rounded-xl border border-fd-border bg-fd-card"
+              />
+            ))}
+          </div>
+          <div className="grid gap-4 lg:grid-cols-2">
+            {Array.from({ length: 2 }).map((_, index) => (
+              <div
+                key={index}
+                className="h-56 animate-pulse rounded-xl border border-fd-border bg-fd-card"
+              />
+            ))}
+          </div>
+          <span className="sr-only">加载中…</span>
+        </div>
       ) : (
         <div className="mt-6">
           <NewsStats

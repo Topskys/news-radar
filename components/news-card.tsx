@@ -3,7 +3,15 @@
 import { useState } from 'react';
 import { cleanSummary, formatTime, type LayoutMode, type NewsItem } from '@/lib/news-data';
 
-function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
+function NewsCover({
+  item,
+  layout,
+  priority,
+}: {
+  item: NewsItem;
+  layout: LayoutMode;
+  priority?: boolean;
+}) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
@@ -28,7 +36,8 @@ function NewsCover({ item, layout }: { item: NewsItem; layout: LayoutMode }) {
       <img
         src={image}
         alt={item.title}
-        loading="lazy"
+        loading={priority ? 'eager' : 'lazy'}
+        fetchPriority={priority ? 'high' : 'auto'}
         decoding="async"
         referrerPolicy="no-referrer"
         className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
@@ -47,12 +56,14 @@ export function NewsCard({
   favorite,
   onToggleFavorite,
   onOpen,
+  priority,
 }: {
   item: NewsItem;
   layout: LayoutMode;
   favorite: boolean;
   onToggleFavorite: (id: string) => void;
   onOpen: (item: NewsItem) => void;
+  priority?: boolean;
 }) {
   const hasImage = Boolean(item.image?.trim());
   const summary = cleanSummary(item.summary);
@@ -63,7 +74,7 @@ export function NewsCard({
         layout === 'list' ? 'sm:flex-row' : ''
       }`}
     >
-      <NewsCover item={item} layout={layout} />
+      <NewsCover item={item} layout={layout} priority={priority} />
       <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span

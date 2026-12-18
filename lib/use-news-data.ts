@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { BASE_PATH, type FeedData, type NewsMeta } from './news-data';
 
-export function useNewsData() {
+export function useNewsData({ includeMeta = true }: { includeMeta?: boolean } = {}) {
   const [data, setData] = useState<FeedData>({ updatedAt: '', items: [] });
   const [meta, setMeta] = useState<NewsMeta | null>(null);
   const [loading, setLoading] = useState(true);
@@ -26,19 +26,21 @@ export function useNewsData() {
         if (!cancelled) setLoading(false);
       });
 
-    fetch(`${BASE_PATH}/data/meta.json`)
-      .then((response) => (response.ok ? (response.json() as Promise<NewsMeta>) : null))
-      .then((payload) => {
-        if (!cancelled && payload) setMeta(payload);
-      })
-      .catch(() => {
-        // 统计数据加载失败不影响资讯流展示。
-      });
+    if (includeMeta) {
+      fetch(`${BASE_PATH}/data/meta.json`)
+        .then((response) => (response.ok ? (response.json() as Promise<NewsMeta>) : null))
+        .then((payload) => {
+          if (!cancelled && payload) setMeta(payload);
+        })
+        .catch(() => {
+          // 统计数据加载失败不影响资讯流展示。
+        });
+    }
 
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [includeMeta]);
 
   return { data, meta, loading, error };
 }

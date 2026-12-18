@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { formatHistoryDate, formatTime, type HistoryEntry, type NewsItem } from '@/lib/news-data';
 
@@ -98,17 +98,15 @@ export function NewsHistoryDialog({
     };
   }, [open, handleClose]);
 
-  const groups = useMemo(() => {
-    const now = new Date();
-    const grouped = new Map<string, HistoryEntry[]>();
-    for (const entry of entries) {
-      const label = formatHistoryDate(entry.readAt, now);
-      const list = grouped.get(label);
-      if (list) list.push(entry);
-      else grouped.set(label, [entry]);
-    }
-    return [...grouped.entries()].map(([label, items]) => ({ label, items }));
-  }, [entries]);
+  const now = new Date();
+  const grouped = new Map<string, HistoryEntry[]>();
+  for (const entry of entries) {
+    const label = formatHistoryDate(entry.readAt, now);
+    const list = grouped.get(label);
+    if (list) list.push(entry);
+    else grouped.set(label, [entry]);
+  }
+  const groups = [...grouped.entries()].map(([label, items]) => ({ label, items }));
 
   if (!open) return null;
 
