@@ -8,13 +8,28 @@ export function BackToTop() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    let frame = 0;
+    let shown = false;
+
+    function update() {
+      frame = 0;
+      const next = window.scrollY > SHOW_AFTER;
+      if (next === shown) return;
+      shown = next;
+      setVisible(next);
+    }
+
     function handleScroll() {
-      setVisible(window.scrollY > SHOW_AFTER);
+      if (frame) return;
+      frame = window.requestAnimationFrame(update);
     }
 
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
   }, []);
 
   function scrollToTop() {
@@ -30,7 +45,7 @@ export function BackToTop() {
       title="回到顶部"
       tabIndex={visible ? 0 : -1}
       aria-hidden={!visible}
-      className={`fixed right-4 bottom-6 z-50 inline-flex size-10 items-center justify-center rounded-full border border-fd-border bg-fd-background/80 text-fd-muted-foreground shadow-lg backdrop-blur transition-[opacity,transform,visibility] duration-200 hover:border-fd-primary/50 hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:right-6 ${
+      className={`fixed right-4 bottom-[max(1.5rem,calc(env(safe-area-inset-bottom)+1rem))] z-50 inline-flex size-11 items-center justify-center rounded-full border border-fd-border bg-fd-background/80 text-fd-muted-foreground shadow-lg backdrop-blur transition-[opacity,transform,visibility] duration-200 hover:border-fd-primary/50 hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100 sm:right-6 sm:size-10 ${
         visible
           ? 'visible translate-y-0 opacity-100'
           : 'invisible translate-y-2 opacity-0 pointer-events-none'
