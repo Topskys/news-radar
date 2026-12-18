@@ -30,11 +30,13 @@ export default function StatsPage() {
             {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
           </p>
         </div>
-        <div className="flex w-full items-center gap-2 sm:w-auto">
+        <div className="flex w-full items-center gap-1 sm:w-auto">
           <button
             type="button"
             onClick={() => setHistoryOpen(true)}
-            className="inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-fd-border bg-fd-background px-3 py-2 text-xs font-medium text-fd-muted-foreground shadow-sm transition-colors hover:border-fd-primary/50 hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:flex-none sm:px-4"
+            aria-label="阅读历史"
+            title="阅读历史"
+            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
           >
             <svg
               viewBox="0 0 24 24"
@@ -43,12 +45,11 @@ export default function StatsPage() {
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-3.5 shrink-0"
+              className="size-4"
               aria-hidden="true"
             >
               <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
             </svg>
-            阅读历史
           </button>
           <a
             href={`${BASE_PATH}/`}
