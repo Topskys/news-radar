@@ -1347,11 +1347,591 @@
     "ea4919a9715d0952",
     "82e2ef08ecd121b5",
     "d0c14dbf5a76a849",
-    "d89c0cd582d77935"
+    "d89c0cd582d77935",
+    "a7e70000a67538ba",
+    "142f4f564c5eac5f",
+    "671adcbcd176b9ca",
+    "6f389c029baa4857",
+    "9fed25572fa896c3",
+    "d880af3e6fa9a366",
+    "f28d71712d01b650",
+    "b932eca5cb12ff73",
+    "d230e1c5528806e2",
+    "7b8762ea080fd3ca",
+    "7c9bfe096c1d111e",
+    "5a70edea08c4afb3",
+    "65f71ba51e660a85",
+    "142ec94c2db75344",
+    "a84efdbae6a8b182",
+    "5b3b3c4e6bc9e8a2",
+    "045fdb33ad7a49c3",
+    "523647a47b272400",
+    "950032bc732ff9e9",
+    "ed4304063ccf53d9",
+    "53d012aec995cb32",
+    "80677c0dc0c3c28a",
+    "6fe443be1907f374",
+    "5e87af19da13e532",
+    "89d1b34709e168cd",
+    "7c7b8a0b41908e10",
+    "228faa63bfe17f5b",
+    "1ce3200c6230620c",
+    "bdb03b6fb78a24c3",
+    "969abba400230066",
+    "b9f2c9f796e9eb56",
+    "0908b473865acbca",
+    "9378d2f2a84179d6",
+    "ceab9d7bf27f83b1",
+    "35280d21a9a7709e",
+    "1e81f7a864f175c4",
+    "f762fd57762508da",
+    "a4648ca34c5734cf",
+    "b71de0ee46b53b51"
   ],
-  "lastRunAt": "2026-12-19T01:50:07.804Z",
+  "lastRunAt": "2026-12-19T06:16:31.266Z",
   "lastPushAt": "2026-12-18T18:34:15.926Z",
   "pending": [
+    {
+      "id": "a7e70000a67538ba",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
+      "summary": "",
+      "image": "https://static001.infoq.cn/resource/image/58/fe/58yyff2dcf903526c5dfc2e18f454afe.jpg",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "142f4f564c5eac5f",
+      "title": "王小羽vs羽毛球机器人",
+      "link": "https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E7%BE%BDvs%E7%BE%BD%E6%AF%9B%E7%90%83%E6%9C%BA%E5%99%A8%E4%BA%BA",
+      "summary": "抖音热搜第 19 位 · 热度 7788262",
+      "image": "",
+      "sourceId": "douyin-hot",
+      "sourceName": "抖音热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T06:16:35.261Z",
+      "keywords": [
+        "机器人"
+      ]
+    },
+    {
+      "id": "671adcbcd176b9ca",
+      "title": "ChatGPT Skydive登陆Windows",
+      "link": "https://search.bilibili.com/all?keyword=ChatGPT%20Skydive%E7%99%BB%E9%99%86Windows",
+      "summary": "Bilibili 热搜第 33 位 · 热度 605067",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T06:16:34.600Z",
+      "keywords": [
+        "GPT"
+      ]
+    },
+    {
+      "id": "6f389c029baa4857",
+      "title": "AI冲击数学能转专业吗",
+      "link": "https://search.bilibili.com/all?keyword=AI%E5%86%B2%E5%87%BB%E6%95%B0%E5%AD%A6%E8%83%BD%E8%BD%AC%E4%B8%93%E4%B8%9A%E5%90%97",
+      "summary": "Bilibili 热搜第 35 位 · 热度 587070",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T06:16:34.600Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9fed25572fa896c3",
+      "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+      "link": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi Comments URL: https://news.ycombinator.com/item?id=50962000 Points: 1 # Comments: 0",
+      "image": "https://www.eff.org/files/banner_library/eff_tyawsh_web_banner_static_1200x600_01.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T05:56:50.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d880af3e6fa9a366",
+      "title": "官网下载 https://t.co/MRRHsOTxg5",
+      "link": "https://x.com/vista8/status/2134159856928227334",
+      "summary": "官网下载 sip.qiaomu.ai 💬0🔄0❤️0👀83 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-vista8",
+      "sourceName": "向阳乔木(@vista8)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T05:32:15.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f28d71712d01b650",
+      "title": "全部搞定了，两种 Mac 版、Windows 版本、Linux 版。 Mac 终端输入指令安装 brew install --cask joeseesun/tap/sip 还专门改造了剪藏插件，原...",
+      "link": "https://x.com/vista8/status/2134159666628452490",
+      "summary": "全部搞定了，两种 Mac 版、Windows 版本、Linux 版。 Mac 终端输入指令安装 brew install --cask joeseesun/tap/sip 还专门改造了剪藏插件，原生打通任意内容剪藏阅读。 向阳乔木@vista8 AllinOne 阅读软件 Sip 升级预告： 1. 设计新增精美新手引导、每日 AI 资讯播报。 2. 增加 Reddit /Ted/B站 订阅，支持本地音视频转写 3. 强化英语单词学习：句子语法分析、字幕单词收藏学习。 4. 订阅内容可根据阅读行为、喜好自动推荐 还有 X 书签同步、MCP强化等等。 下载地址见评论区 🔗 View Quoted",
+      "image": "https://pbs.twimg.com/media/HZ4OmtLbwAAGQHr.jpg",
+      "sourceId": "x-vista8",
+      "sourceName": "向阳乔木(@vista8)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T05:31:29.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b932eca5cb12ff73",
+      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "summary": "Article URL: https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development Comments URL: https://news.ycombinator.com/item?id=50961831 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T05:29:31.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d230e1c5528806e2",
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+      "summary": "Article URL: https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930 Comments URL: https://news.ycombinator.com/item?id=50961798 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T05:24:38.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7b8762ea080fd3ca",
+      "title": "Anthropic 刚刚发布了自己的编程语言 Rattle 并开源 它的语法、类型系统和标准库都照着 Rust 搞的 > 调试构建速度比 Rust 快 10 倍 > 从编辑到生成可执行文件不到 1...",
+      "link": "https://x.com/xiaohu/status/2134155298147565794",
+      "summary": "Anthropic 刚刚发布了自己的编程语言 Rattle 并开源 它的语法、类型系统和标准库都照着 Rust 搞的 > 调试构建速度比 Rust 快 10 倍 > 从编辑到生成可执行文件不到 100 毫秒 > 默认具备内存安全 > 精确到机器码的数学验证 Anthropic 的认为：当大部分代码由 AI来写的时候，人一行行审不过来，形式化验证会是让软件正确、安全的关键技术 Rattle 解决的核心痛点是：如何用数学逻辑100%证明一整套大型复杂软件绝对不会出错，同时又不牺牲运行速度和开发效率。 所以他们用 Lean 和 AnTT 写出来了已归还模拟版 x86 芯片与 Linux 系统。它的作",
+      "image": "",
+      "sourceId": "x-imxiaohu",
+      "sourceName": "小互(@imxiaohu)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T05:14:08.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7c9bfe096c1d111e",
+      "title": "哇 Cursor 支持 MacOS 的 Cloud agent 了 这个真的是想要的啊 看来我之前已经搁置的 Pro+ 帐号又可以用起来了，就是 Grok4.7 太让人难绷了 什么时候 4.8 来啊 ...",
+      "link": "https://x.com/vikingmute/status/2134153034766881087",
+      "summary": "哇 Cursor 支持 MacOS 的 Cloud agent 了 这个真的是想要的啊 看来我之前已经搁置的 Pro+ 帐号又可以用起来了，就是 Grok4.7 太让人难绷了 什么时候 4.8 来啊 赶快啊 云端才是未来 Grok Build@build We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.",
+      "image": "https://pbs.twimg.com/media/HZ4IRhKaAAA4ZPN.jpg",
+      "sourceId": "x-vikingmute",
+      "sourceName": "Viking(@vikingmute)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T05:05:08.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "5a70edea08c4afb3",
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reporte",
+      "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-2560-80.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T05:02:02.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "65f71ba51e660a85",
+      "title": "See live stats: https://t.co/RD6SCt8v0u",
+      "link": "https://x.com/OpenRouter/status/2134150799324283342",
+      "summary": "See live stats: openrouter.ai/prime-intellec… 💬0🔄0❤️0👀480 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-19T04:56:15.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "142ec94c2db75344",
+      "title": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直...",
+      "link": "https://x.com/op7418/status/2134150614682923480",
+      "summary": "OpenAI 的 Skydive 上线了 Windows 而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。 活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试 Your browser does not support the video tag. 🔗 View on Twitter 💬19🔄1❤️24👀4378📊19 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-op7418",
+      "sourceName": "歸藏(guizang.ai)(@op7418)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T04:55:31.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "a84efdbae6a8b182",
+      "title": "Read more:",
+      "link": "https://x.com/OpenRouter/status/2134146787988619545",
+      "summary": "Read more: Prime Intellect@PrimeIntellect Introducing INTELLECT-4 - natively trained as a RLM (recursive language model) + Long-horizon coding & knowledge work + Multi-agent orchestration + 284B total / 13B active parameters + Open weights MIT License Free in Prime Agent. Traces will help train INTE",
+      "image": "https://pbs.twimg.com/profile_images/1837605403359633411/Stj4eLIH_normal.jpg",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-19T04:40:19.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "5b3b3c4e6bc9e8a2",
+      "title": "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a ...",
+      "link": "https://x.com/OpenRouter/status/2134146781516882116",
+      "summary": "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code. Use it now on OpenRouter with both a paid ZDR option and a free option with data retained to improve the model. 💬6🔄6❤️24👀4403📊10 ⚡ ",
+      "image": "https://pbs.twimg.com/media/HZ4DL_zXgAALxNg.jpg",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-19T04:40:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "045fdb33ad7a49c3",
+      "title": "大事件 Robinhood 宣布支持用ChatGPT、Muse、Grok Bot 进行股票和虚拟货币交易 通过他们的 Trading MCP 服务器，允许约 3000 万美国客户直接在三款 AI...",
+      "link": "https://x.com/xiaohu/status/2134134061778272720",
+      "summary": "大事件 Robinhood 宣布支持用ChatGPT、Muse、Grok Bot 进行股票和虚拟货币交易 通过他们的 Trading MCP 服务器，允许约 3000 万美国客户直接在三款 AI 聊天机器人中研究投资、分析投资组合，并执行股票、期权和加密货币交易。 Robinhood 将安全机制分为两层——隔离账户（作为硬性资金上限）和逐笔交易审批门槛： ChatGPT和Muse被要求必须进行人工审核 但是Grok Bot用户可关闭审批，直接进行交易 Your browser does not support the video tag. 🔗 View on Twitter 💬8🔄1❤️",
+      "image": "",
+      "sourceId": "x-imxiaohu",
+      "sourceName": "小互(@imxiaohu)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:49:45.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "机器人"
+      ]
+    },
+    {
+      "id": "523647a47b272400",
+      "title": "详细：https://t.co/0rPowSrrMC",
+      "link": "https://x.com/xiaohu/status/2134134064433287304",
+      "summary": "详细：xiaohu.ai/article/robinh… 💬1🔄1❤️0👀782📊1 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-imxiaohu",
+      "sourceName": "小互(@imxiaohu)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:49:45.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "950032bc732ff9e9",
+      "title": "Salesforce 工程团队拆解 Agentforce 多 Agent 架构：照搬微服务拆法会让延迟翻倍，如何在智能、延迟与安全间划清边界 Salesforce 工程团队首席架构师 Stephen...",
+      "link": "https://x.com/shao__meng/status/2134134031914873073",
+      "summary": "Salesforce 工程团队拆解 Agentforce 多 Agent 架构：照搬微服务拆法会让延迟翻倍，如何在智能、延迟与安全间划清边界 Salesforce 工程团队首席架构师 Stephen Petschulat 复盘了 Agentforce 早期企业客户落地多 Agent 系统的实战教训。团队在客户现场频繁撞见两个极端：一边是照搬微服务思路过度拆分，直接把 5 秒的操作拖成 10 到 20 秒；另一边是把过多能力硬塞进同一个上下文窗口，养出臃肿的单体 Agent（实际项目里这种情况反而更常见），严重到 Salesforce 不得不派资深架构师驻场数周协助重构。 engineering",
+      "image": "https://pbs.twimg.com/media/HZ33kXSaEAAJ5yN.jpg",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:49:38.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "ed4304063ccf53d9",
+      "title": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响 Anthropic 联...",
+      "link": "https://x.com/dotey/status/2134132627342868947",
+      "summary": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响 Anthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthropic 已经在训练时有意放慢每代新模型在大模型研发上的进步。 两项措施的目标一样：让公开发布的 Claude 在这方面不明显超过 Opus 5.5。Anthropic 内部的研究模",
+      "image": "https://pbs.twimg.com/profile_images/2118416035359641600/XUNoqiP-_normal.jpg",
+      "sourceId": "x-dotey",
+      "sourceName": "宝玉(@dotey)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:44:03.000Z",
+      "keywords": [
+        "AI",
+        "大模型",
+        "Claude",
+        "机器学习"
+      ]
+    },
+    {
+      "id": "53d012aec995cb32",
+      "title": "Google Cloud Tech 拆解流式 Agent 3 条上下文治理方案：40 词滚动窗口砍掉 86% token，跨会话记忆压到 24 token 问题根源：把整段聊天记录塞进提示词，算不上...",
+      "link": "https://x.com/shao__meng/status/2134126789232587131",
+      "summary": "Google Cloud Tech 拆解流式 Agent 3 条上下文治理方案：40 词滚动窗口砍掉 86% token，跨会话记忆压到 24 token 问题根源：把整段聊天记录塞进提示词，算不上记忆策略 Scribant 每 2 秒接收一次实时语音转写，负责把口述想法变成 Google Calendar 日程、待办事项和 Jira 工单。原始做法在每次语音触发时都把完整转写历史发给模型，结果出现两个典型问题：上下文膨胀和无状态失忆。节目在对比了平铺提示词、朴素 RAG、开放知识图谱和 Memory Bank 四种记忆路线后，把上下文按「当前这一轮、当前会话、跨会话」拆成三层，在 60 分钟",
+      "image": "https://pbs.twimg.com/media/HZ3w_dya4AAXmJv.jpg",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:20:51.000Z",
+      "keywords": [
+        "Agent",
+        "RAG"
+      ]
+    },
+    {
+      "id": "80677c0dc0c3c28a",
+      "title": "最近很多朋友觉得 Codex Persistent 模式很好用。 这个模型需要主动开启，在设置中搜索pers，找到模块开启。 然后在对话框中输入 /per 会自动补全进入这个模式。 据说 to...",
+      "link": "https://x.com/vista8/status/2134126435975790669",
+      "summary": "最近很多朋友觉得 Codex Persistent 模式很好用。 这个模型需要主动开启，在设置中搜索pers，找到模块开启。 然后在对话框中输入 /per 会自动补全进入这个模式。 据说 token 消耗其实并不多，但 AI 探索发散空间更大，效果不赖。 💬15🔄0❤️10👀3231📊15 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZ3tnrEaAAArOCF.jpg",
+      "sourceId": "x-vista8",
+      "sourceName": "向阳乔木(@vista8)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:19:27.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6fe443be1907f374",
+      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "link": "https://www.tmtpost.com/8246158.html",
+      "summary": "何谓AI汽车，有了新的答案",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/84dcb78b877528632f2e6dc45e0bb3d4_1797650332.png",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:18:48.000Z",
+      "keywords": [
+        "AI",
+        "智能体"
+      ]
+    },
+    {
+      "id": "5e87af19da13e532",
+      "title": "宣传你给我好了宣传啊，是 GLM 5.3 $100，DeepSeek V4.1 Flash 1214 只有 $50。",
+      "link": "https://x.com/geekbb/status/2134123806528856454",
+      "summary": "宣传你给我好了宣传啊，是 GLM 5.3 $100，DeepSeek V4.1 Flash 1214 只有 $50。 Vercel Developers@vercel_dev Get up to $100 in tokens for $5/month. ✓ Zero data retention ✓ Runs in any coding agent ✓ Now available on Hobby vercel.com/changelog/toke… 🔗 View Quoted Tweet 💬3🔄0❤️9👀3336📊4 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZ3gOWVa4AAFjCV.png",
+      "sourceId": "x-geekbb",
+      "sourceName": "Geek(@geekbb)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T03:09:00.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "89d1b34709e168cd",
+      "title": "OpenCode 背后的团队 Anomaly 开源 Darkline：纯 Rust 免费原生 PDF 阅读编辑器，覆盖全桌面、Web 与 MCP，不塞 AI 功能却专为 Agent 造接口 https...",
+      "link": "https://x.com/shao__meng/status/2134119740599885902",
+      "summary": "OpenCode 背后的团队 Anomaly 开源 Darkline：纯 Rust 免费原生 PDF 阅读编辑器，覆盖全桌面、Web 与 MCP，不塞 AI 功能却专为 Agent 造接口 github.com/anomalyco/dark… # 产品态度：阅读器里零 AI 杂项，但所有能力原生开放给 Agent 现在不少 PDF 软件都在往界面里硬塞 AI 聊天侧边栏，而 Darkline 在 README 里直接亮明立场：「No AI features.」，客户端本身老老实实做好阅读与编辑体验。但与此同时，它把应用能做的每一项操作都做成了命令行指令（darkline，支持 --json 结",
+      "image": "https://pbs.twimg.com/media/HZ3qkYUaEAAC5n8.jpg",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T02:52:50.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "7c7b8a0b41908e10",
+      "title": "我去 Grok Build 给每个人分配了一台 Mac 虚拟机 现在能Grok Build 同时调度 macOS、Linux 和 Windows 上的多台 Cloud Agent 并行构建和测试",
+      "link": "https://x.com/xiaohu/status/2134119403574997484",
+      "summary": "我去 Grok Build 给每个人分配了一台 Mac 虚拟机 现在能Grok Build 同时调度 macOS、Linux 和 Windows 上的多台 Cloud Agent 并行构建和测试 Grok Build@build We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. Your browser",
+      "image": "https://pbs.twimg.com/profile_images/1970182748146180096/dhZeXi_X_normal.jpg",
+      "sourceId": "x-imxiaohu",
+      "sourceName": "小互(@imxiaohu)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T02:51:30.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "228faa63bfe17f5b",
+      "title": "A naturalistic study of AI goal drift across real-world goals",
+      "link": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
+      "summary": "Article URL: https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic Comments URL: https://news.ycombinator.com/item?id=50960759 Points: 4 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T02:42:11.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1ce3200c6230620c",
+      "title": "Meta's AI ambitions circle back to advertising",
+      "link": "https://www.axios.com/2026-12-19/meta-muse-ai-ad-targeting-privacy",
+      "summary": "Article URL: https://www.axios.com/2026-12-19/meta-muse-ai-ad-targeting-privacy Comments URL: https://news.ycombinator.com/item?id=50960651 Points: 3 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T02:29:41.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bdb03b6fb78a24c3",
+      "title": "Meta AI 眼镜续航工程揭秘：一切性能都是功耗，如何用微秒级跨设备 Perfetto、5000Hz 采样与机械臂抠出续航 Meta Tech Podcast 第 87 期「Everything ...",
+      "link": "https://x.com/shao__meng/status/2134111007341793329",
+      "summary": "Meta AI 眼镜续航工程揭秘：一切性能都是功耗，如何用微秒级跨设备 Perfetto、5000Hz 采样与机械臂抠出续航 Meta Tech Podcast 第 87 期「Everything is Power: Battery Life Engineering for AI Glasses」由 Pascal Hartig 主持，请来 Meta 可穿戴设备开发者工具与性能工程团队的两位工程师 Rey 和 Dmitrii，系统聊透了 AI 眼镜在软件层面怎么做续航工程。Dmitrii 在结尾说出了 AI 眼睛的核心指标：内存是功耗，延迟是功耗，渲染是功耗，一切性能指标本质上都是功耗指标。 e",
+      "image": "https://pbs.twimg.com/media/HZ3io4jbsAA9ck9.jpg",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T02:18:08.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "969abba400230066",
+      "title": "一款免费、免注册、主打内置 AI Agent 的桌面浏览器 Kaze。 直接复用登录状态去自动操作网页、导出数据或发内容。 来自 卡比卡比 @jakevin 作品，前几天看他线下演示，实在太强了。...",
+      "link": "https://x.com/vista8/status/2134110434987024685",
+      "summary": "一款免费、免注册、主打内置 AI Agent 的桌面浏览器 Kaze。 直接复用登录状态去自动操作网页、导出数据或发内容。 来自 卡比卡比 @jakevin 作品，前几天看他线下演示，实在太强了。 完全基于 Chromium，做了相当多 Agent 友好的优化，能自动根据你的网页浏览行为生成 Skill。 用上就是赚到，开源地址见评论区 💬35🔄2❤️43👀5645📊43 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZ3hJ3JbgAEJzyD.jpg",
+      "sourceId": "x-vista8",
+      "sourceName": "向阳乔木(@vista8)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T02:15:52.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "b9f2c9f796e9eb56",
+      "title": "Gamedev.js Weekly versus AI",
+      "link": "https://end3r.com/blog/gamedevjs-weekly-ai",
+      "summary": "Article URL: https://end3r.com/blog/gamedevjs-weekly-ai Comments URL: https://news.ycombinator.com/item?id=50960540 Points: 2 # Comments: 1",
+      "image": "https://end3r.com/blog/media/gamedevjs-weekly.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T02:15:31.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0908b473865acbca",
+      "title": "Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。 如果你不想一直开 Orchest...",
+      "link": "https://x.com/dotey/status/2134109507827511644",
+      "summary": "Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。 如果你不想一直开 Orchestrator，也可以主对话直接选 Gemini 4 Neon，在提示词里明确要求它把子任务委派给指定使用 Helium 的 Subagent。 官方介绍： > 在单次执行轨迹的推进过程中，Orchestrator 在 Carbon 和 Gemini 4 Hydrogen 之间采用动态、双向的协同方式。例如，Carbon 可以先在只读阶段探索依赖关系、厘清模糊之处，并构建带有明确重规划触发条件的具体计划",
+      "image": "",
+      "sourceId": "x-dotey",
+      "sourceName": "宝玉(@dotey)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T02:12:11.000Z",
+      "keywords": [
+        "Gemini",
+        "Agent"
+      ]
+    },
+    {
+      "id": "9378d2f2a84179d6",
+      "title": "Democrats' AI Plans",
+      "link": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "summary": "Article URL: https://www.electoral-vote.com/evp2026/Items/Dec18-4.html Comments URL: https://news.ycombinator.com/item?id=50960407 Points: 6 # Comments: 1",
+      "image": "https://www.electoral-vote.com/evp2026/Senate/FB_Pngs/Dec18.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T02:00:05.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ceab9d7bf27f83b1",
+      "title": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection,...",
+      "link": "https://x.com/GeminiApp/status/2134104112803488137",
+      "summary": "Gemini Helium is rolling out globally to users on web, mobile, and desktop via Auto model selection, and for Google AI Plus, Pro, and Ultra subscribers in the model menu. Try Helium on your next chat or task in Gemini: gemini.google.com 💬6🔄2❤️46👀11407📊11 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-geminiapp",
+      "sourceName": "Google Gemini App(@GeminiApp)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-19T01:50:44.000Z",
+      "keywords": [
+        "AI",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "35280d21a9a7709e",
+      "title": "Your cat runs the house. Gemini runs the paperwork 🐈 Start a task with Gemini Helium to pull vet r...",
+      "link": "https://x.com/GeminiApp/status/2134103938714804496",
+      "summary": "Your cat runs the house. Gemini runs the paperwork 🐈 Start a task with Gemini Helium to pull vet records from your inbox, compare pet insurance plans, and, with your permission, fill in the enrollment details in your browser before handing it back to you to finish. 💬27🔄18❤️246👀26782📊52 ⚡ Powere",
+      "image": "",
+      "sourceId": "x-geminiapp",
+      "sourceName": "Google Gemini App(@GeminiApp)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-19T01:50:03.000Z",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Gemini"
+      ]
+    },
     {
       "id": "79e86581dd116038",
       "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
@@ -1367,6 +1947,36 @@
         "AI",
         "GPT",
         "OpenAI"
+      ]
+    },
+    {
+      "id": "1e81f7a864f175c4",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 325 # Comments: 286",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f762fd57762508da",
+      "title": "刚刚看到谷歌把模型名 4 给拿掉了，现在变成了Gemini Neon、Gemini Carbon、Gemini Helium、Gemini Hydrogen。 经过一夜的发酵，Helium 毁誉参半...",
+      "link": "https://x.com/geekbb/status/2134100150851346809",
+      "summary": "刚刚看到谷歌把模型名 4 给拿掉了，现在变成了Gemini Neon、Gemini Carbon、Gemini Helium、Gemini Hydrogen。 经过一夜的发酵，Helium 毁誉参半，我也没有用出个区别，叫 Hydrogen 的平替？或者有一丁点提升，反正我感受不到。 💬11🔄0❤️5👀6131📊10 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZ3Lu4xacAAe1UR.jpg",
+      "sourceId": "x-geekbb",
+      "sourceName": "Geek(@geekbb)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-19T01:35:00.000Z",
+      "keywords": [
+        "Gemini"
       ]
     },
     {
@@ -1413,6 +2023,22 @@
       "publishedAt": "2026-12-19T01:20:00.000Z",
       "keywords": [
         "机器人"
+      ]
+    },
+    {
+      "id": "a4648ca34c5734cf",
+      "title": "Annual @latentspacepod starring @hwchase17 and @j_schottenstein on the State of Agent Engineering! ⬇...",
+      "link": "https://x.com/LangChain/status/2134095963396723143",
+      "summary": "Annual @latentspacepod starring @hwchase17 and @j_schottenstein on the State of Agent Engineering! ⬇️ Latent.Space@latentspacepod 🆕 The State of Agent Engineering our annual @LangChain pod with CEO @hwchase17 & COO @j_schottenstein - now as a $3B unicorn! �youtu.be/SX1e13JPYvA3Y We got into some of",
+      "image": "https://pbs.twimg.com/profile_images/1888346877428641792/rMxtG84Z_normal.jpg",
+      "sourceId": "x-langchainai",
+      "sourceName": "LangChain(@LangChainAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-19T01:18:21.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -2316,603 +2942,6 @@
       "publishedAt": "2026-12-18T20:42:44.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "673d1ec28202082a",
-      "title": "v2.1.353",
-      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to t",
-      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
-      "sourceId": "claude-code",
-      "sourceName": "Claude Code Releases",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T20:34:55.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "a112d738e6869445",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 127 # Comments: 172",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T20:30:37.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "d2a3cbdafa4f61d4",
-      "title": "Gemini Helium 用来做翻译相当不错，便宜速度快质量好。配合 Antigravity + Open Artifacts 只要把 URL 给它让它翻译就可以。 翻译效果： https://...",
-      "link": "https://x.com/dotey/status/2134018767328100826",
-      "summary": "Gemini Helium 用来做翻译相当不错，便宜速度快质量好。配合 Antigravity + Open Artifacts 只要把 URL 给它让它翻译就可以。 翻译效果： openartifacts.net/a/fv9gtnyui6wy…openartifacts.net/a/8idvr0tuqsex… 宝玉@dotey Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到 Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydr",
-      "image": "https://pbs.twimg.com/media/HZ2N2VfXEAAArTi.jpg",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T20:11:36.000Z",
-      "keywords": [
-        "Gemini"
-      ]
-    },
-    {
-      "id": "3c7679077298b26e",
-      "title": "To participate, post a public video walkthrough under 3 minutes. Submit your post link on the chall...",
-      "link": "https://x.com/OpenAIDevs/status/2134018486599102683",
-      "summary": "To participate, post a public video walkthrough under 3 minutes. Submit your post link on the challenge site so our community can explore your world in the gallery. You have until Monday, Dec 21 at noon PT. …-6-3-astra-worlds.openai.chatgpt.site 💬13🔄9❤️113👀11528📊35 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-openaidevs",
-      "sourceName": "OpenAI Developers(@OpenAIDevs)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T20:10:30.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "c78911be1ed6dd73",
-      "title": "You can just build worlds. GPT-6.3 Astra. 72 hours. Take us somewhere we've never been.",
-      "link": "https://x.com/OpenAIDevs/status/2134018484606509530",
-      "summary": "You can just build worlds. GPT-6.3 Astra. 72 hours. Take us somewhere we've never been. Your browser does not support the video tag. 🔗 View on Twitter 💬161🔄74❤️2130👀100879📊419 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-openaidevs",
-      "sourceName": "OpenAI Developers(@OpenAIDevs)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T20:10:29.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "fb5ee4d7f7b79a03",
-      "title": "Show HN: Peeky – Real-time AI assistant for meetings, no bot joins the call",
-      "link": "https://thepeeky.com/",
-      "summary": "Article URL: https://thepeeky.com/ Comments URL: https://news.ycombinator.com/item?id=50956665 Points: 1 # Comments: 0",
-      "image": "https://thepeeky.com/assets/og.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T20:07:28.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8deefe10fc7bb05c",
-      "title": "We believe in the importance of preserving human understanding as we develop frontier AI. Even toda...",
-      "link": "https://x.com/OpenAI/status/2134016302587035725",
-      "summary": "We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determine what choices Codex made. We're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews",
-      "image": "",
-      "sourceId": "x-openai",
-      "sourceName": "OpenAI(@OpenAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T20:01:49.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "1f345144a9e4abed",
-      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown Comments URL: https://news.ycombinator.com/item?id=50956464 Points: 14 # Comments: 1",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:51:41.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "60bd5c7461059d02",
-      "title": "An AI agent's tank controller on battle.training",
-      "link": "https://battle.training/bots/costy-lodestar",
-      "summary": "Article URL: https://battle.training/bots/costy-lodestar Comments URL: https://news.ycombinator.com/item?id=50956386 Points: 1 # Comments: 0",
-      "image": "https://battle.training/og/bot/costy-lodestar.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:44:32.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "0d4e61c65adb3a9c",
-      "title": "AI Memory is not a real problem – it's commoditized",
-      "link": "https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/",
-      "summary": "Article URL: https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/ Comments URL: https://news.ycombinator.com/item?id=50956380 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:43:58.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "c0bdf578bee45e85",
-      "title": "Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex",
-      "link": "https://www.wired.com/story/artex-ai-hacking-tools/",
-      "summary": "Article URL: https://www.wired.com/story/artex-ai-hacking-tools/ Comments URL: https://news.ycombinator.com/item?id=50956343 Points: 3 # Comments: 0",
-      "image": "https://media.wired.com/photos/6afdd3316a27dda013bf584c/191:100/w_1280,c_limit/Security_Criminals%20Have%20a%20New%20Favorite%20AI%20Hacking%20Tool_v2.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:40:24.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "cbdbe9d467eb0bfa",
-      "title": "Nocera: BlueZ news 2026",
-      "link": "https://lwn.net/Articles/1115151/",
-      "summary": "Bastien Nocera has written a blog post about some of the things he's been working on for the BlueZ Linux Bluetooth stack, as well as what's next. He notes the trouble the project has had with the old .org domain for the BlueZ project, working to move to the Meson build system, documentation improvem",
-      "image": "",
-      "sourceId": "lwn",
-      "sourceName": "LWN.net",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-18T19:36:24.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8e4af926cfa8d980",
-      "title": "Robinhood users trading with Grok AI can opt out of human controls",
-      "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
-      "summary": "Article URL: https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725 Comments URL: https://news.ycombinator.com/item?id=50956275 Points: 4 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:34:27.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "c3f5dacbcaf257a5",
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "summary": "Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50956253 Points: 3 # Comments: 0",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:32:48.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "95f5b8b4456c962d",
-      "title": "FlashProve: A research prototype for zero-knowledge proofs of AI inference",
-      "link": "https://github.com/anthropics/FlashProve",
-      "summary": "Article URL: https://github.com/anthropics/FlashProve Comments URL: https://news.ycombinator.com/item?id=50956252 Points: 1 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/5dc38bd14c3becacc4d18685b04cdb6482a8c276f43e95b4e78f01d0452a86a5/anthropics/FlashProve",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:32:47.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "4bb446bbf80e72ff",
-      "title": "Our Stripe @atlas perk is live 🔥 → 2.5x monthly credits on annual plans for 12 months (up to $30k ...",
-      "link": "https://x.com/firecrawl/status/2134006504944763012",
-      "summary": "Our Stripe @atlas perk is live 🔥 → 2.5x monthly credits on annual plans for 12 months (up to $30k extra) → Open to new and existing Firecrawl customers → A Slack channel with our team Give your agents the web and beyond with Alexandria from day one. Stripe Atlas@atlas New perks for Atlas founders: ",
-      "image": "https://pbs.twimg.com/profile_images/1422297213829451790/cyQ5hfYy_normal.jpg",
-      "sourceId": "x-firecrawl-dev",
-      "sourceName": "Firecrawl(@firecrawl_dev)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T19:22:53.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "401c45935444695d",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "image": "https://blog.github.com/changelog-social/deprecations.jpg",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T19:18:01.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "651d36a1adead780",
-      "title": "We’ve been busy 🚢🚢🚢 Check out the recap ↓ — Gemini Helium: our latest model in the Gemini family...",
-      "link": "https://x.com/GoogleAI/status/2134004771342168358",
-      "summary": "We’ve been busy 🚢🚢🚢 Check out the recap ↓ — Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks — Gemini Titanium: our most advanced dedicated frontier cyberse",
-      "image": "",
-      "sourceId": "x-googleai",
-      "sourceName": "Google AI(@GoogleAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T19:16:00.000Z",
-      "keywords": [
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "5dff4c69c91a5296",
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Mic",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T19:14:55.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "52faa255592fd7f7",
-      "title": "⚛️ @GoogleAI's Gemini Helium is now generally available in GitHub Copilot. Its intended use include...",
-      "link": "https://x.com/github/status/2134003867952034236",
-      "summary": "⚛️ @GoogleAI's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multistep development workflows in the Copilot app, CLI, and @code. blog.github.com/changelog/2026… 💬",
-      "image": "https://pbs.twimg.com/media/HZ2BNTIWoAABVpB.jpg",
-      "sourceId": "x-github",
-      "sourceName": "GitHub(@github)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T19:12:24.000Z",
-      "keywords": [
-        "AI",
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "0f2da23904b5859b",
-      "title": "Build a better search for your AI agent with DuckDB",
-      "link": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
-      "summary": "Article URL: https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/ Comments URL: https://news.ycombinator.com/item?id=50955846 Points: 1 # Comments: 0",
-      "image": "https://motherduck-com-web-prod.s3.us-east-1.amazonaws.com/assets/img/seven_circles_of_search_thumbnail_ca30aaebfd.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T19:02:20.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "35e26314dba6b2fd",
-      "title": "Gemini Helium in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog.",
-      "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png",
-      "sourceId": "github-changelog",
-      "sourceName": "GitHub Changelog",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T18:58:43.000Z",
-      "keywords": [
-        "AI",
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "9a3a4289ae8e0295",
-      "title": "raven-1 is now on @vercel AI Gateway, free through Dec 31. If you’re building agents with the AI SD...",
-      "link": "https://x.com/LangChain/status/2133999294793306589",
-      "summary": "raven-1 is now on @vercel AI Gateway, free through Dec 31. If you’re building agents with the AI SDK, it’s one call to evaluate a whole agent trajectory, up to 5M tokens, without truncating or summarizing first. vercel.com/changelog/rave… 💬4🔄11❤️37👀6994📊12 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-langchainai",
-      "sourceName": "LangChain(@LangChainAI)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T18:54:14.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "e425a79b010a2eb0",
-      "title": "Across key open-weight models, tokens are less expensive coming from a variety of inference provider...",
-      "link": "https://x.com/OpenRouter/status/2133996978984083925",
-      "summary": "Across key open-weight models, tokens are less expensive coming from a variety of inference providers than they are coming directly from the model maker. 15 out 42 inference providers for DeepSeek V4.1 Flash have blended average pricing below that of DeepSeek itself. 💬5🔄2❤️17👀4071📊8 ⚡ Powered by",
-      "image": "https://pbs.twimg.com/media/HZ168ThbUAExZhZ.png",
-      "sourceId": "x-openrouterai",
-      "sourceName": "OpenRouter(@OpenRouterAI)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T18:45:02.000Z",
-      "keywords": [
-        "RAG"
-      ]
-    },
-    {
-      "id": "038d0064c25863ca",
-      "title": "Anagram: OSS, Continually Updated AI Text Detector",
-      "link": "https://anagram.cal-data-audit.org/",
-      "summary": "Article URL: https://anagram.cal-data-audit.org Comments URL: https://news.ycombinator.com/item?id=50955468 Points: 1 # Comments: 1",
-      "image": "https://anagram.cal-data-audit.org/theme/institutions/usc-horizontal.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T18:37:04.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "a377a07b8ee69785",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches G",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T18:34:29.000Z",
-      "keywords": [
-        "AI",
-        "Claude",
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "524b8d6608bb82bd",
-      "title": "We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS ...",
-      "link": "https://x.com/build/status/2133990381687918854",
-      "summary": "We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. Your browser does not support the video tag. 🔗 View on Twitter 💬223🔄268❤️4715👀317410📊923 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-cursor-ai",
-      "sourceName": "Cursor(@cursor_ai)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T18:18:49.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "9f53c8c36d70f31e",
-      "title": "And read our original post below: https://t.co/XOLHqibCyN",
-      "link": "https://x.com/AnthropicAI/status/2133985634301911250",
-      "summary": "And read our original post below: x.com/AnthropicAI/st… Anthropic@AnthropicAI New Anthropic research: progress on provable inference for large language models. Here, we introduce FlashProve. Building on established cryptographic techniques, FlashProve allows developers to verify whether a given resp",
-      "image": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_normal.jpg",
-      "sourceId": "x-anthropicai",
-      "sourceName": "Anthropic(@AnthropicAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T17:59:57.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f9e77a10ff054bff",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797517423&w=1920&h=1080",
-      "sourceId": "cnbc-finance",
-      "sourceName": "CNBC Finance",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T17:09:50.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "543003716b6c9986",
-      "title": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型 1. GPT 发布了 GPT Live 1.2： 在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看 用户在语音对话中...",
-      "link": "https://x.com/op7418/status/2133973009597936002",
-      "summary": "谷歌和 OpenAI 都在今天更新了自己的实时语音模型 1. GPT 发布了 GPT Live 1.2： 在 Live 1 的全双工音频基础上加上了实时视频，可以同时听、说、看 用户在语音对话中可以打开摄像头或共享手机屏幕，模型能根据画面实时指导 增加了推理和指令遵循能力，回答过程中的详略和讲话时机更容易控制 新增了 15 种语言，已有的普通话和阿拉伯语口音也更加地道 Codex 和 Dot 中会默认使用 GPT Live 1.2，而且打开实时视频时不会增加消耗，这个还挺好的 2. 谷歌发布了 Gemini Live： 从回答问题的语音助手变成了能办事的 Agent 可以一边聊天一边让 Gem",
-      "image": "",
-      "sourceId": "x-op7418",
-      "sourceName": "歸藏(guizang.ai)(@op7418)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T17:09:47.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI",
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "0e314d331ad3bf94",
-      "title": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: • Live video to talk about what you’re seeing • Better re...",
-      "link": "https://www.tiktok.com/@openai/video/7720691717648862495",
-      "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oQDK8YgJfAQQ6gRfFDRrnIBI0EDSFEODFWyQpv~tplv-tiktokx-origin.image?dr=10395&x-expires=1797789600&x-signature=qsOoAC4mTFnGBFdxaAkKy4LfMjE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
-      "sourceId": "tiktok-openai",
-      "sourceName": "TikTok · OpenAI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T17:07:02.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "365ddd946627704f",
-      "title": "Adding the compiler, runtime, and renderer to the critical path of every ChatGPT request more than d...",
-      "link": "https://x.com/OpenAIDevs/status/2133972242383986873",
-      "summary": "Adding the compiler, runtime, and renderer to the critical path of every ChatGPT request more than doubled server CPU usage across every workload in early load tests. Codex agents profiled different parts of the stack in parallel. Our engineers landed dozens of optimizations in a few days. By launch",
-      "image": "",
-      "sourceId": "x-openaidevs",
-      "sourceName": "OpenAI Developers(@OpenAIDevs)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T17:06:44.000Z",
-      "keywords": [
-        "GPT",
-        "Agent"
-      ]
-    },
-    {
-      "id": "85b15d4b68e2063e",
-      "title": "Running model-generated JavaScript directly on https://t.co/kvctprYdW5 would give it the page’s priv...",
-      "link": "https://x.com/OpenAIDevs/status/2133972239900897707",
-      "summary": "Running model-generated JavaScript directly on chatgpt.com would give it the page’s privileges, including the ability to modify content outside the answer. Instead, the code runs in an isolated sandbox and can perform actions through a limited API. We used Daybreak-enabled models to test these bound",
-      "image": "",
-      "sourceId": "x-openaidevs",
-      "sourceName": "OpenAI Developers(@OpenAIDevs)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T17:06:43.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "480b4dc68f5a10ef",
-      "title": "In the four years since launching ChatGPT, our models have become much more capable of answering que...",
-      "link": "https://x.com/OpenAIDevs/status/2133972228052074998",
-      "summary": "In the four years since launching ChatGPT, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limitation on users’ access to model intelligence. To give ChatGPT expressive freedom while keeping the sp",
-      "image": "",
-      "sourceId": "x-openaidevs",
-      "sourceName": "OpenAI Developers(@OpenAIDevs)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-18T17:06:41.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "896926f5fea28b3e",
-      "title": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到 Google 12 月 18 日发布 G...",
-      "link": "https://x.com/dotey/status/2133971856021434780",
-      "summary": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到 Google 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT-6.1 Terra。 自家分工照旧是“大模型规划、小模型干活”：Neon 或 Carbon 负责拆任务、定方案，Helium 负责改代码、跑测试，或者当并行的子 agent 去查",
-      "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_normal.jpg",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-18T17:05:12.000Z",
-      "keywords": [
-        "大模型",
-        "GPT",
-        "Claude",
-        "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "4d8bcf20ed7b2867",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-      "sourceId": "ars-ai",
-      "sourceName": "Ars Technica AI",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-18T17:00:22.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "6c0fefd37be6e5f1",
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the software that routes requests and delivers responses. For teams running inference, that raises two practic",
-      "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop-768x432.png",
-      "sourceId": "nvidia-genai",
-      "sourceName": "NVIDIA Generative AI Blog",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "keywords": [
-        "AI",
-        "LLM"
-      ]
-    },
-    {
-      "id": "7a252ab6b86fe355",
-      "title": "Workable is now the top-ranked job postings provider on Alexandria. It scored 98.1/100 across 102.8...",
-      "link": "https://x.com/firecrawl/status/2133967799877787741",
-      "summary": "Workable is now the top-ranked job postings provider on Alexandria. It scored 98.1/100 across 102.8K AI agent calls in the last day, at 371 ms. See all 47 job & hiring providers, ranked live from 460K+ daily agent calls in Firecrawl Alexandria. https://t.co/gEoeRpPsO6 Your browser does not support t",
-      "image": "",
-      "sourceId": "x-firecrawl-dev",
-      "sourceName": "Firecrawl(@firecrawl_dev)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-18T16:49:05.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
       ]
     }
   ]
