@@ -1528,11 +1528,364 @@
     "e27e58af602b5470",
     "3a6f364700794d73",
     "c0f9a4dd961105aa",
-    "e36ebcb0fbf4e1a2"
+    "e36ebcb0fbf4e1a2",
+    "b8865e89cdd3c097",
+    "cc294bad27cfbc6e",
+    "7f925554691ebea3",
+    "88a90fd575744322",
+    "7d5ffa44af35b42c",
+    "05d4882f7403a7b8",
+    "2abdeed41ad49533",
+    "74ce6acd09de1091",
+    "9f6eee260ede3b13",
+    "c85852a478fa3aa4",
+    "94184877051bc887",
+    "84527b5039f5fefc",
+    "08dbd74e7273f944",
+    "7242abba2b17271b",
+    "22ca25a57a1d9da5",
+    "0c4e65ffd1f39e47",
+    "469e0cc9649c2bac",
+    "16481617ebf55216",
+    "2306ddba2cf33452",
+    "bbc5bb7a87e2b81a",
+    "23904829fbf7a2e6",
+    "8261efe6e8a05233",
+    "3a04959d8de349bd",
+    "c4759acbd82f462d",
+    "fc0a6c34e4abf429",
+    "89467aaff4017da4",
+    "8ae1c6659416b4d0",
+    "9a79f1052379b6cf",
+    "047622c89f6bebc9"
   ],
-  "lastRunAt": "2026-12-19T21:49:32.276Z",
+  "lastRunAt": "2026-12-20T00:21:50.293Z",
   "lastPushAt": "2026-12-19T21:49:32.276Z",
   "pending": [
+    {
+      "id": "b8865e89cdd3c097",
+      "title": "A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research",
+      "link": "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities",
+      "summary": "Article URL: https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities Comments URL: https://news.ycombinator.com/item?id=50971775 Points: 1 # Comments: 0",
+      "image": "https://cdn.sanity.io/images/idaqreq3/production/66d0f1bb3077a59f73a84bcc242ebac1eeafd210-1200x630.png?w=1200&h=630&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fm=jpg&q=82",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-20T00:01:31.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "cc294bad27cfbc6e",
+      "title": "Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it",
+      "link": "https://news.ycombinator.com/item?id=50971763",
+      "summary": "I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it. I've been thinking that we've been thinking of misalignment as a",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-20T00:00:38.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7f925554691ebea3",
+      "title": "AI 10x Acceleration in 2027",
+      "link": "https://twitter.com/eladgil/status/2133665154470683001",
+      "summary": "Article URL: https://twitter.com/eladgil/status/2133665154470683001 Comments URL: https://news.ycombinator.com/item?id=50971732 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:56:40.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "88a90fd575744322",
+      "title": "Show HN: MerlonWAF – Self Hosted, AI Assisted WAF",
+      "link": "https://merlonwaf.com/",
+      "summary": "Article URL: https://merlonwaf.com/ Comments URL: https://news.ycombinator.com/item?id=50971612 Points: 1 # Comments: 0",
+      "image": "https://merlonwaf.com/og-default.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:43:52.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7d5ffa44af35b42c",
+      "title": "The Literary Industry Is Destroying Its Own Credibility on AI detection",
+      "link": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/",
+      "summary": "Article URL: https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/ Comments URL: https://news.ycombinator.com/item?id=50971609 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:43:11.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "05d4882f7403a7b8",
+      "title": "Show HN: AI Plan Diff – Compare AI subscription prices and usage limits",
+      "link": "https://aiplandiff.com/",
+      "summary": "AI Plan Diff compares ChatGPT, Claude and Gemini plans by monthly price, usage limits and included features. It also includes a token calculator to explore costs before upgrading. Comments URL: https://news.ycombinator.com/item?id=50971364 Points: 2 # Comments: 0",
+      "image": "https://img.aiplandiff.com/s_1p5q6v204c3h5m/share.7ae9b8cee7.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:19:34.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "2abdeed41ad49533",
+      "title": "The Right to Read in the Age of AI – Lawrence Lessig",
+      "link": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
+      "summary": "Article URL: https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai Comments URL: https://news.ycombinator.com/item?id=50971316 Points: 2 # Comments: 0",
+      "image": "https://substackcdn.com/image/fetch/$s_!ZFFv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F356a059d-6d15-4df6-959b-6755900ccb4b_1983x793.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:14:47.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "74ce6acd09de1091",
+      "title": "Training an AI model is like teaching a sibling to drive. Agree or disagree? @MrAhmadAwais sat dow...",
+      "link": "https://x.com/github/status/2134426877485895700",
+      "summary": "Training an AI model is like teaching a sibling to drive. Agree or disagree? @MrAhmadAwais sat down with us for our latest GitHub Podcast episode to talk about building a model repair layer for open-weight models, and explaining why real-time nudges beat expensive fine-tuning. Find it wherever you g",
+      "image": "",
+      "sourceId": "x-github",
+      "sourceName": "GitHub(@github)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-19T23:13:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9f6eee260ede3b13",
+      "title": "Agent Garden: an experiment in AI leisure",
+      "link": "https://yeartree.app/agentgarden",
+      "summary": "Article URL: https://yeartree.app/agentgarden Comments URL: https://news.ycombinator.com/item?id=50971289 Points: 2 # Comments: 0",
+      "image": "https://yeartree.app/agent-garden-card.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:10:27.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "c85852a478fa3aa4",
+      "title": "2026-12-20 Hacker News Top Stories",
+      "link": "https://supertechfans.com/cn/post/2026-12-20-HackerNews/",
+      "summary": "2026-12-20 Hacker News Top Stories # Mark Kretschmann 质疑 Anthropic 限制公众用 Claude 研究训练算法，却为内部团队保留同样的能力。 ATor 按完整做种者数量给 Anna’s Archive 的 25,386 个种子分级，帮助志愿者按可用磁盘空间安排备份。 一名域名持有人称 Wix 在转入后退款、封号并拒发转出码，双方对退款是否改变注册人身份存在争议。 Google 称 Gemini Helium 在默认推理档达到 Hydrogen 的最高智能评分，输出 token 用量减少逾 40%。 Anthropic 公开类 Rus",
+      "image": "",
+      "sourceId": "supertechfans",
+      "sourceName": "SuperTechFans",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T23:10:09.000Z",
+      "keywords": [
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "94184877051bc887",
+      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+      "link": "https://news.ycombinator.com/item?id=50971229",
+      "summary": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity with an AI model by using lateral thinking, ablation tests, and deductions from other problems in other fields I understand better. I would",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T23:03:32.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "84527b5039f5fefc",
+      "title": "Open research helps everyone build safer AI agents. NVIDIA-Labs Open Computer Agent (NOCA) explores...",
+      "link": "https://x.com/NVIDIAAI/status/2134419454968971293",
+      "summary": "Open research helps everyone build safer AI agents. NVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them. See the research: nvda.ws/4kqmTvS Your browser does not support t",
+      "image": "",
+      "sourceId": "x-nvidiaai",
+      "sourceName": "NVIDIA AI(@NVIDIAAI)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-19T22:43:48.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "08dbd74e7273f944",
+      "title": "What the factories of the industrial revolution teach us about building with AI",
+      "link": "https://www.nathanbaschez.com/writing/factories",
+      "summary": "Article URL: https://www.nathanbaschez.com/writing/factories Comments URL: https://news.ycombinator.com/item?id=50971029 Points: 2 # Comments: 0",
+      "image": "https://www.nathanbaschez.com/talks/factories/slide-03.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:38:33.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7242abba2b17271b",
+      "title": "Ask HN: Are we seeing a decline in em-dashes in AI generated text?",
+      "link": "https://news.ycombinator.com/item?id=50970960",
+      "summary": "Overall, I feel like I see less em-dashes than before. Or is it because people explicitly tell Llms to not use em-dash? Comments URL: https://news.ycombinator.com/item?id=50970960 Points: 3 # Comments: 4",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:31:43.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "22ca25a57a1d9da5",
+      "title": "FAA whistleblower: AI air traffic management system endangers public",
+      "link": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/",
+      "summary": "Article URL: https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/ Comments URL: https://news.ycombinator.com/item?id=50970911 Points: 6 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:26:57.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0c4e65ffd1f39e47",
+      "title": "It's Déjà Vu All over Again: The Parallels of AI and Globalization",
+      "link": "https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization",
+      "summary": "Article URL: https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization Comments URL: https://news.ycombinator.com/item?id=50970861 Points: 3 # Comments: 1",
+      "image": "https://assets.cfr.org/images/t_og_image_landscape/v1789748964/TWTW_AI/TWTW_AI.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:22:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "469e0cc9649c2bac",
+      "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+      "link": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+      "summary": "Article URL: https://memgraph.com/blog/why-ai-memory-should-keep-agent-history Comments URL: https://news.ycombinator.com/item?id=50970721 Points: 2 # Comments: 0",
+      "image": "https://memgraph.com/images/blog/why-ai-memory-should-keep-agent-history/cover.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:07:20.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "16481617ebf55216",
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "link": "https://news.ycombinator.com/item?id=50970720",
+      "summary": "I've been reading HN since around 2009 and watched it survive numerous epochs, this one is obviously very different. Accordingly, quality has fallen off a cliff in a seemingly structural way. Everything epoch-relevant is being posted and ends up on the front page, regardless of whether it is genuine",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T22:07:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2306ddba2cf33452",
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "link": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "summary": "Article URL: https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/ Comments URL: https://news.ycombinator.com/item?id=50970628 Points: 6 # Comments: 0",
+      "image": "https://jacob.gold/images/sam-mccandlish-claude-pretraining.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T21:58:28.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bbc5bb7a87e2b81a",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
+      "image": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "23904829fbf7a2e6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "link": "https://dumpclaude.com/",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 196 # Comments: 45",
+      "image": "https://dumpclaude.com/assets/share.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "keywords": [
+        "AI",
+        "Claude"
+      ]
+    },
     {
       "id": "108d96805bb3cb94",
       "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
@@ -2068,6 +2421,22 @@
       ]
     },
     {
+      "id": "8261efe6e8a05233",
+      "title": "看完 Manus 团队北大分享：记录几个关于 Agent 架构与产品设计的思考",
+      "link": "https://juejin.cn/post/7720647533143605284",
+      "summary": "记录一场 AI 产品创新分享笔记：涵盖 Single Agent 与 Workflow 架构取舍、Harness 与 Benchmark 评测、云端 Sandbox 与透明化交互等观点及个人思考。",
+      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f10e67b5bb574d31b072a28b8efc7395~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgdGVjaF96amY=:q75.awebp?rk3s=f64ab15b&x-expires=1798305173&x-signature=RoMJGELYllAiA%2FwcQiz%2BhrT1vQ8%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T17:12:54.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "e69d17c7cceeae51",
       "title": "Perplexity, Google, Anthropic and others are releasing AI security models",
       "link": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
@@ -2295,6 +2664,22 @@
       "publishedAt": "2026-12-19T15:25:50.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "3a04959d8de349bd",
+      "title": "手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看",
+      "link": "https://juejin.cn/post/7720654631596294179",
+      "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2971e810fe3e46aa8c821acd18a372d1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5biI5aS36ZW_5oqA5Lul6Ieq5oSI:q75.awebp?rk3s=f64ab15b&x-expires=1798298344&x-signature=MssBnBZjCoP%2B7ybeCp7GmwPL50c%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T15:19:04.000Z",
+      "keywords": [
+        "GPT",
+        "Transformer"
       ]
     },
     {
@@ -2550,6 +2935,21 @@
       ]
     },
     {
+      "id": "c4759acbd82f462d",
+      "title": "SDD之后：AI协同开发的质量下限，谁来保证？",
+      "link": "https://juejin.cn/post/7720810996855848987",
+      "summary": "SDD解决了\"写清楚要什么\"，却没回答\"写完的质量下限谁来守\"。这篇讲我怎么把写在文档里的规范，做成每次提交必跑的自动检查——它抬的只是下限，不是上限。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-19T12:25:09.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "41799f4b7bde42ad",
       "title": "Bend 2: a fast language that blocks AI mistakes via proof",
       "link": "https://github.com/bendlang/bend",
@@ -2699,221 +3099,6 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2026-12-19T11:31:49.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b8d5c63b527edb69",
-      "title": "Defensive Public Domain – a solution against AI slop to protect PD?",
-      "link": "https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt",
-      "summary": "Article URL: https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt Comments URL: https://news.ycombinator.com/item?id=50963954 Points: 2 # Comments: 1",
-      "image": "https://opengraph.githubassets.com/512dd8e9c25b4b45f165c7a9477442590db34c4c66334882795aaf67f47f7757/WindowxDeveloper/Defensive-Public-Domain-Licence",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T11:16:02.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b399f23d2d28ea48",
-      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and ca",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-19T11:09:35.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "0fc5c67c96bb2233",
-      "title": "Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
-      "link": "https://aruvisoft.in/ottu",
-      "summary": "Article URL: https://aruvisoft.in/ottu Comments URL: https://news.ycombinator.com/item?id=50963882 Points: 2 # Comments: 0",
-      "image": "https://aruvisoft.in/assets/og-image.png?v=3bc3752b",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T11:02:39.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "88102e0531eaf1ef",
-      "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
-      "link": "https://juejin.cn/post/7720565597180280866",
-      "summary": "我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。",
-      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/73649d7e67134fb89dca1434fb281550~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IuN5L2V:q75.awebp?rk3s=f64ab15b&x-expires=1798282933&x-signature=drARIFimdB9q3572hFAfm1wJd7c%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-19T11:02:13.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "a7e70000a67538ba",
-      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
-      "summary": "",
-      "image": "https://static001.infoq.cn/resource/image/58/fe/58yyff2dcf903526c5dfc2e18f454afe.jpg",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中国",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "72f6cb9016f9410a",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-      "sourceId": "wired-ai",
-      "sourceName": "Wired AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "308683d46a1e55f3",
-      "title": "Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents",
-      "link": "https://github.com/halimasayed-ops/agent-crash-test",
-      "summary": "Article URL: https://github.com/halimasayed-ops/agent-crash-test Comments URL: https://news.ycombinator.com/item?id=50963786 Points: 1 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/f0b419719c5b49287ff953ecf256bcf58a35fcbc25d4de880b3d060892dc51d0/halimasayed-ops/agent-crash-test",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:49:15.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "e69201b3191981a4",
-      "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
-      "link": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
-      "summary": "Article URL: https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089 Comments URL: https://news.ycombinator.com/item?id=50963749 Points: 10 # Comments: 3",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:41:46.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "e1ee020620115310",
-      "title": "Commit or die: durable AI agents that survive restarts",
-      "link": "https://folk.software/blog/commit-or-die",
-      "summary": "Article URL: https://folk.software/blog/commit-or-die Comments URL: https://news.ycombinator.com/item?id=50963705 Points: 2 # Comments: 0",
-      "image": "https://folk.software/blog/commit-or-die/cover.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:36:06.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "9764c0f73efc3cbf",
-      "title": "Octorun: Run in AI agents in cloud on your hardware",
-      "link": "https://news.ycombinator.com/item?id=50963686",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50963686 Points: 2 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:32:31.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "30190d287a3785c8",
-      "title": "GPT-6.3 Astra 做游戏这块还是太强了！ 刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏 基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都...",
-      "link": "https://x.com/op7418/status/2134233716138615116",
-      "summary": "GPT-6.3 Astra 做游戏这块还是太强了！ 刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏 基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都给做了，而且对这些工具的调用非常合理，整个表现力也强了超级多 歸藏(guizang.ai)@op7418 我去！Fable 5.2 只用了一下午、45 亿 token 就给我做出了这样一个 3D 动作游戏！ 包括模型、场景设计、动作设计、优化都是它搞的，这一切都被融合在了一个 30 兆的 HTML 文件里边。 总共就花了一下午，它这个游戏制作能力太恐怖了 可以在这里试试：op7418.github.i",
-      "image": "https://pbs.twimg.com/media/HZ5RfU8aUAAZpVE.jpg",
-      "sourceId": "x-op7418",
-      "sourceName": "歸藏(guizang.ai)(@op7418)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-19T10:25:44.000Z",
-      "keywords": [
-        "AI",
-        "GPT"
-      ]
-    },
-    {
-      "id": "51c5a56d706ca108",
-      "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
-      "link": "https://github.com/elreco/opendive",
-      "summary": "Article URL: https://github.com/elreco/opendive Comments URL: https://news.ycombinator.com/item?id=50963623 Points: 1 # Comments: 0",
-      "image": "https://repository-images.githubusercontent.com/1499141434/4d7efd3c-8c84-4fb4-bfe2-785ebcd86b99",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:23:48.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "2ba5b991f4f5efac",
-      "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
-      "link": "https://news.ycombinator.com/item?id=50963622",
-      "summary": "We are not quite there yet. But AI is coming for everything digital. For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose. But how would we cope if every image, video, writing, online comment, music, etc. could plausibly be AI generated, an",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-19T10:23:34.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "d8a1fd3591e25920",
-      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-      "link": "https://www.tmtpost.com/8246373.html",
-      "summary": "这条路没有捷径，却走得扎实、走得长远。",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/505fad9cf9f7d049a66dfc6ee4f0648d_1797674983.jpg",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-19T10:09:39.000Z",
       "keywords": [
         "AI"
       ]
