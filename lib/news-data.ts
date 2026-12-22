@@ -67,10 +67,9 @@ export function formatTime(value: string) {
 
 const MINUTE_MS = 60 * 1000;
 const HOUR_MS = 60 * MINUTE_MS;
-const DAY_MS = 24 * HOUR_MS;
-const RELATIVE_TIME_MAX_DAYS = 7;
+const RELATIVE_TIME_MAX_MS = 12 * HOUR_MS;
 
-/** 最近的时间显示为「刚刚 / N 分钟前 / N 小时前 / N 天前」，超过 7 天回落为完整日期时间。 */
+/** 12 小时以内显示为「刚刚 / N 分钟前 / N 小时前」，超过 12 小时回落为完整日期时间。 */
 export function formatRelativeTime(value: string, now: number | Date = Date.now()) {
   const date = new Date(value);
   const timestamp = date.getTime();
@@ -80,8 +79,7 @@ export function formatRelativeTime(value: string, now: number | Date = Date.now(
 
   if (diff < MINUTE_MS) return '刚刚';
   if (diff < HOUR_MS) return `${Math.floor(diff / MINUTE_MS)} 分钟前`;
-  if (diff < DAY_MS) return `${Math.floor(diff / HOUR_MS)} 小时前`;
-  if (diff < RELATIVE_TIME_MAX_DAYS * DAY_MS) return `${Math.floor(diff / DAY_MS)} 天前`;
+  if (diff < RELATIVE_TIME_MAX_MS) return `${Math.floor(diff / HOUR_MS)} 小时前`;
   return formatTime(value);
 }
 
