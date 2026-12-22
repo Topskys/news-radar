@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { BASE_PATH, formatTime } from '@/lib/news-data';
+import { BASE_PATH, formatRelativeTime, formatTime } from '@/lib/news-data';
 import {
   clearHistory,
   recordRead,
@@ -10,6 +10,7 @@ import {
   useHistoryEntries,
 } from '@/lib/news-storage';
 import { useNewsData } from '@/lib/use-news-data';
+import { useNow } from '@/lib/use-now';
 import { NewsHistoryDialog } from './news-history';
 import { NewsStats } from './news-stats';
 
@@ -17,6 +18,7 @@ export default function StatsPage() {
   const { data, meta, loading, error } = useNewsData();
   const favoriteIds = useFavoriteIds();
   const historyEntries = useHistoryEntries();
+  const now = useNow();
   const [historyOpen, setHistoryOpen] = useState(false);
 
   return (
@@ -27,7 +29,16 @@ export default function StatsPage() {
           <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">数据统计</h1>
           <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
             基于当前资讯数据与本地阅读、收藏记录实时统计
-            {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
+            {data.updatedAt ? (
+              <>
+                {' · '}
+                <span title={formatTime(data.updatedAt)}>
+                  更新于 {formatRelativeTime(data.updatedAt, now)}
+                </span>
+              </>
+            ) : (
+              ''
+            )}
           </p>
         </div>
         <div className="flex w-full items-center gap-1 sm:w-auto">
@@ -105,6 +116,7 @@ export default function StatsPage() {
             meta={meta}
             history={historyEntries}
             favoriteIds={favoriteIds}
+            now={now}
           />
         </div>
       )}

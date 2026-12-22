@@ -2,7 +2,14 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { formatHistoryDate, formatTime, type HistoryEntry, type NewsItem } from '@/lib/news-data';
+import {
+  formatHistoryDate,
+  formatRelativeTime,
+  formatTime,
+  type HistoryEntry,
+  type NewsItem,
+} from '@/lib/news-data';
+import { useNow } from '@/lib/use-now';
 
 export function NewsHistoryDialog({
   open,
@@ -19,6 +26,7 @@ export function NewsHistoryDialog({
   onRemove: (id: string) => void;
   onClear: () => void;
 }) {
+  const nowMs = useNow();
   const [confirmingClear, setConfirmingClear] = useState(false);
   const [closing, setClosing] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -228,8 +236,11 @@ export function NewsHistoryDialog({
                               {entry.item.sourceName}
                             </span>
                             <span aria-hidden="true">·</span>
-                            <span className="shrink-0 whitespace-nowrap">
-                              阅读于 {formatTime(entry.readAt)}
+                            <span
+                              className="shrink-0 whitespace-nowrap"
+                              title={formatTime(entry.readAt)}
+                            >
+                              阅读于 {formatRelativeTime(entry.readAt, nowMs)}
                             </span>
                           </div>
                         </div>

@@ -65,6 +65,26 @@ export function formatTime(value: string) {
   }).format(date);
 }
 
+const MINUTE_MS = 60 * 1000;
+const HOUR_MS = 60 * MINUTE_MS;
+const DAY_MS = 24 * HOUR_MS;
+const RELATIVE_TIME_MAX_DAYS = 7;
+
+/** 最近的时间显示为「刚刚 / N 分钟前 / N 小时前 / N 天前」，超过 7 天回落为完整日期时间。 */
+export function formatRelativeTime(value: string, now: number | Date = Date.now()) {
+  const date = new Date(value);
+  const timestamp = date.getTime();
+  if (Number.isNaN(timestamp)) return '';
+  const nowMs = now instanceof Date ? now.getTime() : now;
+  const diff = nowMs - timestamp;
+
+  if (diff < MINUTE_MS) return '刚刚';
+  if (diff < HOUR_MS) return `${Math.floor(diff / MINUTE_MS)} 分钟前`;
+  if (diff < DAY_MS) return `${Math.floor(diff / HOUR_MS)} 小时前`;
+  if (diff < RELATIVE_TIME_MAX_DAYS * DAY_MS) return `${Math.floor(diff / DAY_MS)} 天前`;
+  return formatTime(value);
+}
+
 const SHANGHAI_DATE_FORMAT = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Shanghai',
   year: 'numeric',

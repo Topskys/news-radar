@@ -2,7 +2,7 @@
 
 import { useMemo, type ReactNode } from 'react';
 import {
-  formatTime,
+  formatRelativeTime,
   getRecentDateKeys,
   getShanghaiDateKey,
   type HistoryEntry,
@@ -145,11 +145,13 @@ export function NewsStats({
   meta,
   history,
   favoriteIds,
+  now,
 }: {
   items: NewsItem[];
   meta: NewsMeta | null;
   history: HistoryEntry[];
   favoriteIds: Set<string>;
+  now: number;
 }) {
   const computed = useMemo(() => {
     const langCounts = { zh: 0, en: 0 };
@@ -220,7 +222,7 @@ export function NewsStats({
   const failedSources = meta?.sources?.filter((source) => source.status === 'error') ?? [];
   const enabledSources = metaStats?.sources ?? computed.feedSourceCount;
   const lastRunDescription = meta?.lastRunAt
-    ? `最近运行 ${formatTime(meta.lastRunAt)}${meta.finishedAt ? ` · 完成于 ${formatTime(meta.finishedAt)}` : ''}`
+    ? `最近运行 ${formatRelativeTime(meta.lastRunAt, now)}${meta.finishedAt ? ` · 完成于 ${formatRelativeTime(meta.finishedAt, now)}` : ''}`
     : '来自 public/data/meta.json';
 
   return (
@@ -256,7 +258,7 @@ export function NewsStats({
           title="阅读趋势"
           description={
             computed.lastReadAt
-              ? `近 7 天阅读数量 · 最近阅读 ${formatTime(computed.lastReadAt)}`
+              ? `近 7 天阅读数量 · 最近阅读 ${formatRelativeTime(computed.lastReadAt, now)}`
               : '近 7 天阅读数量'
           }
         >

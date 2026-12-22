@@ -1,7 +1,13 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import { BASE_PATH, formatTime, type LayoutMode, type NewsItem } from '@/lib/news-data';
+import {
+  BASE_PATH,
+  formatRelativeTime,
+  formatTime,
+  type LayoutMode,
+  type NewsItem,
+} from '@/lib/news-data';
 import {
   clearHistory,
   recordRead,
@@ -11,6 +17,7 @@ import {
   useHistoryEntries,
 } from '@/lib/news-storage';
 import { useNewsData } from '@/lib/use-news-data';
+import { useNow } from '@/lib/use-now';
 import { LogoMark } from './logo';
 import { NewsCard } from './news-card';
 import { NewsHistoryDialog } from './news-history';
@@ -127,6 +134,7 @@ function FilterGroup({
 
 export default function NewsFeed() {
   const { data, loading, error } = useNewsData({ includeMeta: false });
+  const now = useNow();
   const [historyOpen, setHistoryOpen] = useState(false);
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
@@ -288,7 +296,7 @@ export default function NewsFeed() {
           </h1>
           <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
             共 {data.items.length} 条
-            {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}
+            {data.updatedAt ? ` · 更新于 ${formatRelativeTime(data.updatedAt, now)}` : ''}
           </p>
         </div>
         <div className="flex w-full items-center justify-end gap-1 sm:w-auto">
@@ -624,6 +632,7 @@ export default function NewsFeed() {
                   favorite={favoriteIds.has(item.id)}
                   onToggleFavorite={toggleFavorite}
                   onOpen={recordRead}
+                  now={now}
                   priority={index < 2}
                 />
               ))}
@@ -641,6 +650,7 @@ export default function NewsFeed() {
                 favorite={favoriteIds.has(item.id)}
                 onToggleFavorite={toggleFavorite}
                 onOpen={recordRead}
+                now={now}
                 priority={index < 2}
               />
             ))}

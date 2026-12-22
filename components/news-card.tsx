@@ -1,7 +1,13 @@
 'use client';
 
 import { useState } from 'react';
-import { cleanSummary, formatTime, type LayoutMode, type NewsItem } from '@/lib/news-data';
+import {
+  cleanSummary,
+  formatRelativeTime,
+  formatTime,
+  type LayoutMode,
+  type NewsItem,
+} from '@/lib/news-data';
 
 function NewsCover({
   item,
@@ -56,6 +62,7 @@ export function NewsCard({
   favorite,
   onToggleFavorite,
   onOpen,
+  now,
   priority,
 }: {
   item: NewsItem;
@@ -63,6 +70,7 @@ export function NewsCard({
   favorite: boolean;
   onToggleFavorite: (id: string) => void;
   onOpen: (item: NewsItem) => void;
+  now: number;
   priority?: boolean;
 }) {
   const hasImage = Boolean(item.image?.trim());
@@ -86,7 +94,9 @@ export function NewsCard({
           >
             {item.sourceName}
           </span>
-          <span className="shrink-0 whitespace-nowrap">{formatTime(item.publishedAt)}</span>
+          <span className="shrink-0 whitespace-nowrap" title={formatTime(item.publishedAt)}>
+            {formatRelativeTime(item.publishedAt, now)}
+          </span>
         </div>
         <h2 className="mt-2 text-base font-semibold leading-snug break-words [overflow-wrap:anywhere] sm:mt-3">
           <a
