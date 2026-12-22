@@ -57,7 +57,7 @@ function NewsCover({
         fetchPriority={priority ? 'high' : 'auto'}
         decoding="async"
         referrerPolicy="no-referrer"
-        className={`absolute inset-0 h-full w-full object-cover transition-[opacity,transform] duration-300 group-hover:scale-[1.02] ${
+        className={`absolute inset-0 h-full w-full object-cover transition-[opacity,scale] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-[1.045] ${
           loaded ? 'opacity-100' : 'opacity-0'
         }`}
         onLoad={() => setLoaded(true)}
@@ -99,7 +99,7 @@ export function NewsCard({
 
   return (
     <article
-      className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-shadow hover:shadow-md ${
+      className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-[translate,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-fd-primary/35 hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.22)] motion-safe:hover:-translate-y-1 dark:hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.65)] ${
         layout === 'list' ? 'sm:flex-row' : ''
       }`}
     >
