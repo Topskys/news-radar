@@ -2,6 +2,13 @@
 @import 'fumadocs-ui/css/neutral.css';
 @import 'fumadocs-ui/css/preset.css';
 
+:root,
+.dark {
+  --color-fd-primary: #2563eb;
+  --color-fd-primary-foreground: #ffffff;
+  --color-fd-ring: #2563eb;
+}
+
 html {
   scrollbar-gutter: stable;
 }
