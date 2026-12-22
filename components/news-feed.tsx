@@ -11,6 +11,7 @@ import {
   useHistoryEntries,
 } from '@/lib/news-storage';
 import { useNewsData } from '@/lib/use-news-data';
+import { LogoMark } from './logo';
 import { NewsCard } from './news-card';
 import { NewsHistoryDialog } from './news-history';
 
@@ -281,7 +282,10 @@ export default function NewsFeed() {
           <p className="text-xs text-fd-muted-foreground sm:text-sm">
             AI 资讯聚合 · 自动订阅与推送
           </p>
-          <h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">News Radar</h1>
+          <h1 className="mt-2 flex items-center gap-2.5 text-2xl font-bold tracking-tight sm:text-3xl">
+            <LogoMark className="size-7 shrink-0 text-fd-primary sm:size-8" />
+            News Radar
+          </h1>
           <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
             共 {data.items.length} 条
             {data.updatedAt ? ` · 更新于 ${formatTime(data.updatedAt)}` : ''}

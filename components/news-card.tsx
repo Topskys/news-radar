@@ -67,6 +67,9 @@ export function NewsCard({
 }) {
   const hasImage = Boolean(item.image?.trim());
   const summary = cleanSummary(item.summary);
+  const keywords = Array.from(new Set(item.keywords.filter(Boolean)));
+  const visibleKeywords = keywords.slice(0, 3);
+  const extraKeywords = keywords.slice(3);
 
   return (
     <article
@@ -101,23 +104,36 @@ export function NewsCard({
             {summary}
           </p>
         )}
-        <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:mt-3">
-          {item.keywords.slice(0, 4).map((keyword) => (
-            <span
-              key={keyword}
-              className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
-            >
-              {keyword}
-            </span>
-          ))}
+        <div className="mt-2 flex items-center gap-2 sm:mt-3">
+          <div className="flex min-w-0 flex-1 flex-wrap items-center gap-1.5">
+            {visibleKeywords.map((keyword) => (
+              <span
+                key={keyword}
+                className="rounded bg-fd-primary/10 px-1.5 py-0.5 text-[11px] text-fd-primary"
+              >
+                {keyword}
+              </span>
+            ))}
+            {extraKeywords.length > 0 && (
+              <span
+                title={extraKeywords.join('、')}
+                className="rounded bg-fd-secondary px-1.5 py-0.5 text-[11px] text-fd-muted-foreground"
+              >
+                +{extraKeywords.length}
+                <span className="sr-only"> 个更多标签</span>
+              </span>
+            )}
+          </div>
           <button
             type="button"
             onClick={() => onToggleFavorite(item.id)}
             aria-pressed={favorite}
             aria-label={favorite ? '取消收藏' : '收藏这条资讯'}
             title={favorite ? '取消收藏' : '收藏'}
-            className={`inline-flex shrink-0 items-center justify-center border-0 bg-transparent p-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
-              favorite ? 'text-fd-primary' : 'text-fd-muted-foreground hover:text-fd-primary'
+            className={`-my-1.5 -mr-1 inline-flex size-8 shrink-0 items-center justify-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+              favorite
+                ? 'text-fd-primary hover:bg-fd-secondary'
+                : 'text-fd-muted-foreground hover:bg-fd-secondary hover:text-fd-primary'
             }`}
           >
             <svg
@@ -127,7 +143,7 @@ export function NewsCard({
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-3.5"
+              className="size-4"
               aria-hidden="true"
             >
               <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
