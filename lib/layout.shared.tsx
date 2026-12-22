@@ -1,5 +1,6 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 import { Logo } from '@/components/logo';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { gitConfig } from './shared';
 
 export function baseOptions(): BaseLayoutProps {
@@ -7,6 +8,9 @@ export function baseOptions(): BaseLayoutProps {
     nav: {
       // JSX supported
       title: <Logo />,
+    },
+    slots: {
+      themeSwitch: ThemeToggle,
     },
     githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { getCategoryDotClass } from '@/lib/category-color';
 import {
   formatHistoryDate,
   formatRelativeTime,
@@ -232,8 +233,15 @@ export function NewsHistoryDialog({
                             {entry.item.title}
                           </a>
                           <div className="mt-1.5 flex min-w-0 items-center gap-1.5 text-xs text-fd-muted-foreground">
-                            <span className="min-w-0 truncate" title={entry.item.sourceName}>
-                              {entry.item.sourceName}
+                            <span
+                              className="flex min-w-0 items-center gap-1.5"
+                              title={`${entry.item.category} · ${entry.item.sourceName}`}
+                            >
+                              <span
+                                className={`size-1.5 shrink-0 rounded-full ${getCategoryDotClass(entry.item.category)}`}
+                                aria-hidden="true"
+                              />
+                              <span className="min-w-0 truncate">{entry.item.sourceName}</span>
                             </span>
                             <span aria-hidden="true">·</span>
                             <span

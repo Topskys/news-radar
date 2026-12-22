@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type CSSProperties } from 'react';
+import { getCategoryDotClass } from '@/lib/category-color';
 import {
   cleanSummary,
   formatRelativeTime,
@@ -106,10 +107,14 @@ export function NewsCard({
       <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span
-            title={item.sourceName}
-            className="min-w-0 shrink truncate text-fd-muted-foreground"
+            title={`${item.category} · ${item.sourceName}`}
+            className="flex min-w-0 items-center gap-1.5"
           >
-            {item.sourceName}
+            <span
+              className={`size-1.5 shrink-0 rounded-full ${getCategoryDotClass(item.category)}`}
+              aria-hidden="true"
+            />
+            <span className="min-w-0 truncate">{item.sourceName}</span>
           </span>
           <span className="shrink-0 whitespace-nowrap" title={formatTime(item.publishedAt)}>
             {formatRelativeTime(item.publishedAt, now)}
