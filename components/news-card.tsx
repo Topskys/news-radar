@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import {
   cleanSummary,
   formatRelativeTime,
@@ -8,6 +8,16 @@ import {
   type LayoutMode,
   type NewsItem,
 } from '@/lib/news-data';
+
+const HEART_BURST_PARTICLES: Array<{ x: string; y: string; className: string }> = [
+  { x: '0px', y: '-14px', className: 'size-1.5 bg-amber-400' },
+  { x: '10px', y: '-10px', className: 'size-1 bg-rose-400' },
+  { x: '13px', y: '2px', className: 'size-1 bg-amber-400' },
+  { x: '8px', y: '11px', className: 'size-1 bg-rose-400' },
+  { x: '-9px', y: '10px', className: 'size-1 bg-amber-400' },
+  { x: '-12px', y: '-3px', className: 'size-1 bg-rose-400' },
+  { x: '-8px', y: '-11px', className: 'size-1 bg-amber-400' },
+];
 
 function NewsCover({
   item,
@@ -78,6 +88,13 @@ export function NewsCard({
   const keywords = Array.from(new Set(item.keywords.filter(Boolean)));
   const visibleKeywords = keywords.slice(0, 3);
   const extraKeywords = keywords.slice(3);
+  const [heartAnim, setHeartAnim] = useState<{ id: number; kind: 'in' | 'out' } | null>(null);
+
+  const handleToggleFavorite = () => {
+    const nextFavorite = !favorite;
+    onToggleFavorite(item.id);
+    setHeartAnim((prev) => ({ id: (prev?.id ?? 0) + 1, kind: nextFavorite ? 'in' : 'out' }));
+  };
 
   return (
     <article
@@ -136,24 +153,48 @@ export function NewsCard({
           </div>
           <button
             type="button"
-            onClick={() => onToggleFavorite(item.id)}
+            onClick={handleToggleFavorite}
             aria-pressed={favorite}
             aria-label={favorite ? '取消收藏' : '收藏这条资讯'}
             title={favorite ? '取消收藏' : '收藏'}
-            className={`-my-1.5 -mr-1 inline-flex size-8 shrink-0 items-center justify-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+            className={`relative -my-1.5 -mr-1 inline-flex size-8 shrink-0 items-center justify-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
               favorite
-                ? 'text-fd-primary hover:bg-fd-secondary'
-                : 'text-fd-muted-foreground hover:bg-fd-secondary hover:text-fd-primary'
+                ? 'text-rose-500 hover:bg-rose-500/10 dark:text-rose-400'
+                : 'text-fd-muted-foreground hover:bg-fd-secondary hover:text-rose-500 dark:hover:text-rose-400'
             }`}
           >
+            {heartAnim?.kind === 'in' && (
+              <span
+                key={`burst-${heartAnim.id}`}
+                className="pointer-events-none absolute inset-0"
+                aria-hidden="true"
+              >
+                <span className="favorite-ring absolute inset-1 rounded-full border-2 border-rose-400/70" />
+                {HEART_BURST_PARTICLES.map((particle, index) => (
+                  <span
+                    key={index}
+                    className={`favorite-particle absolute left-1/2 top-1/2 rounded-full ${particle.className}`}
+                    style={
+                      {
+                        '--favorite-x': particle.x,
+                        '--favorite-y': particle.y,
+                      } as CSSProperties
+                    }
+                  />
+                ))}
+              </span>
+            )}
             <svg
+              key={`heart-${heartAnim?.id ?? 'idle'}`}
               viewBox="0 0 24 24"
               fill={favorite ? 'currentColor' : 'none'}
               stroke="currentColor"
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="size-4"
+              className={`size-4 ${
+                heartAnim ? (heartAnim.kind === 'in' ? 'favorite-pop' : 'favorite-unpop') : ''
+              }`}
               aria-hidden="true"
             >
               <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
