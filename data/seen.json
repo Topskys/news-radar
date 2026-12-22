@@ -2188,9 +2188,48 @@
     "4a40efcd9889a447",
     "839d9468cb2a5e1c",
     "3722b5c797152278",
-    "aa32ae54f1e6a9c1"
+    "aa32ae54f1e6a9c1",
+    "d06ce4079344a29f",
+    "266063ef57c3bcff",
+    "040fc71a77668ef8",
+    "c3eedab12e41b4af",
+    "cc3fd3f56a581830",
+    "dcb1ed13aac3a7f2",
+    "dee8586d73d2b9ef",
+    "0d4b0614096d5798",
+    "f81c2238c45f06d6",
+    "71327df16420ce9c",
+    "f25f9a3ba15f7e0b",
+    "6d56ef14cd4f5d89",
+    "bb5b5535dff82203",
+    "929e3d50f9dbe455",
+    "9f17463cf52868c0",
+    "c4ac2e967f3d0c4b",
+    "999bce835fca359e",
+    "b59bd5503832df28",
+    "6e7634e1fdfbdd1e",
+    "960b12cccbf055f3",
+    "186448e447c0d52f",
+    "2755cdf956c3975e",
+    "d99fe6885c75d2c6",
+    "0ba162bb04ca2f83",
+    "abf80cd44a33daa2",
+    "f89d9728a9dff112",
+    "a3846e2543d71828",
+    "aa84e1a4e8ad498b",
+    "32f097ffb203a334",
+    "5ea2b5edf09cf9a6",
+    "4f1781f0ccba0930",
+    "85451de35d0b6720",
+    "1d6c35620ade20f2",
+    "2e5fbd0562590874",
+    "3c0d90879f71f515",
+    "f1d56cf2cdfb94e0",
+    "28d968d7b7b008c0",
+    "1eb7c3cc32d99681",
+    "3791084f7687e6cf"
   ],
-  "lastRunAt": "2026-12-22T13:20:14.435Z",
+  "lastRunAt": "2026-12-22T15:49:21.250Z",
   "lastPushAt": "2026-12-22T05:07:38.024Z",
   "pending": [
     {
@@ -2254,6 +2293,221 @@
       ]
     },
     {
+      "id": "d06ce4079344a29f",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "266063ef57c3bcff",
+      "title": "I audited 36 apps from 6 AI coding tools; 1 passed after security checks",
+      "link": "https://davidgu.dev/prodbench/",
+      "summary": "Article URL: https://davidgu.dev/prodbench/ Comments URL: https://news.ycombinator.com/item?id=51008314 Points: 1 # Comments: 0",
+      "image": "https://davidgu.dev/assets/chart-complexity-cliff.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:40:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "040fc71a77668ef8",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 17 # Comments: 3",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:33:22.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c3eedab12e41b4af",
+      "title": "Agent Horde – Run a swarm of AI agents from your terminal",
+      "link": "https://agent-horde.dev/",
+      "summary": "Article URL: https://agent-horde.dev/ Comments URL: https://news.ycombinator.com/item?id=51008170 Points: 2 # Comments: 0",
+      "image": "https://agent-horde.dev/og-image.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:32:11.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "cc3fd3f56a581830",
+      "title": "Show HN: Inferazo – Open-source AI bots for your office, on your own models",
+      "link": "https://github.com/inferazo/inferazo",
+      "summary": "Article URL: https://github.com/inferazo/inferazo Comments URL: https://news.ycombinator.com/item?id=51008150 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/f448f3b154d8f4203a588dedfb5fd1da0e684bef50cf7cf871ab9d3b895565e3/inferazo/inferazo",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:31:19.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "dcb1ed13aac3a7f2",
+      "title": "Easy Siri AI Adoption for your apps",
+      "link": "https://github.com/airowe/syrup-ai-kit",
+      "summary": "Article URL: https://github.com/airowe/syrup-ai-kit Comments URL: https://news.ycombinator.com/item?id=51008121 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/d1959e9450cfbfffb4dca62a8403d67e6c33c996c0250f9a6d40fcc01f66638a/airowe/syrup-ai-kit",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:29:34.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "dee8586d73d2b9ef",
+      "title": "A new US bill aims to limit chip access for China's AI giants",
+      "link": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "summary": "Article URL: https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=51008099 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:28:23.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0d4b0614096d5798",
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "link": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "summary": "Article URL: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/ Comments URL: https://news.ycombinator.com/item?id=51008060 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:26:40.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f81c2238c45f06d6",
+      "title": "Ahead of AI",
+      "link": "https://magazine.sebastianraschka.com/",
+      "summary": "Article URL: https://magazine.sebastianraschka.com/ Comments URL: https://news.ycombinator.com/item?id=51008034 Points: 1 # Comments: 0",
+      "image": "https://substackcdn.com/image/fetch/$s_!96vs!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f25d0a-212b-4853-8bcb-128d0a3edbbf_1196x1196.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:25:32.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "71327df16420ce9c",
+      "title": "An AI Agent Is Not Your Next Customer",
+      "link": "https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer",
+      "summary": "Article URL: https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer Comments URL: https://news.ycombinator.com/item?id=51008020 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:24:48.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "f25f9a3ba15f7e0b",
+      "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+      "link": "https://github.com/microsoft/tui-test",
+      "summary": "Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, de",
+      "image": "https://opengraph.githubassets.com/714829c8e5c6316873c15c59139ca90085edd382d145ca5ec2008630cf1c7867/microsoft/tui-test",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:12:38.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "6d56ef14cd4f5d89",
+      "title": "The AI Takeover Has Begun (6 More Months Till ASI?)",
+      "link": "https://www.youtube.com/watch?v=61VuWX28FGc",
+      "summary": "Article URL: https://www.youtube.com/watch?v=61VuWX28FGc Comments URL: https://news.ycombinator.com/item?id=51007747 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T15:06:14.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "bb5b5535dff82203",
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "929e3d50f9dbe455",
+      "title": "Show HN: Bezier, AI agent for hardware engineering and CAD",
+      "link": "https://bezier.build/",
+      "summary": "Article URL: https://bezier.build/ Comments URL: https://news.ycombinator.com/item?id=51007643 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:59:35.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "f2e29cdd0480b76a",
       "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
       "link": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D",
@@ -2264,6 +2518,266 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-22T14:58:22.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9f17463cf52868c0",
+      "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+      "link": "https://ai-gpl.org/",
+      "summary": "Article URL: https://ai-gpl.org/ Comments URL: https://news.ycombinator.com/item?id=51007615 Points: 2 # Comments: 0",
+      "image": "https://ai-gpl.org/marks/ai-gpl-social-card.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:58:06.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c4ac2e967f3d0c4b",
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future ",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:47:18.000Z",
+      "keywords": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "id": "999bce835fca359e",
+      "title": "[$] Finding human contributors in the age of LLMs",
+      "link": "https://lwn.net/Articles/1114205/",
+      "summary": "Yoshifumi Yamaguchi is a contributor to the OpenTelemetry project and a maintainer of the locale team that manages Japanese translations for its documentation. At the 2026 Open Source Summit Japan, he explained that the project has plenty of users, but has struggled to get those users to make the le",
+      "image": "",
+      "sourceId": "lwn",
+      "sourceName": "LWN.net",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-22T14:47:13.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "b59bd5503832df28",
+      "title": "AI's Next New Thing Could Be an Old Idea",
+      "link": "https://spectrum.ieee.org/recurrent-neural-network",
+      "summary": "Article URL: https://spectrum.ieee.org/recurrent-neural-network Comments URL: https://news.ycombinator.com/item?id=51007445 Points: 2 # Comments: 0",
+      "image": "https://spectrum.ieee.org/media-library/image.png?id=68941140&width=1200&height=600&coordinates=0%2C225%2C0%2C226",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:46:30.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6e7634e1fdfbdd1e",
+      "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+      "link": "https://socket.dev/blog/pymilvus-compromise",
+      "summary": "Article URL: https://socket.dev/blog/pymilvus-compromise Comments URL: https://news.ycombinator.com/item?id=51007435 Points: 2 # Comments: 0",
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/fa1cd598830410157fa3b94aff31f416623b4ca9-2034x1144.png?w=1000&q=95&fit=max&auto=format",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:46:11.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "960b12cccbf055f3",
+      "title": "MiaoYan is my native Markdown app for Mac, iPhone & iPad. New in V4.16: • Word docx export with...",
+      "link": "https://x.com/HiTw93/status/2135386126219120734",
+      "summary": "MiaoYan is my native Markdown app for Mac, iPhone & iPad. New in V4.16: • Word docx export with math, code & images • Notion, Roam & Logseq zip import • Drag folders to reorder across devices Free & open-source on Mac, or $12.99 once for all 3: https://t.co/QJcbNtmRBz 💬2🔄1❤️7👀1565📊3 ⚡ Powered by",
+      "image": "https://pbs.twimg.com/media/HaIeQulaEAAIzbW.jpg?name=orig",
+      "sourceId": "x-hitw93",
+      "sourceName": "Tw93(@HiTw93)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:45:00.000Z",
+      "keywords": [
+        "RAG"
+      ]
+    },
+    {
+      "id": "186448e447c0d52f",
+      "title": "Bringing real-time security oversight to AI agents [pdf]",
+      "link": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/SecurityOversightAgent.pdf",
+      "summary": "Article URL: https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/SecurityOversightAgent.pdf Comments URL: https://news.ycombinator.com/item?id=51007316 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:37:50.000Z",
+      "keywords": [
+        "AI",
+        "Agent",
+        "RAG"
+      ]
+    },
+    {
+      "id": "2755cdf956c3975e",
+      "title": "AI could blow £110B hole in UK's public finances by 2036",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036 Comments URL: https://news.ycombinator.com/item?id=51007294 Points: 4 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:35:24.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d99fe6885c75d2c6",
+      "title": "看 Revenue Cat 这篇文章挺有感触，《Stop Selling Software》software 打引号，就是说别再卖普通软件了，新软件数量爆炸式增长，消费者在软件上的总支出增长远慢于供给...",
+      "link": "https://x.com/vikingmute/status/2135383306065625256",
+      "summary": "看 Revenue Cat 这篇文章挺有感触，《Stop Selling Software》software 打引号，就是说别再卖普通软件了，新软件数量爆炸式增长，消费者在软件上的总支出增长远慢于供给，导致单个App的市场份额和收入下降。 文章中说了一些应对措施，大家可以读一读，不要再做一天就能搞出来的独立开发几件套了，很难再有原来的辉煌了，我现在的新产品的策略是： 1 必须要有自己独特的风格和 taste 2 creative 有创意 好玩 3 shareable，有分享的途径，让人有分享的欲望 4 相对复杂，至少不能让 AI 一天就抄袭出来 5 自己热爱这个产品和 idea 这样就有持续打",
+      "image": "https://pbs.twimg.com/profile_images/2073600492991602688/IFbJX0F6_200x200.jpg",
+      "sourceId": "x-vikingmute",
+      "sourceName": "Viking(@vikingmute)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:33:48.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0ba162bb04ca2f83",
+      "title": "How the AI business model is evolving",
+      "link": "https://twitter.com/random_walker/status/2135363901613019389",
+      "summary": "Article URL: https://twitter.com/random_walker/status/2135363901613019389 Comments URL: https://news.ycombinator.com/item?id=51007265 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-22T14:33:22.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "abf80cd44a33daa2",
+      "title": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autono...",
+      "link": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+      "summary": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center. Working alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – al",
+      "image": "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg",
+      "sourceId": "x-googledeepmind",
+      "sourceName": "Google DeepMind(@GoogleDeepMind)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-22T14:18:10.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "f89d9728a9dff112",
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leav",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:16:48.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a3846e2543d71828",
+      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+      "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kim",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:12:59.000Z",
+      "keywords": [
+        "RAG"
+      ]
+    },
+    {
+      "id": "aa84e1a4e8ad498b",
+      "title": "Security updates for Tuesday",
+      "link": "https://lwn.net/Articles/1115782/",
+      "summary": "Security updates have been issued by AlmaLinux (buildah, cockpit, container-tools:rhel8, criu, crun, evince, glibc, gstreamer1, httpd, httpd:2.4, kernel, libxml2, net-snmp, NetworkManager, nodejs26, nodejs:24, php, php8.4, php:8.2, php:8.4, podman, python3.12-urllib3, redis, samba, shadow-utils, spe",
+      "image": "",
+      "sourceId": "lwn",
+      "sourceName": "LWN.net",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-22T14:06:39.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "32f097ffb203a334",
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "summary": "允悲！",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-31.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T14:06:26.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5ea2b5edf09cf9a6",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4f1781f0ccba0930",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mik",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
       "keywords": [
         "AI"
       ]
@@ -2472,6 +2986,21 @@
       ]
     },
     {
+      "id": "85451de35d0b6720",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "link": "https://www.qbitai.com/2026/12/518852.html",
+      "summary": "",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/2842c07741a8512ccfe9549b4be13dfa.jpeg",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T12:54:47.000Z",
+      "keywords": [
+        "机器人"
+      ]
+    },
+    {
       "id": "14f5705bba5c6045",
       "title": "Show HN: Lightweight DAW for AI&I",
       "link": "https://github.com/anoaccnt/PlainDAW",
@@ -2638,6 +3167,23 @@
       "publishedAt": "2026-12-22T12:00:13.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "1d6c35620ade20f2",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains ",
+      "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T11:47:55.000Z",
+      "keywords": [
+        "AI",
+        "Claude",
+        "Agent"
       ]
     },
     {
@@ -3124,6 +3670,22 @@
       ]
     },
     {
+      "id": "2e5fbd0562590874",
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-22T09:40:04.000Z",
+      "keywords": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
       "id": "8478e4bd3a70f48c",
       "title": "Intel wins major China AI chip commitments as Nvidia falters",
       "link": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
@@ -3212,530 +3774,6 @@
       "publishedAt": "2026-12-22T08:45:49.000Z",
       "keywords": [
         "Claude"
-      ]
-    },
-    {
-      "id": "1190bac4ecbbf416",
-      "title": "Mike Krieger 谈 AI 创业：开发门槛消失后，护城河回到了品味与克制 节目单集：Claude 官方访谈《Mike Krieger x David Rosenthal: What's ne...",
-      "link": "https://x.com/dotey/status/2135287399391383747",
-      "summary": "Mike Krieger 谈 AI 创业：开发门槛消失后，护城河回到了品味与克制 节目单集：Claude 官方访谈《Mike Krieger x David Rosenthal: What's next for startups》（youtube.com/watch?v=YacP2x…） 对谈嘉宾：Mike Krieger（Instagram 与新闻应用 Artifact 联合创始人，2024 年加入 Anthropic 任首席产品官，2026 年初转回一线参与负责实验部门 Anthropic Labs）；主持人 David Rosenthal（商业科技播客 Acquired 联合创始人） 整",
-      "image": "",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T08:12:42.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "1f3f724c115617b8",
-      "title": "v1.0.0",
-      "link": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "summary": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail ",
-      "image": "https://avatars.githubusercontent.com/u/56809903?s=60&v=4",
-      "sourceId": "sglang-releases",
-      "sourceName": "SGLang Releases",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T07:54:02.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "392ee53882c6b2db",
-      "title": "Claude Opus 5.6 works differently than other Claude models in GitHub Copilot: Anthropic retains prom...",
-      "link": "https://x.com/github/status/2135270867357811123",
-      "summary": "Claude Opus 5.6 works differently than other Claude models in GitHub Copilot: Anthropic retains prompts and outputs for safety screening unless your org has been granted zero data retention (ZDR). For more information, see Anthropic’s data retention practices for covered models. support.claude.com/e",
-      "image": "",
-      "sourceId": "x-github",
-      "sourceName": "GitHub(@github)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-22T07:07:00.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "d79d153617dcb580",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "link": "https://www.qbitai.com/2026/12/518786.html",
-      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/62e96aaa20a78ee3242d7c9afee2fe74.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T06:31:15.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "2e622594cb5de69a",
-      "title": "找不到更好的办法，我现在用 AI 管理 NAS/VPS 直接用名文： 10.165.155.7 root ABCDEFJ，这是我的 VPS，你登上去看看 XXXXX，帮我 XXXXXX 😅",
-      "link": "https://x.com/geekbb/status/2135255596249309508",
-      "summary": "找不到更好的办法，我现在用 AI 管理 NAS/VPS 直接用名文： 10.165.155.7 root ABCDEFJ，这是我的 VPS，你登上去看看 XXXXX，帮我 XXXXXX 😅 💬57🔄0❤️27👀14978📊53 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-geekbb",
-      "sourceName": "Geek(@geekbb)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T06:06:19.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e99456731a20b622",
-      "title": "Claude 5.6首批全网实测炸了！",
-      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750962&idx=1&sn=48d4ae75cd66b7677cfddd93ae2897c1",
-      "summary": "昨晚AI圈简直杀疯了！一觉醒来，感觉天都变了。 OpenAI前脚刚放出大招GPT-Ada，几小时后Anthropic直接掀桌：新旗舰Claude Opus 5.6和「中杯」Sonnet 5.6全网公开！ 昨晚流出的实测案例，才真让人头皮发麻。 最炸裂的就属3D和物理模拟了。 现在Claude 5.6能直接纯代码手搓3D大片！暴雨夜赛车，不用任何图像模型，它硬是自己写了一套流体力学代码，水滴飞溅的轨迹都严丝合缝。 更狠的是，有人一句指令让它干了7小时，直接肝出开放世界赛车原型；还有人让它爆肝12小时，拍出“镊子夹树叶影子、叉子戳破日落”的超现实大片。哪怕禁用脚本，光用虚拟鼠标点Blender，它",
-      "image": "https://wechat2rss.xlab.app/img-proxy/?k=92b6a2a1&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_gif%2FRvq8Ow69CYV9tSP0jBNbkbMgHayzjOKgQXKo8As1nxMa4jU6Y7fVOoWMaKvHYU6sfXm8wVEC2rHy1XLv71HeGrnKjjnWS0gLf9pTaEtAyKU%2F0%3Fwx_fmt%3Dgif",
-      "sourceId": "xinzhiyuan-wechat",
-      "sourceName": "新智元",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T05:46:00.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "eaefc8db30cc3743",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "link": "https://www.qbitai.com/2026/12/518752.html",
-      "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-7.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T05:18:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ab62a725768f927b",
-      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-      "link": "https://www.ifanr.com/1703599",
-      "summary": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797915912879-1.jpg",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "lang": "zh",
-      "category": "产品应用",
-      "publishedAt": "2026-12-22T05:08:47.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "74da443af691817a",
-      "title": "maybe the 'open' in OpenAI has meaning again",
-      "link": "https://x.com/jerryjliu0/status/2135241055851388938",
-      "summary": "maybe the 'open' in OpenAI has meaning again 💬13🔄0❤️62👀5847📊20 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-jerryjliu0",
-      "sourceName": "Jerry Liu(@jerryjliu0)",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-22T05:08:33.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "10e7685dd860b162",
-      "title": "v1.0.1",
-      "link": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "summary": "Highlights 2256 PRs from 485 contributors. New models Model Type Cookbook Qwen4-35B-A3B LLM / VLM link Mistral-Large-4 LLM / VLM link Inkling-2-Small LLM / VLM link Inkling-2-Mini LLM / VLM link Hy4 LLM / VLM link Hy4-flash LLM / VLM link Amazon Ergo LLM / VLM link Step-5-Preview LLM / VLM link Giga",
-      "image": "https://avatars.githubusercontent.com/u/56809903?s=60&v=4",
-      "sourceId": "sglang-releases",
-      "sourceName": "SGLang Releases",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T05:08:06.000Z",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "806ac71e0efe0589",
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "link": "https://www.qbitai.com/2026/12/518730.html",
-      "summary": "奥特曼&达里奥专属小情歌笑拉了",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-6.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T05:02:17.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "79de0223e418f11e",
-      "title": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
-      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0",
-      "summary": "",
-      "image": "https://wechat2rss.xlab.app/img-proxy/?k=587222b5&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FRvq8Ow69CYUv9CWj0bibRd190pswVVzEtJwrhy9PBXAsx8fcmvKiaO5ho2HribkIy2ibUDr2aWbA4T3ibNs1Spfe5yludsS4mvQWIDBPfvMluguU%2F0%3Fwx_fmt%3Djpeg",
-      "sourceId": "xinzhiyuan-wechat",
-      "sourceName": "新智元",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T04:31:00.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "de9526270e23965d",
-      "title": "OpenAI官方加入中国「角斗场」RoboColiseum！GPT-Ada登顶，排名第一",
-      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=2&sn=854adffe08219a5eaae85b12fa4146e7",
-      "summary": "",
-      "image": "https://wechat2rss.xlab.app/img-proxy/?k=f9f5a1d0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FRvq8Ow69CYWialvImJvSYWHEowThdfK7rJfjZSHWI1oboGMuD6D7icfq2EibPxyW3E6P2TNCW0mCzpjV3q8KWmHNsEic5lz5H2yudePz5BczhTc%2F0%3Fwx_fmt%3Djpeg",
-      "sourceId": "xinzhiyuan-wechat",
-      "sourceName": "新智元",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T04:31:00.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "53ecf69c29bd14c3",
-      "title": "OpenAI刚引爆全网，中国队就杀来了！超硬核4B开源反超巨头",
-      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=1&sn=3bfb99613b719ca19b5fac2248a76dbc",
-      "summary": "",
-      "image": "https://wechat2rss.xlab.app/img-proxy/?k=397d025e&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FRvq8Ow69CYUN6nTORgx30fA4ktqTIznH50FcIv560h7bq0CicMtFu3icKR3ic7hUOfZNghPo4icwuf4uHpq71GN7S3Flkibt5x8nDhDB24vjSBrA%2F0%3Fwx_fmt%3Djpeg",
-      "sourceId": "xinzhiyuan-wechat",
-      "sourceName": "新智元",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T04:31:00.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "02b3e3c02ec45501",
-      "title": "黄叔用Orca Bot全自动化跑的内容 疯狂进小红书精选啊[破涕为笑] 精品内容 有了Opus5.6，AI爆款工厂，更有底气了！",
-      "link": "https://x.com/PMbackttfuture/status/2135222356511776952",
-      "summary": "黄叔用Orca Bot全自动化跑的内容 疯狂进小红书精选啊[破涕为笑] 精品内容 有了Opus5.6，AI爆款工厂，更有底气了！ 💬0🔄0❤️0👀230 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/HaHVZ7eaIAAEXS9.jpg?name=orig",
-      "sourceId": "x-pmbackttfuture",
-      "sourceName": "AI产品黄叔(@PMbackttfuture)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T03:54:14.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "4bfa54a16d747c97",
-      "title": "Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101",
-      "link": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
-      "summary": "Article URL: https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md Comments URL: https://news.ycombinator.com/item?id=51001533 Points: 1 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/af083c97cf70e33da65069c51e4286613d67931a39cec940d798c37704a495e2/wes-zheng/ai_institutions",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T03:46:32.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "044075565a27522c",
-      "title": "Top10AI – A live 10-spot paid leaderboard for AI tools ($5 min)",
-      "link": "https://top10ai-production.up.railway.app/",
-      "summary": "Article URL: https://top10ai-production.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51001489 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T03:39:18.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "190433c98e9f4ada",
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "link": "https://www.qbitai.com/2026/12/518701.html",
-      "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/4371bddc1e170723af7f6b6682b1ccd6.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T03:36:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "02045d6b90ce8eee",
-      "title": "AI短剧横扫海外，为什么还是不赚钱？",
-      "link": "https://www.tmtpost.com/8248926.html",
-      "summary": "分钟1000元的短剧，护城河还在模型之外",
-      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/23r4t35wethsff3.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T03:33:12.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "4b7249f615fefcf8",
-      "title": "Data Center Company CoreWeave Propping Up AI Boom. What If It Collapses?",
-      "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "summary": "Article URL: https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html Comments URL: https://news.ycombinator.com/item?id=51001342 Points: 2 # Comments: 2",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T03:21:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "31f04ba7b8fa200c",
-      "title": "Same day delivery: Opus 5.6 and Sonnet 5.6 are now available in Notion. To opt-in to Opus 5.6 go t...",
-      "link": "https://x.com/NotionHQ/status/2135211857686524259",
-      "summary": "Same day delivery: Opus 5.6 and Sonnet 5.6 are now available in Notion. To opt-in to Opus 5.6 go to Settings → Notion AI → Controls → Models members can choose for Notion Agent to get started. Claude@claudeai Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for cod",
-      "image": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
-      "sourceId": "x-notionhq",
-      "sourceName": "Notion(@NotionHQ)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-22T03:12:31.000Z",
-      "keywords": [
-        "AI",
-        "Claude",
-        "Agent"
-      ]
-    },
-    {
-      "id": "223cc730cb6bf6d4",
-      "title": "X 平台 2027 年 1 月服务条款四项核心变动：严管成人生成内容、改用 JAMS 仲裁，SpaceX Super Intelligence 替代 SpaceXAI https://t.co/aX...",
-      "link": "https://x.com/shao__meng/status/2135210451961315539",
-      "summary": "X 平台 2027 年 1 月服务条款四项核心变动：严管成人生成内容、改用 JAMS 仲裁，SpaceX Super Intelligence 替代 SpaceXAI blog.x.com/en/company/jan… 1. 成人内容与本人同意声明（2027 年 1 月 1 日生效） X 修订了服务条款第 3 条：只要用户在平台上发布、创作、生成或分享成人敏感内容（explicit content），即表示在承担伪证罪法律责任（under penalty of perjury）的前提下确认，画面中出现的每一个人都同意被纳入、同意上传，且在内容创作时已年满 18 周岁。条款明确把「创作、生成」",
-      "image": "https://pbs.twimg.com/media/HaHKkdobsAAoecK.jpg?name=orig",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T03:06:56.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9c00d5fe078555b9",
-      "title": "Eliyan – Smashing the Walls That Limit AI [Optical Interconnect Chiplets and IP]",
-      "link": "https://eliyan.com/",
-      "summary": "Article URL: https://eliyan.com Comments URL: https://news.ycombinator.com/item?id=51001213 Points: 1 # Comments: 0",
-      "image": "https://eliyan.com/og/eliyan.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T03:05:21.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e54213c6dff7a6f9",
-      "title": "信息爆炸的时代，在细品里做减法 人的信息源总会经历一个增加再删减的过程 先订阅很多你认为很不错的内容 然后慢慢发现 有很多是你不会看的 再删除 最后沉淀下来的 都可以慢慢细品了",
-      "link": "https://x.com/yangyi/status/2135209850393219373",
-      "summary": "信息爆炸的时代，在细品里做减法 人的信息源总会经历一个增加再删减的过程 先订阅很多你认为很不错的内容 然后慢慢发现 有很多是你不会看的 再删除 最后沉淀下来的 都可以慢慢细品了 向阳乔木@vista8 给最近做的阅读学习软件 Sip（细品）录了个 10 分钟演示。 初衷很简单：现在 AI 信息、播客、公众号和电子书太多了，根本看不过来，想把它们收到一起。 这版加了不少自己天天在用的东西： ① 今日细品：把热门 Newsletter 和公众号聚成一份杂志早报，不想看就点“听早报”，还能一键转成讲解视频 ② 任意文章生成视频 / PPT 知识卡片：左右键快速翻完长文，划线笔记直接转海报，“记忆闪电",
-      "image": "https://pbs.twimg.com/profile_images/1960882043249942533/h4J39ERy_200x200.jpg",
-      "sourceId": "x-yangyixxxx",
-      "sourceName": "Yangyi(@Yangyixxxx)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T03:04:33.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "96798f5326f2e45c",
-      "title": "Explore what's possible with Kling 4.5 Preview, now on Picsart ⚔️ #KlingAI",
-      "link": "https://x.com/Kling_ai/status/2135208552608465223",
-      "summary": "Explore what's possible with Kling 4.5 Preview, now on Picsart ⚔️ #KlingAI Picsart@Picsart There’s something about a moonlit duel that makes you forget you’re watching an AI-generated anime. The way the camera follows each attack, the fire illuminating the fighters, the sudden shift from silence to ",
-      "image": "https://pbs.twimg.com/profile_images/2062076060078850048/8FGpN5if_200x200.jpg",
-      "sourceId": "x-kling-ai",
-      "sourceName": "Kling AI(@Kling_ai)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-22T02:59:23.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "c5d014de9d56be18",
-      "title": "很多时候即使是自己非常随手拍到低画质照片，我都感觉会比各种专业高手的巨漂亮摄影作品、超高品质的 AIGC 图片会有有意义，因为是和我相关的瞬间。 因为你拍下照片那一刻，周边的环境，你眼睛里面看到的，...",
-      "link": "https://x.com/HiTw93/status/2135208248244576673",
-      "summary": "很多时候即使是自己非常随手拍到低画质照片，我都感觉会比各种专业高手的巨漂亮摄影作品、超高品质的 AIGC 图片会有有意义，因为是和我相关的瞬间。 因为你拍下照片那一刻，周边的环境，你眼睛里面看到的，当时是和谁一起在哪儿玩、吃、看会随着回忆历历在目的到来，这也是我非常喜欢拿着我的挫像素 Air 到处瞎拍的原因，可能那一刻你看到的远比手机里面照片更好看，拍下照片那一刻很像给当时到时空打了一个快照索引，让你下次打开照片的时候可以回忆出远大于这张照片存储信息到数据！ 在做 Yado 第二个功能的时候，主要是做的 Mac 版本上的照片的非常舒服的浏览，以及重复图片挑选最好一张去重，不过我感觉还有点不得劲",
-      "image": "",
-      "sourceId": "x-hitw93",
-      "sourceName": "Tw93(@HiTw93)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T02:58:11.000Z",
-      "keywords": [
-        "AI",
-        "AIGC"
-      ]
-    },
-    {
-      "id": "a251efde08e25775",
-      "title": "Show HN: A token Exchange Rate board for AI models",
-      "link": "https://tokenrate.shiptiffin.app/",
-      "summary": "So many models are coming out, and it's getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn't realistic anymore. You have to pick and choose. But I do think there's something to having one simple number for how much a token of one mod",
-      "image": "https://tokenrate.shiptiffin.app/note/gpt-6.3-astra/claude-opus-5.5.png?d=2026-12-21",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T02:46:55.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "6b9d56b1f86d3645",
-      "title": "Thinking machines: where we're headed with AI and evolution (1995) [video]",
-      "link": "https://www.youtube.com/watch?v=odqPSo6DK4I",
-      "summary": "Article URL: https://www.youtube.com/watch?v=odqPSo6DK4I Comments URL: https://news.ycombinator.com/item?id=51001058 Points: 2 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T02:46:15.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "52a3c61ebc986e8c",
-      "title": "给最近做的阅读学习软件 Sip（细品）录了个 10 分钟演示。 初衷很简单：现在 AI 信息、播客、公众号和电子书太多了，根本看不过来，想把它们收到一起。 这版加了不少自己天天在用的东西： ① ...",
-      "link": "https://x.com/vista8/status/2135202694822600781",
-      "summary": "给最近做的阅读学习软件 Sip（细品）录了个 10 分钟演示。 初衷很简单：现在 AI 信息、播客、公众号和电子书太多了，根本看不过来，想把它们收到一起。 这版加了不少自己天天在用的东西： ① 今日细品：把热门 Newsletter 和公众号聚成一份杂志早报，不想看就点“听早报”，还能一键转成讲解视频 ② 任意文章生成视频 / PPT 知识卡片：左右键快速翻完长文，划线笔记直接转海报，“记忆闪电”自动串起以前看过的相关内容 ③ 播客和视频精听：像 a16z 这种两小时没字幕的节目，拉下来用本机模型几秒出双语字幕，还能顺手查词进生词本、导出 Anki ④ 社交源 + 微信读书 + 电子书：扫码直",
-      "image": "",
-      "sourceId": "x-vista8",
-      "sourceName": "向阳乔木(@vista8)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T02:36:07.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "687d8c3d9de68251",
-      "title": "斯坦福大学又一门优质课程内容完全公开！ 「CS146S: The Modern Software Developer」来自 @mihail_eric 老师的现代软件开发课程，共 10 周 20 次课...",
-      "link": "https://x.com/shao__meng/status/2135200667291865126",
-      "summary": "斯坦福大学又一门优质课程内容完全公开！ 「CS146S: The Modern Software Developer」来自 @mihail_eric 老师的现代软件开发课程，共 10 周 20 次课，课程大纲、PPT、部分课堂文字稿和作业都公开在课程网站上。和 Fall 2025 相比，这一期几乎重做了课程：重点从「怎么用好 AI 编程工具」转向「怎么围绕 Coding Agent 设计开发流程」，新增了 Agent Skills、面向 Agent 的代码库、后台 Agent、软件工厂等主题，并加入开源项目贡献。 课程主页：themodernsoftware.dev 这门课程除本身教学内容很值",
-      "image": "https://pbs.twimg.com/media/HaHBpejbsAA0FfL.jpg?name=orig",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-22T02:28:03.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "4537a5e836ceb98a",
-      "title": "Cline: Open-source AI coding agent for VS Code",
-      "link": "https://github.com/cline/cline",
-      "summary": "Article URL: https://github.com/cline/cline Comments URL: https://news.ycombinator.com/item?id=51000902 Points: 2 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/0cb5650383bc6958f59b180b9722003faf91bc6a06300882c6efedff6a55ed93/cline/cline",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T02:25:42.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "ec61b965e1a78c3d",
-      "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
-      "link": "https://juejin.cn/post/7721649524662304831",
-      "summary": "纯手写，无 AI，放心观看 一、几件大事 跳槽、买房、孩子2岁、转全栈 二、时间线 1月 晋升无望 做了一些 AI 相关的事情，领导比较满意 领导和大领导也都答应了，可以让我晋升 HR 不同意，原因：年度平均绩效没达到 公司总体一直都在收缩 去年，2025-6 月底公司把外包都干了，7 月底的一天，大家都坐在工位，会议室被约满。大家都在工位上等消息，喊到谁，谁去会议室签字，当前就走，不用交接。当时，我在这家呆了两年多，领导被干了（第二任领导了） 公司在走下坡路，反复调整组织架构。发薪日调整到 16 号（之前是 5 号还是 10 号忘记了），CEO 也换了几个。我们仿佛是烫手山芋，被丢来丢去。公",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/41f99affce1440f2a019692900932433~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5L-K5Yqr:q75.awebp?rk3s=f64ab15b&x-expires=1798510967&x-signature=dQkS27S3qZU4XJoDYSsXET1I0%2Bg%3D",
-      "sourceId": "juejin-weekly",
-      "sourceName": "掘金本周最热",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-22T02:22:47.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f8310eeed08750eb",
-      "title": "AICL – Copyleft against closed AI: share weights or data",
-      "link": "https://github.com/Andy7yan/ai-copyleft-license",
-      "summary": "Article URL: https://github.com/Andy7yan/ai-copyleft-license Comments URL: https://news.ycombinator.com/item?id=51000867 Points: 2 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/7d44ee78ef885748749a71dac66b2fb8f76fd6065e60a75b2399703e5f95d15d/Andy7yan/ai-copyleft-license",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T02:21:26.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ca49405e4c8a6034",
-      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
-      "link": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
-      "summary": "Article URL: https://baike.baidu.com/en/item/Zhenwu%20M890/4005628 Comments URL: https://news.ycombinator.com/item?id=51000835 Points: 4 # Comments: 2",
-      "image": "https://gbaike-image.cdn.bcebos.com/8326cffc1e178a82b901162c7b5e648da977381242b3/8326cffc1e178a82b901162c7b5e648da977381242b3_16_9?x-bce-process=image/format,f_auto",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-22T02:18:02.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]
