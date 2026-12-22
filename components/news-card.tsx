@@ -2,13 +2,7 @@
 
 import { useState, type CSSProperties } from 'react';
 import { getCategoryDotClass } from '@/lib/category-color';
-import {
-  cleanSummary,
-  formatRelativeTime,
-  formatTime,
-  type LayoutMode,
-  type NewsItem,
-} from '@/lib/news-data';
+import { cleanSummary, formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
 
 const HEART_BURST_PARTICLES: Array<{ x: string; y: string; className: string }> = [
   { x: '0px', y: '-14px', className: 'size-1.5 bg-amber-400' },
@@ -20,15 +14,7 @@ const HEART_BURST_PARTICLES: Array<{ x: string; y: string; className: string }> 
   { x: '-8px', y: '-11px', className: 'size-1 bg-amber-400' },
 ];
 
-function NewsCover({
-  item,
-  layout,
-  priority,
-}: {
-  item: NewsItem;
-  layout: LayoutMode;
-  priority?: boolean;
-}) {
+function NewsCover({ item, priority }: { item: NewsItem; priority?: boolean }) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
@@ -40,11 +26,7 @@ function NewsCover({
   if (failed) return null;
 
   return (
-    <div
-      className={`relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary ${
-        layout === 'list' ? 'sm:aspect-auto sm:w-48 md:w-56' : ''
-      }`}
-    >
+    <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary">
       <div
         className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
         aria-hidden="true"
@@ -69,7 +51,6 @@ function NewsCover({
 
 export function NewsCard({
   item,
-  layout,
   favorite,
   onToggleFavorite,
   onOpen,
@@ -77,7 +58,6 @@ export function NewsCard({
   priority,
 }: {
   item: NewsItem;
-  layout: LayoutMode;
   favorite: boolean;
   onToggleFavorite: (id: string) => void;
   onOpen: (item: NewsItem) => void;
@@ -98,12 +78,8 @@ export function NewsCard({
   };
 
   return (
-    <article
-      className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-[translate,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-fd-primary/35 hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.22)] motion-safe:hover:-translate-y-1 dark:hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.65)] ${
-        layout === 'list' ? 'sm:flex-row' : ''
-      }`}
-    >
-      <NewsCover item={item} layout={layout} priority={priority} />
+    <article className="group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-[translate,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-fd-primary/35 hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.22)] motion-safe:hover:-translate-y-1 dark:hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.65)]">
+      <NewsCover item={item} priority={priority} />
       <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span

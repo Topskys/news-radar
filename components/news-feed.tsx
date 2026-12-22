@@ -1,13 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import {
-  BASE_PATH,
-  formatRelativeTime,
-  formatTime,
-  type LayoutMode,
-  type NewsItem,
-} from '@/lib/news-data';
+import { BASE_PATH, formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
 import {
   clearHistory,
   recordRead,
@@ -30,30 +24,6 @@ const LANG_OPTIONS = [
   { value: 'en', label: '英文' },
 ];
 
-const LAYOUT_STORAGE_KEY = 'news-radar-layout';
-const LAYOUT_EVENT = 'news-radar-layout-change';
-
-function subscribeLayout(callback: () => void) {
-  window.addEventListener('storage', callback);
-  window.addEventListener(LAYOUT_EVENT, callback);
-  return () => {
-    window.removeEventListener('storage', callback);
-    window.removeEventListener(LAYOUT_EVENT, callback);
-  };
-}
-
-function getLayoutSnapshot(): LayoutMode {
-  try {
-    return window.localStorage.getItem(LAYOUT_STORAGE_KEY) === 'list' ? 'list' : 'grid';
-  } catch {
-    return 'grid';
-  }
-}
-
-function getLayoutServerSnapshot(): LayoutMode {
-  return 'grid';
-}
-
 const MOBILE_QUERY = '(max-width: 639px)';
 
 function subscribeMobile(callback: () => void) {
@@ -68,15 +38,6 @@ function getIsMobileSnapshot() {
 
 function getIsMobileServerSnapshot() {
   return false;
-}
-
-function changeLayout(next: LayoutMode) {
-  try {
-    window.localStorage.setItem(LAYOUT_STORAGE_KEY, next);
-  } catch {
-    // 无痕模式等场景下无法写入时，仍然通过自定义事件即时切换。
-  }
-  window.dispatchEvent(new Event(LAYOUT_EVENT));
 }
 
 type FilterOption = { value: string; label: string };
@@ -147,13 +108,11 @@ export default function NewsFeed() {
   const sentinelRef = useRef<HTMLDivElement>(null);
   const favoriteIds = useFavoriteIds();
   const historyEntries = useHistoryEntries();
-  const layout = useSyncExternalStore(subscribeLayout, getLayoutSnapshot, getLayoutServerSnapshot);
   const isMobile = useSyncExternalStore(
     subscribeMobile,
     getIsMobileSnapshot,
     getIsMobileServerSnapshot,
   );
-  const effectiveLayout: LayoutMode = isMobile ? 'grid' : layout;
 
   function openHistory() {
     setFiltersOpen(false);
@@ -275,7 +234,7 @@ export default function NewsFeed() {
     return () => observer.disconnect();
   }, [visible.length, limit]);
 
-  const useTwoColumns = effectiveLayout === 'grid' && !isMobile;
+  const useTwoColumns = !isMobile;
   const displayedColumns = useTwoColumns
     ? [
         displayed.filter((_, index) => index % 2 === 0),
@@ -492,67 +451,6 @@ export default function NewsFeed() {
           )}
         </div>
 
-        <div
-          className="hidden h-[46px] shrink-0 items-center rounded-xl border border-fd-border bg-fd-background p-0.5 shadow-sm sm:inline-flex"
-          role="group"
-          aria-label="卡片布局"
-        >
-          <button
-            type="button"
-            onClick={() => changeLayout('grid')}
-            aria-label="卡片视图：图片在上，两列"
-            aria-pressed={effectiveLayout === 'grid'}
-            title="卡片视图：图片在上，两列"
-            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
-              effectiveLayout === 'grid'
-                ? 'bg-fd-primary text-fd-primary-foreground'
-                : 'text-fd-muted-foreground hover:text-fd-foreground'
-            }`}
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4 shrink-0"
-              aria-hidden="true"
-            >
-              <rect width="7" height="7" x="3" y="3" rx="1" />
-              <rect width="7" height="7" x="14" y="3" rx="1" />
-              <rect width="7" height="7" x="14" y="14" rx="1" />
-              <rect width="7" height="7" x="3" y="14" rx="1" />
-            </svg>
-          </button>
-          <button
-            type="button"
-            onClick={() => changeLayout('list')}
-            aria-label="列表视图：左图右文，单列"
-            aria-pressed={effectiveLayout === 'list'}
-            title="列表视图：左图右文，单列"
-            className={`inline-flex h-full w-9 items-center justify-center rounded-lg text-xs font-medium transition-colors ${
-              effectiveLayout === 'list'
-                ? 'bg-fd-primary text-fd-primary-foreground'
-                : 'text-fd-muted-foreground hover:text-fd-foreground'
-            }`}
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4 shrink-0"
-              aria-hidden="true"
-            >
-              <rect width="6" height="6" x="3" y="4" rx="1" />
-              <path d="M13 7h8M3 17h6M13 14h8M13 20h8" />
-            </svg>
-          </button>
-        </div>
-
         {filtersOpen && (
           <div
             id="news-filter-panel"
@@ -628,7 +526,6 @@ export default function NewsFeed() {
                 <NewsCard
                   key={item.id}
                   item={item}
-                  layout={effectiveLayout}
                   favorite={favoriteIds.has(item.id)}
                   onToggleFavorite={toggleFavorite}
                   onOpen={recordRead}
@@ -646,7 +543,6 @@ export default function NewsFeed() {
               <NewsCard
                 key={item.id}
                 item={item}
-                layout={effectiveLayout}
                 favorite={favoriteIds.has(item.id)}
                 onToggleFavorite={toggleFavorite}
                 onOpen={recordRead}
