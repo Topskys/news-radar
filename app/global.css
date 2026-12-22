@@ -73,6 +73,19 @@ html > body[data-scroll-locked] {
   animation: history-panel-out 160ms ease-in both;
 }
 
+@keyframes snowfall-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.snowfall-canvas {
+  animation: snowfall-fade-in 1.2s ease-out both;
+}
+
 @keyframes favorite-pop {
   0% {
     transform: scale(0.55) rotate(-14deg);
@@ -170,5 +183,9 @@ html > body[data-scroll-locked] {
   .favorite-ring,
   .favorite-particle {
     display: none;
+  }
+
+  .snowfall-canvas {
+    animation: none;
   }
 }
