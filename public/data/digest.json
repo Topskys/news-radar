@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T15:22:07.515Z",
+  "generatedAt": "2026-12-23T15:28:43.710Z",
   "source": "rule",
   "model": null,
   "scope": "rolling",
   "windowHours": 24,
-  "total": 174,
+  "total": 173,
   "summary": "过去 24 小时，AI 领域的主要动态包括：美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型——模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数；物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代——TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度；连拿央国企大标背后，百度搭子没把Agent当工具卖——再先进的模型，如果不能转化成企业的经营效益，企业就仍然是智能时代的局外人。",
   "topics": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "Claude",
-      "count": 26
+      "count": 27
     },
     {
       "name": "OpenAI",

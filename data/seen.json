@@ -2512,7 +2512,9 @@
     "b4c8e5dc81c0af36",
     "d859cff89b97b80f",
     "72ca9e46c8cfe395",
-    "4f3d1b468500b4d3"
+    "4f3d1b468500b4d3",
+    "5998c93a595b856c",
+    "09d7e77f6e976fa9"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2856,9 +2858,11 @@
     "b4c8e5dc81c0af36": "2026-12-23T15:22:07.515Z",
     "d859cff89b97b80f": "2026-12-23T15:22:07.515Z",
     "72ca9e46c8cfe395": "2026-12-23T15:22:07.515Z",
-    "4f3d1b468500b4d3": "2026-12-23T15:22:07.515Z"
+    "4f3d1b468500b4d3": "2026-12-23T15:22:07.515Z",
+    "5998c93a595b856c": "2026-12-23T15:28:43.710Z",
+    "09d7e77f6e976fa9": "2026-12-23T15:28:43.710Z"
   },
-  "lastRunAt": "2026-12-23T15:22:07.515Z",
+  "lastRunAt": "2026-12-23T15:28:43.710Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2971,6 +2975,22 @@
       ]
     },
     {
+      "id": "5998c93a595b856c",
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "keywords": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
       "id": "b4c8e5dc81c0af36",
       "title": "Show HN: Which chips do AI agents pick?",
       "link": "https://socketindex.com/",
@@ -2984,6 +3004,21 @@
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "09d7e77f6e976fa9",
+      "title": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built th...",
+      "link": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "summary": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. Your browser does not support the video tag. 🔗 View on Twitter 💬39🔄14❤️247👀12853📊55 ⚡ Power",
+      "image": "",
+      "sourceId": "x-googledeepmind",
+      "sourceName": "Google DeepMind(@GoogleDeepMind)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-23T15:08:49.000Z",
+      "keywords": [
+        "Gemini"
       ]
     },
     {
@@ -4367,38 +4402,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "46122a8b918c0885",
-      "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
-      "link": "https://www.ifanr.com/1704029",
-      "summary": "专为 AI 造的车，绝对不能是一台「速成车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1280X1280-1.jpg",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "lang": "zh",
-      "category": "产品应用",
-      "publishedAt": "2026-12-23T08:00:48.000Z",
-      "keywords": [
-        "AI",
-        "大模型"
-      ]
-    },
-    {
-      "id": "90692d43bc207dc1",
-      "title": "在 DeepSeek Harness 里换模型，怎么避免把工具跑两遍？",
-      "link": "https://juejin.cn/post/7722305490914557987",
-      "summary": "OpenAI 跑完工具 A，我在下一次请求前模拟额度耗尽，让 DeepSeek 接着调用 B。两家都用真实 API。把切换时机、回执校验和 76 个离线用例一起写了下来。",
-      "image": "",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-23T07:58:10.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
       ]
     }
   ]
