@@ -71,7 +71,21 @@ async function main() {
   });
 
   const { items, stats } = processFeeds(results, config);
-  const digestPromise = buildDigest(items, { now: startedAt.getTime(), env: process.env });
+  const state = await readState();
+  const nowMs = startedAt.getTime();
+  const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
+  const firstSeen = new Map(state.firstSeen);
+  for (const item of items) {
+    if (firstSeen.has(item.id)) continue;
+    // 本次新抓到的条目录为当前时间；历史已见条目缺失记录时用发布时间回填。
+    const publishedAt = Date.parse(item.publishedAt);
+    const timestamp = state.seen.has(item.id) ? publishedAt : nowMs;
+    firstSeen.set(
+      item.id,
+      new Date(Number.isFinite(timestamp) && timestamp <= nowMs ? timestamp : nowMs).toISOString(),
+    );
+  }
+  const digestPromise = buildDigest(items, { now: nowMs, firstSeen });
   const coverStats = await enrichCoverImages(items, {
     cachePath: path.join(ROOT, 'data/image-cache.json'),
     concurrency: 6,
@@ -85,8 +99,6 @@ async function main() {
     '[aggregate] 摘要来源:',
     JSON.stringify({ source: digest.source, model: digest.model, total: digest.total }),
   );
-  const state = await readState();
-  const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
 
   // 汇总推送：新增条目先进入待推送队列，达到推送间隔后一次性发送最新 pushLimit 条
   const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 1440);
@@ -190,6 +202,7 @@ async function main() {
   const savedCount = await writeState(allIds, startedAt.toISOString(), {
     pending: pendingAfterPush,
     lastPushAt,
+    firstSeen,
   });
 
   console.log('[aggregate] 摘要:', JSON.stringify({ ...meta.stats, savedCount }));

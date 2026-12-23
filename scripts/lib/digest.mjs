@@ -1,22 +1,10 @@
 const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 const DIGEST_WINDOW_HOURS = 24;
 const HOUR_MS = 3_600_000;
-const TAVILY_ENDPOINT = 'https://api.tavily.com/search';
+const DAY_MS = 24 * HOUR_MS;
+const BEIJING_OFFSET_MS = 8 * HOUR_MS;
+const MIN_TODAY_ITEMS = 5;
 const MAX_SUMMARY_LENGTH = 360;
-
-const DIGEST_QUERY =
-  '请务必使用简体中文回答：过去24小时 AI 领域最重要的新闻有哪些？用不超过150字的一段中文概括核心事件和趋势，不要使用列表或 Markdown。';
-
-/** 优先参考中文 AI 科技媒体，提升中文摘要质量与时效性。 */
-const DIGEST_DOMAINS = [
-  'qbitai.com',
-  'jiqizhixin.com',
-  '36kr.com',
-  'ifanr.com',
-  'infoq.cn',
-  'tmtpost.com',
-  'juejin.cn',
-];
 
 /** 与前端 lib/news-curation.ts 保持一致的资讯话题词典。 */
 const DIGEST_TOPICS = [
@@ -36,13 +24,81 @@ const DIGEST_TOPICS = [
   { name: '安全', pattern: /(?:安全|漏洞|对齐|jailbreak|security|safety)/i },
 ];
 
-function recentPool(items, now) {
+/** 摘要优先引用的一手与编辑类来源，避免短讯和社交碎片占据全部篇幅。 */
+const HIGHLIGHT_SOURCE_IDS = new Set([
+  'openai',
+  'anthropic',
+  'deepmind',
+  'huggingface',
+  'google-ai',
+  'github-ai',
+  'github-changelog',
+  'microsoft-ai',
+  'nvidia-genai',
+  'claude-code',
+  'techcrunch-ai',
+  'verge-ai',
+  'ars-ai',
+  'venturebeat-ai',
+  'wired-ai',
+  'the-decoder',
+  'marktechpost',
+  'infoq-cn',
+  'qbitai',
+  'jiqizhixin',
+  '36kr',
+  'ifanr',
+  'tmtpost',
+  'juejin',
+  'meituan-tech',
+  'simon-willison',
+  'baoyu-blog',
+  'ruanyifeng',
+  'supertechfans',
+  'xinzhiyuan-wechat',
+  'aihot-daily',
+  'semianalysis',
+  'lwn',
+]);
+
+function toTimestamp(value) {
+  if (typeof value === 'number') return Number.isFinite(value) ? value : Number.NaN;
+  if (typeof value !== 'string' || !value.trim()) return Number.NaN;
+  return Date.parse(value);
+}
+
+function startOfBeijingDay(now) {
+  return Math.floor((now + BEIJING_OFFSET_MS) / DAY_MS) * DAY_MS - BEIJING_OFFSET_MS;
+}
+
+function resolveAddedAt(item, firstSeen, now) {
+  const recorded = firstSeen instanceof Map ? firstSeen.get(item.id) : firstSeen?.[item.id];
+  const recordedAt = toTimestamp(recorded);
+  if (Number.isFinite(recordedAt)) return Math.min(recordedAt, now);
+  // 兼容历史 state：缺少 firstSeen 时以发布时间近似首次收录时间。
+  const publishedAt = toTimestamp(item.publishedAt);
+  return Number.isFinite(publishedAt) ? Math.min(publishedAt, now) : Number.NaN;
+}
+
+/**
+ * 取北京时间当天首次收录的资讯；凌晨数量过少时退回近 24 小时新增，
+ * 仍为空时退回最近资讯，保证摘要不为空。
+ */
+export function buildTodayPool(items, { now = Date.now(), firstSeen } = {}) {
   const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
-  const recent = candidates.filter((item) => {
-    const timestamp = Date.parse(item.publishedAt);
-    return Number.isFinite(timestamp) && now - timestamp <= DIGEST_WINDOW_HOURS * HOUR_MS;
+  const dayStart = startOfBeijingDay(now);
+  const today = candidates.filter((item) => {
+    const addedAt = resolveAddedAt(item, firstSeen, now);
+    return Number.isFinite(addedAt) && addedAt >= dayStart;
   });
-  return recent.length >= 10 ? recent : candidates;
+  if (today.length >= MIN_TODAY_ITEMS) return { items: today, scope: 'today' };
+
+  const rolling = candidates.filter((item) => {
+    const addedAt = resolveAddedAt(item, firstSeen, now);
+    return Number.isFinite(addedAt) && now - addedAt <= DIGEST_WINDOW_HOURS * HOUR_MS;
+  });
+  if (rolling.length > 0) return { items: rolling, scope: 'rolling' };
+  return { items: candidates, scope: 'all' };
 }
 
 function collectTopics(pool) {
@@ -65,135 +121,101 @@ function collectTopics(pool) {
     .map(({ name, count }) => ({ name, count }));
 }
 
-/** 纯规则摘要：Tavily 未配置、限流或返回异常时使用。 */
-export function buildRuleDigest(items, now = Date.now()) {
-  const pool = recentPool(items, now);
-  const base = {
-    generatedAt: new Date(now).toISOString(),
-    source: 'rule',
-    model: null,
-    windowHours: DIGEST_WINDOW_HOURS,
-    total: pool.length,
+function cleanTitle(value) {
+  return String(value ?? '')
+    .replace(/\s+/g, ' ')
+    .replace(/^[#\d.\-•\s]+/, '')
+    .trim();
+}
+
+function truncate(text, max) {
+  return text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
+}
+
+/** 挑选跨来源、跨分类的代表性标题，让摘要覆盖多条新增资讯而非单条。 */
+function selectHighlights(pool, limit = 3) {
+  const sorted = [...pool].sort((a, b) => {
+    const preferredA = HIGHLIGHT_SOURCE_IDS.has(a.sourceId) ? 0 : 1;
+    const preferredB = HIGHLIGHT_SOURCE_IDS.has(b.sourceId) ? 0 : 1;
+    if (preferredA !== preferredB) return preferredA - preferredB;
+    const chineseA = /[\u4e00-\u9fff]/.test(a.title) ? 0 : 1;
+    const chineseB = /[\u4e00-\u9fff]/.test(b.title) ? 0 : 1;
+    if (chineseA !== chineseB) return chineseA - chineseB;
+    return (toTimestamp(b.publishedAt) || 0) - (toTimestamp(a.publishedAt) || 0);
+  });
+  const picked = [];
+  const usedSources = new Set();
+  const usedCategories = new Set();
+  const page = (requireNewCategory) => {
+    for (const item of sorted) {
+      if (picked.length >= limit) break;
+      if (usedSources.has(item.sourceId)) continue;
+      if (requireNewCategory && usedCategories.has(item.category)) continue;
+      const title = cleanTitle(item.title);
+      if (title.length < 6) continue;
+      picked.push({ item, title });
+      usedSources.add(item.sourceId);
+      usedCategories.add(item.category);
+    }
   };
-  if (pool.length === 0) {
-    return { ...base, summary: '暂时还没有可汇总的资讯，稍后再来看看。', topics: [] };
-  }
+  page(true);
+  page(false);
+  return picked.map(({ item, title }) => ({ item, title: truncate(title, 26) }));
+}
+
+function buildSummary(pool, scope) {
+  if (pool.length === 0) return '暂时还没有可汇总的新增资讯，稍后再来看看。';
 
   const categoryCounts = new Map();
+  const sourceIds = new Set();
   for (const item of pool) {
     categoryCounts.set(item.category, (categoryCounts.get(item.category) ?? 0) + 1);
+    sourceIds.add(item.sourceId);
   }
   const categories = [...categoryCounts.entries()].sort(
     (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'),
   );
-  const topics = collectTopics(pool);
   const categoryText = categories
     .slice(0, 3)
     .map(([name, count]) => `${name} ${count} 条`)
     .join('、');
-  const topTopics = topics.slice(0, 3).map((topic) => topic.name);
-  const topicText = topTopics.length > 0 ? `热门话题集中在 ${topTopics.join('、')} 等方向。` : '';
-  const summary = `近 ${DIGEST_WINDOW_HOURS} 小时共收录 ${pool.length} 条 AI 资讯，其中${categoryText}。${topicText}`;
-
-  return { ...base, summary, topics: topics.slice(0, 4) };
+  const topTopics = collectTopics(pool)
+    .slice(0, 3)
+    .map((topic) => topic.name);
+  const topicText = topTopics.length > 0 ? `，热议方向包括 ${topTopics.join('、')}` : '';
+  const highlights = selectHighlights(pool);
+  const highlightText =
+    highlights.length > 0
+      ? `。值得关注：${highlights.map((entry) => `「${entry.title}」`).join('、')}`
+      : '';
+  const label =
+    scope === 'today' ? '今日新增' : scope === 'rolling' ? '近 24 小时新增' : '近期收录';
+  const summary = `${label} ${pool.length} 条 AI 资讯，来自 ${sourceIds.size} 个来源，覆盖${categoryText}等 ${categories.length} 个分类${topicText}${highlightText}。`;
+  return summary.length <= MAX_SUMMARY_LENGTH
+    ? summary
+    : `${summary.slice(0, MAX_SUMMARY_LENGTH - 1)}…`;
 }
 
-function cleanSummary(value) {
-  let text = String(value ?? '')
-    .replace(/\r?\n+/g, ' ')
-    .replace(/^\s*[-*•]\s*/gm, '')
-    .replace(/\*\*/g, '')
-    .replace(/^#+\s*/gm, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-  text = text.replace(/^(?:AI\s*摘要|今日摘要|摘要)\s*[:：]\s*/i, '').trim();
-  if (text.length > MAX_SUMMARY_LENGTH) {
-    const sliced = text.slice(0, MAX_SUMMARY_LENGTH);
-    const lastStop = Math.max(
-      sliced.lastIndexOf('。'),
-      sliced.lastIndexOf('！'),
-      sliced.lastIndexOf('？'),
-    );
-    text = lastStop >= 40 ? sliced.slice(0, lastStop + 1) : sliced;
-  }
-  return text.replace(/^["'「『]|["'」』]$/g, '').trim();
-}
-
-function validateSummary(value) {
-  const summary = cleanSummary(value);
-  if (summary.length < 20) throw new Error('Tavily 返回的摘要过短');
-  if (!/[\u4e00-\u9fff]/.test(summary)) throw new Error('Tavily 未返回中文摘要');
-  if (
-    /(?:sources?\s+(?:do not|don't|did not|don't seem)|insufficient information|无法(?:确认|确定|概括|判断)|证据不足|没有提供.*(?:信息|新闻)|现有(?:来源|材料).{0,12}(?:没有|未|无法))/i.test(
-      summary,
-    )
-  ) {
-    throw new Error('Tavily 未找到足够的当日资讯');
-  }
-  return summary;
-}
-
-async function requestTavilySummary({ apiKey, fetchImpl = fetch }) {
-  const headers = { 'Content-Type': 'application/json' };
-  if (apiKey) headers.Authorization = `Bearer ${apiKey}`;
-  else headers['X-Tavily-Access-Mode'] = 'keyless';
-
-  const response = await fetchImpl(TAVILY_ENDPOINT, {
-    method: 'POST',
-    headers,
-    body: JSON.stringify({
-      query: DIGEST_QUERY,
-      topic: 'news',
-      days: 1,
-      search_depth: 'advanced',
-      max_results: 6,
-      include_answer: 'advanced',
-      include_domains: DIGEST_DOMAINS,
-      include_domains_mode: 'prefer',
-    }),
-    signal: AbortSignal.timeout(30_000),
-  });
-
-  const data = await response.json();
-  if (!response.ok) {
-    const message = data?.error?.message || data?.detail?.error || `HTTP ${response.status}`;
-    throw new Error(`Tavily ${message}`);
-  }
-  return validateSummary(data?.answer);
+/** 纯规则摘要：仅基于传入的资讯池统计，不依赖外部搜索，刷新数据后自动同步。 */
+export function buildRuleDigest(items, now = Date.now(), firstSeen) {
+  const { items: pool, scope } = buildTodayPool(items, { now, firstSeen });
+  const topics = collectTopics(pool);
+  return {
+    generatedAt: new Date(now).toISOString(),
+    source: 'rule',
+    model: null,
+    scope,
+    windowHours: DIGEST_WINDOW_HOURS,
+    total: pool.length,
+    summary: buildSummary(pool, scope),
+    topics: topics.slice(0, 4),
+  };
 }
 
 /**
- * 生成首页「今日摘要」：统一通过 Tavily Search（include_answer=advanced）获取 AI 摘要，
- * 未配置 Key、限流或返回异常时回退到纯规则摘要，不阻塞聚合流程。
+ * 生成首页「今日摘要」：汇总当天首次收录的资讯（多条、跨分类），
+ * 不调用外部搜索，避免摘要偏离本站新增数据。
  */
-export async function buildDigest(
-  items,
-  { now = Date.now(), env = process.env, logger = console, fetchImpl = fetch } = {},
-) {
-  const rule = buildRuleDigest(items, now);
-  const pool = recentPool(items, now);
-  if (pool.length === 0) return rule;
-
-  const apiKey = String(env.TAVILY_API_KEY || env.NEXT_PUBLIC_TAVILY_API_KEY || '').trim();
-  let lastError = null;
-  for (let attempt = 0; attempt < 2; attempt += 1) {
-    try {
-      const summary = await requestTavilySummary({ apiKey, fetchImpl });
-      return {
-        ...rule,
-        generatedAt: new Date(now).toISOString(),
-        source: 'ai',
-        model: 'Tavily',
-        summary,
-      };
-    } catch (error) {
-      lastError = error;
-      const message = error instanceof Error ? error.message : String(error);
-      // 限流、额度或鉴权错误重试无意义，直接回退。
-      if (/429|rate|quota|credit|unauthor|forbidden|401|403/i.test(message)) break;
-    }
-  }
-  const message = lastError instanceof Error ? lastError.message : String(lastError);
-  logger?.warn?.(`[digest] Tavily 摘要生成失败，已回退规则摘要: ${message}`);
-  return rule;
+export async function buildDigest(items, { now = Date.now(), firstSeen } = {}) {
+  return buildRuleDigest(items, now, firstSeen);
 }
