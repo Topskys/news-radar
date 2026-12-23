@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { BASE_PATH, formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
+import { curateNews, HOT_SEARCH_SOURCE_IDS, type FeedChannel } from '@/lib/news-curation';
 import {
   clearHistory,
   recordRead,
@@ -17,11 +18,26 @@ import { NewsCard } from './news-card';
 import { NewsHistoryDialog } from './news-history';
 
 const PAGE_SIZE = 20;
-/** 热搜类订阅源：内容时效性弱、会挤占首屏，列表默认排在普通资讯之后。 */
-const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 const LANG_OPTIONS = [
   { value: 'zh', label: '中文' },
   { value: 'en', label: '英文' },
+];
+const FEED_CHANNELS: Array<{
+  value: FeedChannel;
+  label: string;
+  description: string;
+}> = [
+  { value: 'all', label: '全部', description: '按发布时间展示全部资讯' },
+  {
+    value: 'headline',
+    label: '今日头条',
+    description: '近 24 小时按时效、来源与内容完整度自动排序',
+  },
+  {
+    value: 'featured',
+    label: '精选',
+    description: '按内容深度、来源质量与时效自动挑选',
+  },
 ];
 
 const MOBILE_QUERY = '(max-width: 639px)';
@@ -41,6 +57,61 @@ function getIsMobileServerSnapshot() {
 }
 
 type FilterOption = { value: string; label: string };
+
+function ChannelIcon({ channel }: { channel: FeedChannel }) {
+  const className = 'size-3.5 shrink-0';
+  if (channel === 'headline') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className={className}
+        aria-hidden="true"
+      >
+        <path d="M12 22c4.2 0 7-2.8 7-7 0-2.7-1.6-5.1-4-7.5-.3 1.9-1.4 3.1-3 3.8.3-2.7-.8-5.5-3.4-7.8.2 2.2-.8 4.2-2.4 6.1C5 11.6 5 13.4 5 15c0 4.2 2.8 7 7 7Z" />
+        <path d="M12 18c1.7 0 2.8-1.1 2.8-2.7 0-1.3-.8-2.3-2.8-3.8-2 1.5-2.8 2.5-2.8 3.8 0 1.6 1.1 2.7 2.8 2.7Z" />
+      </svg>
+    );
+  }
+  if (channel === 'featured') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className={className}
+        aria-hidden="true"
+      >
+        <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
+        <path d="M19 3v3M17.5 4.5h3" />
+      </svg>
+    );
+  }
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <rect width="7" height="7" x="3" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="3" rx="1" />
+      <rect width="7" height="7" x="14" y="14" rx="1" />
+      <rect width="7" height="7" x="3" y="14" rx="1" />
+    </svg>
+  );
+}
 
 function FilterGroup({
   label,
@@ -97,6 +168,7 @@ export default function NewsFeed() {
   const { data, loading, error } = useNewsData({ includeMeta: false });
   const now = useNow();
   const [historyOpen, setHistoryOpen] = useState(false);
+  const [feedChannel, setFeedChannel] = useState<FeedChannel>('all');
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
   const [category, setCategory] = useState('all');
   const [sources, setSources] = useState<string[]>([]);
@@ -121,6 +193,11 @@ export default function NewsFeed() {
 
   function updateQuery(value: string) {
     setQuery(value);
+    setLimit(PAGE_SIZE);
+  }
+
+  function updateFeedChannel(value: FeedChannel) {
+    setFeedChannel(value);
     setLimit(PAGE_SIZE);
   }
 
@@ -186,9 +263,12 @@ export default function NewsFeed() {
       .sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'));
   }, [data.items]);
 
+  const curated = useMemo(() => curateNews(data.items, now), [data.items, now]);
+  const channelItems = feedChannel === 'all' ? data.items : curated[feedChannel];
+
   const visible = useMemo(() => {
     const keyword = query.trim().toLowerCase();
-    const filtered = data.items.filter((item) => {
+    const filtered = channelItems.filter((item) => {
       if (favoritesOnly && !favoriteIds.has(item.id)) return false;
       if (lang !== 'all' && item.lang !== lang) return false;
       if (category !== 'all' && item.category !== category) return false;
@@ -201,14 +281,22 @@ export default function NewsFeed() {
       }
       return true;
     });
-    // 普通资讯优先，热搜条目置后；组内保持原有发布时间顺序（sort 稳定）。
+    // 「全部」频道普通资讯优先，热搜条目置后；组内保持原有发布时间顺序（sort 稳定）。
+    if (feedChannel !== 'all') return filtered;
     return filtered.sort(
       (a, b) =>
         Number(HOT_SEARCH_SOURCE_IDS.has(a.sourceId)) -
         Number(HOT_SEARCH_SOURCE_IDS.has(b.sourceId)),
     );
-  }, [data.items, lang, category, sources, query, favoritesOnly, favoriteIds]);
+  }, [channelItems, feedChannel, lang, category, sources, query, favoritesOnly, favoriteIds]);
 
+  const channelCounts: Record<FeedChannel, number> = {
+    all: data.items.length,
+    headline: curated.headline.length,
+    featured: curated.featured.length,
+  };
+  const activeChannel =
+    FEED_CHANNELS.find((channel) => channel.value === feedChannel) ?? FEED_CHANNELS[0];
   const displayed = visible.slice(0, limit);
   const activeFilterCount =
     Number(lang !== 'all') +
@@ -218,6 +306,15 @@ export default function NewsFeed() {
   const hasAnyCondition = query.trim() !== '' || activeFilterCount > 0;
   const selectedLangLabel = LANG_OPTIONS.find((option) => option.value === lang)?.label;
   const selectedSources = sourceOptions.filter((option) => sources.includes(option.value));
+  let emptyMessage = '暂无匹配资讯，可尝试调整筛选条件。';
+  if (favoritesOnly) {
+    emptyMessage =
+      favoriteIds.size === 0
+        ? '还没有收藏的资讯，点击卡片中的爱心即可收藏。'
+        : '收藏的资讯与当前筛选条件不匹配。';
+  } else if (feedChannel !== 'all') {
+    emptyMessage = `${activeChannel.label}暂无匹配资讯，可尝试切换频道或调整筛选条件。`;
+  }
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -506,16 +603,54 @@ export default function NewsFeed() {
         )}
       </section>
 
+      {!loading && !error && (
+        <nav
+          aria-label="资讯频道"
+          className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div
+            role="group"
+            aria-label="资讯频道"
+            className="inline-flex w-fit max-w-full items-center gap-1 rounded-xl border border-fd-border bg-fd-background p-1 shadow-sm"
+          >
+            {FEED_CHANNELS.map((channel) => {
+              const active = feedChannel === channel.value;
+              return (
+                <button
+                  key={channel.value}
+                  type="button"
+                  onClick={() => updateFeedChannel(channel.value)}
+                  aria-pressed={active}
+                  title={channel.description}
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 ${
+                    active
+                      ? 'bg-fd-primary text-fd-primary-foreground shadow-sm'
+                      : 'text-fd-muted-foreground hover:bg-fd-secondary hover:text-fd-foreground'
+                  }`}
+                >
+                  <ChannelIcon channel={channel.value} />
+                  {channel.label}
+                  <span
+                    className={`rounded-full px-1.5 py-px text-[10px] leading-4 font-medium tabular-nums ${
+                      active
+                        ? 'bg-fd-primary-foreground/20 text-fd-primary-foreground'
+                        : 'bg-fd-secondary text-fd-muted-foreground'
+                    }`}
+                  >
+                    {channelCounts[channel.value]}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-fd-muted-foreground">{activeChannel.description}</p>
+        </nav>
+      )}
+
       {loading && <p className="mt-10 text-center text-sm text-fd-muted-foreground">加载中…</p>}
 
       {!loading && !error && visible.length === 0 && (
-        <p className="mt-10 text-center text-sm text-fd-muted-foreground">
-          {favoritesOnly
-            ? favoriteIds.size === 0
-              ? '还没有收藏的资讯，点击卡片中的爱心即可收藏。'
-              : '收藏的资讯与当前筛选条件不匹配。'
-            : '暂无匹配资讯，可尝试调整筛选条件。'}
-        </p>
+        <p className="mt-10 text-center text-sm text-fd-muted-foreground">{emptyMessage}</p>
       )}
 
       {!loading && useTwoColumns ? (
