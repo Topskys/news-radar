@@ -2514,7 +2514,8 @@
     "72ca9e46c8cfe395",
     "4f3d1b468500b4d3",
     "5998c93a595b856c",
-    "09d7e77f6e976fa9"
+    "09d7e77f6e976fa9",
+    "d5d32077583d7aef"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2860,9 +2861,11 @@
     "72ca9e46c8cfe395": "2026-12-23T15:22:07.515Z",
     "4f3d1b468500b4d3": "2026-12-23T15:22:07.515Z",
     "5998c93a595b856c": "2026-12-23T15:28:43.710Z",
-    "09d7e77f6e976fa9": "2026-12-23T15:28:43.710Z"
+    "09d7e77f6e976fa9": "2026-12-23T15:28:43.710Z",
+    "d5d32077583d7aef": "2026-12-23T15:34:40.666Z",
+    "e7a2128267e119d1": "2026-12-23T15:34:40.666Z"
   },
-  "lastRunAt": "2026-12-23T15:28:43.710Z",
+  "lastRunAt": "2026-12-23T15:34:40.666Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2957,6 +2960,21 @@
         "AI",
         "大模型",
         "智能体"
+      ]
+    },
+    {
+      "id": "d5d32077583d7aef",
+      "title": "Meta首席AI官回顾Muse如何诞生",
+      "link": "https://www.douyin.com/search/Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E5%9B%9E%E9%A1%BEMuse%E5%A6%82%E4%BD%95%E8%AF%9E%E7%94%9F",
+      "summary": "抖音热搜第 50 位 · 热度 7737172",
+      "image": "",
+      "sourceId": "douyin-hot",
+      "sourceName": "抖音热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T15:34:44.665Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -4386,22 +4404,6 @@
       "publishedAt": "2026-12-23T08:20:56.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "c92c4dbf7e1433b1",
-      "title": "Salesforce AI Research 实测去中心化 Coding Agent 集群 做 AI Agent 开发时常会遇到一个选择：一件事交给单个 Agent 做，还是拉一个集群一起上？ @S...",
-      "link": "https://x.com/shao__meng/status/2135651224422666726",
-      "summary": "Salesforce AI Research 实测去中心化 Coding Agent 集群 做 AI Agent 开发时常会遇到一个选择：一件事交给单个 Agent 做，还是拉一个集群一起上？ @SFResearch 在最长 2 小时的编程任务上测试了去中心化 Agent 集群，系统改变了团队规模、沟通方式和工作区形态，并逐条分析运行日志，核心结论可以看到：Agent 数量越多，并不自动带来更好的结果。 salesforce.com/blog/agent-swa… # 看似热闹，真正有效的协作很少发生 大家对 Agent 集群通常有三种期待：分工并行再合并、边写边互审、多路探索后在最优解上继续",
-      "image": "https://pbs.twimg.com/media/HaNbaIAXwAAJvwW.jpg?name=orig",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T08:18:25.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
       ]
     }
   ]
