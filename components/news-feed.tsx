@@ -264,9 +264,17 @@ export default function NewsFeed() {
       .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'zh-CN'));
   }, [data.items]);
 
-  const curated = useMemo(() => curateNews(data.items, now), [data.items, now]);
-  const ruleDigest = useMemo(() => buildDailyDigest(data.items, now), [data.items, now]);
-  const weeklyTopics = useMemo(() => buildWeeklyTopics(data.items, now), [data.items, now]);
+  // 精选、摘要与热词按 5 分钟粒度重算，避免每次相对时间刷新都重新扫描全部资讯。
+  const curationNow = useMemo(() => Math.floor(now / (5 * 60_000)) * (5 * 60_000), [now]);
+  const curated = useMemo(() => curateNews(data.items, curationNow), [data.items, curationNow]);
+  const ruleDigest = useMemo(
+    () => buildDailyDigest(data.items, curationNow),
+    [data.items, curationNow],
+  );
+  const weeklyTopics = useMemo(
+    () => buildWeeklyTopics(data.items, curationNow),
+    [data.items, curationNow],
+  );
   const digest = useMemo(() => {
     if (!generatedDigest?.summary.trim()) return ruleDigest;
     const summary = generatedDigest.summary.trim();
