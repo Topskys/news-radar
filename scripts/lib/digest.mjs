@@ -114,71 +114,169 @@ function cleanTitle(value) {
     .trim();
 }
 
-function truncate(text, max) {
-  return text.length <= max ? text : `${text.slice(0, max - 1).trimEnd()}…`;
+function isChineseText(value) {
+  return /[\u4e00-\u9fff]/.test(value);
 }
 
-/** 挑选跨来源、跨分类的代表性标题，让摘要覆盖多条新增资讯而非单条。 */
-function selectHighlights(pool, limit = 3) {
-  const sorted = [...pool].sort((a, b) => {
-    const preferredA = HIGHLIGHT_SOURCE_IDS.has(a.sourceId) ? 0 : 1;
-    const preferredB = HIGHLIGHT_SOURCE_IDS.has(b.sourceId) ? 0 : 1;
-    if (preferredA !== preferredB) return preferredA - preferredB;
-    const chineseA = /[\u4e00-\u9fff]/.test(a.title) ? 0 : 1;
-    const chineseB = /[\u4e00-\u9fff]/.test(b.title) ? 0 : 1;
-    if (chineseA !== chineseB) return chineseA - chineseB;
-    return (toTimestamp(b.publishedAt) || 0) - (toTimestamp(a.publishedAt) || 0);
-  });
+/** 清理摘要里的链接、社交互动数据和公众号推广尾巴，只保留正文信息。 */
+function cleanText(value) {
+  return String(value ?? '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/https?:\/\/[^\s]+/gi, ' ')
+    .replace(/#[^#\n]{1,30}#/g, ' ')
+    .replace(/#欢迎关注[^。！？\n]*[。！？]?/g, ' ')
+    .replace(/Your browser does not support[^.]*\.?/gi, ' ')
+    .replace(/Powered by\s+\S+/gi, ' ')
+    .replace(/(?:💬|🔄|❤️|👀|📊|⚡|🔗)[\d\s]*/gu, ' ')
+    .replace(/View on Twitter/gi, ' ')
+    .replace(/[ \t\r\n]+/g, ' ')
+    .replace(/^[，。；：、\s]+/, '')
+    .trim();
+}
+
+function shorten(text, max) {
+  const trimmed = text.replace(/[，。；：、\s]+$/u, '');
+  if (trimmed.length <= max) return trimmed;
+  const cut = trimmed.slice(0, max);
+  const boundary = Math.max(
+    cut.lastIndexOf('。'),
+    cut.lastIndexOf('！'),
+    cut.lastIndexOf('？'),
+    cut.lastIndexOf('；'),
+    cut.lastIndexOf('：'),
+    cut.lastIndexOf('，'),
+    cut.lastIndexOf('、'),
+  );
+  if (boundary >= Math.floor(max * 0.45)) {
+    return cut.slice(0, boundary).replace(/[，。；：、\s]+$/u, '');
+  }
+  return `${cut.replace(/[，。；：、\s]+$/u, '')}…`;
+}
+
+/** 一句摘要与标题的字面重合度，用来剔除只复述标题的句子。 */
+function titleOverlap(sentence, title) {
+  const compact = (value) => value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  const source = compact(title);
+  const target = compact(sentence);
+  if (source.length < 2 || target.length < 2) return 0;
+  const grams = new Set();
+  for (let index = 0; index < target.length - 1; index += 1) {
+    grams.add(target.slice(index, index + 2));
+  }
+  let hits = 0;
+  let total = 0;
+  for (let index = 0; index < source.length - 1; index += 1) {
+    total += 1;
+    if (grams.has(source.slice(index, index + 2))) hits += 1;
+  }
+  return total > 0 ? hits / total : 0;
+}
+
+/** 从资讯摘要中提取内容要点；缺少有效摘要或只是复述标题时返回空串。 */
+function extractGist(rawSummary, title) {
+  const text = cleanText(rawSummary);
+  if (!text) return '';
+  let candidate = text;
+  if (candidate.startsWith(title)) {
+    candidate = candidate.slice(title.length).replace(/^[\s：:，,。.!！?？—\-]+/u, '');
+  }
+  if (candidate.length < 12) return '';
+  // 去掉「本文分享在……：」这类引语，保留冒号后的正文要点。
+  if (/^本文/u.test(candidate)) {
+    const colon = candidate.search(/[：:]/u);
+    if (colon >= 6 && candidate.length - colon - 1 >= 12) {
+      candidate = candidate.slice(colon + 1).trim();
+    }
+  }
+  if (/欢迎关注|点击关注|扫码|阅读原文|视频 tag/iu.test(candidate)) return '';
+  if (/^(?:我们相信|我们认为|在这个|这是一个|此刻|这个年末)/u.test(candidate)) return '';
+  const sentences = candidate
+    .split(/(?<=[。！？!?])\s*/u)
+    .map((sentence) => sentence.trim())
+    .filter(Boolean);
+  const fresh = sentences.filter((sentence) => titleOverlap(sentence, title) < 0.6);
+  const picked = fresh.length > 0 ? fresh : sentences;
+  let gist = picked[0] ?? candidate;
+  if (gist.length < 26 && picked[1] && titleOverlap(picked[1], title) < 0.6) {
+    gist = `${gist}${picked[1]}`;
+  }
+  return gist;
+}
+
+function storyKey(title) {
+  return title.toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+}
+
+function storyScore(entry) {
+  let score = 0;
+  if (HIGHLIGHT_SOURCE_IDS.has(entry.item.sourceId)) score += 40;
+  if (isChineseText(entry.title)) score += 20;
+  if (entry.title.length >= 10 && entry.title.length <= 44) score += 5;
+  if (entry.gist && isChineseText(entry.gist)) {
+    if (entry.gist.length >= 28) score += 28;
+    else if (entry.gist.length >= 22) score += 12;
+    else if (entry.gist.length < 18) score -= 6;
+    if (/[？?]\s*$/u.test(entry.gist)) score -= 10;
+  }
+  if (/(?:发布|推出|上线|开源|融资|收购|宣布|突破|获批|上市|合作|投资)/u.test(entry.title)) {
+    score += 8;
+  }
+  return score;
+}
+
+/** 挑选多条跨来源、内容充实的资讯，并提取标题与摘要要点。 */
+function selectStories(pool, limit = 3) {
+  const ranked = pool
+    .map((item) => ({ item, title: cleanTitle(item.title) }))
+    .filter(({ title }) => title.length >= 6)
+    .map((entry) => ({
+      ...entry,
+      gist: extractGist(entry.item.summary, entry.title),
+    }))
+    .map((entry) => ({ ...entry, score: storyScore(entry) }))
+    .sort((a, b) => {
+      if (b.score !== a.score) return b.score - a.score;
+      return (toTimestamp(b.item.publishedAt) || 0) - (toTimestamp(a.item.publishedAt) || 0);
+    });
+
   const picked = [];
-  const usedSources = new Set();
-  const usedCategories = new Set();
-  const page = (requireNewCategory) => {
-    for (const item of sorted) {
+  const sourceUsage = new Map();
+  const usedTitles = new Set();
+  const pick = (requireNewSource) => {
+    for (const entry of ranked) {
       if (picked.length >= limit) break;
-      if (usedSources.has(item.sourceId)) continue;
-      if (requireNewCategory && usedCategories.has(item.category)) continue;
-      const title = cleanTitle(item.title);
-      if (title.length < 6) continue;
-      picked.push({ item, title });
-      usedSources.add(item.sourceId);
-      usedCategories.add(item.category);
+      const sourceCount = sourceUsage.get(entry.item.sourceId) ?? 0;
+      if (requireNewSource && sourceCount >= 1) continue;
+      if (sourceCount >= 2) continue;
+      const key = storyKey(entry.title);
+      if (usedTitles.has(key)) continue;
+      picked.push({ title: shorten(entry.title, 48), gist: entry.gist });
+      sourceUsage.set(entry.item.sourceId, sourceCount + 1);
+      usedTitles.add(key);
     }
   };
-  page(true);
-  page(false);
-  return picked.map(({ item, title }) => ({ item, title: truncate(title, 26) }));
+  pick(true);
+  pick(false);
+  return picked;
 }
 
 function buildSummary(pool, scope) {
   if (pool.length === 0) return '暂时还没有可汇总的新增资讯，稍后再来看看。';
 
-  const categoryCounts = new Map();
-  const sourceIds = new Set();
-  for (const item of pool) {
-    categoryCounts.set(item.category, (categoryCounts.get(item.category) ?? 0) + 1);
-    sourceIds.add(item.sourceId);
-  }
-  const categories = [...categoryCounts.entries()].sort(
-    (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'),
-  );
-  const categoryText = categories
-    .slice(0, 3)
-    .map(([name, count]) => `${name} ${count} 条`)
-    .join('、');
-  const topTopics = collectTopics(pool)
-    .slice(0, 3)
-    .map((topic) => topic.name);
-  const topicText = topTopics.length > 0 ? `，热议方向包括 ${topTopics.join('、')}` : '';
-  const highlights = selectHighlights(pool);
-  const highlightText =
-    highlights.length > 0
-      ? `。值得关注：${highlights.map((entry) => `「${entry.title}」`).join('、')}`
-      : '';
-  const label = scope === 'rolling' ? '近 24 小时新增' : '近期收录';
-  const summary = `${label} ${pool.length} 条 AI 资讯，来自 ${sourceIds.size} 个来源，覆盖${categoryText}等 ${categories.length} 个分类${topicText}${highlightText}。`;
+  const stories = selectStories(pool);
+  if (stories.length === 0) return '暂时还没有可汇总的新增资讯，稍后再来看看。';
+
+  const entries = stories.map(({ title, gist }) => {
+    const gistLimit = 105 - title.length;
+    if (!gist || title.length > 42 || gistLimit < 16) return title;
+    return `${title}——${shorten(gist, gistLimit)}`;
+  });
+  const intro =
+    scope === 'rolling' ? '过去 24 小时，AI 领域的主要动态包括：' : '近期，AI 领域的主要动态包括：';
+  const summary = `${intro}${entries.join('；')}。`;
   return summary.length <= MAX_SUMMARY_LENGTH
     ? summary
-    : `${summary.slice(0, MAX_SUMMARY_LENGTH - 1)}…`;
+    : `${summary.slice(0, MAX_SUMMARY_LENGTH - 1).trimEnd()}…`;
 }
 
 /** 纯规则摘要：仅基于传入的资讯池统计，不依赖外部搜索，刷新数据后自动同步。 */

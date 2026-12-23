@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { DailyDigest } from '@/lib/news-curation';
 import { formatRelativeTime, formatTime } from '@/lib/news-data';
 
-const MAX_WEEKLY_TOPICS = 15;
+const MAX_WEEKLY_TOPICS = 10;
 const TOPIC_GAP = 6;
 
 export function NewsDigestSection({
