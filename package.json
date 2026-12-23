@@ -6,7 +6,7 @@
     "build": "next build",
     "dev": "next dev",
     "start": "serve out",
-    "aggregate": "node scripts/aggregate.mjs",
+    "aggregate": "node --env-file-if-exists=.env.local scripts/aggregate.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",

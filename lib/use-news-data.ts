@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { BASE_PATH, type FeedData, type NewsMeta } from './news-data';
+import type { DailyDigest } from './news-curation';
 
 export function useNewsData({ includeMeta = true }: { includeMeta?: boolean } = {}) {
   const [data, setData] = useState<FeedData>({ updatedAt: '', items: [] });
@@ -43,4 +44,41 @@ export function useNewsData({ includeMeta = true }: { includeMeta?: boolean } = 
   }, [includeMeta]);
 
   return { data, meta, loading, error };
+}
+
+function isDigestPayload(value: unknown): value is DailyDigest {
+  if (!value || typeof value !== 'object') return false;
+  const digest = value as Partial<DailyDigest>;
+  return (
+    typeof digest.summary === 'string' &&
+    digest.summary.trim().length > 0 &&
+    typeof digest.windowHours === 'number' &&
+    typeof digest.total === 'number' &&
+    Array.isArray(digest.topics)
+  );
+}
+
+/** 读取聚合脚本生成的今日摘要；文件缺失或格式异常时返回 null，由前端规则摘要兜底。 */
+export function useNewsDigest() {
+  const [digest, setDigest] = useState<DailyDigest | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(`${BASE_PATH}/data/digest.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<unknown>;
+      })
+      .then((payload) => {
+        if (!cancelled && isDigestPayload(payload)) setDigest(payload);
+      })
+      .catch(() => {
+        // 摘要不可用时使用前端规则摘要兜底。
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  return digest;
 }

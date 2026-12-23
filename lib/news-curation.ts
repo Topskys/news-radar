@@ -5,6 +5,10 @@ export type DailyDigest = {
   total: number;
   summary: string;
   topics: Array<{ name: string; count: number }>;
+  /** 聚合脚本生成：ai=模型生成，rule=规则摘要；前端兜底时缺省。 */
+  source?: 'ai' | 'rule';
+  model?: string | null;
+  generatedAt?: string;
 };
 
 export const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);

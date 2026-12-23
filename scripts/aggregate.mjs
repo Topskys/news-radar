@@ -5,6 +5,7 @@ import { enrichCoverImages } from './lib/cover.mjs';
 import { processFeeds } from './lib/process.mjs';
 import { readState, writeState } from './lib/state.mjs';
 import { notifyAll } from './lib/notify.mjs';
+import { buildDigest } from './lib/digest.mjs';
 
 const ROOT = process.cwd();
 const CONFIG_PATH = path.join(ROOT, 'config/sources.json');
@@ -70,6 +71,7 @@ async function main() {
   });
 
   const { items, stats } = processFeeds(results, config);
+  const digestPromise = buildDigest(items, { now: startedAt.getTime(), env: process.env });
   const coverStats = await enrichCoverImages(items, {
     cachePath: path.join(ROOT, 'data/image-cache.json'),
     concurrency: 6,
@@ -78,6 +80,11 @@ async function main() {
     ),
   });
   console.log('[aggregate] 封面:', JSON.stringify(coverStats));
+  const digest = await digestPromise;
+  console.log(
+    '[aggregate] 摘要来源:',
+    JSON.stringify({ source: digest.source, model: digest.model, total: digest.total }),
+  );
   const state = await readState();
   const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));
 
@@ -104,6 +111,7 @@ async function main() {
     path.join(DATA_DIR, 'news.json'),
     `${JSON.stringify({ updatedAt: startedAt.toISOString(), items }, null, 2)}\n`,
   );
+  await writeFile(path.join(DATA_DIR, 'digest.json'), `${JSON.stringify(digest, null, 2)}\n`);
 
   const domains = [
     ...new Set(
@@ -133,6 +141,11 @@ async function main() {
       pending: pendingRemaining,
       digestDue,
       firstRun: state.firstRun,
+    },
+    digest: {
+      source: digest.source,
+      model: digest.model,
+      generatedAt: digest.generatedAt,
     },
     sources: results.map((result) => ({
       id: result.source.id,

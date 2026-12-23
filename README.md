@@ -5,6 +5,7 @@
 ## 功能
 
 - **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源与 JSON 热搜源（Bilibili、抖音），支持中英混合、按分类与语言组织
+- **AI 今日摘要**：首页顶部汇总近 24 小时资讯。统一通过 Tavily Search 生成摘要；未配置、限流或调用失败时自动回退到规则摘要
 - **AI 搜索**：Ctrl+K 搜索框集成 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
 - **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序；封面优先取订阅源媒体，缺失时抓取原文解析 `og:image` 或正文配图
 - **站内筛选**：搜索框支持按语言、分类与订阅源过滤，订阅源可多选并支持逐项移除
@@ -37,18 +38,27 @@ pnpm run build  # 静态产物输出到 out/
 
 ### Secrets
 
-| Secret               | 必填 | 说明                           |
-| -------------------- | ---- | ------------------------------ |
-| `TELEGRAM_BOT_TOKEN` | 否   | Telegram Bot Token             |
-| `TELEGRAM_CHAT_ID`   | 否   | 目标聊天/频道 ID               |
-| `SMTP_HOST`          | 否   | SMTP 服务器                    |
-| `SMTP_PORT`          | 否   | 端口，默认 587；465 使用 SSL   |
-| `SMTP_USER`          | 否   | 邮箱账号                       |
-| `SMTP_PASS`          | 否   | 邮箱密码或应用专用密码         |
-| `MAIL_FROM`          | 否   | 发件人，留空则等于 `SMTP_USER` |
-| `MAIL_TO`            | 否   | 收件人，多个用逗号分隔         |
+| Secret                       | 必填 | 说明                                        |
+| ---------------------------- | ---- | ------------------------------------------- |
+| `TELEGRAM_BOT_TOKEN`         | 否   | Telegram Bot Token                          |
+| `TELEGRAM_CHAT_ID`           | 否   | 目标聊天/频道 ID                            |
+| `SMTP_HOST`                  | 否   | SMTP 服务器                                 |
+| `SMTP_PORT`                  | 否   | 端口，默认 587；465 使用 SSL                |
+| `SMTP_USER`                  | 否   | 邮箱账号                                    |
+| `SMTP_PASS`                  | 否   | 邮箱密码或应用专用密码                      |
+| `MAIL_FROM`                  | 否   | 发件人，留空则等于 `SMTP_USER`              |
+| `MAIL_TO`                    | 否   | 收件人，多个用逗号分隔                      |
+| `TAVILY_API_KEY`             | 否   | Tavily API Key，用于生成 AI 今日摘要        |
+| `NEXT_PUBLIC_TAVILY_API_KEY` | 否   | 浏览器端 AI 搜索使用的 Tavily Key（会公开） |
 
 未配置的渠道会被跳过；配置方法见站点 `/docs/notify`。
+
+## AI 今日摘要
+
+聚合脚本会在抓取完成后，通过 [Tavily Search API](https://tavily.com)（`include_answer: "advanced"`）生成一段中文摘要，写入 `public/data/digest.json`。首页优先展示 Tavily 生成的摘要并标注「AI 生成」；未配置 Key、限流或返回异常时，会自动回退到原有规则摘要，不会阻塞聚合与部署。
+
+- 本地：在 `.env.local` 中填写 `TAVILY_API_KEY`（或 `NEXT_PUBLIC_TAVILY_API_KEY`），`pnpm aggregate` 会自动加载该文件
+- CI：在 GitHub Secrets 中添加 `TAVILY_API_KEY`，workflow 的聚合步骤会注入该变量
 
 ## AI 搜索
 

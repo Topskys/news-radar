@@ -17,6 +17,11 @@ export type FeedData = { updatedAt: string; items: NewsItem[] };
 export type NewsMeta = {
   lastRunAt?: string;
   finishedAt?: string;
+  digest?: {
+    source?: 'ai' | 'rule';
+    model?: string | null;
+    generatedAt?: string;
+  };
   stats?: {
     sources?: number;
     ok?: number;

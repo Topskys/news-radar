@@ -11,7 +11,7 @@ import {
   useFavoriteIds,
   useHistoryEntries,
 } from '@/lib/news-storage';
-import { useNewsData } from '@/lib/use-news-data';
+import { useNewsData, useNewsDigest } from '@/lib/use-news-data';
 import { useNow } from '@/lib/use-now';
 import { LogoMark } from './logo';
 import { NewsCard } from './news-card';
@@ -128,6 +128,7 @@ function FilterGroup({
 
 export default function NewsFeed() {
   const { data, loading, error } = useNewsData({ includeMeta: false });
+  const generatedDigest = useNewsDigest();
   const now = useNow();
   const [historyOpen, setHistoryOpen] = useState(false);
   const [lang, setLang] = useState<'all' | 'zh' | 'en'>('all');
@@ -220,7 +221,23 @@ export default function NewsFeed() {
   }, [data.items]);
 
   const curated = useMemo(() => curateNews(data.items, now), [data.items, now]);
-  const digest = useMemo(() => buildDailyDigest(data.items, now), [data.items, now]);
+  const ruleDigest = useMemo(() => buildDailyDigest(data.items, now), [data.items, now]);
+  const digest = useMemo(() => {
+    if (!generatedDigest?.summary.trim()) return ruleDigest;
+    const summary = generatedDigest.summary.trim();
+    // 规则兜底逻辑与聚合脚本一致；若生成时与当前数据存在差异，仍以生成快照为准。
+    if (summary === ruleDigest.summary) return ruleDigest;
+    return {
+      ...ruleDigest,
+      summary,
+      topics: generatedDigest.topics.length > 0 ? generatedDigest.topics : ruleDigest.topics,
+      windowHours: generatedDigest.windowHours,
+      total: generatedDigest.total,
+      source: generatedDigest.source,
+      model: generatedDigest.model,
+      generatedAt: generatedDigest.generatedAt,
+    };
+  }, [generatedDigest, ruleDigest]);
 
   const activeFilterCount =
     Number(lang !== 'all') +
