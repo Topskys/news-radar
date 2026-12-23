@@ -14,7 +14,15 @@ const HEART_BURST_PARTICLES: Array<{ x: string; y: string; className: string }> 
   { x: '-8px', y: '-11px', className: 'size-1 bg-amber-400' },
 ];
 
-function NewsCover({ item, priority }: { item: NewsItem; priority?: boolean }) {
+function NewsCover({
+  item,
+  priority,
+  horizontal = false,
+}: {
+  item: NewsItem;
+  priority?: boolean;
+  horizontal?: boolean;
+}) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
@@ -26,7 +34,13 @@ function NewsCover({ item, priority }: { item: NewsItem; priority?: boolean }) {
   if (failed) return null;
 
   return (
-    <div className="relative aspect-video w-full shrink-0 overflow-hidden bg-fd-secondary">
+    <div
+      className={`relative shrink-0 overflow-hidden bg-fd-secondary ${
+        horizontal
+          ? 'aspect-video w-full sm:aspect-auto sm:h-auto sm:min-h-56 sm:w-2/5'
+          : 'aspect-video w-full'
+      }`}
+    >
       <div
         className="absolute inset-0 bg-gradient-to-br from-fd-secondary via-fd-secondary/70 to-fd-primary/10"
         aria-hidden="true"
@@ -56,6 +70,7 @@ export function NewsCard({
   onOpen,
   now,
   priority,
+  layout = 'vertical',
 }: {
   item: NewsItem;
   favorite: boolean;
@@ -63,12 +78,14 @@ export function NewsCard({
   onOpen: (item: NewsItem) => void;
   now: number;
   priority?: boolean;
+  layout?: 'vertical' | 'horizontal';
 }) {
   const hasImage = Boolean(item.image?.trim());
   const summary = cleanSummary(item.summary);
   const keywords = Array.from(new Set(item.keywords.filter(Boolean)));
   const visibleKeywords = keywords.slice(0, 3);
   const extraKeywords = keywords.slice(3);
+  const horizontal = layout === 'horizontal';
   const [heartAnim, setHeartAnim] = useState<{ id: number; kind: 'in' | 'out' } | null>(null);
 
   const handleToggleFavorite = () => {
@@ -78,9 +95,15 @@ export function NewsCard({
   };
 
   return (
-    <article className="group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-[translate,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-fd-primary/35 hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.22)] motion-safe:hover:-translate-y-1 dark:hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.65)]">
-      <NewsCover item={item} priority={priority} />
-      <div className={`min-w-0 flex-1 ${hasImage ? 'p-4 sm:p-5' : 'p-4'}`}>
+    <article
+      className={`group flex w-full min-w-0 max-w-full flex-col overflow-hidden rounded-xl border border-fd-border bg-fd-card transition-[translate,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-fd-primary/35 hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.22)] motion-safe:hover:-translate-y-1 dark:hover:shadow-[0_14px_34px_-16px_rgb(0_0_0/0.65)] ${
+        horizontal ? 'sm:flex-row' : ''
+      }`}
+    >
+      <NewsCover item={item} priority={priority} horizontal={horizontal} />
+      <div
+        className={`min-w-0 flex-1 ${horizontal ? 'p-4 sm:p-6' : hasImage ? 'p-4 sm:p-5' : 'p-4'}`}
+      >
         <div className="flex min-w-0 flex-nowrap items-center justify-between gap-2 text-xs text-fd-muted-foreground">
           <span
             title={`${item.category} · ${item.sourceName}`}
@@ -109,7 +132,7 @@ export function NewsCard({
           </a>
         </h2>
         {summary && (
-          <p className="mt-2 line-clamp-2 text-sm break-words text-fd-muted-foreground [overflow-wrap:anywhere] sm:line-clamp-3">
+          <p className="mt-2 line-clamp-5 text-[13.5px] leading-5 break-words text-fd-muted-foreground [overflow-wrap:anywhere]">
             {summary}
           </p>
         )}

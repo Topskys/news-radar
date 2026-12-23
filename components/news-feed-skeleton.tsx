@@ -32,43 +32,37 @@ export function NewsFeedSkeleton() {
         <Shimmer className="mt-4 h-3.5 w-full" />
         <Shimmer className="mt-2.5 h-3.5 w-11/12" />
         <Shimmer className="mt-2.5 h-3.5 w-3/5" />
-        <div className="mt-4 flex gap-1.5">
+        <div className="mt-4 flex items-center gap-1.5">
+          <Shimmer className="h-3 w-12" />
           <Shimmer className="h-5 w-16 rounded-full" />
           <Shimmer className="h-5 w-14 rounded-full" />
-          <Shimmer className="h-5 w-20 rounded-full" />
+          <Shimmer className="h-5 w-14 rounded-full" />
         </div>
       </div>
 
       {/* 今日头条 */}
       <div aria-hidden="true" className="mt-8">
         <HeadingSkeleton />
-        <div className="mt-3 grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
-          {[0, 1].map((index) => (
-            <div
-              key={index}
-              className="overflow-hidden rounded-xl border border-fd-border bg-fd-card"
-            >
-              <Shimmer className="aspect-video w-full rounded-none" />
-              <div className="p-4 sm:p-5">
-                <div className="flex items-center justify-between gap-3">
-                  <Shimmer className="h-3 w-28" />
-                  <Shimmer className="h-3 w-14" />
-                </div>
-                <Shimmer className="mt-3 h-5 w-11/12" />
-                <Shimmer className="mt-2 h-5 w-2/3" />
-                <Shimmer className="mt-3 h-3.5 w-full" />
-                <Shimmer className="mt-2 h-3.5 w-4/5" />
-                <div className="mt-3 flex gap-1.5">
-                  <Shimmer className="h-5 w-12" />
-                  <Shimmer className="h-5 w-10" />
-                </div>
-              </div>
+        <div className="mt-3 overflow-hidden rounded-xl border border-fd-border bg-fd-card sm:flex">
+          <Shimmer className="aspect-video w-full rounded-none sm:aspect-auto sm:h-auto sm:min-h-56 sm:w-2/5" />
+          <div className="min-w-0 flex-1 p-4 sm:p-6">
+            <div className="flex items-center justify-between gap-3">
+              <Shimmer className="h-3 w-28" />
+              <Shimmer className="h-3 w-14" />
             </div>
-          ))}
+            <Shimmer className="mt-3 h-5 w-11/12" />
+            <Shimmer className="mt-2 h-5 w-2/3" />
+            <Shimmer className="mt-3 h-3.5 w-full" />
+            <Shimmer className="mt-2 h-3.5 w-4/5" />
+            <div className="mt-3 flex gap-1.5">
+              <Shimmer className="h-5 w-12" />
+              <Shimmer className="h-5 w-10" />
+            </div>
+          </div>
         </div>
       </div>
 
-      {/* 精选列表 */}
+      {/* 精选推荐列表 */}
       <div aria-hidden="true" className="mt-8">
         <HeadingSkeleton />
         <div className="mt-3 divide-y divide-fd-border overflow-hidden rounded-xl border border-fd-border bg-fd-card">
@@ -101,10 +95,10 @@ export function NewsFeedSkeleton() {
       {/* 瀑布流 */}
       <div aria-hidden="true" className="mt-8">
         <HeadingSkeleton wide />
-        <div className="mt-3 grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
-          {[0, 1].map((column) => (
+        <div className="mt-3 grid grid-cols-1 items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[0, 1, 2].map((column) => (
             <div key={column} className="flex min-w-0 flex-col gap-4">
-              {Array.from({ length: 3 }).map((_, index) => {
+              {Array.from({ length: 2 }).map((_, index) => {
                 const withImage = (column + index) % 3 !== 1;
                 return (
                   <div

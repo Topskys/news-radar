@@ -1,6 +1,18 @@
 import type { DailyDigest } from '@/lib/news-curation';
+import { formatRelativeTime, formatTime } from '@/lib/news-data';
 
-export function NewsDigestSection({ digest }: { digest: DailyDigest }) {
+export function NewsDigestSection({
+  digest,
+  weeklyTopics,
+  now,
+  updatedAt,
+}: {
+  digest: DailyDigest;
+  weeklyTopics: Array<{ name: string; count: number }>;
+  now: number;
+  updatedAt?: string;
+}) {
+  const timestamp = digest.generatedAt || updatedAt;
   return (
     <section
       aria-labelledby="daily-digest-heading"
@@ -31,7 +43,7 @@ export function NewsDigestSection({ digest }: { digest: DailyDigest }) {
             id="daily-digest-heading"
             className="text-sm font-semibold tracking-wide text-fd-foreground sm:text-[15px]"
           >
-            AI 总结 · 今日摘要
+            今日摘要
           </h2>
           {digest.source === 'ai' && (
             <span
@@ -41,22 +53,28 @@ export function NewsDigestSection({ digest }: { digest: DailyDigest }) {
               AI 生成
             </span>
           )}
-          <span className="ml-auto text-[11px] text-fd-muted-foreground">
-            近 {digest.windowHours} 小时 · {digest.total} 条资讯
-          </span>
+          {timestamp && (
+            <span
+              className="ml-auto text-[11px] text-fd-muted-foreground"
+              title={formatTime(timestamp)}
+            >
+              {formatRelativeTime(timestamp, now)}
+            </span>
+          )}
         </div>
         <p className="mt-3 text-sm leading-7 text-fd-foreground/90 sm:text-[15px]">
           {digest.summary}
         </p>
-        {digest.topics.length > 0 && (
+        {weeklyTopics.length > 0 && (
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            {digest.topics.map((topic) => (
+            <span className="text-[11px] font-medium text-fd-muted-foreground">本周热词</span>
+            {weeklyTopics.map((topic) => (
               <span
                 key={topic.name}
-                className="inline-flex items-center gap-1 rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+                title={`本周 ${topic.count} 条相关资讯`}
+                className="inline-flex items-center rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
               >
                 {topic.name}
-                <span className="tabular-nums text-fd-primary/70">{topic.count}</span>
               </span>
             ))}
           </div>

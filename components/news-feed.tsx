@@ -2,7 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { BASE_PATH, formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
-import { buildDailyDigest, curateNews, HOT_SEARCH_SOURCE_IDS } from '@/lib/news-curation';
+import {
+  buildDailyDigest,
+  buildWeeklyTopics,
+  curateNews,
+  HOT_SEARCH_SOURCE_IDS,
+} from '@/lib/news-curation';
 import {
   clearHistory,
   recordRead,
@@ -27,19 +32,27 @@ const LANG_OPTIONS = [
 ];
 
 const MOBILE_QUERY = '(max-width: 639px)';
+const DESKTOP_QUERY = '(min-width: 1024px)';
 
-function subscribeMobile(callback: () => void) {
-  const media = window.matchMedia(MOBILE_QUERY);
-  media.addEventListener('change', callback);
-  return () => media.removeEventListener('change', callback);
+function subscribeColumnCount(callback: () => void) {
+  const mobile = window.matchMedia(MOBILE_QUERY);
+  const desktop = window.matchMedia(DESKTOP_QUERY);
+  mobile.addEventListener('change', callback);
+  desktop.addEventListener('change', callback);
+  return () => {
+    mobile.removeEventListener('change', callback);
+    desktop.removeEventListener('change', callback);
+  };
 }
 
-function getIsMobileSnapshot() {
-  return window.matchMedia(MOBILE_QUERY).matches;
+function getColumnCountSnapshot() {
+  if (window.matchMedia(MOBILE_QUERY).matches) return 1;
+  if (window.matchMedia(DESKTOP_QUERY).matches) return 3;
+  return 2;
 }
 
-function getIsMobileServerSnapshot() {
-  return false;
+function getColumnCountServerSnapshot() {
+  return 2;
 }
 
 type FilterOption = { value: string; label: string };
@@ -142,10 +155,10 @@ export default function NewsFeed() {
   const sentinelRef = useRef<HTMLDivElement>(null);
   const favoriteIds = useFavoriteIds();
   const historyEntries = useHistoryEntries();
-  const isMobile = useSyncExternalStore(
-    subscribeMobile,
-    getIsMobileSnapshot,
-    getIsMobileServerSnapshot,
+  const columnCount = useSyncExternalStore(
+    subscribeColumnCount,
+    getColumnCountSnapshot,
+    getColumnCountServerSnapshot,
   );
 
   function openHistory() {
@@ -222,6 +235,7 @@ export default function NewsFeed() {
 
   const curated = useMemo(() => curateNews(data.items, now), [data.items, now]);
   const ruleDigest = useMemo(() => buildDailyDigest(data.items, now), [data.items, now]);
+  const weeklyTopics = useMemo(() => buildWeeklyTopics(data.items, now), [data.items, now]);
   const digest = useMemo(() => {
     if (!generatedDigest?.summary.trim()) return ruleDigest;
     const summary = generatedDigest.summary.trim();
@@ -312,76 +326,68 @@ export default function NewsFeed() {
     return () => observer.disconnect();
   }, [visible.length, limit]);
 
-  const useTwoColumns = !isMobile;
-  const displayedColumns = useTwoColumns
-    ? [
-        displayed.filter((_, index) => index % 2 === 0),
-        displayed.filter((_, index) => index % 2 === 1),
-      ]
-    : [displayed];
+  const displayedColumns = Array.from({ length: columnCount }, (_, columnIndex) =>
+    displayed.filter((_, index) => index % columnCount === columnIndex),
+  );
 
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
-      <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <p className="text-xs text-fd-muted-foreground sm:text-sm">
-            AI 资讯聚合 · 自动订阅与推送
-          </p>
-          <h1 className="mt-2 flex items-center gap-2.5 text-2xl font-bold tracking-tight sm:text-3xl">
-            <LogoMark className="size-7 shrink-0 text-fd-primary sm:size-8" />
-            News Radar
-          </h1>
+      <header>
+        <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
+        <h1 className="mt-2 flex items-center gap-2.5 text-2xl font-bold tracking-tight sm:text-3xl">
+          <LogoMark className="size-7 shrink-0 text-fd-primary sm:size-8" />
+          News Radar
+        </h1>
+        <div className="mt-2 flex items-center justify-between gap-2">
           {loading ? (
-            <span className="mt-2 flex items-center gap-2" aria-hidden="true">
-              <span className="skeleton-shimmer block h-3.5 w-40 rounded" />
-            </span>
+            <span className="skeleton-shimmer block h-3.5 w-40 rounded" aria-hidden="true" />
           ) : (
-            <p className="mt-2 text-xs text-fd-muted-foreground sm:text-sm">
+            <p className="min-w-0 text-xs text-fd-muted-foreground sm:text-sm">
               共 {data.items.length} 条
               {data.updatedAt ? ` · 更新于 ${formatRelativeTime(data.updatedAt, now)}` : ''}
             </p>
           )}
-        </div>
-        <div className="flex w-full items-center justify-end gap-1 sm:w-auto">
-          <button
-            type="button"
-            onClick={openHistory}
-            aria-label="阅读历史"
-            title="阅读历史"
-            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4"
-              aria-hidden="true"
+          <div className="flex shrink-0 items-center gap-1">
+            <button
+              type="button"
+              onClick={openHistory}
+              aria-label="阅读历史"
+              title="阅读历史"
+              className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
             >
-              <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
-            </svg>
-          </button>
-          <a
-            href={`${BASE_PATH}/stats/`}
-            aria-label="数据统计"
-            title="数据统计"
-            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4"
-              aria-hidden="true"
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-4"
+                aria-hidden="true"
+              >
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" />
+              </svg>
+            </button>
+            <a
+              href={`${BASE_PATH}/stats/`}
+              aria-label="数据统计"
+              title="数据统计"
+              className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
             >
-              <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-            </svg>
-          </a>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-4"
+                aria-hidden="true"
+              >
+                <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+              </svg>
+            </a>
+          </div>
         </div>
       </header>
 
@@ -397,7 +403,12 @@ export default function NewsFeed() {
         <>
           {!hasAnyCondition && (
             <>
-              <NewsDigestSection digest={digest} />
+              <NewsDigestSection
+                digest={digest}
+                weeklyTopics={weeklyTopics}
+                now={now}
+                updatedAt={data.updatedAt}
+              />
 
               {curated.headline.length > 0 && (
                 <section aria-labelledby="headline-heading" className="mt-8">
@@ -421,19 +432,18 @@ export default function NewsFeed() {
                     title="今日头条"
                     description="近 24 小时最值得关注的要闻"
                   />
-                  <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2">
-                    {curated.headline.map((item, index) => (
-                      <NewsCard
-                        key={item.id}
-                        item={item}
-                        favorite={favoriteIds.has(item.id)}
-                        onToggleFavorite={toggleFavorite}
-                        onOpen={recordRead}
-                        now={now}
-                        priority={index < 2}
-                      />
-                    ))}
-                  </div>
+                  {curated.headline.map((item) => (
+                    <NewsCard
+                      key={item.id}
+                      item={item}
+                      layout="horizontal"
+                      favorite={favoriteIds.has(item.id)}
+                      onToggleFavorite={toggleFavorite}
+                      onOpen={recordRead}
+                      now={now}
+                      priority
+                    />
+                  ))}
                 </section>
               )}
 
@@ -456,7 +466,7 @@ export default function NewsFeed() {
                         <path d="M19 3v3M17.5 4.5h3" />
                       </svg>
                     }
-                    title="精选"
+                    title="精选推荐"
                     description="综合内容深度、来源质量与时效挑选"
                   />
                   <NewsFeaturedList items={curated.featured} now={now} onOpen={recordRead} />
@@ -690,9 +700,7 @@ export default function NewsFeed() {
               }
               title={hasAnyCondition ? '筛选结果' : '全部资讯'}
               description={
-                hasAnyCondition
-                  ? `找到 ${visible.length} 条匹配资讯`
-                  : `共 ${visible.length} 条 · 按发布时间排序，热搜置后`
+                hasAnyCondition ? `找到 ${visible.length} 条匹配资讯` : '按发布时间、热搜排序'
               }
               action={
                 hasAnyCondition ? (
@@ -737,8 +745,8 @@ export default function NewsFeed() {
                   </button>
                 )}
               </div>
-            ) : useTwoColumns ? (
-              <div className="grid grid-cols-2 items-start gap-4">
+            ) : (
+              <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {displayedColumns.map((column, columnIndex) => (
                   <div key={columnIndex} className="flex min-w-0 flex-col gap-4">
                     {column.map((item, index) => (
@@ -753,20 +761,6 @@ export default function NewsFeed() {
                       />
                     ))}
                   </div>
-                ))}
-              </div>
-            ) : (
-              <div className="flex w-full flex-col gap-4">
-                {displayed.map((item, index) => (
-                  <NewsCard
-                    key={item.id}
-                    item={item}
-                    favorite={favoriteIds.has(item.id)}
-                    onToggleFavorite={toggleFavorite}
-                    onOpen={recordRead}
-                    now={now}
-                    priority={index < 2}
-                  />
                 ))}
               </div>
             )}

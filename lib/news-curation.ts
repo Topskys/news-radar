@@ -13,9 +13,10 @@ export type DailyDigest = {
 
 export const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 
-const HEADLINE_COUNT = 2;
+const HEADLINE_COUNT = 1;
 const FEATURED_COUNT = 6;
 const DIGEST_WINDOW_HOURS = 24;
+const WEEK_MS = 7 * 24 * 3_600_000;
 
 /** 官方发布、一手技术博客与高质量科技媒体。 */
 const PRIMARY_AND_EDITORIAL_SOURCES = new Set([
@@ -305,8 +306,8 @@ function pickWithDiversity<T extends { item: NewsItem; score: number }>(
 
 /**
  * 按时效、来源质量、内容完整度与关键词信号自动生成首页精选：
- * - 今日头条：近 24 小时综合排序，取前 2 条且来源不重复。
- * - 精选：综合内容深度、来源质量与时效挑选，不与头条重复。
+ * - 今日头条：近 24 小时综合排序，取前 1 条。
+ * - 精选推荐：综合内容深度、来源质量与时效挑选，不与头条重复。
  */
 export function curateNews(items: NewsItem[], now: number) {
   const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
@@ -334,6 +335,34 @@ export function curateNews(items: NewsItem[], now: number) {
   );
 
   return { headline, featured };
+}
+
+/** 统计近 7 天热门话题，供首页「本周热词」展示。 */
+export function buildWeeklyTopics(items: NewsItem[], now: number, limit = 4) {
+  const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
+  const weekly = candidates.filter((item) => {
+    const timestamp = Date.parse(item.publishedAt);
+    return Number.isFinite(timestamp) && now - timestamp <= WEEK_MS;
+  });
+  const pool = weekly.length >= 10 ? weekly : candidates;
+  const topicCounts = new Map<string, number>();
+  for (const item of pool) {
+    const text = `${item.title} ${item.summary}`;
+    for (const topic of DIGEST_TOPICS) {
+      if (topic.pattern.test(text)) {
+        topicCounts.set(topic.name, (topicCounts.get(topic.name) ?? 0) + 1);
+      }
+    }
+  }
+  return DIGEST_TOPICS.map((topic, index) => ({
+    name: topic.name,
+    count: topicCounts.get(topic.name) ?? 0,
+    index,
+  }))
+    .filter((topic) => topic.count > 0)
+    .sort((a, b) => b.count - a.count || a.index - b.index)
+    .slice(0, limit)
+    .map(({ name, count }) => ({ name, count }));
 }
 
 /**
