@@ -362,9 +362,11 @@ export default function NewsFeed() {
   );
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
-      <header className="flex h-24 flex-col justify-center">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">AI 资讯聚合</h1>
+    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6">
+      <header className="flex flex-col">
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
+          AI 资讯聚合 · 自动订阅与推送
+        </h1>
         <div className="mt-2 flex items-center justify-between gap-2">
           {loading ? (
             <span className="skeleton-shimmer block h-3.5 w-40 rounded" aria-hidden="true" />

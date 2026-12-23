@@ -22,8 +22,8 @@ export default function StatsPage() {
   const [historyOpen, setHistoryOpen] = useState(false);
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
-      <header className="flex h-24 flex-col justify-center">
+    <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6">
+      <header className="flex flex-col">
         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">数据统计</h1>
         <div className="mt-2 flex items-center justify-between gap-2">
           <p className="min-w-0 text-xs text-fd-muted-foreground sm:text-sm">
