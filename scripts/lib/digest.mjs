@@ -58,6 +58,31 @@ const HIGHLIGHT_SOURCE_IDS = new Set([
   'lwn',
 ]);
 
+/** 编辑类来源在内容综述中优先于个人专栏与社交动态。 */
+const EDITORIAL_SOURCE_IDS = new Set([
+  'openai',
+  'anthropic',
+  'deepmind',
+  'huggingface',
+  'google-ai',
+  'github-ai',
+  'techcrunch-ai',
+  'verge-ai',
+  'ars-ai',
+  'venturebeat-ai',
+  'wired-ai',
+  'the-decoder',
+  'infoq-cn',
+  'qbitai',
+  'jiqizhixin',
+  '36kr',
+  'tmtpost',
+  'meituan-tech',
+  'simon-willison',
+  'semianalysis',
+  'lwn',
+]);
+
 function toTimestamp(value) {
   if (typeof value === 'number') return Number.isFinite(value) ? value : Number.NaN;
   if (typeof value !== 'string' || !value.trim()) return Number.NaN;
@@ -189,6 +214,7 @@ function extractGist(rawSummary, title) {
     }
   }
   if (/欢迎关注|点击关注|扫码|阅读原文|视频 tag/iu.test(candidate)) return '';
+  if (/^(?:大家好|哈喽|你好)[，,！!]/u.test(candidate)) return '';
   if (/^(?:我们相信|我们认为|在这个|这是一个|此刻|这个年末)/u.test(candidate)) return '';
   const sentences = candidate
     .split(/(?<=[。！？!?])\s*/u)
@@ -210,6 +236,7 @@ function storyKey(title) {
 function storyScore(entry) {
   let score = 0;
   if (HIGHLIGHT_SOURCE_IDS.has(entry.item.sourceId)) score += 40;
+  if (EDITORIAL_SOURCE_IDS.has(entry.item.sourceId)) score += 6;
   if (isChineseText(entry.title)) score += 20;
   if (entry.title.length >= 10 && entry.title.length <= 44) score += 5;
   if (entry.gist && isChineseText(entry.gist)) {

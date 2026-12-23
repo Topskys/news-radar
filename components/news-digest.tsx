@@ -100,14 +100,12 @@ export function NewsDigestSection({
           >
             今日摘要
           </h2>
-          {digest.source === 'ai' && (
-            <span
-              title={digest.model ? `由 ${digest.model} 生成` : '由 AI 生成'}
-              className="rounded-full border border-fd-primary/20 bg-fd-primary/[0.07] px-1.5 py-0.5 text-[10px] font-medium text-fd-primary"
-            >
-              AI 生成
-            </span>
-          )}
+          <span
+            title={digest.model ? `由 ${digest.model} 生成` : '由 AI 生成'}
+            className="rounded-full border border-fd-primary/20 bg-fd-primary/[0.07] px-1.5 py-0.5 text-[10px] font-medium text-fd-primary"
+          >
+            AI 生成
+          </span>
           {timestamp && (
             <span
               className="ml-auto text-[11px] text-fd-muted-foreground"

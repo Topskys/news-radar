@@ -115,6 +115,20 @@ const OFFICIAL_SOCIAL_SOURCES = new Set([
   'x-milvusio',
 ]);
 
+const EDITORIAL_SOURCE_IDS = new Set([...PRIMARY_AND_EDITORIAL_SOURCES]);
+for (const sourceId of [
+  'juejin',
+  'juejin-weekly',
+  'ifanr',
+  'baoyu-blog',
+  'ruanyifeng',
+  'supertechfans',
+  'marktechpost',
+  'xinzhiyuan-wechat',
+]) {
+  EDITORIAL_SOURCE_IDS.delete(sourceId);
+}
+
 const COMMUNITY_SOURCES = new Set(['hn-ai', 'github-trending']);
 
 /** 版本发布类订阅源信息密度低，不进入「精选」。 */
@@ -432,6 +446,7 @@ function extractDigestGist(rawSummary: string, title: string) {
     }
   }
   if (/欢迎关注|点击关注|扫码|阅读原文|视频 tag/iu.test(candidate)) return '';
+  if (/^(?:大家好|哈喽|你好)[，,！!]/u.test(candidate)) return '';
   if (/^(?:我们相信|我们认为|在这个|这是一个|此刻|这个年末)/u.test(candidate)) return '';
   const sentences = candidate
     .split(/(?<=[。！？!?])\s*/u)
@@ -457,6 +472,7 @@ function selectDigestStories(pool: NewsItem[]) {
       const gist = extractDigestGist(entry.item.summary, entry.title);
       let score = 0;
       if (PRIMARY_AND_EDITORIAL_SOURCES.has(entry.item.sourceId)) score += 40;
+      if (EDITORIAL_SOURCE_IDS.has(entry.item.sourceId)) score += 6;
       if (/[\u4e00-\u9fff]/.test(entry.title)) score += 20;
       if (entry.title.length >= 10 && entry.title.length <= 44) score += 5;
       if (gist && /[\u4e00-\u9fff]/.test(gist)) {
