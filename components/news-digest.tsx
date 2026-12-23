@@ -127,13 +127,16 @@ export function NewsDigestSection({
               本周热词
             </span>
             {shownTopics.map((topic) => (
-              <span
+              <a
                 key={topic.name}
-                title={`本周 ${topic.count} 条相关资讯`}
-                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+                href={`https://www.bing.com/search?q=${encodeURIComponent(topic.name)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`本周 ${topic.count} 条相关资讯，点击在新窗口搜索`}
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary transition-colors hover:border-fd-primary/35 hover:bg-fd-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
               >
                 {topic.name}
-              </span>
+              </a>
             ))}
             {hiddenTopicCount > 0 && (
               <span

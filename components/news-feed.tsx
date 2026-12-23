@@ -18,7 +18,6 @@ import {
 } from '@/lib/news-storage';
 import { useNewsData, useNewsDigest } from '@/lib/use-news-data';
 import { useNow } from '@/lib/use-now';
-import { LogoMark } from './logo';
 import { NewsCard } from './news-card';
 import { NewsDigestSection } from './news-digest';
 import { NewsFeaturedList } from './news-featured-list';
@@ -55,7 +54,7 @@ function getColumnCountServerSnapshot() {
   return 2;
 }
 
-type FilterOption = { value: string; label: string };
+type FilterOption = { value: string; label: string; count?: number };
 
 function SectionHeading({
   id,
@@ -94,13 +93,16 @@ function FilterGroup({
   value,
   onChange,
   allLabel = '全部',
+  initialVisible,
 }: {
   label: string;
   options: FilterOption[];
   value: string | string[];
   onChange: (value: string) => void;
   allLabel?: string;
+  initialVisible?: number;
 }) {
+  const [expanded, setExpanded] = useState(false);
   const base =
     'rounded-full border px-2.5 py-1 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40';
   const active = 'border-fd-primary bg-fd-primary text-fd-primary-foreground';
@@ -108,13 +110,21 @@ function FilterGroup({
     'border-fd-border bg-fd-background text-fd-muted-foreground hover:border-fd-primary/50 hover:text-fd-foreground';
   const selected = Array.isArray(value) ? value : value === 'all' ? [] : [value];
   const isAll = selected.length === 0;
+  const collapsible = initialVisible !== undefined && options.length > initialVisible;
+  const visibleOptions =
+    !collapsible || expanded
+      ? options
+      : options.filter(
+          (option, index) => index < initialVisible || selected.includes(option.value),
+        );
+  const hiddenCount = options.length - visibleOptions.length;
 
   return (
     <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
       <span className="shrink-0 pt-1 text-xs font-medium text-fd-muted-foreground sm:w-10">
         {label}
       </span>
-      <div className="flex flex-wrap gap-1.5">
+      <div className="flex flex-wrap items-center gap-1.5">
         <button
           type="button"
           aria-pressed={isAll}
@@ -123,17 +133,34 @@ function FilterGroup({
         >
           {allLabel}
         </button>
-        {options.map((option) => (
+        {visibleOptions.map((option) => (
           <button
             key={option.value}
             type="button"
             aria-pressed={selected.includes(option.value)}
+            aria-label={
+              option.count !== undefined ? `${option.label}，${option.count} 条` : undefined
+            }
             onClick={() => onChange(option.value)}
+            title={option.count !== undefined ? `${option.label} · ${option.count} 条` : undefined}
             className={`${base} ${selected.includes(option.value) ? active : inactive}`}
           >
             {option.label}
+            {option.count !== undefined && (
+              <span className="ml-1 tabular-nums opacity-60">{option.count}</span>
+            )}
           </button>
         ))}
+        {collapsible && (
+          <button
+            type="button"
+            aria-expanded={expanded}
+            onClick={() => setExpanded((current) => !current)}
+            className="rounded-full px-1.5 py-1 text-xs text-fd-primary transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+          >
+            {expanded ? '收起' : `展开其余 ${hiddenCount} 个`}
+          </button>
+        )}
       </div>
     </div>
   );
@@ -226,11 +253,15 @@ export default function NewsFeed() {
   );
 
   const sourceOptions = useMemo(() => {
-    const names = new Map<string, string>();
-    for (const item of data.items) names.set(item.sourceId, item.sourceName);
-    return [...names.entries()]
-      .map(([value, label]) => ({ value, label }))
-      .sort((a, b) => a.label.localeCompare(b.label, 'zh-CN'));
+    const sources = new Map<string, { label: string; count: number }>();
+    for (const item of data.items) {
+      const current = sources.get(item.sourceId);
+      if (current) current.count += 1;
+      else sources.set(item.sourceId, { label: item.sourceName, count: 1 });
+    }
+    return [...sources.entries()]
+      .map(([value, { label, count }]) => ({ value, label, count }))
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'zh-CN'));
   }, [data.items]);
 
   const curated = useMemo(() => curateNews(data.items, now), [data.items, now]);
@@ -332,12 +363,8 @@ export default function NewsFeed() {
 
   return (
     <main className="mx-auto w-full min-w-0 max-w-6xl px-4 py-6 sm:px-4 sm:py-10">
-      <header>
-        <p className="text-xs text-fd-muted-foreground sm:text-sm">AI 资讯聚合 · 自动订阅与推送</p>
-        <h1 className="mt-2 flex items-center gap-2.5 text-2xl font-bold tracking-tight sm:text-3xl">
-          <LogoMark className="size-7 shrink-0 text-fd-primary sm:size-8" />
-          News Radar
-        </h1>
+      <header className="flex h-24 flex-col justify-center">
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">AI 资讯聚合</h1>
         <div className="mt-2 flex items-center justify-between gap-2">
           {loading ? (
             <span className="skeleton-shimmer block h-3.5 w-40 rounded" aria-hidden="true" />
@@ -655,6 +682,7 @@ export default function NewsFeed() {
                     value={sources}
                     onChange={updateSource}
                     allLabel="全部订阅源"
+                    initialVisible={12}
                   />
                 </div>
                 {activeFilterCount > 0 && (
