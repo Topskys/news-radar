@@ -102,7 +102,8 @@ export function NewsCard({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => onOpen(item)}
-            className="hover:underline"
+            title={item.title}
+            className="line-clamp-2 hover:underline"
           >
             {item.title}
           </a>

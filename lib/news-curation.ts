@@ -1,11 +1,17 @@
 import type { NewsItem } from './news-data';
 
-export type FeedChannel = 'all' | 'headline' | 'featured';
+export type DailyDigest = {
+  windowHours: number;
+  total: number;
+  summary: string;
+  topics: Array<{ name: string; count: number }>;
+};
 
 export const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 
-const HEADLINE_COUNT = 12;
-const FEATURED_COUNT = 12;
+const HEADLINE_COUNT = 2;
+const FEATURED_COUNT = 6;
+const DIGEST_WINDOW_HOURS = 24;
 
 /** 官方发布、一手技术博客与高质量科技媒体。 */
 const PRIMARY_AND_EDITORIAL_SOURCES = new Set([
@@ -164,6 +170,24 @@ const DEPTH_KEYWORDS = [
   'tutorial',
 ];
 
+/** 资讯摘要的话题词典：按名称顺序作为同分时的排序依据。 */
+const DIGEST_TOPICS: Array<{ name: string; pattern: RegExp }> = [
+  { name: 'Agent', pattern: /(?:agent|智能体|mcp|claude code|codex|cursor|windsurf)/i },
+  { name: 'Claude', pattern: /(?:claude|anthropic)/i },
+  { name: 'OpenAI', pattern: /(?:openai|chatgpt|gpt-[0-9]|sora)/i },
+  { name: 'Gemini', pattern: /(?:gemini|deepmind|google ai)/i },
+  { name: 'DeepSeek', pattern: /(?:deepseek|深度求索)/i },
+  { name: '开源', pattern: /(?:开源|open[- ]?source|github)/i },
+  { name: '大模型', pattern: /(?:大模型|基础模型|foundation model|llm)/i },
+  { name: '多模态', pattern: /(?:多模态|multimodal|omni)/i },
+  { name: '视频生成', pattern: /(?:视频生成|文生视频|video model|seedance|可灵|kling|veo)/i },
+  { name: 'AI 编程', pattern: /(?:编程|coding|copilot|代码生成)/i },
+  { name: '芯片算力', pattern: /(?:芯片|gpu|算力|nvidia|英伟达|cuda|tpu)/i },
+  { name: '机器人', pattern: /(?:机器人|robot|具身)/i },
+  { name: '融资并购', pattern: /(?:融资|估值|ipo|收购|acquisition|funding|raises)/i },
+  { name: '安全', pattern: /(?:安全|漏洞|对齐|jailbreak|security|safety)/i },
+];
+
 function sourceWeight(sourceId: string) {
   if (PRIMARY_AND_EDITORIAL_SOURCES.has(sourceId)) return 20;
   if (OFFICIAL_SOCIAL_SOURCES.has(sourceId)) return 18;
@@ -276,9 +300,9 @@ function pickWithDiversity<T extends { item: NewsItem; score: number }>(
 }
 
 /**
- * 按时效、来源质量、内容完整度与关键词信号自动生成首页频道：
- * - 今日头条：近 24 小时综合排序，限制同一来源/分类连续刷屏。
- * - 精选：综合内容深度、来源质量与时效挑选。
+ * 按时效、来源质量、内容完整度与关键词信号自动生成首页精选：
+ * - 今日头条：近 24 小时综合排序，取前 2 条且来源不重复。
+ * - 精选：综合内容深度、来源质量与时效挑选，不与头条重复。
  */
 export function curateNews(items: NewsItem[], now: number) {
   const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
@@ -291,16 +315,79 @@ export function curateNews(items: NewsItem[], now: number) {
   const headline = pickWithDiversity(
     headlinePool.map((item) => ({ item, score: headlineScore(item, now) })),
     HEADLINE_COUNT,
+    1,
     2,
-    3,
   );
-  const featuredCandidates = candidates.filter((item) => !RELEASE_FEED_SOURCES.has(item.sourceId));
+  const headlineIds = new Set(headline.map((item) => item.id));
+  const featuredCandidates = candidates.filter(
+    (item) => !RELEASE_FEED_SOURCES.has(item.sourceId) && !headlineIds.has(item.id),
+  );
   const featured = pickWithDiversity(
     featuredCandidates.map((item) => ({ item, score: featuredScore(item, now) })),
     FEATURED_COUNT,
+    1,
     2,
-    4,
   );
 
   return { headline, featured };
+}
+
+/**
+ * 基于近 24 小时资讯生成「今日摘要」：统计分类分布与热议话题。
+ * 纯规则推导、不依赖外部接口，数据更新后摘要自动同步。
+ */
+export function buildDailyDigest(items: NewsItem[], now: number): DailyDigest {
+  const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
+  const recent = candidates.filter((item) => {
+    const timestamp = Date.parse(item.publishedAt);
+    return Number.isFinite(timestamp) && now - timestamp <= DIGEST_WINDOW_HOURS * 3_600_000;
+  });
+  const pool = recent.length >= 10 ? recent : candidates;
+  if (pool.length === 0) {
+    return {
+      windowHours: DIGEST_WINDOW_HOURS,
+      total: 0,
+      summary: '暂时还没有可汇总的资讯，稍后再来看看。',
+      topics: [],
+    };
+  }
+
+  const categoryCounts = new Map<string, number>();
+  const topicCounts = new Map<string, number>();
+  for (const item of pool) {
+    categoryCounts.set(item.category, (categoryCounts.get(item.category) ?? 0) + 1);
+    const text = `${item.title} ${item.summary}`;
+    for (const topic of DIGEST_TOPICS) {
+      if (topic.pattern.test(text)) {
+        topicCounts.set(topic.name, (topicCounts.get(topic.name) ?? 0) + 1);
+      }
+    }
+  }
+
+  const categories = [...categoryCounts.entries()].sort(
+    (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-CN'),
+  );
+  const topics = DIGEST_TOPICS.map((topic, index) => ({
+    name: topic.name,
+    count: topicCounts.get(topic.name) ?? 0,
+    index,
+  }))
+    .filter((topic) => topic.count > 0)
+    .sort((a, b) => b.count - a.count || a.index - b.index)
+    .map(({ name, count }) => ({ name, count }));
+
+  const categoryText = categories
+    .slice(0, 3)
+    .map(([name, count]) => `${name} ${count} 条`)
+    .join('、');
+  const topTopics = topics.slice(0, 3).map((topic) => topic.name);
+  const topicText = topTopics.length > 0 ? `热门话题集中在 ${topTopics.join('、')} 等方向。` : '';
+  const summary = `近 ${DIGEST_WINDOW_HOURS} 小时共收录 ${pool.length} 条 AI 资讯，其中${categoryText}。${topicText}`;
+
+  return {
+    windowHours: DIGEST_WINDOW_HOURS,
+    total: pool.length,
+    summary,
+    topics: topics.slice(0, 4),
+  };
 }
