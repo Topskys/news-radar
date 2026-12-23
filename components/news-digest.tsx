@@ -6,6 +6,7 @@ import { formatRelativeTime, formatTime } from '@/lib/news-data';
 
 const MAX_WEEKLY_TOPICS = 10;
 const TOPIC_GAP = 6;
+const MOBILE_QUERY = '(max-width: 639px)';
 
 export function NewsDigestSection({
   digest,
@@ -22,7 +23,34 @@ export function NewsDigestSection({
   const topics = useMemo(() => weeklyTopics.slice(0, MAX_WEEKLY_TOPICS), [weeklyTopics]);
   const rowRef = useRef<HTMLDivElement>(null);
   const measureRef = useRef<HTMLDivElement>(null);
+  const summaryRef = useRef<HTMLParagraphElement>(null);
   const [visibleTopics, setVisibleTopics] = useState(topics.length);
+  const [summaryExpanded, setSummaryExpanded] = useState(false);
+  const [summaryClamped, setSummaryClamped] = useState(false);
+
+  useEffect(() => {
+    const node = summaryRef.current;
+    if (!node) return;
+    const media = window.matchMedia(MOBILE_QUERY);
+    const update = () => {
+      if (!media.matches) {
+        setSummaryExpanded(false);
+        setSummaryClamped(false);
+        return;
+      }
+      if (summaryExpanded) return;
+      setSummaryClamped(node.scrollHeight > node.clientHeight + 1);
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(node);
+    media.addEventListener('change', update);
+    void document.fonts?.ready.then(update).catch(() => {});
+    return () => {
+      observer.disconnect();
+      media.removeEventListener('change', update);
+    };
+  }, [digest.summary, summaryExpanded]);
 
   useEffect(() => {
     const row = rowRef.current;
@@ -115,9 +143,24 @@ export function NewsDigestSection({
             </span>
           )}
         </div>
-        <p className="mt-3 text-sm leading-7 text-fd-foreground/90 sm:text-[15px]">
+        <p
+          ref={summaryRef}
+          className={`mt-3 text-sm leading-7 text-fd-foreground/90 sm:text-[15px] ${
+            summaryExpanded ? '' : 'max-sm:line-clamp-5'
+          }`}
+        >
           {digest.summary}
         </p>
+        {summaryClamped && (
+          <button
+            type="button"
+            aria-expanded={summaryExpanded}
+            onClick={() => setSummaryExpanded((current) => !current)}
+            className="mt-1 inline-flex items-center text-xs font-medium text-fd-primary transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40 sm:hidden"
+          >
+            {summaryExpanded ? '收起' : '展开全文'}
+          </button>
+        )}
         {weeklyTopics.length > 0 && (
           <div
             ref={rowRef}
