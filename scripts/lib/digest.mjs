@@ -1,9 +1,6 @@
 const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 const DIGEST_WINDOW_HOURS = 24;
 const HOUR_MS = 3_600_000;
-const DAY_MS = 24 * HOUR_MS;
-const BEIJING_OFFSET_MS = 8 * HOUR_MS;
-const MIN_TODAY_ITEMS = 5;
 const MAX_SUMMARY_LENGTH = 360;
 
 /** 与前端 lib/news-curation.ts 保持一致的资讯话题词典。 */
@@ -67,10 +64,6 @@ function toTimestamp(value) {
   return Date.parse(value);
 }
 
-function startOfBeijingDay(now) {
-  return Math.floor((now + BEIJING_OFFSET_MS) / DAY_MS) * DAY_MS - BEIJING_OFFSET_MS;
-}
-
 function resolveAddedAt(item, firstSeen, now) {
   const recorded = firstSeen instanceof Map ? firstSeen.get(item.id) : firstSeen?.[item.id];
   const recordedAt = toTimestamp(recorded);
@@ -81,23 +74,16 @@ function resolveAddedAt(item, firstSeen, now) {
 }
 
 /**
- * 取北京时间当天首次收录的资讯；凌晨数量过少时退回近 24 小时新增，
- * 仍为空时退回最近资讯，保证摘要不为空。
+ * 取过去 24 小时内首次收录的资讯；缺少 firstSeen 时以发布时间近似。
+ * 若窗口内为空则退回最近资讯，保证摘要不为空。
  */
-export function buildTodayPool(items, { now = Date.now(), firstSeen } = {}) {
+export function buildRecentNewPool(items, { now = Date.now(), firstSeen } = {}) {
   const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
-  const dayStart = startOfBeijingDay(now);
-  const today = candidates.filter((item) => {
-    const addedAt = resolveAddedAt(item, firstSeen, now);
-    return Number.isFinite(addedAt) && addedAt >= dayStart;
-  });
-  if (today.length >= MIN_TODAY_ITEMS) return { items: today, scope: 'today' };
-
-  const rolling = candidates.filter((item) => {
+  const recent = candidates.filter((item) => {
     const addedAt = resolveAddedAt(item, firstSeen, now);
     return Number.isFinite(addedAt) && now - addedAt <= DIGEST_WINDOW_HOURS * HOUR_MS;
   });
-  if (rolling.length > 0) return { items: rolling, scope: 'rolling' };
+  if (recent.length > 0) return { items: recent, scope: 'rolling' };
   return { items: candidates, scope: 'all' };
 }
 
@@ -188,8 +174,7 @@ function buildSummary(pool, scope) {
     highlights.length > 0
       ? `。值得关注：${highlights.map((entry) => `「${entry.title}」`).join('、')}`
       : '';
-  const label =
-    scope === 'today' ? '今日新增' : scope === 'rolling' ? '近 24 小时新增' : '近期收录';
+  const label = scope === 'rolling' ? '近 24 小时新增' : '近期收录';
   const summary = `${label} ${pool.length} 条 AI 资讯，来自 ${sourceIds.size} 个来源，覆盖${categoryText}等 ${categories.length} 个分类${topicText}${highlightText}。`;
   return summary.length <= MAX_SUMMARY_LENGTH
     ? summary
@@ -198,7 +183,7 @@ function buildSummary(pool, scope) {
 
 /** 纯规则摘要：仅基于传入的资讯池统计，不依赖外部搜索，刷新数据后自动同步。 */
 export function buildRuleDigest(items, now = Date.now(), firstSeen) {
-  const { items: pool, scope } = buildTodayPool(items, { now, firstSeen });
+  const { items: pool, scope } = buildRecentNewPool(items, { now, firstSeen });
   const topics = collectTopics(pool);
   return {
     generatedAt: new Date(now).toISOString(),
@@ -213,7 +198,7 @@ export function buildRuleDigest(items, now = Date.now(), firstSeen) {
 }
 
 /**
- * 生成首页「今日摘要」：汇总当天首次收录的资讯（多条、跨分类），
+ * 生成首页「今日摘要」：汇总过去 24 小时内首次收录的资讯（多条、跨分类），
  * 不调用外部搜索，避免摘要偏离本站新增数据。
  */
 export async function buildDigest(items, { now = Date.now(), firstSeen } = {}) {

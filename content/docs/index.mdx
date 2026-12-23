@@ -11,7 +11,7 @@ News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重�
 2. 聚合脚本读取 `config/sources.json`，并发抓取所有启用的资讯源。
 3. 对条目做 AI 关键词过滤、URL 规范化去重、按时间排序。
 4. 与 `data/seen.json` 对比，算出本次新增条目，同时记录每条资讯的首次收录时间。
-5. 生成 `public/data/news.json`、`meta.json`、`digest.json` 与订阅源文档（今日摘要基于当天首次收录的资讯统计生成）。
+5. 生成 `public/data/news.json`、`meta.json`、`digest.json` 与订阅源文档（今日摘要基于过去 24 小时内首次收录的资讯统计生成）。
 6. 新增条目进入待推送队列，达到推送间隔后汇总推送到 Telegram / 邮箱（未配置则跳过）。
 7. 构建 Next.js 静态站点并部署到 GitHub Pages。
 

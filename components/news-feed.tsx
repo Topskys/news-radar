@@ -626,7 +626,7 @@ export default function NewsFeed() {
             {filtersOpen && (
               <div
                 id="news-filter-panel"
-                className="absolute left-0 right-0 top-full z-30 mt-2 max-h-[60vh] overflow-y-auto rounded-xl border border-fd-border bg-fd-card p-4 shadow-xl"
+                className="absolute left-0 right-0 top-full z-30 mt-2 max-h-[50vh] overflow-y-auto rounded-xl border border-fd-border bg-fd-card p-4 shadow-xl"
               >
                 <div className="flex items-center justify-between gap-3 pb-3">
                   <span className="text-xs font-medium text-fd-muted-foreground">筛选条件</span>

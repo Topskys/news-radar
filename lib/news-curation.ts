@@ -338,7 +338,7 @@ export function curateNews(items: NewsItem[], now: number) {
 }
 
 /** 统计近 7 天热门话题，供首页「本周热词」展示。 */
-export function buildWeeklyTopics(items: NewsItem[], now: number, limit = 4) {
+export function buildWeeklyTopics(items: NewsItem[], now: number, limit = 15) {
   const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
   const weekly = candidates.filter((item) => {
     const timestamp = Date.parse(item.publishedAt);

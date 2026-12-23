@@ -1,5 +1,11 @@
+'use client';
+
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { DailyDigest } from '@/lib/news-curation';
 import { formatRelativeTime, formatTime } from '@/lib/news-data';
+
+const MAX_WEEKLY_TOPICS = 15;
+const TOPIC_GAP = 6;
 
 export function NewsDigestSection({
   digest,
@@ -13,6 +19,55 @@ export function NewsDigestSection({
   updatedAt?: string;
 }) {
   const timestamp = digest.generatedAt || updatedAt;
+  const topics = useMemo(() => weeklyTopics.slice(0, MAX_WEEKLY_TOPICS), [weeklyTopics]);
+  const rowRef = useRef<HTMLDivElement>(null);
+  const measureRef = useRef<HTMLDivElement>(null);
+  const [visibleTopics, setVisibleTopics] = useState(topics.length);
+
+  useEffect(() => {
+    const row = rowRef.current;
+    const measure = measureRef.current;
+    if (!row || !measure) return;
+
+    const update = () => {
+      const total = weeklyTopics.length;
+      if (topics.length === 0) {
+        setVisibleTopics(0);
+        return;
+      }
+      const available = row.clientWidth;
+      const labelWidth =
+        measure.querySelector<HTMLElement>('[data-topic-measure="label"]')?.offsetWidth ?? 0;
+      const moreWidth =
+        measure.querySelector<HTMLElement>('[data-topic-measure="more"]')?.offsetWidth ?? 0;
+      const chipWidths = Array.from(
+        measure.querySelectorAll<HTMLElement>('[data-topic-measure="chip"]'),
+      ).map((chip) => chip.offsetWidth);
+
+      let used = labelWidth;
+      let count = 0;
+      for (let index = 0; index < topics.length; index += 1) {
+        const nextUsed = used + TOPIC_GAP + (chipWidths[index] ?? 0);
+        const remaining = total - (index + 1);
+        const needed = nextUsed + (remaining > 0 ? TOPIC_GAP + moreWidth : 0);
+        if (needed > available) break;
+        used = nextUsed;
+        count = index + 1;
+      }
+      setVisibleTopics(count);
+    };
+
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(row);
+    observer.observe(measure);
+    void document.fonts?.ready.then(update).catch(() => {});
+    return () => observer.disconnect();
+  }, [topics, weeklyTopics.length]);
+
+  const shownTopics = topics.slice(0, visibleTopics);
+  const hiddenTopicCount = Math.max(0, weeklyTopics.length - visibleTopics);
+
   return (
     <section
       aria-labelledby="daily-digest-heading"
@@ -66,17 +121,60 @@ export function NewsDigestSection({
           {digest.summary}
         </p>
         {weeklyTopics.length > 0 && (
-          <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <span className="text-[11px] font-medium text-fd-muted-foreground">本周热词</span>
-            {weeklyTopics.map((topic) => (
+          <div
+            ref={rowRef}
+            className="mt-3 flex min-w-0 flex-nowrap items-center gap-1.5 overflow-hidden"
+          >
+            <span className="shrink-0 text-[11px] font-medium text-fd-muted-foreground">
+              本周热词
+            </span>
+            {shownTopics.map((topic) => (
               <span
                 key={topic.name}
                 title={`本周 ${topic.count} 条相关资讯`}
-                className="inline-flex items-center rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
               >
                 {topic.name}
               </span>
             ))}
+            {hiddenTopicCount > 0 && (
+              <span
+                title={`另有 ${hiddenTopicCount} 个热词`}
+                aria-label={`另有 ${hiddenTopicCount} 个热词`}
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+              >
+                +{hiddenTopicCount}
+              </span>
+            )}
+          </div>
+        )}
+        {topics.length > 0 && (
+          <div
+            ref={measureRef}
+            aria-hidden="true"
+            className="pointer-events-none invisible absolute top-0 left-0 flex h-0 w-max items-center gap-1.5 overflow-hidden"
+          >
+            <span
+              data-topic-measure="label"
+              className="shrink-0 text-[11px] font-medium text-fd-muted-foreground"
+            >
+              本周热词
+            </span>
+            {topics.map((topic) => (
+              <span
+                data-topic-measure="chip"
+                key={topic.name}
+                className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+              >
+                {topic.name}
+              </span>
+            ))}
+            <span
+              data-topic-measure="more"
+              className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-fd-primary/15 bg-fd-primary/[0.06] px-2 py-0.5 text-[11px] font-medium text-fd-primary"
+            >
+              +{weeklyTopics.length}
+            </span>
           </div>
         )}
       </div>
