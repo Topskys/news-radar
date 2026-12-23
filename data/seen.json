@@ -2499,7 +2499,9 @@
     "a87dbf82ec6e8934",
     "02832e912cd99ccb",
     "8734ef71d92609e9",
-    "52e902b33b11ed20"
+    "52e902b33b11ed20",
+    "35ee870fab0bafd7",
+    "d1b96ec26990a127"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2801,9 +2803,12 @@
     "fd6abb684c539fdf": "2026-12-21T19:30:09.000Z",
     "9b77a1e122a0dc14": "2026-12-21T19:30:05.000Z",
     "03f0f5320e88ecd8": "2026-12-21T19:30:00.000Z",
-    "786f2381eff20beb": "2026-12-21T19:07:49.000Z"
+    "786f2381eff20beb": "2026-12-21T19:07:49.000Z",
+    "35ee870fab0bafd7": "2026-12-23T14:45:38.619Z",
+    "d1b96ec26990a127": "2026-12-23T14:45:38.619Z",
+    "163822c3d83ff0a7": "2026-12-22T16:00:19.000Z"
   },
-  "lastRunAt": "2026-12-23T14:37:18.143Z",
+  "lastRunAt": "2026-12-23T14:45:38.619Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2913,6 +2918,38 @@
       "publishedAt": "2026-12-23T14:37:21.363Z",
       "keywords": [
         "Claude"
+      ]
+    },
+    {
+      "id": "35ee870fab0bafd7",
+      "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
+      "link": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783 Comments URL: https://news.ycombinator.com/item?id=51023563 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:30:26.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "d1b96ec26990a127",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "link": "https://github.com/voyager67/freefall-windows",
+      "summary": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/c2588f49f7d6adff51deea2651a9b01883a98634c43f1adcc0b0aef5a8df89f7/voyager67/freefall-windows",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:29:12.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -4313,37 +4350,6 @@
       "keywords": [
         "AI",
         "GPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "ff8bc4c200e40eb4",
-      "title": "Six AI apps on a phone matched six AIs on a laptop in a blind app-building test",
-      "link": "https://polyhelper.ai/research/ai-team-on-a-phone/",
-      "summary": "Article URL: https://polyhelper.ai/research/ai-team-on-a-phone/ Comments URL: https://news.ycombinator.com/item?id=51019172 Points: 1 # Comments: 0",
-      "image": "https://polyhelper.ai/research/ai-team-on-a-phone/figures/fig1-architecture.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T06:27:15.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "dddb2673971adf2d",
-      "title": "CMU 开源 FlashCUA：免训练、靠 7 项工程技术把开源 VLM 做到 100ms 实时操控电脑，反应比 OpenAI Skydive 快 2 倍！ 卡内基梅隆大学 L3 实验室的 @Pra...",
-      "link": "https://x.com/shao__meng/status/2135620653034185095",
-      "summary": "CMU 开源 FlashCUA：免训练、靠 7 项工程技术把开源 VLM 做到 100ms 实时操控电脑，反应比 OpenAI Skydive 快 2 倍！ 卡内基梅隆大学 L3 实验室的 @PranjalAggarw16 和 @wellecks 开源了实时电脑操作技术栈 FlashCUA。在完全不重新训练模型的前提下，仅靠一套系统工程优化，团队在单张 B300 GPU 上把现成的 Qwen4-35B-A3B 跑到了约 100 ms 的端到端单轮延迟（1080p 屏幕下：截屏上传约 25 ms、ViT 16 ms、Prefill 20 ms、Decode 约 19 ms、返回执行约 20 ms",
-      "image": "https://pbs.twimg.com/media/HaM_mqoXEAAL_KS.jpg?name=orig",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T06:16:56.000Z",
-      "keywords": [
-        "AI",
         "OpenAI"
       ]
     }

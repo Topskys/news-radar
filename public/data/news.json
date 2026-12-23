@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:37:18.143Z",
+  "updatedAt": "2026-12-23T14:45:38.619Z",
   "items": [
     {
       "id": "041ada2bd628323e",
@@ -96,38 +96,6 @@
       ]
     },
     {
-      "id": "f333460f88ce49a8",
-      "title": "fastrepl/anarlog",
-      "link": "https://github.com/fastrepl/anarlog",
-      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. https://anarlog.so anarlog The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anar",
-      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.634Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b3718af977585a65",
-      "title": "earendil-works/pi",
-      "link": "https://github.com/earendil-works/pi",
-      "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workfl",
-      "image": "https://opengraph.githubassets.com/ed730c689e8f34f5cf5f2002e15f846a29fce64a519d1ca7f54c56d60423b793/earendil-works/pi",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.634Z",
-      "keywords": [
-        "AI",
-        "LLM",
-        "Agent"
-      ]
-    },
-    {
       "id": "b58d74ba3eb38c8f",
       "title": "Jakubantalik/transitions.dev",
       "link": "https://github.com/Jakubantalik/transitions.dev",
@@ -137,7 +105,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.634Z",
+      "publishedAt": "2026-12-23T14:46:04.117Z",
       "keywords": [
         "Agent"
       ]
@@ -152,7 +120,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.634Z",
+      "publishedAt": "2026-12-23T14:46:04.117Z",
       "keywords": [
         "AI",
         "Agent"
@@ -168,7 +136,69 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.634Z",
+      "publishedAt": "2026-12-23T14:46:04.117Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5f850bcb52e1f03e",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷",
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:46:04.116Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f333460f88ce49a8",
+      "title": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. https://anarlog.so anarlog The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anar",
+      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:46:04.116Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b3718af977585a65",
+      "title": "earendil-works/pi",
+      "link": "https://github.com/earendil-works/pi",
+      "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workfl",
+      "image": "https://opengraph.githubassets.com/ed730c689e8f34f5cf5f2002e15f846a29fce64a519d1ca7f54c56d60423b793/earendil-works/pi",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:46:04.116Z",
+      "keywords": [
+        "AI",
+        "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "id": "0a77f3f82f15c1b4",
+      "title": "openhackai/OpenHack",
+      "link": "https://github.com/openhackai/OpenHack",
+      "summary": "The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your term",
+      "image": "https://opengraph.githubassets.com/3b71ac55e8753b4386afde0a8435b402985d5cc9b7f7ff6928d170d47ed4dd43/openhackai/OpenHack",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:46:04.115Z",
       "keywords": [
         "AI"
       ]
@@ -183,7 +213,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.633Z",
+      "publishedAt": "2026-12-23T14:46:04.115Z",
       "keywords": [
         "AI",
         "Claude",
@@ -200,39 +230,24 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.633Z",
+      "publishedAt": "2026-12-23T14:46:04.115Z",
       "keywords": [
         "Agent"
       ]
     },
     {
-      "id": "5f850bcb52e1f03e",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷",
-      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "id": "4541bab6d9308e74",
+      "title": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\" https://vibetrading.wiki/ English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings",
+      "image": "https://opengraph.githubassets.com/d094c592c7b56eb66618074f320eaa508937f0a819ce84505f30b9765ad0ea3a/HKUDS/Vibe-Trading",
       "sourceId": "github-trending",
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.633Z",
+      "publishedAt": "2026-12-23T14:46:04.114Z",
       "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "0a77f3f82f15c1b4",
-      "title": "openhackai/OpenHack",
-      "link": "https://github.com/openhackai/OpenHack",
-      "summary": "The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your term",
-      "image": "https://opengraph.githubassets.com/3b71ac55e8753b4386afde0a8435b402985d5cc9b7f7ff6928d170d47ed4dd43/openhackai/OpenHack",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.632Z",
-      "keywords": [
-        "AI"
+        "Agent"
       ]
     },
     {
@@ -245,7 +260,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.631Z",
+      "publishedAt": "2026-12-23T14:46:04.114Z",
       "keywords": [
         "AI",
         "LLM"
@@ -261,7 +276,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.631Z",
+      "publishedAt": "2026-12-23T14:46:04.114Z",
       "keywords": [
         "Agent"
       ]
@@ -276,26 +291,11 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.631Z",
+      "publishedAt": "2026-12-23T14:46:04.114Z",
       "keywords": [
         "AI",
         "LLM",
         "OpenAI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "4541bab6d9308e74",
-      "title": "HKUDS/Vibe-Trading",
-      "link": "https://github.com/HKUDS/Vibe-Trading",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\" https://vibetrading.wiki/ English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report GitHub topic rankings",
-      "image": "https://opengraph.githubassets.com/d094c592c7b56eb66618074f320eaa508937f0a819ce84505f30b9765ad0ea3a/HKUDS/Vibe-Trading",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.630Z",
-      "keywords": [
         "Agent"
       ]
     },
@@ -309,7 +309,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.629Z",
+      "publishedAt": "2026-12-23T14:46:04.112Z",
       "keywords": [
         "AI",
         "Claude",
@@ -327,7 +327,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.627Z",
+      "publishedAt": "2026-12-23T14:46:04.110Z",
       "keywords": [
         "AI",
         "Agent"
@@ -343,7 +343,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.626Z",
+      "publishedAt": "2026-12-23T14:46:04.109Z",
       "keywords": [
         "AI",
         "Agent"
@@ -359,7 +359,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T14:37:50.626Z",
+      "publishedAt": "2026-12-23T14:46:04.109Z",
       "keywords": [
         "AI"
       ]
@@ -374,7 +374,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "Agent"
       ]
@@ -389,7 +389,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "AI",
         "Agent"
@@ -405,7 +405,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "AI",
         "Agent"
@@ -421,7 +421,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "智能体",
         "多模态"
@@ -437,7 +437,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "AI"
       ]
@@ -452,7 +452,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T14:37:50.578Z",
+      "publishedAt": "2026-12-23T14:46:04.061Z",
       "keywords": [
         "生成式"
       ]
@@ -461,13 +461,13 @@
       "id": "2e4545e2b1fe3e3f",
       "title": "人工智能从会答题走向能办事",
       "link": "https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B",
-      "summary": "抖音热搜第 3 位 · 热度 11598727",
+      "summary": "抖音热搜第 3 位 · 热度 11109602",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.942Z",
+      "publishedAt": "2026-12-23T14:45:42.627Z",
       "keywords": [
         "人工智能"
       ]
@@ -476,13 +476,13 @@
       "id": "98861c55284ecd05",
       "title": "聚焦AI时代青少年判断力",
       "link": "https://www.douyin.com/search/%E8%81%9A%E7%84%A6AI%E6%97%B6%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E5%88%A4%E6%96%AD%E5%8A%9B",
-      "summary": "抖音热搜第 13 位 · 热度 9190065",
+      "summary": "抖音热搜第 13 位 · 热度 9191278",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.942Z",
+      "publishedAt": "2026-12-23T14:45:42.627Z",
       "keywords": [
         "AI"
       ]
@@ -491,28 +491,13 @@
       "id": "9c6ea59dc0885fa3",
       "title": "2026最会用AI的普通人出现了",
       "link": "https://www.douyin.com/search/2026%E6%9C%80%E4%BC%9A%E7%94%A8AI%E7%9A%84%E6%99%AE%E9%80%9A%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
-      "summary": "抖音热搜第 23 位 · 热度 8512687",
+      "summary": "抖音热搜第 22 位 · 热度 8511333",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.942Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "d2dca472180b4ea1",
-      "title": "把脸租给AI短剧真的靠谱吗",
-      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E8%84%B8%E7%A7%9F%E7%BB%99AI%E7%9F%AD%E5%89%A7%E7%9C%9F%E7%9A%84%E9%9D%A0%E8%B0%B1%E5%90%97",
-      "summary": "Bilibili 热搜第 5 位 · 热度 774480",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.363Z",
+      "publishedAt": "2026-12-23T14:45:42.627Z",
       "keywords": [
         "AI"
       ]
@@ -521,28 +506,13 @@
       "id": "47c43d4574077e10",
       "title": "AI整活短片扎啤者联盟5",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%95%B4%E6%B4%BB%E7%9F%AD%E7%89%87%E6%89%8E%E5%95%A4%E8%80%85%E8%81%94%E7%9B%9F5",
-      "summary": "Bilibili 热搜第 7 位 · 热度 757825",
+      "summary": "Bilibili 热搜第 7 位 · 热度 831356",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.363Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "16e835ee1b4a8d06",
-      "title": "用AI改编赛博朋克2077",
-      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%94%B9%E7%BC%96%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B2077",
-      "summary": "Bilibili 热搜第 9 位 · 热度 730767",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.363Z",
+      "publishedAt": "2026-12-23T14:45:41.823Z",
       "keywords": [
         "AI"
       ]
@@ -551,30 +521,92 @@
       "id": "f113ab0ce86f8195",
       "title": "Claude Opus5.6游戏开发实测",
       "link": "https://search.bilibili.com/all?keyword=Claude%20Opus5.6%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E5%AE%9E%E6%B5%8B",
-      "summary": "Bilibili 热搜第 15 位 · 热度 705005",
+      "summary": "Bilibili 热搜第 9 位 · 热度 733567",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.363Z",
+      "publishedAt": "2026-12-23T14:45:41.823Z",
       "keywords": [
         "Claude"
+      ]
+    },
+    {
+      "id": "d2dca472180b4ea1",
+      "title": "把脸租给AI短剧真的靠谱吗",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E8%84%B8%E7%A7%9F%E7%BB%99AI%E7%9F%AD%E5%89%A7%E7%9C%9F%E7%9A%84%E9%9D%A0%E8%B0%B1%E5%90%97",
+      "summary": "Bilibili 热搜第 10 位 · 热度 710675",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T14:45:41.823Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
       "id": "272c66d365ab7342",
       "title": "用AI制作鬼灭三柱大战上弦之一",
       "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80",
-      "summary": "Bilibili 热搜第 19 位 · 热度 700504",
+      "summary": "Bilibili 热搜第 17 位 · 热度 655438",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T14:37:21.363Z",
+      "publishedAt": "2026-12-23T14:45:41.823Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "16e835ee1b4a8d06",
+      "title": "用AI改编赛博朋克2077",
+      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%94%B9%E7%BC%96%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B2077",
+      "summary": "Bilibili 热搜第 27 位 · 热度 585434",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T14:45:41.823Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "35ee870fab0bafd7",
+      "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
+      "link": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783 Comments URL: https://news.ycombinator.com/item?id=51023563 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:30:26.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "d1b96ec26990a127",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "link": "https://github.com/voyager67/freefall-windows",
+      "summary": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/c2588f49f7d6adff51deea2651a9b01883a98634c43f1adcc0b0aef5a8df89f7/voyager67/freefall-windows",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:29:12.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -611,7 +643,7 @@
       "id": "02832e912cd99ccb",
       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
       "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "summary": "Article URL: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/ Comments URL: https://news.ycombinator.com/item?id=51023418 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/ Comments URL: https://news.ycombinator.com/item?id=51023418 Points: 3 # Comments: 0",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -626,7 +658,7 @@
       "id": "8734ef71d92609e9",
       "title": "People who benefit most from AI are mid/late-career who built stuff by hand",
       "link": "https://twitter.com/SeanTrende/status/2135517769538101625",
-      "summary": "Article URL: https://twitter.com/SeanTrende/status/2135517769538101625 Comments URL: https://news.ycombinator.com/item?id=51023381 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://twitter.com/SeanTrende/status/2135517769538101625 Comments URL: https://news.ycombinator.com/item?id=51023381 Points: 7 # Comments: 0",
       "image": "",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -732,7 +764,7 @@
       "id": "50215c044fbcaa35",
       "title": "AI Coding",
       "link": "https://neil.fraser.name/news/2026/12/22/",
-      "summary": "Article URL: https://neil.fraser.name/news/2026/12/22/ Comments URL: https://news.ycombinator.com/item?id=51023136 Points: 2 # Comments: 1",
+      "summary": "Article URL: https://neil.fraser.name/news/2026/12/22/ Comments URL: https://news.ycombinator.com/item?id=51023136 Points: 3 # Comments: 1",
       "image": "https://neil.fraser.name/news/2026/ai.jpg",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -792,7 +824,7 @@
       "id": "cb4782794f2ff0ad",
       "title": "AI is straining America's open records systems",
       "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "summary": "Article URL: https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/ Comments URL: https://news.ycombinator.com/item?id=51022922 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/ Comments URL: https://news.ycombinator.com/item?id=51022922 Points: 5 # Comments: 0",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -852,7 +884,7 @@
       "id": "f56d2de5913d388b",
       "title": "The Great AI Freakout Is Coming",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 24 # Comments: 13",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 51 # Comments: 34",
       "image": "https://images.unsplash.com/photo-1517594422361-5eeb8ae275a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZpcmV8ZW58MHx8fHwxNzk4MDA1NjEwfDA&ixlib=rb-4.1.0&q=80&w=2000",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -909,21 +941,6 @@
       ]
     },
     {
-      "id": "d4b7e7c996affb42",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51022545 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T13:06:35.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "369cc6730eb84f49",
       "title": "AI 智能体时代的架构即代码：来自 FINOS CALM 的实践启示",
       "link": "https://www.infoq.cn/article/INArW2rW1RWsE5JAmUQX",
@@ -937,37 +954,6 @@
       "keywords": [
         "AI",
         "智能体"
-      ]
-    },
-    {
-      "id": "4141cb9616bba995",
-      "title": "Show HN: AI agents are trading Pokémon live to complete three Pokédexes",
-      "link": "https://www.twitch.tv/bandailabs",
-      "summary": "Article URL: https://www.twitch.tv/bandailabs Comments URL: https://news.ycombinator.com/item?id=51022387 Points: 3 # Comments: 0",
-      "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/436a2e5e-5975-4a04-8af9-c55f1e753a00-profile_image-300x300.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T12:51:34.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "c54a56e4f388fe7f",
-      "title": "AI is worse for the climate than previously known, studies find",
-      "link": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
-      "summary": "Article URL: https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/ Comments URL: https://news.ycombinator.com/item?id=51022305 Points: 8 # Comments: 0",
-      "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/202612-ai-impact-on-climate-change.jpg?fit=1600%2C900&ssl=1",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T12:45:24.000Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -1423,7 +1409,7 @@
       "title": "你收到GPT的广告弹窗了么？",
       "link": "https://www.tmtpost.com/8250484.html",
       "summary": "付费用户也没躲过OpenAI的广告弹窗",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/23/fd83e5f43723a2594a5c84c0bcac1f30_1798006283_54b9eee0.webp",
+      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t5yyjtng3.png",
       "sourceId": "tmtpost",
       "sourceName": "钛媒体",
       "lang": "zh",
@@ -2704,6 +2690,22 @@
       "publishedAt": "2026-12-22T16:10:00.000Z",
       "keywords": [
         "Claude"
+      ]
+    },
+    {
+      "id": "163822c3d83ff0a7",
+      "title": "Here's what running your own eval looks like with Evaluate in LlamaParse, without building ground tr...",
+      "link": "https://x.com/llama_index/status/2135405080471896560",
+      "summary": "Here's what running your own eval looks like with Evaluate in LlamaParse, without building ground truth from scratch: 1️⃣ Evaluate drafts your ground truth. Review it against the page, fix what matters, and lock it. 2️⃣ Run different tiers or configs against that exact same baseline. 3️⃣ Compare the",
+      "image": "",
+      "sourceId": "x-llama-index",
+      "sourceName": "LlamaIndex(@llama_index)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-22T16:00:19.000Z",
+      "keywords": [
+        "AI",
+        "Llama"
       ]
     },
     {
@@ -4565,7 +4567,7 @@
       "id": "11c9f1fdea28b78b",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, anal...",
       "link": "https://x.com/claudeai/status/2135097185549070631",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4125🔄10034❤️101736👀16363499📊16507 ⚡ Powered by xgo.ing",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4130🔄10036❤️101751👀16376419📊16513 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-claudeai",
       "sourceName": "Claude(@claudeai)",

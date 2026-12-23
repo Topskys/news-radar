@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-23T14:37:18.143Z",
+  "generatedAt": "2026-12-23T14:45:38.619Z",
   "source": "rule",
   "model": null,
-  "scope": "today",
+  "scope": "rolling",
   "windowHours": 24,
-  "total": 168,
-  "summary": "今日新增 168 条 AI 资讯，来自 43 个来源，覆盖行业资讯 56 条、开源社区 38 条、技术前沿 30 条等 5 个分类，热议方向包括 Agent、Claude、OpenAI。值得关注：「AI人才培养实效，听企业说｜头部智能终端企业AI人…」、「连拿央国企大标背后，百度搭子没把Agent当工具卖」、「让 ChatGPT 给你写一封年终信，可能是今年最…」。",
+  "total": 174,
+  "summary": "近 24 小时新增 174 条 AI 资讯，来自 45 个来源，覆盖行业资讯 61 条、开源社区 37 条、技术前沿 31 条等 5 个分类，热议方向包括 Agent、Claude、OpenAI。值得关注：「AI人才培养实效，听企业说｜头部智能终端企业AI人…」、「连拿央国企大标背后，百度搭子没把Agent当工具卖」、「让 ChatGPT 给你写一封年终信，可能是今年最…」。",
   "topics": [
     {
       "name": "Agent",
-      "count": 55
+      "count": 57
     },
     {
       "name": "Claude",
-      "count": 25
+      "count": 27
     },
     {
       "name": "OpenAI",
       "count": 24
     },
     {
-      "name": "安全",
+      "name": "开源",
       "count": 16
     }
   ]
