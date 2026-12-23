@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:34:40.666Z",
+  "updatedAt": "2026-12-23T15:42:56.024Z",
   "items": [
     {
       "id": "041ada2bd628323e",
@@ -79,68 +79,6 @@
       ]
     },
     {
-      "id": "1da50c82d54e2347",
-      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
-      "link": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE",
-      "summary": "",
-      "image": "https://static001.infoq.cn/resource/image/6f/f3/6f904aaf3cecf17ff9d500e4433bfcf3.jpeg",
-      "sourceId": "infoq-cn",
-      "sourceName": "InfoQ 中国",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:42:21.000Z",
-      "keywords": [
-        "AI",
-        "大模型",
-        "智能体"
-      ]
-    },
-    {
-      "id": "b33be8909763c031",
-      "title": "hacksider/Deep-Live-Cam",
-      "link": "https://github.com/hacksider/Deep-Live-Cam",
-      "summary": "real time face swap and one-click video deepfake with only a single image https://deeplivecam.net/ Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media in",
-      "image": "https://opengraph.githubassets.com/e70dfa2323291e80c5a5beec71df6a5d77b9ea29496864b33b12248e7ae9c538/hacksider/Deep-Live-Cam",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.358Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5f850bcb52e1f03e",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷",
-      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.357Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f333460f88ce49a8",
-      "title": "fastrepl/anarlog",
-      "link": "https://github.com/fastrepl/anarlog",
-      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. https://anarlog.so anarlog The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anar",
-      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.357Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "b3718af977585a65",
       "title": "earendil-works/pi",
       "link": "https://github.com/earendil-works/pi",
@@ -150,7 +88,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.357Z",
+      "publishedAt": "2026-12-23T15:43:21.913Z",
       "keywords": [
         "AI",
         "LLM",
@@ -167,7 +105,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.357Z",
+      "publishedAt": "2026-12-23T15:43:21.913Z",
       "keywords": [
         "Agent"
       ]
@@ -182,10 +120,55 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.357Z",
+      "publishedAt": "2026-12-23T15:43:21.913Z",
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "b33be8909763c031",
+      "title": "hacksider/Deep-Live-Cam",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "summary": "real time face swap and one-click video deepfake with only a single image https://deeplivecam.net/ Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media in",
+      "image": "https://opengraph.githubassets.com/e70dfa2323291e80c5a5beec71df6a5d77b9ea29496864b33b12248e7ae9c538/hacksider/Deep-Live-Cam",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:43:21.913Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5f850bcb52e1f03e",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷",
+      "image": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:43:21.912Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f333460f88ce49a8",
+      "title": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. https://anarlog.so anarlog The local-first, open-source AI notepad for meetings. Website • Download • Docs • EU & GDPR • Security • Discord • r/anarlog • @anarlogapp anar",
+      "image": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:43:21.912Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -198,7 +181,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.356Z",
+      "publishedAt": "2026-12-23T15:43:21.911Z",
       "keywords": [
         "AI",
         "Claude",
@@ -215,9 +198,24 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.356Z",
+      "publishedAt": "2026-12-23T15:43:21.911Z",
       "keywords": [
         "Agent"
+      ]
+    },
+    {
+      "id": "0a77f3f82f15c1b4",
+      "title": "openhackai/OpenHack",
+      "link": "https://github.com/openhackai/OpenHack",
+      "summary": "The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your term",
+      "image": "https://opengraph.githubassets.com/3b71ac55e8753b4386afde0a8435b402985d5cc9b7f7ff6928d170d47ed4dd43/openhackai/OpenHack",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:43:21.910Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -230,7 +228,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.355Z",
+      "publishedAt": "2026-12-23T15:43:21.909Z",
       "keywords": [
         "Agent"
       ]
@@ -245,7 +243,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.355Z",
+      "publishedAt": "2026-12-23T15:43:21.909Z",
       "keywords": [
         "AI",
         "LLM"
@@ -261,7 +259,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.355Z",
+      "publishedAt": "2026-12-23T15:43:21.909Z",
       "keywords": [
         "Agent"
       ]
@@ -276,27 +274,12 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.355Z",
+      "publishedAt": "2026-12-23T15:43:21.909Z",
       "keywords": [
         "AI",
         "LLM",
         "OpenAI",
         "Agent"
-      ]
-    },
-    {
-      "id": "0a77f3f82f15c1b4",
-      "title": "openhackai/OpenHack",
-      "link": "https://github.com/openhackai/OpenHack",
-      "summary": "The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your term",
-      "image": "https://opengraph.githubassets.com/3b71ac55e8753b4386afde0a8435b402985d5cc9b7f7ff6928d170d47ed4dd43/openhackai/OpenHack",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.355Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -309,7 +292,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.353Z",
+      "publishedAt": "2026-12-23T15:43:21.906Z",
       "keywords": [
         "AI",
         "Claude",
@@ -327,7 +310,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.351Z",
+      "publishedAt": "2026-12-23T15:43:21.904Z",
       "keywords": [
         "AI"
       ]
@@ -342,7 +325,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.351Z",
+      "publishedAt": "2026-12-23T15:43:21.904Z",
       "keywords": [
         "AI",
         "Agent"
@@ -358,9 +341,24 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2026-12-23T15:35:10.350Z",
+      "publishedAt": "2026-12-23T15:43:21.903Z",
       "keywords": [
         "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "a28ade9deab952ce",
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "summary": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+      "image": "https://p1.meituan.net/meituantechblog/77f7147a89a68a7f94117933a35f7cbb1319775.png",
+      "sourceId": "meituan-tech",
+      "sourceName": "美团技术团队",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
+      "keywords": [
         "Agent"
       ]
     },
@@ -374,7 +372,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.310Z",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
       "keywords": [
         "AI",
         "Agent"
@@ -390,7 +388,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.310Z",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
       "keywords": [
         "AI",
         "Agent"
@@ -406,7 +404,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.310Z",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
       "keywords": [
         "智能体",
         "多模态"
@@ -422,7 +420,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.310Z",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
       "keywords": [
         "AI"
       ]
@@ -437,82 +435,52 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.310Z",
+      "publishedAt": "2026-12-23T15:43:21.858Z",
       "keywords": [
         "生成式"
-      ]
-    },
-    {
-      "id": "a28ade9deab952ce",
-      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-      "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-      "summary": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
-      "image": "https://p1.meituan.net/meituantechblog/77f7147a89a68a7f94117933a35f7cbb1319775.png",
-      "sourceId": "meituan-tech",
-      "sourceName": "美团技术团队",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:35:10.309Z",
-      "keywords": [
-        "Agent"
       ]
     },
     {
       "id": "2e4545e2b1fe3e3f",
       "title": "人工智能从会答题走向能办事",
       "link": "https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B",
-      "summary": "抖音热搜第 3 位 · 热度 11352224",
+      "summary": "抖音热搜第 3 位 · 热度 11238533",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:44.665Z",
+      "publishedAt": "2026-12-23T15:43:01.924Z",
       "keywords": [
         "人工智能"
-      ]
-    },
-    {
-      "id": "98861c55284ecd05",
-      "title": "聚焦AI时代青少年判断力",
-      "link": "https://www.douyin.com/search/%E8%81%9A%E7%84%A6AI%E6%97%B6%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E5%88%A4%E6%96%AD%E5%8A%9B",
-      "summary": "抖音热搜第 13 位 · 热度 9150022",
-      "image": "",
-      "sourceId": "douyin-hot",
-      "sourceName": "抖音热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:44.665Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
       "id": "9c6ea59dc0885fa3",
       "title": "2026最会用AI的普通人出现了",
       "link": "https://www.douyin.com/search/2026%E6%9C%80%E4%BC%9A%E7%94%A8AI%E7%9A%84%E6%99%AE%E9%80%9A%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
-      "summary": "抖音热搜第 17 位 · 热度 8821778",
+      "summary": "抖音热搜第 12 位 · 热度 9178871",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:44.665Z",
+      "publishedAt": "2026-12-23T15:43:01.924Z",
       "keywords": [
         "AI"
       ]
     },
     {
-      "id": "d5d32077583d7aef",
-      "title": "Meta首席AI官回顾Muse如何诞生",
-      "link": "https://www.douyin.com/search/Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E5%9B%9E%E9%A1%BEMuse%E5%A6%82%E4%BD%95%E8%AF%9E%E7%94%9F",
-      "summary": "抖音热搜第 50 位 · 热度 7737172",
+      "id": "98861c55284ecd05",
+      "title": "聚焦AI时代青少年判断力",
+      "link": "https://www.douyin.com/search/%E8%81%9A%E7%84%A6AI%E6%97%B6%E4%BB%A3%E9%9D%92%E5%B0%91%E5%B9%B4%E5%88%A4%E6%96%AD%E5%8A%9B",
+      "summary": "抖音热搜第 13 位 · 热度 9142752",
       "image": "",
       "sourceId": "douyin-hot",
       "sourceName": "抖音热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:44.665Z",
+      "publishedAt": "2026-12-23T15:43:01.924Z",
       "keywords": [
         "AI"
       ]
@@ -521,28 +489,28 @@
       "id": "16e835ee1b4a8d06",
       "title": "用AI改编赛博朋克2077",
       "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%94%B9%E7%BC%96%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B2077",
-      "summary": "Bilibili 热搜第 9 位 · 热度 615373",
+      "summary": "Bilibili 热搜第 7 位 · 热度 510887",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
       "keywords": [
         "AI"
       ]
     },
     {
-      "id": "272c66d365ab7342",
-      "title": "用AI制作鬼灭三柱大战上弦之一",
-      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80",
-      "summary": "Bilibili 热搜第 19 位 · 热度 565579",
+      "id": "47c43d4574077e10",
+      "title": "AI整活短片扎啤者联盟5",
+      "link": "https://search.bilibili.com/all?keyword=AI%E6%95%B4%E6%B4%BB%E7%9F%AD%E7%89%87%E6%89%8E%E5%95%A4%E8%80%85%E8%81%94%E7%9B%9F5",
+      "summary": "Bilibili 热搜第 12 位 · 热度 431287",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
       "keywords": [
         "AI"
       ]
@@ -551,43 +519,28 @@
       "id": "f113ab0ce86f8195",
       "title": "Claude Opus5.6游戏开发实测",
       "link": "https://search.bilibili.com/all?keyword=Claude%20Opus5.6%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E5%AE%9E%E6%B5%8B",
-      "summary": "Bilibili 热搜第 30 位 · 热度 507327",
+      "summary": "Bilibili 热搜第 13 位 · 热度 423915",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
       "keywords": [
         "Claude"
       ]
     },
     {
-      "id": "47c43d4574077e10",
-      "title": "AI整活短片扎啤者联盟5",
-      "link": "https://search.bilibili.com/all?keyword=AI%E6%95%B4%E6%B4%BB%E7%9F%AD%E7%89%87%E6%89%8E%E5%95%A4%E8%80%85%E8%81%94%E7%9B%9F5",
-      "summary": "Bilibili 热搜第 34 位 · 热度 422572",
+      "id": "272c66d365ab7342",
+      "title": "用AI制作鬼灭三柱大战上弦之一",
+      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80",
+      "summary": "Bilibili 热搜第 18 位 · 热度 406655",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "d2dca472180b4ea1",
-      "title": "把脸租给AI短剧真的靠谱吗",
-      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E8%84%B8%E7%A7%9F%E7%BB%99AI%E7%9F%AD%E5%89%A7%E7%9C%9F%E7%9A%84%E9%9D%A0%E8%B0%B1%E5%90%97",
-      "summary": "Bilibili 热搜第 48 位 · 热度 304667",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
       "keywords": [
         "AI"
       ]
@@ -596,13 +549,60 @@
       "id": "e7a2128267e119d1",
       "title": "AI开始在生化环材领域造假",
       "link": "https://search.bilibili.com/all?keyword=AI%E5%BC%80%E5%A7%8B%E5%9C%A8%E7%94%9F%E5%8C%96%E7%8E%AF%E6%9D%90%E9%A2%86%E5%9F%9F%E9%80%A0%E5%81%87",
-      "summary": "Bilibili 热搜第 49 位 · 热度 298083",
+      "summary": "Bilibili 热搜第 24 位 · 热度 391047",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:34:43.491Z",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d2dca472180b4ea1",
+      "title": "把脸租给AI短剧真的靠谱吗",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E8%84%B8%E7%A7%9F%E7%BB%99AI%E7%9F%AD%E5%89%A7%E7%9C%9F%E7%9A%84%E9%9D%A0%E8%B0%B1%E5%90%97",
+      "summary": "Bilibili 热搜第 47 位 · 热度 298513",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T15:43:00.487Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1da50c82d54e2347",
+      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+      "link": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE",
+      "summary": "",
+      "image": "https://static001.infoq.cn/resource/image/6f/f3/6f904aaf3cecf17ff9d500e4433bfcf3.jpeg",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T15:42:21.000Z",
+      "keywords": [
+        "AI",
+        "大模型",
+        "智能体"
+      ]
+    },
+    {
+      "id": "a8e6bf848f30ff48",
+      "title": "Show HN: Free API service that let's you identify AI and scrapers",
+      "link": "https://news.ycombinator.com/item?id=51024341",
+      "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides a free API that you can use to detect proxies, datacenter IPs, VPNs, AI bots, etc. I thought I'd share it again with the community, as more users will lead to m",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:26:14.000Z",
       "keywords": [
         "AI"
       ]
@@ -874,7 +874,7 @@
       "id": "8734ef71d92609e9",
       "title": "People who benefit most from AI are mid/late-career who built stuff by hand",
       "link": "https://twitter.com/SeanTrende/status/2135517769538101625",
-      "summary": "Article URL: https://twitter.com/SeanTrende/status/2135517769538101625 Comments URL: https://news.ycombinator.com/item?id=51023381 Points: 15 # Comments: 1",
+      "summary": "Article URL: https://twitter.com/SeanTrende/status/2135517769538101625 Comments URL: https://news.ycombinator.com/item?id=51023381 Points: 16 # Comments: 2",
       "image": "",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -1032,21 +1032,6 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2026-12-23T13:45:36.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b58f3c828f0cb5c6",
-      "title": "Brivoy – Discover new software, AI tools, and startups",
-      "link": "https://news.ycombinator.com/item?id=51022990",
-      "summary": "Here's another place to showcase your digital products and draw attention to the ones you've developed with passion. https://brivoy.com/ Comments URL: https://news.ycombinator.com/item?id=51022990 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T13:45:22.000Z",
       "keywords": [
         "AI"
       ]
@@ -1535,7 +1520,7 @@
       "title": "你收到GPT的广告弹窗了么？",
       "link": "https://www.tmtpost.com/8250484.html",
       "summary": "付费用户也没躲过OpenAI的广告弹窗",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/23/fd83e5f43723a2594a5c84c0bcac1f30_1798006283_54b9eee0.webp",
+      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t5yyjtng3.png",
       "sourceId": "tmtpost",
       "sourceName": "钛媒体",
       "lang": "zh",
@@ -2588,7 +2573,7 @@
       "id": "232a799210ff90bd",
       "title": "Persistent agents are a new kind of autonomous agent. In this video, @sydneyrunkle walks through: ...",
       "link": "https://x.com/LangChain/status/2135427722302132451",
-      "summary": "Persistent agents are a new kind of autonomous agent. In this video, @sydneyrunkle walks through: 1. What makes an agent persistent 2. How to build one 3. Why they need observability, evals and governance Your browser does not support the video tag. 🔗 View on Twitter 💬21🔄30❤️234👀32857📊88 ⚡ Powe",
+      "summary": "Persistent agents are a new kind of autonomous agent. In this video, @sydneyrunkle walks through: 1. What makes an agent persistent 2. How to build one 3. Why they need observability, evals and governance Your browser does not support the video tag. 🔗 View on Twitter 💬21🔄30❤️235👀32961📊88 ⚡ Powe",
       "image": "",
       "sourceId": "x-langchainai",
       "sourceName": "LangChain(@LangChainAI)",
@@ -2744,7 +2729,7 @@
       "id": "52bba4ea86e01017",
       "title": "We gave AI agents routine tasks in realistic environments to test whether they misbehaved and whethe...",
       "link": "https://x.com/LangChain/status/2135410720342979020",
-      "summary": "We gave AI agents routine tasks in realistic environments to test whether they misbehaved and whether they reported their actions truthfully Our first safety report finds that Grok models frequently misbehave, while OpenAI & Claude models do not Report: https://t.co/PeDLXUKTAI 💬27🔄15❤️75👀16045📊4",
+      "summary": "We gave AI agents routine tasks in realistic environments to test whether they misbehaved and whether they reported their actions truthfully Our first safety report finds that Grok models frequently misbehave, while OpenAI & Claude models do not Report: https://t.co/PeDLXUKTAI 💬27🔄15❤️75👀16063📊4",
       "image": "https://pbs.twimg.com/media/HaKAF1gbMAEmZ-0.jpg?name=orig",
       "sourceId": "x-langchainai",
       "sourceName": "LangChain(@LangChainAI)",
@@ -2762,7 +2747,7 @@
       "id": "c0a04d8d57d8c7c2",
       "title": "You can find the code for this report here: https://t.co/EQQDkET5r9",
       "link": "https://x.com/LangChain/status/2135410722041655806",
-      "summary": "You can find the code for this report here: github.com/langchain-ai/a… 💬0🔄1❤️8👀1851📊2 ⚡ Powered by xgo.ing",
+      "summary": "You can find the code for this report here: github.com/langchain-ai/a… 💬0🔄1❤️8👀1868📊2 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-langchainai",
       "sourceName": "LangChain(@LangChainAI)",
@@ -3031,22 +3016,6 @@
       "publishedAt": "2026-12-22T14:06:39.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "f3e7113f70edab9f",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
       ]
     },
     {
@@ -4654,6 +4623,36 @@
       "publishedAt": "2026-12-21T19:36:55.000Z",
       "keywords": [
         "AI",
+        "Claude"
+      ]
+    },
+    {
+      "id": "11c9f1fdea28b78b",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, anal...",
+      "link": "https://x.com/claudeai/status/2135097185549070631",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4131🔄10041❤️101851👀16426823📊16526 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-claudeai",
+      "sourceName": "Claude(@claudeai)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-21T19:36:51.000Z",
+      "keywords": [
+        "Claude"
+      ]
+    },
+    {
+      "id": "048c2f4d811995b8",
+      "title": "v2.1.354",
+      "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "summary": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet",
+      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+      "sourceId": "claude-code",
+      "sourceName": "Claude Code Releases",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "keywords": [
         "Claude"
       ]
     }

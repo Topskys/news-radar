@@ -2515,7 +2515,8 @@
     "4f3d1b468500b4d3",
     "5998c93a595b856c",
     "09d7e77f6e976fa9",
-    "d5d32077583d7aef"
+    "d5d32077583d7aef",
+    "a8e6bf848f30ff48"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2863,9 +2864,10 @@
     "5998c93a595b856c": "2026-12-23T15:28:43.710Z",
     "09d7e77f6e976fa9": "2026-12-23T15:28:43.710Z",
     "d5d32077583d7aef": "2026-12-23T15:34:40.666Z",
-    "e7a2128267e119d1": "2026-12-23T15:34:40.666Z"
+    "e7a2128267e119d1": "2026-12-23T15:34:40.666Z",
+    "a8e6bf848f30ff48": "2026-12-23T15:42:56.024Z"
   },
-  "lastRunAt": "2026-12-23T15:34:40.666Z",
+  "lastRunAt": "2026-12-23T15:42:56.024Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2973,6 +2975,21 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2026-12-23T15:34:44.665Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a8e6bf848f30ff48",
+      "title": "Show HN: Free API service that let's you identify AI and scrapers",
+      "link": "https://news.ycombinator.com/item?id=51024341",
+      "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides a free API that you can use to detect proxies, datacenter IPs, VPNs, AI bots, etc. I thought I'd share it again with the community, as more users will lead to m",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:26:14.000Z",
       "keywords": [
         "AI"
       ]
@@ -4389,21 +4406,6 @@
       "keywords": [
         "AI",
         "Claude"
-      ]
-    },
-    {
-      "id": "4ff5403cd5b327f3",
-      "title": "AI models don't predict markets, they remember them",
-      "link": "https://delphicalpha.substack.com/p/research-ai-models-dont-predict-markets",
-      "summary": "Article URL: https://delphicalpha.substack.com/p/research-ai-models-dont-predict-markets Comments URL: https://news.ycombinator.com/item?id=51020050 Points: 8 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T08:20:56.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]
