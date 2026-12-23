@@ -2507,7 +2507,12 @@
     "b48348d59a99e224",
     "a6d8e7e012d17ade",
     "56dcf01c2443a63b",
-    "343adf35cba595d3"
+    "343adf35cba595d3",
+    "967a12bf8fe199aa",
+    "b4c8e5dc81c0af36",
+    "d859cff89b97b80f",
+    "72ca9e46c8cfe395",
+    "4f3d1b468500b4d3"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2846,9 +2851,14 @@
     "b48348d59a99e224": "2026-12-23T15:10:01.620Z",
     "a6d8e7e012d17ade": "2026-12-23T15:10:01.620Z",
     "56dcf01c2443a63b": "2026-12-23T15:10:01.620Z",
-    "343adf35cba595d3": "2026-12-23T15:10:01.620Z"
+    "343adf35cba595d3": "2026-12-23T15:10:01.620Z",
+    "967a12bf8fe199aa": "2026-12-23T15:22:07.515Z",
+    "b4c8e5dc81c0af36": "2026-12-23T15:22:07.515Z",
+    "d859cff89b97b80f": "2026-12-23T15:22:07.515Z",
+    "72ca9e46c8cfe395": "2026-12-23T15:22:07.515Z",
+    "4f3d1b468500b4d3": "2026-12-23T15:22:07.515Z"
   },
-  "lastRunAt": "2026-12-23T15:10:01.620Z",
+  "lastRunAt": "2026-12-23T15:22:07.515Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2943,6 +2953,68 @@
         "AI",
         "大模型",
         "智能体"
+      ]
+    },
+    {
+      "id": "967a12bf8fe199aa",
+      "title": "The Year Mathematics Changed Forever",
+      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+      "sourceId": "quanta",
+      "sourceName": "Quanta Magazine",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T15:18:59.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b4c8e5dc81c0af36",
+      "title": "Show HN: Which chips do AI agents pick?",
+      "link": "https://socketindex.com/",
+      "summary": "Hi all, Using a custom simulation of a PCB design harness across a few of the major models, I observed that, even when a catalogue lookup was available, a majority of the time the model already had a specific part number in mind for a particular function. It would seem that model priors are, and wil",
+      "image": "https://socketindex.com/og.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:10:46.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "d859cff89b97b80f",
+      "title": "AI Money: Noncommutative Monetary Theory",
+      "link": "https://wium.ai/",
+      "summary": "Article URL: https://wium.ai Comments URL: https://news.ycombinator.com/item?id=51024079 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T15:08:09.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "72ca9e46c8cfe395",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The arti",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T15:06:09.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -3156,6 +3228,21 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2026-12-23T14:12:14.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4f3d1b468500b4d3",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-16.jpg",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-23T14:10:35.000Z",
       "keywords": [
         "AI"
       ]
@@ -4312,85 +4399,6 @@
       "keywords": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "id": "1e6b70a0f649c6c3",
-      "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-      "link": "https://www.ifanr.com/1704005",
-      "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/cover-3.jpg",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "lang": "zh",
-      "category": "产品应用",
-      "publishedAt": "2026-12-23T07:43:20.000Z",
-      "keywords": [
-        "AI",
-        "GPT"
-      ]
-    },
-    {
-      "id": "1c48292c919fbcbd",
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "link": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "summary": "Article URL: https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/ Comments URL: https://news.ycombinator.com/item?id=51019751 Points: 7 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T07:40:19.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "23cefeb7e43529c6",
-      "title": "Ask HN: What would happen if AI was blocked in your environment?",
-      "link": "https://news.ycombinator.com/item?id=51019564",
-      "summary": "Just a thought experiment, but what would you expect to see happen in the event you no longer had access to AI/LLM tools? For example, your employer ends contracts with providers, access to tools is denied at the firewall level, providers themselves are inaccessible due to outages, etc. For an extra",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T07:19:14.000Z",
-      "keywords": [
-        "AI",
-        "LLM"
-      ]
-    },
-    {
-      "id": "8a511d6a6d27c528",
-      "title": "Just the Links – EFF's AI Overview Blocker",
-      "link": "https://www.eff.org/pages/just-links",
-      "summary": "Article URL: https://www.eff.org/pages/just-links Comments URL: https://news.ycombinator.com/item?id=51019452 Points: 5 # Comments: 0",
-      "image": "https://www.eff.org/files/2026/11/25/just-the-lynx-banner-2_1.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T07:05:58.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "62ba3e90d631f061",
-      "title": "分享一篇 Garry Tan （Y Combinator CEO）使用 Gemini4 打造软件工厂的文章 https://t.co/eIeUHNaHri 他还是根据他自己的 gstack 和 gb...",
-      "link": "https://x.com/vikingmute/status/2135632915807813900",
-      "summary": "分享一篇 Garry Tan （Y Combinator CEO）使用 Gemini4 打造软件工厂的文章 aistudio.google.com/learn/garry-ta… 他还是根据他自己的 gstack 和 gbrain 配合 Gemini Neon 和 Gemini Carbon 来搭建自己的工程体系，里面有 13 个 orchestrators，系统每周能合并 800 多个 PR。 另外没想到的是 gstack 这个 repo 居然已经有 145K stars 了，看来现在 skills 是赚 stars 最容易的途径了。 💬6🔄2❤️12👀1774📊14 ⚡ Power",
-      "image": "",
-      "sourceId": "x-vikingmute",
-      "sourceName": "Viking(@vikingmute)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T07:05:39.000Z",
-      "keywords": [
-        "AI",
-        "Gemini"
       ]
     }
   ]
