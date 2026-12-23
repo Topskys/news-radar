@@ -2502,7 +2502,12 @@
     "52e902b33b11ed20",
     "35ee870fab0bafd7",
     "d1b96ec26990a127",
-    "e6ff256ffd3e2806"
+    "e6ff256ffd3e2806",
+    "eb02eb3945dd131c",
+    "b48348d59a99e224",
+    "a6d8e7e012d17ade",
+    "56dcf01c2443a63b",
+    "343adf35cba595d3"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2835,9 +2840,15 @@
     "d7185ea5b9e127b4": "2026-12-21T17:08:49.000Z",
     "24f7cebdd11cf8e6": "2026-12-21T17:00:00.000Z",
     "cb9d1435737b43b4": "2026-12-21T16:59:42.000Z",
-    "455003bca5b05c79": "2026-12-21T16:57:34.000Z"
+    "455003bca5b05c79": "2026-12-21T16:57:34.000Z",
+    "3edddfc9befc46ea": "2026-12-23T15:10:01.620Z",
+    "eb02eb3945dd131c": "2026-12-23T15:10:01.620Z",
+    "b48348d59a99e224": "2026-12-23T15:10:01.620Z",
+    "a6d8e7e012d17ade": "2026-12-23T15:10:01.620Z",
+    "56dcf01c2443a63b": "2026-12-23T15:10:01.620Z",
+    "343adf35cba595d3": "2026-12-23T15:10:01.620Z"
   },
-  "lastRunAt": "2026-12-23T15:02:24.945Z",
+  "lastRunAt": "2026-12-23T15:10:01.620Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2948,6 +2959,83 @@
       "keywords": [
         "AI",
         "LLM"
+      ]
+    },
+    {
+      "id": "eb02eb3945dd131c",
+      "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:59:03.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b48348d59a99e224",
+      "title": "Unsloth Desktop: open-source app for running and training AI models",
+      "link": "https://unsloth.ai/docs/desktop",
+      "summary": "Article URL: https://unsloth.ai/docs/desktop Comments URL: https://news.ycombinator.com/item?id=51023907 Points: 1 # Comments: 0",
+      "image": "https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F2815821428-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252FHpyELzcNe0topgVLGCZY%252Fsites%252Fsite_mXXTe%252Fsocialpreview%252FOeFDVbzp4cgwaId7PbvL%252Funsloth%2520docs%2520pic.png%3Falt%3Dmedia%26token%3Df34a6bcc-db15-449a-bc2d-e0e8f52fe953&width=1200&height=630&sign=9a9d6aae5e35625d4a32adaf8cf74290&sv=3",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:55:11.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a6d8e7e012d17ade",
+      "title": "Why Study Computer Science When AI Can Write Code?",
+      "link": "https://inflected.org/posts/renewed-cs-degree/",
+      "summary": "Article URL: https://inflected.org/posts/renewed-cs-degree/ Comments URL: https://news.ycombinator.com/item?id=51023899 Points: 2 # Comments: 0",
+      "image": "https://inflected.org/posts/renewed-cs-degree/cover.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:54:43.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "56dcf01c2443a63b",
+      "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
+      "link": "https://github.com/jmckinley/tokenmire",
+      "summary": "Article URL: https://github.com/jmckinley/tokenmire Comments URL: https://news.ycombinator.com/item?id=51023746 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/0517a966c8887c95a27306c96b19d6aa64e8b751c682e0b30c393ea2bf756d09/jmckinley/tokenmire",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:44:37.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "343adf35cba595d3",
+      "title": "Phil, AI Agents for Android Phones",
+      "link": "https://news.ycombinator.com/item?id=51023703",
+      "summary": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread. https://github.com/davidaluu/Phil Comments URL: https",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-23T14:42:08.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -4303,82 +4391,6 @@
       "keywords": [
         "AI",
         "Gemini"
-      ]
-    },
-    {
-      "id": "e1fbfcde6d926f63",
-      "title": "这两天看到一些很奇怪的帖子： 放一个很诱人的标题：某某免费、某某羊毛 再放一个 URL：一般是 ChatGPT Sites、Vercel 或其他一次性临时网址 最后来一个：thank me late...",
-      "link": "https://x.com/shao__meng/status/2135630389783777539",
-      "summary": "这两天看到一些很奇怪的帖子： 放一个很诱人的标题：某某免费、某某羊毛 再放一个 URL：一般是 ChatGPT Sites、Vercel 或其他一次性临时网址 最后来一个：thank me later... 网站点进去先要求你复制当前帖子链接、再关注它的账号，再才是告诉你实际的网址。不太懂，第一步复制帖子链接干啥啊？我不是已经刷到它了吗？ 💬1🔄0❤️0👀441📊1 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T06:55:37.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "a04031cd1546c835",
-      "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-      "link": "https://github.com/Kanai2003/shelp",
-      "summary": "Article URL: https://github.com/Kanai2003/shelp Comments URL: https://news.ycombinator.com/item?id=51019356 Points: 8 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/35a6ba1ca3dc145aa963e6e23429a4c897ca6ac5713456fb7972d27ef0605ce0/Kanai2003/shelp",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T06:54:55.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "27f6b2d92be30bed",
-      "title": "Show HN: The_vission – AI News for Engineers",
-      "link": "https://jayaragul.github.io/THE_VISSION/",
-      "summary": "Article URL: https://jayaragul.github.io/THE_VISSION/ Comments URL: https://news.ycombinator.com/item?id=51019306 Points: 6 # Comments: 1",
-      "image": "https://jayaragul.github.io/THE_VISSION/assets/img/social-card.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T06:45:39.000Z",
-      "keywords": [
-        "AI",
-        "RAG"
-      ]
-    },
-    {
-      "id": "97d94979f2351bca",
-      "title": "Sarah Guo、Gavin Baker 对话英伟达 CEO 黄仁勋：回归后谈 AI 竞赛、保留算力所有权的新模式、开源网络安全与接班安排 黄仁勋开场表示自己很谦卑，承认曾对妻子不忠，伤害了家人，...",
-      "link": "https://x.com/shao__meng/status/2135625476399845845",
-      "summary": "Sarah Guo、Gavin Baker 对话英伟达 CEO 黄仁勋：回归后谈 AI 竞赛、保留算力所有权的新模式、开源网络安全与接班安排 黄仁勋开场表示自己很谦卑，承认曾对妻子不忠，伤害了家人，也因为英伟达的地位波及公司、员工和公众。他说要把这个教训转化为动力，做更好的父亲、丈夫和领导者，并回应自己「百分之百回来了」。 Youtube 视频： youtube.com/watch?v=RW2ExR… # 赢得 AI 竞赛，让美国重新成为建造者的国家 黄仁勋把 AI 看作一场完整的工业革命，并用「五层蛋糕」来形容。他认为美国要在每一层都领先：芯片占全球八到九成，AI 云和数据中心、闭源与开源模",
-      "image": "https://pbs.twimg.com/media/HaNEBcgXcAAWCPS.jpg?name=orig",
-      "sourceId": "x-shao-meng",
-      "sourceName": "meng shao(@shao__meng)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T06:36:06.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "06683750315779c6",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "link": "https://www.qbitai.com/2026/12/519046.html",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/38ee2bac755b9e53dd8e1612c0b6c91e.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T06:35:16.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]
