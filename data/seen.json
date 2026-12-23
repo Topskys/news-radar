@@ -2501,7 +2501,8 @@
     "8734ef71d92609e9",
     "52e902b33b11ed20",
     "35ee870fab0bafd7",
-    "d1b96ec26990a127"
+    "d1b96ec26990a127",
+    "e6ff256ffd3e2806"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -2806,9 +2807,37 @@
     "786f2381eff20beb": "2026-12-21T19:07:49.000Z",
     "35ee870fab0bafd7": "2026-12-23T14:45:38.619Z",
     "d1b96ec26990a127": "2026-12-23T14:45:38.619Z",
-    "163822c3d83ff0a7": "2026-12-22T16:00:19.000Z"
+    "163822c3d83ff0a7": "2026-12-22T16:00:19.000Z",
+    "e6ff256ffd3e2806": "2026-12-23T15:02:24.945Z",
+    "23052f03faa9bc97": "2026-12-23T12:26:06.000Z",
+    "7b907daa5cf43a1e": "2026-12-23T12:08:13.000Z",
+    "bad2a0c9149329d1": "2026-12-23T11:42:11.000Z",
+    "920517cd75a2d56a": "2026-12-23T11:39:54.000Z",
+    "90692d43bc207dc1": "2026-12-23T07:58:10.000Z",
+    "3cc8407596167306": "2026-12-23T03:27:33.000Z",
+    "30e0c3ccb8a7cb8d": "2026-12-23T01:21:33.000Z",
+    "e2c9148d492e3bd5": "2026-12-22T18:49:28.000Z",
+    "8f1dd59c3aaa2cb5": "2026-12-21T19:07:41.000Z",
+    "60c0e7ed2f2474ba": "2026-12-21T19:00:00.000Z",
+    "8447d0b7d53c8add": "2026-12-21T18:30:38.000Z",
+    "7eae8c9ed9a1099f": "2026-12-21T18:30:35.000Z",
+    "ed3ff331f54ea359": "2026-12-21T18:27:46.000Z",
+    "f969b2a9f27e6a75": "2026-12-21T18:24:22.000Z",
+    "1c8ed115e831a60e": "2026-12-21T18:14:30.000Z",
+    "26f65af84593b239": "2026-12-21T18:13:37.000Z",
+    "a1d40eee874f6e7b": "2026-12-21T18:07:43.000Z",
+    "0709c648c56e5159": "2026-12-21T18:05:35.000Z",
+    "bea57c9beccb67f6": "2026-12-21T17:49:21.000Z",
+    "8f47520dc9a151f9": "2026-12-21T17:42:29.000Z",
+    "ccb1ebd148d5dbf8": "2026-12-21T17:30:52.000Z",
+    "f8e63960a2e01db8": "2026-12-21T17:30:51.000Z",
+    "5dc33d2629ed23e5": "2026-12-21T17:23:51.000Z",
+    "d7185ea5b9e127b4": "2026-12-21T17:08:49.000Z",
+    "24f7cebdd11cf8e6": "2026-12-21T17:00:00.000Z",
+    "cb9d1435737b43b4": "2026-12-21T16:59:42.000Z",
+    "455003bca5b05c79": "2026-12-21T16:57:34.000Z"
   },
-  "lastRunAt": "2026-12-23T14:45:38.619Z",
+  "lastRunAt": "2026-12-23T15:02:24.945Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
     {
@@ -2903,6 +2932,22 @@
         "AI",
         "大模型",
         "智能体"
+      ]
+    },
+    {
+      "id": "e6ff256ffd3e2806",
+      "title": "Beating Minecraft via LLM",
+      "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
+      "summary": "We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks — if these new …read more",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png",
+      "sourceId": "hackaday",
+      "sourceName": "Hackaday",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T15:00:35.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
       ]
     },
     {
@@ -4334,23 +4379,6 @@
       "publishedAt": "2026-12-23T06:35:16.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "4391fafd1c6db8e3",
-      "title": "你收到GPT的广告弹窗了么？",
-      "link": "https://www.tmtpost.com/8250484.html",
-      "summary": "付费用户也没躲过OpenAI的广告弹窗",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/23/fd83e5f43723a2594a5c84c0bcac1f30_1798006283_54b9eee0.webp",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T06:28:10.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
       ]
     }
   ]

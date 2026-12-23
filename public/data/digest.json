@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-23T14:45:38.619Z",
+  "generatedAt": "2026-12-23T15:02:24.945Z",
   "source": "rule",
   "model": null,
   "scope": "rolling",
   "windowHours": 24,
-  "total": 174,
-  "summary": "近 24 小时新增 174 条 AI 资讯，来自 45 个来源，覆盖行业资讯 61 条、开源社区 37 条、技术前沿 31 条等 5 个分类，热议方向包括 Agent、Claude、OpenAI。值得关注：「AI人才培养实效，听企业说｜头部智能终端企业AI人…」、「连拿央国企大标背后，百度搭子没把Agent当工具卖」、「让 ChatGPT 给你写一封年终信，可能是今年最…」。",
+  "total": 155,
+  "summary": "过去 24 小时，AI 领域的主要动态包括：美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型——模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数；物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代——TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度；用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理——大家好，我是前端小张同学。最近整理这一年的全栈学习，我发现一个普遍问题：很多人用 AI 写代码很快，但说不清一个项目前后端到底该选哪些技术。",
   "topics": [
     {
       "name": "Agent",
-      "count": 57
-    },
-    {
-      "name": "Claude",
-      "count": 27
+      "count": 56
     },
     {
       "name": "OpenAI",
-      "count": 24
+      "count": 26
     },
     {
-      "name": "开源",
-      "count": 16
+      "name": "Claude",
+      "count": 25
+    },
+    {
+      "name": "AI 编程",
+      "count": 15
     }
   ]
 }
