@@ -1,26 +1,27 @@
 {
-  "generatedAt": "2026-12-23T14:18:51.911Z",
-  "source": "ai",
-  "model": "Tavily",
+  "generatedAt": "2026-12-23T14:37:18.143Z",
+  "source": "rule",
+  "model": null,
+  "scope": "today",
   "windowHours": 24,
-  "total": 179,
-  "summary": "12月23日，面壁智能举办首届技术开放日，发布原生全双工全模态智能体模型MiniCPM-o 5.5及软硬件一体化端侧智能生产系统AgentCPM。其联合创始人刘知远将愿景调整为“AI for Lives”，强调端侧AI正从单纯追求智能密度转向计算单位算力的商业价值。团队提出通过提高智能密度，计划在未来12至24个月内将云端旗舰模型能力逐步迁移至手机等消费级终端设备，以释放国内庞大的端侧算力资源。",
+  "total": 168,
+  "summary": "今日新增 168 条 AI 资讯，来自 43 个来源，覆盖行业资讯 56 条、开源社区 38 条、技术前沿 30 条等 5 个分类，热议方向包括 Agent、Claude、OpenAI。值得关注：「AI人才培养实效，听企业说｜头部智能终端企业AI人…」、「连拿央国企大标背后，百度搭子没把Agent当工具卖」、「让 ChatGPT 给你写一封年终信，可能是今年最…」。",
   "topics": [
     {
       "name": "Agent",
-      "count": 62
+      "count": 55
     },
     {
       "name": "Claude",
-      "count": 30
+      "count": 25
     },
     {
       "name": "OpenAI",
-      "count": 26
+      "count": 24
     },
     {
-      "name": "开源",
-      "count": 17
+      "name": "安全",
+      "count": 16
     }
   ]
 }
