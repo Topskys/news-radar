@@ -51,7 +51,7 @@ export function buildEmailHtml({ items, summaries = [] }) {
       const summary = summaries[index] ?? item.summary ?? '';
       return `
         <li style="margin-bottom:16px">
-          <strong><a href="${escapeHtml(item.link)}" style="color:#2563eb">${escapeHtml(item.title)}</a></strong>
+          <strong><a href="${escapeHtml(item.link)}" style="color:#111827;text-decoration:none">${escapeHtml(item.title)}</a></strong>
           <div style="color:#6b7280;font-size:12px;margin-top:4px">
             ${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}
           </div>
