@@ -1,27 +1,69 @@
 {
-  "generatedAt": "2026-12-24T08:09:02.541Z",
-  "source": "rule",
-  "model": null,
+  "generatedAt": "2026-12-24T14:27:22.712Z",
+  "source": "ai",
+  "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 192,
-  "summary": "过去 24 小时，AI 领域的主要动态包括：美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型——模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数；物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代——TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度；凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务——在斯坦福大学举行的NEX-T演示活动上，这家总部位于新加坡、纳斯达克上市公司的工程师向投资者。",
+  "total": 190,
+  "summary": "今日AI领域焦点集中在前沿模型迭代与行业组织重构。Anthropic曝光Model 8，其内部代码修改近乎由智能体全自动完成，RSI研究加速；OpenAI发布专攻具身智能与芯片设计的GPT-Ada，并改进声音生成能力。国内大厂组织变阵显著，字节跳动、腾讯、百度、阿里纷纷收拢AI权力至CEO，并提拔年轻骨干。同时，AI硬件赛道呈现冷热分化，白牌退场而头部产品销量激增，AI话题在社交媒体热搜中的占比三年内增长14倍，深度渗透大众日常。",
   "topics": [
     {
       "name": "Agent",
-      "count": 69
+      "count": 70
     },
     {
       "name": "OpenAI",
-      "count": 28
+      "count": 25
+    },
+    {
+      "name": "安全",
+      "count": 23
     },
     {
       "name": "Claude",
-      "count": 24
+      "count": 20
+    }
+  ],
+  "weeklyTopics": [
+    {
+      "name": "GPT-Ada",
+      "count": 10
     },
     {
-      "name": "AI 编程",
-      "count": 19
+      "name": "智能体",
+      "count": 9
+    },
+    {
+      "name": "具身智能",
+      "count": 2
+    },
+    {
+      "name": "全模态",
+      "count": 2
+    },
+    {
+      "name": "Model 8",
+      "count": 1
+    },
+    {
+      "name": "递归自我改进",
+      "count": 1
+    },
+    {
+      "name": "组织变阵",
+      "count": 1
+    },
+    {
+      "name": "AI硬件",
+      "count": 1
+    },
+    {
+      "name": "出口管制",
+      "count": 1
+    },
+    {
+      "name": "热搜渗透",
+      "count": 1
     }
   ]
 }
