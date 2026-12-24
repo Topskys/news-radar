@@ -2783,7 +2783,18 @@
     "8aeb564d494a5a3c",
     "0da3818c0a13d27b",
     "5094db35ffaaa7de",
-    "3c11a81ec9eeb42c"
+    "3c11a81ec9eeb42c",
+    "8f85907b6fe3efc2",
+    "a457bb4f6b6eec8f",
+    "2290845030cc0637",
+    "b1d302243e58be34",
+    "4639127c68bdb343",
+    "c2359775136eac98",
+    "6c657d37a37e58f4",
+    "ff1d0d2ea57e6394",
+    "31b953ac6bd52ec7",
+    "d496a392e7ea9d7e",
+    "ea3da701b8290419"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3404,9 +3415,20 @@
     "8aeb564d494a5a3c": "2026-12-24T14:50:05.598Z",
     "0da3818c0a13d27b": "2026-12-24T14:54:51.059Z",
     "5094db35ffaaa7de": "2026-12-24T14:54:51.059Z",
-    "3c11a81ec9eeb42c": "2026-12-24T14:54:51.059Z"
+    "3c11a81ec9eeb42c": "2026-12-24T14:54:51.059Z",
+    "8f85907b6fe3efc2": "2026-12-24T15:40:08.631Z",
+    "a457bb4f6b6eec8f": "2026-12-24T15:40:08.631Z",
+    "2290845030cc0637": "2026-12-24T15:40:08.631Z",
+    "b1d302243e58be34": "2026-12-24T15:40:08.631Z",
+    "4639127c68bdb343": "2026-12-24T15:40:08.631Z",
+    "c2359775136eac98": "2026-12-24T15:40:08.631Z",
+    "6c657d37a37e58f4": "2026-12-24T15:40:08.631Z",
+    "ff1d0d2ea57e6394": "2026-12-24T15:40:08.631Z",
+    "31b953ac6bd52ec7": "2026-12-24T15:40:08.631Z",
+    "d496a392e7ea9d7e": "2026-12-24T15:40:08.631Z",
+    "ea3da701b8290419": "2026-12-24T15:40:08.631Z"
   },
-  "lastRunAt": "2026-12-24T14:54:51.059Z",
+  "lastRunAt": "2026-12-24T15:40:08.631Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
     {
@@ -3480,6 +3502,177 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T16:04:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8f85907b6fe3efc2",
+      "title": "Nvidia Credit Downgraded by S&P – AI Circular Financing in Trouble [video]",
+      "link": "https://www.youtube.com/watch?v=XZ5ThIH5C1A",
+      "summary": "Article URL: https://www.youtube.com/watch?v=XZ5ThIH5C1A Comments URL: https://news.ycombinator.com/item?id=51038902 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:33:41.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a457bb4f6b6eec8f",
+      "title": "Show HN: EdgeForager is a free open-source AI agent for market research",
+      "link": "https://github.com/weijianzhg/edgeforager",
+      "summary": "Article URL: https://github.com/weijianzhg/edgeforager Comments URL: https://news.ycombinator.com/item?id=51038833 Points: 1 # Comments: 0",
+      "image": "https://repository-images.githubusercontent.com/1503627805/a16e89d1-3a83-4e67-b7b1-eaca44078efe",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:29:18.000Z",
+      "keywords": [
+        "AI",
+        "Agent",
+        "RAG"
+      ]
+    },
+    {
+      "id": "2290845030cc0637",
+      "title": "Anti-AI mathematicians: Do this",
+      "link": "https://jasonpolak.substack.com/p/anti-ai-mathematicians-do-this",
+      "summary": "Article URL: https://jasonpolak.substack.com/p/anti-ai-mathematicians-do-this Comments URL: https://news.ycombinator.com/item?id=51038743 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:22:15.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b1d302243e58be34",
+      "title": "4.7x faster 30B LoRA fine-tuning discovered by AI agents",
+      "link": "https://huggingface.co/spaces/stephenchungmh/halo-opt-meta",
+      "summary": "Article URL: https://huggingface.co/spaces/stephenchungmh/halo-opt-meta Comments URL: https://news.ycombinator.com/item?id=51038722 Points: 1 # Comments: 0",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/stephenchungmh/halo-opt-meta.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:20:49.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "4639127c68bdb343",
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "link": "https://thewalrus.ca/ai-psychosis/",
+      "summary": "Article URL: https://thewalrus.ca/ai-psychosis/ Comments URL: https://news.ycombinator.com/item?id=51038697 Points: 4 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:18:54.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c2359775136eac98",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's c",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T15:01:33.000Z",
+      "keywords": [
+        "Claude"
+      ]
+    },
+    {
+      "id": "6c657d37a37e58f4",
+      "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
+      "link": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
+      "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
+      "sourceId": "hackaday",
+      "sourceName": "Hackaday",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T15:00:25.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "ff1d0d2ea57e6394",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "Claude"
+      ]
+    },
+    {
+      "id": "31b953ac6bd52ec7",
+      "title": "Are AI Walled Gardens Breaking Open Source? [video]",
+      "link": "https://www.youtube.com/watch?v=Mr2X8GjQL_s",
+      "summary": "Article URL: https://www.youtube.com/watch?v=Mr2X8GjQL_s Comments URL: https://news.ycombinator.com/item?id=51038413 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:56:19.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d496a392e7ea9d7e",
+      "title": "Unrestricted AI from EZO Labs",
+      "link": "https://app.unrestricted.gg/chat",
+      "summary": "Article URL: https://app.unrestricted.gg/chat Comments URL: https://news.ycombinator.com/item?id=51038410 Points: 1 # Comments: 1",
+      "image": "https://app.unrestricted.gg/brands/unrestricted/og-home.png?v=1cbb059e16aa",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:56:09.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ea3da701b8290419",
+      "title": "Keeping track of intent in AI-generated code",
+      "link": "https://dlants.me/intents.html",
+      "summary": "Article URL: https://dlants.me/intents.html Comments URL: https://news.ycombinator.com/item?id=51038400 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:55:26.000Z",
       "keywords": [
         "AI"
       ]
@@ -4769,176 +4962,6 @@
       "publishedAt": "2026-12-24T07:21:52.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "ae7d304eda584116",
-      "title": "免费AI泛滥，上万元学习机还有活路吗？",
-      "link": "https://www.tmtpost.com/8251637.html",
-      "summary": "免费AI，绞杀上万元的学习机。",
-      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t35hyjtngf3.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:21:46.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "6141bdbe8ad8c135",
-      "title": "Show HN: CalcMint – 14 finance and AI cost calculators (6.3 kB JavaScript)",
-      "link": "https://calcmint-woad.vercel.app/",
-      "summary": "Article URL: https://calcmint-woad.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51034443 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:20:25.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e02fb5c7a90ec1d2",
-      "title": "推动智能体工程化能力向前，阿里云云原生七项成果入选 InfoQ 年度榜单",
-      "link": "https://juejin.cn/post/7722541376538689579",
-      "summary": "近日，InfoQ 2026 中国技术力量年度榜单正式揭晓。阿里云云原生应用平台共有七项成果入选，覆盖年度 MaaS 服务、年度 AI 生产力产品、年度 AI-Native 改造实践、年度开源与开发生态",
-      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4f4b82f8299e4c8fb5054cbb02ae9761~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6Zi_6YeM5LqR5LqR5Y6f55Sf:q75.awebp?rk3s=f64ab15b&x-expires=1798701607&x-signature=reDV%2F67llpV1A%2BE8o6zqm5NbKqQ%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T07:20:07.000Z",
-      "keywords": [
-        "AI",
-        "智能体"
-      ]
-    },
-    {
-      "id": "e6f67504582a4477",
-      "title": "Humanagencybench: Scalable Evaluation of Human Agency Support in AI Assistants [pdf]",
-      "link": "https://aclanthology.org/2026.findings-emnlp.730.pdf",
-      "summary": "Article URL: https://aclanthology.org/2026.findings-emnlp.730.pdf Comments URL: https://news.ycombinator.com/item?id=51034423 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:17:46.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e2736d3895f656da",
-      "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
-      "link": "https://github.com/krotname/dsh-opencode-go-usage",
-      "summary": "Live quotas, balances, spend limits and local GPU health for DeepSeek Harness in one composer-dock popover. MIT, no telemetry; feedback welcome. Comments URL: https://news.ycombinator.com/item?id=51034420 Points: 1 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/c402b35be7773a25a9794362a4cefc82d9509610a87b8e1dbb569546e71d9ab8/krotname/dsh-opencode-go-usage",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:16:43.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bd2fac516735ca90",
-      "title": "零代码搭 AI 客服！Dify 本地知识库 + 5 步工作流，RAG 没那么难",
-      "link": "https://juejin.cn/post/7722669645437698082",
-      "summary": "📌 读完本文，你将收获： ✅ 用 Docker 在本地部署 Dify ✅ 从零搭建一个真正「可用」的知识库 ✅ 彻底搞懂 Embedding 和 Rerank 到底在干嘛 ✅ 编排一个结合知识库的问答",
-      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/adb2e87e44f246289b66f92b9dad1374~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5bem6K-X5Y-z56CB:q75.awebp?rk3s=f64ab15b&x-expires=1798701281&x-signature=ce68ZTXqBBc2tMea4bHw9sPYTJw%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T07:14:42.000Z",
-      "keywords": [
-        "AI",
-        "RAG"
-      ]
-    },
-    {
-      "id": "50b2ecd575468ecc",
-      "title": "时间线有小伙伴找前端或者 AI 工程师的工作的吗？ 我之前带的团队现在有两个 HC，团队氛围我认为很好，人也年轻，也很亲切，主要现在做 AI 和业务场景结合，全栈、产品工程师这一类就很好！我认为可以...",
-      "link": "https://x.com/HiTw93/status/2135996764255600832",
-      "summary": "时间线有小伙伴找前端或者 AI 工程师的工作的吗？ 我之前带的团队现在有两个 HC，团队氛围我认为很好，人也年轻，也很亲切，主要现在做 AI 和业务场景结合，全栈、产品工程师这一类就很好！我认为可以学习到不少东西，以及团队很随和年轻，因为我都相处过将近 10 年，包括你未来的加一加二，人很谦逊靠谱，不吹牛逼那种！ 工作地点在杭州阿里西溪园区 C 区，飞猪用户技术团队，可以邮件简历到这里，当然也可以说从我这边看到过来的！ 有入职成功的，我线下请你喝咖啡！ xyao52123@gmail.com 💬9🔄3❤️47👀4975📊14 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/HaSVu2xbsAAqr6g.jpg?name=orig",
-      "sourceId": "x-hitw93",
-      "sourceName": "Tw93(@HiTw93)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:11:28.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "465dba675abf6ee8",
-      "title": "Devin 这个福利不错，连接 ChatGPT 账号就可以领取 Devin 套餐用量 1 月 3 日前兑换，可以使用 30 天。 https://t.co/STu9nFZJeg",
-      "link": "https://x.com/dotey/status/2135994873756926400",
-      "summary": "Devin 这个福利不错，连接 ChatGPT 账号就可以领取 Devin 套餐用量 1 月 3 日前兑换，可以使用 30 天。 app.devin.ai/chatgpt Cognition@cognition Happy holidays from Devin 🦦🎄 Today we’re offering free Devin for ChatGPT users: connect your ChatGPT account and get up to a Devin Max plan's worth of usage, powered by GPT models. → 30 days o",
-      "image": "https://pbs.twimg.com/profile_images/1765909640364068865/MvH-m0gd_200x200.jpg",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:03:57.000Z",
-      "keywords": [
-        "AI",
-        "GPT"
-      ]
-    },
-    {
-      "id": "76ca4c5c3b13a967",
-      "title": "Making AI Work at Work",
-      "link": "https://xyne.ai/blog/making-ai-work-at-work",
-      "summary": "Article URL: https://xyne.ai/blog/making-ai-work-at-work Comments URL: https://news.ycombinator.com/item?id=51034321 Points: 1 # Comments: 0",
-      "image": "https://xyne.ai/blog/making-ai-work-at-work/opengraph-image",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T06:59:54.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5305b5350e9bb799",
-      "title": "9B 参数干到第一？又一个模型记忆团队火了",
-      "link": "https://juejin.cn/post/7722501072934141995",
-      "summary": "我今年一直在关注模型记忆方向的进展。 今年一个很明显的趋势就是大家都开始搞 Agent teams 、多轮跨 Session 协作、哪些 Agent 担任哪些职责，记忆如何取舍。 说到记忆的取舍，无非",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/38f0437f3627487992422dd586d32810~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgY3h1YW5BSQ==:q75.awebp?rk3s=f64ab15b&x-expires=1798700379&x-signature=kVFwHMz%2B0%2FRD4LlF4t3RJ2FgJaI%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T06:59:40.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "91e03c4b1a470255",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "link": "https://www.qbitai.com/2026/12/519232.html",
-      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/adcb825885a3046b57cb3e719dc306c3.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:59:29.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "机器人"
       ]
     }
   ]
