@@ -10,7 +10,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://topskys.github.io/news-radar'),
-  title: 'News Radar · AI 资讯聚合',
+  title: 'News Radar',
   description: '零服务器的 AI 资讯聚合平台，汇总中英文 AI 资讯、今日摘要、本周热词与精选推荐。',
   applicationName: 'News Radar',
 };
