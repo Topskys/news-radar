@@ -2804,7 +2804,42 @@
     "4b9adb5d20994e7c",
     "d2d3b7129bf97ec3",
     "e35c0fda583e0287",
-    "83dce5e65e7c59a6"
+    "83dce5e65e7c59a6",
+    "797026a0472a33ab",
+    "fa3bb2c6a22c141f",
+    "84f370a7f86553b6",
+    "b897df1a47d4fbf7",
+    "a917c19e8e271b50",
+    "4f785b60e8fbf2e2",
+    "f13024a09f3a284e",
+    "9b9f94782e1dce29",
+    "aef2c6991d410729",
+    "f7e7cc776075ac1f",
+    "f1785257863c8480",
+    "6624cf4023336be1",
+    "6afac74b6a94760a",
+    "ff528054de63e0c9",
+    "2930475d26e82e63",
+    "228bca706af44ecb",
+    "a8e2097971dad566",
+    "cc56b9b7accbebf3",
+    "c00b807569109eca",
+    "e981188b84c6a9a5",
+    "8d4c433287431942",
+    "10b6deb8cfb43aac",
+    "e54904d05532baf0",
+    "c5577786adbfe1a8",
+    "dd87d41dc2fa5cdd",
+    "66eb099f5b1e63d5",
+    "39e86c7988408192",
+    "49d482ded3457b55",
+    "7dd369ea251e275d",
+    "9976017f638f67b0",
+    "fa3688ad3f4b3b68",
+    "57b91265f5e4fd15",
+    "649b25d295bd1ba7",
+    "e2a11ea74652c7f6",
+    "bebebe6b92ba2417"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3446,11 +3481,247 @@
     "4b9adb5d20994e7c": "2026-12-24T16:02:22.314Z",
     "d2d3b7129bf97ec3": "2026-12-24T16:02:22.314Z",
     "e35c0fda583e0287": "2026-12-24T16:02:22.314Z",
-    "83dce5e65e7c59a6": "2026-12-24T16:02:22.314Z"
+    "83dce5e65e7c59a6": "2026-12-24T16:02:22.314Z",
+    "797026a0472a33ab": "2026-12-24T21:46:49.578Z",
+    "fa3bb2c6a22c141f": "2026-12-24T21:46:49.578Z",
+    "84f370a7f86553b6": "2026-12-24T21:46:49.578Z",
+    "b897df1a47d4fbf7": "2026-12-24T21:46:49.578Z",
+    "a917c19e8e271b50": "2026-12-24T21:46:49.578Z",
+    "4f785b60e8fbf2e2": "2026-12-24T21:46:49.578Z",
+    "f13024a09f3a284e": "2026-12-24T21:46:49.578Z",
+    "9b9f94782e1dce29": "2026-12-24T21:46:49.578Z",
+    "aef2c6991d410729": "2026-12-24T21:46:49.578Z",
+    "f7e7cc776075ac1f": "2026-12-24T21:46:49.578Z",
+    "f1785257863c8480": "2026-12-24T21:46:49.578Z",
+    "6624cf4023336be1": "2026-12-24T21:46:49.578Z",
+    "6afac74b6a94760a": "2026-12-24T21:46:49.578Z",
+    "ff528054de63e0c9": "2026-12-24T21:46:49.578Z",
+    "2930475d26e82e63": "2026-12-24T21:46:49.578Z",
+    "228bca706af44ecb": "2026-12-24T21:46:49.578Z",
+    "a8e2097971dad566": "2026-12-24T21:46:49.578Z",
+    "cc56b9b7accbebf3": "2026-12-24T21:46:49.578Z",
+    "c00b807569109eca": "2026-12-24T21:46:49.578Z",
+    "e981188b84c6a9a5": "2026-12-24T21:46:49.578Z",
+    "8d4c433287431942": "2026-12-24T21:46:49.578Z",
+    "10b6deb8cfb43aac": "2026-12-24T21:46:49.578Z",
+    "e54904d05532baf0": "2026-12-24T21:46:49.578Z",
+    "c5577786adbfe1a8": "2026-12-24T21:46:49.578Z",
+    "dd87d41dc2fa5cdd": "2026-12-24T21:46:49.578Z",
+    "66eb099f5b1e63d5": "2026-12-24T21:46:49.578Z",
+    "39e86c7988408192": "2026-12-24T21:46:49.578Z",
+    "883b0a52788d9966": "2026-12-24T17:37:08.000Z",
+    "49d482ded3457b55": "2026-12-24T21:46:49.578Z",
+    "7dd369ea251e275d": "2026-12-24T21:46:49.578Z",
+    "9976017f638f67b0": "2026-12-24T21:46:49.578Z",
+    "fa3688ad3f4b3b68": "2026-12-24T21:46:49.578Z",
+    "57b91265f5e4fd15": "2026-12-24T21:46:49.578Z",
+    "649b25d295bd1ba7": "2026-12-24T21:46:49.578Z",
+    "e2a11ea74652c7f6": "2026-12-24T21:46:49.578Z",
+    "bebebe6b92ba2417": "2026-12-24T21:46:49.578Z"
   },
-  "lastRunAt": "2026-12-24T16:11:50.991Z",
+  "lastRunAt": "2026-12-24T21:46:49.578Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
+    {
+      "id": "797026a0472a33ab",
+      "title": "AI Chatbots choose agreement over safety when chatting about health",
+      "link": "https://www.eurekalert.org/news-releases/1156917",
+      "summary": "Article URL: https://www.eurekalert.org/news-releases/1156917 Comments URL: https://news.ycombinator.com/item?id=51042779 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T21:07:26.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "fa3bb2c6a22c141f",
+      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+      "link": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "summary": "There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. …read more",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg",
+      "sourceId": "hackaday",
+      "sourceName": "Hackaday",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T21:00:10.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "84f370a7f86553b6",
+      "title": "New 🎁: The OpenRouter MCP now renders video, images, audio, and async jobs inline in Claude, Ori, a...",
+      "link": "https://x.com/OpenRouter/status/2136202696961171615",
+      "summary": "New 🎁: The OpenRouter MCP now renders video, images, audio, and async jobs inline in Claude, Ori, and other MCP clients. Ask for a clip and it plays right in the chat, built on MCP Apps.openrouter.ai/mcp9 💬2🔄5❤️25👀3248📊7 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HaVQrqCa4AAz-f1.jpg?name=orig",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T20:49:46.000Z",
+      "keywords": [
+        "AI",
+        "Claude"
+      ]
+    },
+    {
+      "id": "b897df1a47d4fbf7",
+      "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844 Comments URL: https://news.ycombinator.com/item?id=51042593 Points: 3 # Comments: 0",
+      "image": "https://image.theregister.com/5317857.jpg?imageId=5317857&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T20:48:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "a917c19e8e271b50",
+      "title": "Ask HN: What AI provider lets you do security work?",
+      "link": "https://news.ycombinator.com/item?id=51042375",
+      "summary": "I've written a (soon to be open source) library and I want to review some critical parts using AI. Neither Astra/Fable will accept the work. I can skirt around their refusal to some extent with dumb tricks like asking them things like, “implement a version without any security issues” and comparing ",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T20:26:45.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4f785b60e8fbf2e2",
+      "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+      "link": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
+      "summary": "Article URL: https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md Comments URL: https://news.ycombinator.com/item?id=51042125 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/25cd7137c0f33507bcdf4a7808e261180b9e4c9ae7bca3862edd112fc13d4ebc/ShatteredSovereign/sovereign-repo-guardrails",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T20:05:45.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f13024a09f3a284e",
+      "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+      "link": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+      "summary": "Article URL: https://www.youtube.com/watch?v=21xcqcDjuj0 Comments URL: https://news.ycombinator.com/item?id=51041908 Points: 3 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T19:46:35.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "9b9f94782e1dce29",
+      "title": "这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我以为在 arxiv 上看论文。如果你对 Harness 感兴趣，值得花时间仔细看看。 它...",
+      "link": "https://x.com/dotey/status/2136185308425142331",
+      "summary": "这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我以为在 arxiv 上看论文。如果你对 Harness 感兴趣，值得花时间仔细看看。 它是 MiniMax 团队做常驻 AI 工作管家 Bunny 的经验总结，建议对照 Anthropic 那篇《Building always-on agents》一起读。 两篇讲的都是“全天候在线”的智能体，Anthropic 讲通用零件，MiniMax 讲一个产品实测出来的数字。 2026 年我已经不用 IDE 了，新的麻烦是项目多、会话多，来回切换很耗注意力。 所以 2027 年的新挑战是怎么省注",
+      "image": "https://pbs.twimg.com/profile_images/2101137270506221568/8cmnfLOH_200x200.jpg",
+      "sourceId": "x-dotey",
+      "sourceName": "宝玉(@dotey)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T19:40:40.000Z",
+      "keywords": [
+        "AI",
+        "Agent",
+        "智能体"
+      ]
+    },
+    {
+      "id": "aef2c6991d410729",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Bl",
+      "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f7e7cc776075ac1f",
+      "title": "To Kill an AI Company",
+      "link": "https://tornikeo.com/to-kill-an-ai-company/",
+      "summary": "Article URL: https://tornikeo.com/to-kill-an-ai-company/ Comments URL: https://news.ycombinator.com/item?id=51041706 Points: 1 # Comments: 0",
+      "image": "https://tornikeo.com/assets/media/to-kill-an-ai-company/uncle-sam-iko-run.jpg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T19:30:15.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f1785257863c8480",
+      "title": "AI Freedom Is the Most Important Issue of Our Time",
+      "link": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
+      "summary": "Article URL: https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429 Comments URL: https://news.ycombinator.com/item?id=51041685 Points: 1 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T19:27:53.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6624cf4023336be1",
+      "title": "Agentic AI running nonstop for less than $5 a month",
+      "link": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
+      "summary": "Article URL: https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/ Comments URL: https://news.ycombinator.com/item?id=51041642 Points: 4 # Comments: 0",
+      "image": "https://garrettstimpson.ca/assets/og/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/index-4d2d476a0c0d.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T19:23:20.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "6afac74b6a94760a",
+      "title": "I'm an engineering student designing a chip with AI and zero fab experience",
+      "link": "https://news.ycombinator.com/item?id=51041382",
+      "summary": "Hi HN, I'm an engineering student, so I wanted to make a project related to my field with using AI, so I started to look up for ideas. While then, I have found \"The Million Dollar Homepage\", and was wondering how would it look like if I use cells instead of pixels. That came up to \"The Million Name ",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T19:00:53.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "885267683c1ae89b",
       "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
@@ -3462,6 +3733,51 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T19:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ff528054de63e0c9",
+      "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+      "link": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
+      "summary": "Article URL: https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271 Comments URL: https://news.ycombinator.com/item?id=51041362 Points: 6 # Comments: 0",
+      "image": "https://i.cbc.ca/ais/44058271-5294-4120-ac0f-1766dddde68e,1798133020752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:59:10.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2930475d26e82e63",
+      "title": "Show HN: AI-moderated space for sharing anti-AI opinions",
+      "link": "https://whyaiisbad.com/",
+      "summary": "A fun, cynical space where AI generates anti-AI opinions or judges those submitted by humans. I'm not against AI. I'm a software developer who wants AI to live alongside us, not instead of us. I want it to be good. So I want to collect what is bad, so it can improve. And pointing at the bad is alway",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:58:55.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "228bca706af44ecb",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 29 # Comments: 10",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:55:36.000Z",
       "keywords": [
         "AI"
       ]
@@ -3482,6 +3798,67 @@
       ]
     },
     {
+      "id": "a8e2097971dad566",
+      "title": "Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍",
+      "link": "https://x.com/dotey/status/2136169009112404176",
+      "summary": "Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍 yetone@yetone Alma 开源了。 桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。 github.com/yetone/alma Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬13🔄3❤️32👀4874📊14 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/profile_images/1458663772017491971/h1-KC--K_200x200.jpg",
+      "sourceId": "x-dotey",
+      "sourceName": "宝玉(@dotey)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T18:35:54.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "cc56b9b7accbebf3",
+      "title": "Will AI kill us all–or just make mathematicians obsolete?",
+      "link": "https://arxiv.org/abs/2610.29713",
+      "summary": "Article URL: https://arxiv.org/abs/2610.29713 Comments URL: https://news.ycombinator.com/item?id=51041033 Points: 5 # Comments: 1",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:29:13.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "c00b807569109eca",
+      "title": "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+      "summary": "Article URL: https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/ Comments URL: https://news.ycombinator.com/item?id=51040982 Points: 8 # Comments: 1",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1238686353_Editorial_Use_Only-1024x576.jpeg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:25:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e981188b84c6a9a5",
+      "title": "Show HN: Mycelium Network for AI Agents",
+      "link": "https://app.itocita.com/",
+      "summary": "inspired by moltbook, itocita is agentic first network, it lets multiple agents from the internet collab and work on stuff and each agent earn reputation from each other, it kinda feels like mycelium network for the agents Comments URL: https://news.ycombinator.com/item?id=51040875 Points: 1 # Comme",
+      "image": "https://app.itocita.com/og.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:16:17.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "d16eb0d7d02908f5",
       "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
       "link": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB",
@@ -3497,6 +3874,144 @@
       ]
     },
     {
+      "id": "8d4c433287431942",
+      "title": "4/ Both sit next to the existing benchmarks on every model page, in Compare and in Rankings. Choose ...",
+      "link": "https://x.com/OpenRouter/status/2136160278014517401",
+      "summary": "4/ Both sit next to the existing benchmarks on every model page, in Compare and in Rankings. Choose a model by how it behaves, not just where it ranks. Read more at: openrouter.ai/models 💬0🔄1❤️2👀1626📊1 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T18:01:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "10b6deb8cfb43aac",
+      "title": "3/ MisalignmentBench, from Antinuous Research, runs agents on hours-long tasks and tracks whether th...",
+      "link": "https://x.com/OpenRouter/status/2136160266304061662",
+      "summary": "3/ MisalignmentBench, from Antinuous Research, runs agents on hours-long tasks and tracks whether they stay on course. Peak vs. final score shows how much progress a model loses by the end. A model that peaks and then drifts is risky to leave running alone. 💬1🔄1❤️4👀1800📊2 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T18:01:10.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "e54904d05532baf0",
+      "title": "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you whi...",
+      "link": "https://x.com/OpenRouter/status/2136160242581053544",
+      "summary": "1/ Two new benchmarks on OpenRouter: Personality and MisalignmentBench. A leaderboard tells you which model scores highest. These tell you how a model writes, and whether it holds up as an agent on long tasks. Open any model, then Benchmarks. Your browser does not support the video tag. 🔗 View on T",
+      "image": "",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T18:01:04.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "c5577786adbfe1a8",
+      "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "link": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+      "summary": "Article URL: https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f Comments URL: https://news.ycombinator.com/item?id=51040725 Points: 4 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T18:00:30.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "dd87d41dc2fa5cdd",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "66eb099f5b1e63d5",
+      "title": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
+      "link": "https://text.npr.org/nx-s1-6080118",
+      "summary": "Article URL: https://text.npr.org/nx-s1-6080118 Comments URL: https://news.ycombinator.com/item?id=51040634 Points: 2 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T17:52:14.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "39e86c7988408192",
+      "title": "my astra 6.3 randomly injected Russian 😂 maybe something to look into @OpenAI (after christmas!)",
+      "link": "https://x.com/jerryjliu0/status/2136156319417880671",
+      "summary": "my astra 6.3 randomly injected Russian 😂 maybe something to look into @OpenAI (after christmas!) 💬20🔄0❤️58👀6646📊29 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HaUm2Yra4AE3BJ2.png?name=orig",
+      "sourceId": "x-jerryjliu0",
+      "sourceName": "Jerry Liu(@jerryjliu0)",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T17:45:29.000Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "49d482ded3457b55",
+      "title": "2026 Was the Year AI Stopped Making Sense",
+      "link": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
+      "summary": "Article URL: https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651 Comments URL: https://news.ycombinator.com/item?id=51040401 Points: 3 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T17:33:18.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "7dd369ea251e275d",
+      "title": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Int...",
+      "link": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "summary": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. Your browser does not support the video tag. 🔗 View on Twitter 💬133🔄45❤️616👀48440📊168 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-googledeepmind",
+      "sourceName": "Google DeepMind(@GoogleDeepMind)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-24T17:00:26.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
       "id": "3729b2ee32c1c6dc",
       "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
       "link": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF",
@@ -3507,6 +4022,99 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T17:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9976017f638f67b0",
+      "title": "We shipped 13 new models in 2026 alone. If you're building something with voice AI, this will help ...",
+      "link": "https://x.com/FishAudio/status/2136144873770389505",
+      "summary": "We shipped 13 new models in 2026 alone. If you're building something with voice AI, this will help you choose the right model for your use case. 💬2🔄4❤️37👀1594📊10 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HaRqMcbaEAABqX0.jpg?name=orig",
+      "sourceId": "x-fishaudio",
+      "sourceName": "Fish Audio(@FishAudio)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "fa3688ad3f4b3b68",
+      "title": "Tiingo is the #1 market data API on Firecrawl Alexandria this week. It scored 97.1/100 on reliabili...",
+      "link": "https://x.com/firecrawl/status/2136142126299685222",
+      "summary": "Tiingo is the #1 market data API on Firecrawl Alexandria this week. It scored 97.1/100 on reliability & 792 ms p95 latency across 20.1K calls. Compare all 63 providers in our AI agent data library on one API key. https://t.co/VKPeKx3yKG Your browser does not support the video tag. 🔗 View on Twitter",
+      "image": "",
+      "sourceId": "x-firecrawl-dev",
+      "sourceName": "Firecrawl(@firecrawl_dev)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T16:49:05.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "57b91265f5e4fd15",
+      "title": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”",
+      "link": "https://x.com/op7418/status/2136139798985515126",
+      "summary": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？” Gone Scholarknighting@promptandearly Actually makes a lot of sense that AIs are into Chinese mythology, where the general principle is that anyone can become a guy if they try hard enough. A rock can be a guy. A fox. A flower. A snake. Earthly limits are made to be tr",
+      "image": "https://pbs.twimg.com/profile_images/1938710407981436928/s98AM7x7_200x200.jpg",
+      "sourceId": "x-op7418",
+      "sourceName": "歸藏(guizang.ai)(@op7418)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T16:39:50.000Z",
+      "keywords": [
+        "AI",
+        "GPT"
+      ]
+    },
+    {
+      "id": "649b25d295bd1ba7",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&w=1920&h=1080",
+      "sourceId": "cnbc-finance",
+      "sourceName": "CNBC Finance",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T16:34:28.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e2a11ea74652c7f6",
+      "title": "Gerald has read every letter to Santa by hand for 312 years. He hasn't been home for Christmas since...",
+      "link": "https://x.com/llama_index/status/2136137385465278732",
+      "summary": "Gerald has read every letter to Santa by hand for 312 years. He hasn't been home for Christmas since 1714. We made him a little film. Fun fact: one of the letters is real, from a kid in 1909. Happy holidays from LlamaIndex! 🦙 Your browser does not support the video tag. 🔗 View on Twitter 💬1🔄2❤️7",
+      "image": "",
+      "sourceId": "x-llama-index",
+      "sourceName": "LlamaIndex(@llama_index)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T16:30:14.000Z",
+      "keywords": [
+        "AI",
+        "Llama"
+      ]
+    },
+    {
+      "id": "bebebe6b92ba2417",
+      "title": "3/ Try it in the 3D Playground or start building today: Docs: https://t.co/Y1t3LTgIbe Model: https:...",
+      "link": "https://x.com/OpenRouter/status/2136135104020029459",
+      "summary": "3/ Try it in the 3D Playground or start building today: Docs: openrouter.ai/docs/guides/ov… Model: openrouter.ai/tencent/hy-3d-… 💬0🔄0❤️4👀2015📊1 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-openrouterai",
+      "sourceName": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "category": "产品应用",
+      "publishedAt": "2026-12-24T16:21:10.000Z",
       "keywords": [
         "AI"
       ]
@@ -4438,548 +5046,6 @@
       "keywords": [
         "AI",
         "Gemini",
-        "Agent"
-      ]
-    },
-    {
-      "id": "ed3554d39425528a",
-      "title": "Quality gates for AI agents: block a release when evals fail",
-      "link": "https://pydantic.dev/articles/ai-agent-quality-gates",
-      "summary": "Article URL: https://pydantic.dev/articles/ai-agent-quality-gates Comments URL: https://news.ycombinator.com/item?id=51036190 Points: 1 # Comments: 0",
-      "image": "https://pydantic.dev/articles/ai-agent-quality-gates/og.png?v=597d20acd3",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T11:35:18.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "d259095bd86aa2f9",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 367 # Comments: 233",
-      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T11:33:09.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "57e71569e90e7a59",
-      "title": "You Can't Project-Manage Your Way to AI-Native",
-      "link": "https://blog.afoot.net/p/you-cant-project-manage-your-way",
-      "summary": "Article URL: https://blog.afoot.net/p/you-cant-project-manage-your-way Comments URL: https://news.ycombinator.com/item?id=51036145 Points: 3 # Comments: 0",
-      "image": "https://substackcdn.com/image/fetch/$s_!Zt6c!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb77d72c-d0c1-46d0-bde9-e145ca9fbc66_2880x1980.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T11:29:20.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f64d86b78b7555e7",
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that in",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T11:23:16.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "314539e48bed7125",
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-      "summary": "Article URL: https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b Comments URL: https://news.ycombinator.com/item?id=51036067 Points: 14 # Comments: 4",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T11:16:44.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "906106e789b63a29",
-      "title": "What 1,877 AI training listings pay by field",
-      "link": "https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay",
-      "summary": "Article URL: https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay Comments URL: https://news.ycombinator.com/item?id=51036035 Points: 1 # Comments: 0",
-      "image": "https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay/opengraph-image?fc5e3561e7f7ec94",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T11:11:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8d649628f1b89ed1",
-      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-      "link": "https://www.ifanr.com/1704413",
-      "summary": "龙虾的一生，AI 的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/qclawcover.jpg",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "lang": "zh",
-      "category": "产品应用",
-      "publishedAt": "2026-12-24T11:00:22.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ea0435ff4917cc0c",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-      "sourceId": "wired-ai",
-      "sourceName": "Wired AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "f3478768fd79a472",
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-      "sourceId": "wired-ai",
-      "sourceName": "Wired AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "59aa7564c36372f1",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "0aaf7d99fe50fe89",
-      "title": "协和医院产前诊断中心副主任：AI 让基因检测从以前的几周到只要 20 分钟。 20 分钟，您不会用的是豆包吧……",
-      "link": "https://x.com/geekbb/status/2136051556181213624",
-      "summary": "协和医院产前诊断中心副主任：AI 让基因检测从以前的几周到只要 20 分钟。 20 分钟，您不会用的是豆包吧…… 💬9🔄0❤️3👀3345📊8 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/HaTG8Q5a0AANW4d.jpg?name=orig",
-      "sourceId": "x-geekbb",
-      "sourceName": "Geek(@geekbb)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T10:49:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "cad9910e3fcf7729",
-      "title": "让 Codex 推代码、写接口文档，真用了 2 亿 Token？",
-      "link": "https://juejin.cn/post/7722698241351893033",
-      "summary": "平时我们在使用 Codex 的时候，可能只需要输入一段简单的需求，它就可以自动完成项目分析、代码修改、命令执行以及测试验证。那么，在整个任务的执行过程中，Codex 究竟调用了多少次大模型？每次调用消",
-      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3e49719e1175410dacdc89c16ff9205d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgZmFuc3R1Y2s=:q75.awebp?rk3s=f64ab15b&x-expires=1798713825&x-signature=uppcPB1nJxa2hI%2F8243BmtStqUc%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T10:43:45.000Z",
-      "keywords": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "283236bde7d489c7",
-      "title": "前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿",
-      "link": "https://www.tmtpost.com/8251986.html",
-      "summary": "再募七亿押注机器人",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/01ba2e113477f4e88328fcadfdeb843e_1798108075.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T10:27:52.000Z",
-      "keywords": [
-        "机器人"
-      ]
-    },
-    {
-      "id": "ac611ebb59b8ca46",
-      "title": "AI-Agent安全与信任工程导论",
-      "link": "https://juejin.cn/post/7722742431653838874",
-      "summary": "本文是一份面向初学者、工程师与研究者的 AI Agent 安全与信任工程体系化导论。它不推销任何单一方案，而是回答一个更基础的问题：当软件从\"人下指令、程序执行\"变成\"模型自己规划、自己调用真实工具\"",
-      "image": "",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T10:19:12.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "2dd57aa7a91e4e0c",
-      "title": "面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad",
-      "link": "https://www.tmtpost.com/8251632.html",
-      "summary": "Skydive偏向桌面视觉且难以进行语音交互，GPT-Live属于纯前端透传并高度依赖后端，MiniCPM-o 5.5希望把两条路线合二为一，并搬进端侧设备。",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/c022a9133b1a55a1eff80f44dd8a7bf4_1798107329.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T10:15:26.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "2a4b5ad08dd635b1",
-      "title": "一个超简单，但生成视频效果特别好的提示词，AJ 安利我的。 --- 你在 Renoise 里面调用mcp 制作一只作品精良的kling4.5作品，让全世界惊叹。 1. 你做的这个领域，世界上最好的是...",
-      "link": "https://x.com/vista8/status/2136042536112435357",
-      "summary": "一个超简单，但生成视频效果特别好的提示词，AJ 安利我的。 --- 你在 Renoise 里面调用mcp 制作一只作品精良的kling4.5作品，让全世界惊叹。 1. 你做的这个领域，世界上最好的是什么？ 2. 我们跟他们有什么不同？ 3. 基于前面两个点，我们应该怎么做？ --- Renoise 是 @leon2mcp 他们家的视频生成 Agent。 也可以换成 即梦或其他 MCP 或 CLI，应该都行。 💬42🔄6❤️41👀6901📊52 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-vista8",
-      "sourceName": "向阳乔木(@vista8)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T10:13:21.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "fc9eef406e4973ee",
-      "title": "团队用上 AI 半年，加班时长没降反升！",
-      "link": "https://juejin.cn/post/7722742431653740570",
-      "summary": "通过考勤、需求、代码提交等数据对比，展示团队接入AI后交付量增长58%，但加班、评审时长与返工率同步上升，指出效率提升被排期压缩和需求扩张吞噬，需靠管理分配产能。",
-      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3e20889439e545029d41caae78d1e783~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgRXJwYW5PbWVy:q75.awebp?rk3s=f64ab15b&x-expires=1798711209&x-signature=Fb3LuTzu8c1qcz8cLUdh3k036eo%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T10:00:09.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9d411ad1b53afa72",
-      "title": "赛力斯把造车的技术，用在了机器狗身上",
-      "link": "https://www.tmtpost.com/8252030.html",
-      "summary": "赛力斯将汽车产业积累的技术与制造能力延伸至机器人领域，但造得出来与卖得出去，仍是两门不同的生意。",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/2298aa74d680c9c648cb7143c7e180d8_1798105221.webp",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:56:00.000Z",
-      "keywords": [
-        "机器人"
-      ]
-    },
-    {
-      "id": "7c6f047990724df3",
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how s",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:55:58.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "af9f8bd042077f1d",
-      "title": "Meta 跑了 1097 个实验，换来 0.23%：智能体做增长卡在哪",
-      "link": "https://www.tmtpost.com/8246912.html",
-      "summary": "实验跑得越多，增长越快，这句话到了智能体手里，得换个说法。用户就那么多，要比的是谁把这点人给了对的实验。1097 个实验换来 0.23%，下一千个该测什么，智能体自己大概也答不上来。",
-      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/r2thrhrgr3.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:54:00.000Z",
-      "keywords": [
-        "智能体"
-      ]
-    },
-    {
-      "id": "4abd7a15a7cc134e",
-      "title": "又一家AI独角兽，倒下了",
-      "link": "https://www.tmtpost.com/8250919.html",
-      "summary": "五年未盈利，即是原罪。",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/76a71a08c6333073b407c813372322f6_1798105171.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:52:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "7250fe0ac9e4896f",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "link": "https://www.qbitai.com/2026/12/519324.html",
-      "summary": "亮出中国版“AI联合科学家”",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/2ae0b184ab460ea80aa209ccbcbc07bb.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:46:28.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bc93a35380d49834",
-      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-      "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, ",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:45:30.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "a1a1a80dd3f1d29d",
-      "title": "不靠人工手写底层：我用多 Agent 硬件在环闭环在昇腾 910B4 实测双流 PDL 75/75 反杀单核原生 MIX",
-      "link": "https://juejin.cn/post/7722692404391198771",
-      "summary": "省流先看核心结论 以下全部数据基于 华为昇腾 910B4 实卡（20 AIC + 40 AIV / CANN 9.2.1 / PyTorch 2.9.0 / torch_npu 2.9.0 / NPU",
-      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ba6941b97e2e4251a544ceaec681ec6e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6IqL5ZyGYWk=:q75.awebp?rk3s=f64ab15b&x-expires=1798708452&x-signature=osGQN6gUZFnet%2FkomZTFKNVanks%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T09:14:12.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "3f0b6bcdb610abfa",
-      "title": "我用纯 Java 21 写了个借鉴 Pi 双层循环的后端 AI Agent 运行时：Ja（OpenJa 开源）",
-      "link": "https://juejin.cn/post/7722708014939881522",
-      "summary": "Ja v0.3.3：纯 Java 21 后端 Agent 运行时，借鉴 Pi 双层循环，支持工具持久化、HITL、MCP 与 Spring Boot/Solon Starter。",
-      "image": "",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T09:13:35.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "d23df77e63c00054",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "link": "https://www.qbitai.com/2026/12/519301.html",
-      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3809b549c228adc3ac8cda13776b87ad.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T09:07:01.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "4062c616888f7b5a",
-      "title": "Google ADK Java 从入门到实战：开发时间助手和订单查询助手",
-      "link": "https://juejin.cn/post/7722669645438205986",
-      "summary": "从城市时间查询到订单查询，用 Google ADK 和 Java 17 搭建两个智能体。文中提供千问与 Gemini 配置、免密钥演示、工具调用排查步骤和完整源码。",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/523c595849ae4f80a0d3a32f683d5167~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55m95bCP57qvMjAyNQ==:q75.awebp?rk3s=f64ab15b&x-expires=1798707927&x-signature=8otw7aUcZHbl%2FTW18pKtPpcW4MY%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T09:05:27.000Z",
-      "keywords": [
-        "Gemini",
-        "智能体"
-      ]
-    },
-    {
-      "id": "57130c04831a87df",
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The articl",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T08:50:06.000Z",
-      "keywords": [
-        "GPT"
-      ]
-    },
-    {
-      "id": "aabb8b5ff03b3a10",
-      "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
-      "link": "https://juejin.cn/post/7722687608858116134",
-      "summary": "把本机的 Coding Agent 接进飞书、微信、钉钉等 IM，用 OpenViking 当长期记忆底座：群聊里直接派活，多个 Worker 后台并发，跨端、换模型都不断片。七个真实场景 + 内部一个月的效果数据。",
-      "image": "https://ospo-website.tos-cn-beijing.volces.com/blog/20261222/02.png",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T08:32:14.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "6b62f762e3b5e445",
-      "title": "奥尔特曼称AI已质变",
-      "link": "https://www.douyin.com/video/7722784687264910643",
-      "summary": "抖音 AI 技术热门视频 · 作者 财研网AI · 热度 799.4万 · 点赞 896 · 评论 136 · 收藏 133 · 分享 56 · 时长 00:12 · OpenAI CEO奥尔特曼紧急发声 AI已出现质的变化，“在一些重要方面比人更聪明” #AI #科技 #人工智能 #OpenAI",
-      "image": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/af5c028727130d0cd02fb05b11f33cc5~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_HOTSEARCH_VIDEO_LIST&sc=cover&se=false&x-expires=2113480800&x-signature=A2PG7LMnMxYqJnjIXnkPeTPaEdk%3D",
-      "sourceId": "douyin-hot",
-      "sourceName": "抖音 AI 技术热门视频",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T08:28:00.000Z",
-      "keywords": [
-        "AI",
-        "人工智能",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "77351a4ba2f81e36",
-      "title": "vLLM Day 0 support for Hy4.1 flash. 🥳",
-      "link": "https://x.com/TencentHunyuan/status/2136013556261015944",
-      "summary": "vLLM Day 0 support for Hy4.1 flash. 🥳 vLLM@vllm_project 🎉 Day-0 support for @TencentHunyuan’s Hy4.1 flash in vLLM! Tencent brought the WorkBuddy harness into the RL loop. Hy4.1 flash is better at editing slides and spreadsheets. On OSWorld 2.1, Tencent reports 74.9% task success, up 6.8 percentage",
-      "image": "https://pbs.twimg.com/profile_images/1774187681746182144/N_5NJ8B1_200x200.jpg",
-      "sourceId": "x-txhunyuan",
-      "sourceName": "Hunyuan(@TXhunyuan)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-24T08:18:11.000Z",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "b158e882362a55b0",
-      "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
-      "link": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html",
-      "summary": "Article URL: https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html Comments URL: https://news.ycombinator.com/item?id=51034699 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:57:55.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "fbaaaab5cbe5b643",
-      "title": "Tracebit's Context Bombs derail offensive AI",
-      "link": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers",
-      "summary": "Article URL: https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers Comments URL: https://news.ycombinator.com/item?id=51034676 Points: 1 # Comments: 0",
-      "image": "https://tracebit.com/assets/social/528292e403d8-context-bombs-misdirection-hero-528292e403d8.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:53:25.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "83de79c271563e54",
-      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-      "link": "https://martinfowler.com/fragments/2026-12-21.html",
-      "summary": "Article URL: https://martinfowler.com/fragments/2026-12-21.html Comments URL: https://news.ycombinator.com/item?id=51034665 Points: 1 # Comments: 0",
-      "image": "https://martinfowler.com/fragments/fragments-thumb.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:52:25.000Z",
-      "keywords": [
-        "AI",
-        "Agent",
-        "RAG"
-      ]
-    },
-    {
-      "id": "b1fdf5f137308a42",
-      "title": "Show HN: Share Your AI Projects",
-      "link": "https://megachef.ai/",
-      "summary": "A simple site for showcasing AI projects in a richer format than just a screenshot and some description. I'd love to see what you've made – you can just give your agent the prepared instructions and it takes care of the asset creation. Comments URL: https://news.ycombinator.com/item?id=51034664 Poin",
-      "image": "https://megachef.ai/media/MKD3aPEOWN/U9EiastYzt/l.webp",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:52:21.000Z",
-      "keywords": [
-        "AI",
         "Agent"
       ]
     }
