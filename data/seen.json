@@ -2780,7 +2780,10 @@
     "569b1ed068a1cbb4",
     "02d88e908512972d",
     "7b8e453422d2e806",
-    "8aeb564d494a5a3c"
+    "8aeb564d494a5a3c",
+    "0da3818c0a13d27b",
+    "5094db35ffaaa7de",
+    "3c11a81ec9eeb42c"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3398,9 +3401,12 @@
     "569b1ed068a1cbb4": "2026-12-24T14:50:05.598Z",
     "02d88e908512972d": "2026-12-24T14:50:05.598Z",
     "7b8e453422d2e806": "2026-12-24T14:50:05.598Z",
-    "8aeb564d494a5a3c": "2026-12-24T14:50:05.598Z"
+    "8aeb564d494a5a3c": "2026-12-24T14:50:05.598Z",
+    "0da3818c0a13d27b": "2026-12-24T14:54:51.059Z",
+    "5094db35ffaaa7de": "2026-12-24T14:54:51.059Z",
+    "3c11a81ec9eeb42c": "2026-12-24T14:54:51.059Z"
   },
-  "lastRunAt": "2026-12-24T14:50:05.598Z",
+  "lastRunAt": "2026-12-24T14:54:51.059Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
     {
@@ -3474,6 +3480,36 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T16:04:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "0da3818c0a13d27b",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "summary": "Article URL: https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers Comments URL: https://news.ycombinator.com/item?id=51038338 Points: 1 # Comments: 0",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3601x2026+0+788/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F20%2F8a%2Ff6200155418c9a51a8fe67941afd%2Frcywumxptj2gnqlot3dt-cover-nature.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:50:21.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5094db35ffaaa7de",
+      "title": "\"Be a Grothendieck \"–On AI and Mathematics",
+      "link": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
+      "summary": "Article URL: https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/ Comments URL: https://news.ycombinator.com/item?id=51038249 Points: 1 # Comments: 0",
+      "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:41:45.000Z",
       "keywords": [
         "AI"
       ]
@@ -3686,6 +3722,23 @@
       "category": "技术前沿",
       "publishedAt": "2026-12-24T13:59:18.000Z",
       "keywords": [
+        "Claude",
+        "Agent"
+      ]
+    },
+    {
+      "id": "3c11a81ec9eeb42c",
+      "title": "Claude Code 的创建者 Boris 这条长贴真的是太多 agent 技巧了啊，够写多少篇长文了都。 * 几乎所有工作都在 cloud agents 上，没有本地的的了 * 全部开启 Aut...",
+      "link": "https://x.com/vikingmute/status/2136097726538588574",
+      "summary": "Claude Code 的创建者 Boris 这条长贴真的是太多 agent 技巧了啊，够写多少篇长文了都。 * 几乎所有工作都在 cloud agents 上，没有本地的的了 * 全部开启 Auto Mode * 最重要的是让 agent 学会怎样 verify（测试最重要，这是多少个大牛的观点了） * 大量使用定时任务 * 不用太细的指令，宏观的就可以，因为大模型已经非常强大了 * 把常用工具和数据都给 Claude 数据越多越好，能给的都给 * review 和 stewarding 全都自动化 Boris Cherny@bcherny I created Claude Code in ",
+      "image": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_200x200.jpg",
+      "sourceId": "x-vikingmute",
+      "sourceName": "Viking(@vikingmute)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T13:52:39.000Z",
+      "keywords": [
+        "大模型",
         "Claude",
         "Agent"
       ]
@@ -4886,54 +4939,6 @@
         "AI",
         "OpenAI",
         "机器人"
-      ]
-    },
-    {
-      "id": "a0857326bcbecc2d",
-      "title": "2026 玩转本地大模型，看这一篇就够了！Ollama 从一键安装、人设定制到 Open WebUI 多人共享",
-      "link": "https://juejin.cn/post/7722430327533584399",
-      "summary": "朋友们，有没有过这样的时刻： 😩 想用 AI 处理点私密资料，又怕数据传到云端； 💸 API 按 token 计费，一不小心账单就爆了； 📴 没网的时候，AI 助手直接“罢工”。 解决这些问题的答案其",
-      "image": "",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T06:59:09.000Z",
-      "keywords": [
-        "AI",
-        "大模型",
-        "Llama"
-      ]
-    },
-    {
-      "id": "33f5982bb9e4ef9d",
-      "title": "这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的精简，他的提示词： > Make an explanatory video with...",
-      "link": "https://x.com/dotey/status/2135993548679827766",
-      "summary": "这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的精简，他的提示词： > Make an explanatory video with audio narration explaining how the architecture of this repo works. Aim for 15 seconds or so. Boris Cherny@bcherny 11/ I love asking Claude for explanatory videos and artifacts When I work in new codeba",
-      "image": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_200x200.jpg",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:58:41.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "9899ecb99bfa89cb",
-      "title": "补充几个 2027 年 Coding Agent 的预测： 1. Cloud 会更加普及，越来越多的任务会放到云端跑，不需要总是把自己电脑开着 2. Coding Agent 会更加个人 agen...",
-      "link": "https://x.com/dotey/status/2135992934252093886",
-      "summary": "补充几个 2027 年 Coding Agent 的预测： 1. Cloud 会更加普及，越来越多的任务会放到云端跑，不需要总是把自己电脑开着 2. Coding Agent 会更加个人 agent 化，不再需要人工管理 Project 和 Session，人主要和几个 Bot 聊就可以发起和跟踪任务 3. 2026 年大家不需要 IDE，2027 年大家默认不再需要人工代码审查 你的预测是什么？ 宝玉@dotey x.com/i/article/2135… 🔗 View Quoted Tweet 💬8🔄1❤️5👀1844📊7 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_200x200.jpeg",
-      "sourceId": "x-dotey",
-      "sourceName": "宝玉(@dotey)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:56:15.000Z",
-      "keywords": [
-        "Agent"
       ]
     }
   ]
