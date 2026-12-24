@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-24T01:04:00.292Z",
+  "generatedAt": "2026-12-24T08:09:02.541Z",
   "source": "rule",
   "model": null,
   "scope": "rolling",
   "windowHours": 24,
-  "total": 174,
-  "summary": "过去 24 小时，AI 领域的主要动态包括：美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型——模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数；物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代——TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度；【钛晨报】事关服务业提质扩能，两部门最新部署；美“星舰”首次在同一任务中实现助推器及飞船回收。",
+  "total": 192,
+  "summary": "过去 24 小时，AI 领域的主要动态包括：美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型——模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数；物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代——TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度；凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务——在斯坦福大学举行的NEX-T演示活动上，这家总部位于新加坡、纳斯达克上市公司的工程师向投资者。",
   "topics": [
     {
       "name": "Agent",
-      "count": 53
+      "count": 69
     },
     {
       "name": "OpenAI",
-      "count": 25
+      "count": 28
     },
     {
       "name": "Claude",
-      "count": 23
+      "count": 24
     },
     {
-      "name": "安全",
-      "count": 17
+      "name": "AI 编程",
+      "count": 19
     }
   ]
 }
