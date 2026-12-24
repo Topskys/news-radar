@@ -23,7 +23,7 @@ function FeaturedThumb({ item }: { item: NewsItem }) {
       />
       {isVideoItem(item) && (
         <span
-          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100"
           aria-hidden="true"
         >
           <span className="flex size-5 items-center justify-center rounded-full bg-black/60 text-white shadow-sm ring-1 ring-white/20">

@@ -24,10 +24,12 @@ function NewsCover({
   item,
   priority,
   horizontal = false,
+  onOpen,
 }: {
   item: NewsItem;
   priority?: boolean;
   horizontal?: boolean;
+  onOpen?: (item: NewsItem) => void;
 }) {
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
@@ -41,8 +43,13 @@ function NewsCover({
   if (failed) return null;
 
   return (
-    <div
-      className={`relative shrink-0 overflow-hidden bg-fd-secondary ${
+    <a
+      href={item.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={() => onOpen?.(item)}
+      title={item.title}
+      className={`relative block shrink-0 overflow-hidden bg-fd-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-fd-primary/50 ${
         horizontal
           ? 'aspect-video w-full sm:aspect-auto sm:h-auto sm:min-h-56 sm:w-2/5'
           : 'aspect-video w-full'
@@ -68,7 +75,7 @@ function NewsCover({
       />
       {video && (
         <span
-          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100"
           aria-hidden="true"
         >
           <span className="flex size-11 items-center justify-center rounded-full bg-black/55 text-white shadow-lg ring-1 ring-white/25 backdrop-blur-sm transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-110">
@@ -78,7 +85,7 @@ function NewsCover({
           </span>
         </span>
       )}
-    </div>
+    </a>
   );
 }
 
@@ -119,7 +126,7 @@ export function NewsCard({
         horizontal ? 'sm:flex-row' : ''
       }`}
     >
-      <NewsCover item={item} priority={priority} horizontal={horizontal} />
+      <NewsCover item={item} priority={priority} horizontal={horizontal} onOpen={onOpen} />
       <div
         className={`min-w-0 flex-1 ${horizontal ? 'p-4 sm:p-6' : hasImage ? 'p-4 sm:p-5' : 'p-4'}`}
       >
