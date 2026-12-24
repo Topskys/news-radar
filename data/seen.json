@@ -2775,7 +2775,8 @@
     "9c7a0255ee6b6496",
     "8e00c8ab29ab30e2",
     "ee43add9cfca1a4d",
-    "121a946bc07936b6"
+    "121a946bc07936b6",
+    "cb03368dadc2acf7"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3388,9 +3389,10 @@
     "8e00c8ab29ab30e2": "2026-12-24T14:27:22.712Z",
     "ee43add9cfca1a4d": "2026-12-24T14:27:22.712Z",
     "121a946bc07936b6": "2026-12-24T14:27:22.712Z",
-    "08814cdcdf6ec287": "2026-12-22T17:41:14.000Z"
+    "08814cdcdf6ec287": "2026-12-22T17:41:14.000Z",
+    "cb03368dadc2acf7": "2026-12-24T14:40:54.044Z"
   },
-  "lastRunAt": "2026-12-24T14:27:22.712Z",
+  "lastRunAt": "2026-12-24T14:40:54.044Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
     {
@@ -3539,6 +3541,21 @@
       "lang": "en",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T14:26:02.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "cb03368dadc2acf7",
+      "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
+      "link": "https://www.tmtpost.com/8250297.html",
+      "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/49e50bf043c1cbea1567cd86de4f097d_1798122296.jpg",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T14:24:53.000Z",
       "keywords": [
         "AI"
       ]
@@ -4912,21 +4929,6 @@
       "keywords": [
         "Gemini",
         "Agent"
-      ]
-    },
-    {
-      "id": "b7a683f6df0263dc",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "link": "https://www.qbitai.com/2026/12/519214.html",
-      "summary": "",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a3c983bfc1c8c9ebdaf977fb6c2ce8f7.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:45:06.000Z",
-      "keywords": [
-        "Gemini"
       ]
     }
   ]
