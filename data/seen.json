@@ -2799,7 +2799,12 @@
     "a91b316392de85ea",
     "1c18aed9ac40c521",
     "232692f16c41940e",
-    "8b8bec5698b1596a"
+    "8b8bec5698b1596a",
+    "221d5fba85d45453",
+    "4b9adb5d20994e7c",
+    "d2d3b7129bf97ec3",
+    "e35c0fda583e0287",
+    "83dce5e65e7c59a6"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3436,9 +3441,14 @@
     "a91b316392de85ea": "2026-12-24T15:58:14.321Z",
     "1c18aed9ac40c521": "2026-12-24T15:58:14.321Z",
     "232692f16c41940e": "2026-12-24T15:58:14.321Z",
-    "8b8bec5698b1596a": "2026-12-24T15:58:14.321Z"
+    "8b8bec5698b1596a": "2026-12-24T15:58:14.321Z",
+    "221d5fba85d45453": "2026-12-24T16:02:22.314Z",
+    "4b9adb5d20994e7c": "2026-12-24T16:02:22.314Z",
+    "d2d3b7129bf97ec3": "2026-12-24T16:02:22.314Z",
+    "e35c0fda583e0287": "2026-12-24T16:02:22.314Z",
+    "83dce5e65e7c59a6": "2026-12-24T16:02:22.314Z"
   },
-  "lastRunAt": "2026-12-24T15:58:14.321Z",
+  "lastRunAt": "2026-12-24T16:02:22.314Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
     {
@@ -3512,6 +3522,66 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-24T16:04:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "221d5fba85d45453",
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "lang": "en",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "4b9adb5d20994e7c",
+      "title": "Show HN: Token Gobbler, the arcade game where you're an AI",
+      "link": "https://tokengobbler.vercel.app/",
+      "summary": "I made a casual game where you're an AI eating tokens. You fly through training, data centers, cyberattacks and deployment. Your goal is to reach the Singularity. It's fun and a little satirical. Plus, there's a Holiday Special. Controls are simple, just flying up and down while you collect tokens a",
+      "image": "https://tokengobbler.vercel.app/og.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:59:05.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d2d3b7129bf97ec3",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "link": "https://news.ycombinator.com/item?id=51039208",
+      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the har",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:58:39.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "e35c0fda583e0287",
+      "title": "PowerRank: Powerful People, Scored by AI",
+      "link": "https://powerrank.ai/",
+      "summary": "Article URL: https://powerrank.ai/ Comments URL: https://news.ycombinator.com/item?id=51039196 Points: 1 # Comments: 0",
+      "image": "https://powerrank.ai/og-image.png",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T15:57:52.000Z",
       "keywords": [
         "AI"
       ]
@@ -3665,6 +3735,21 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2026-12-24T15:18:54.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "83dce5e65e7c59a6",
+      "title": "Adding a new column to a 𝟯𝟬 𝗚𝗕 𝗟𝗮𝗻𝗰𝗲 𝘁𝗮𝗯𝗹𝗲 wrote only ~𝟱 𝗠𝗕 𝗼𝗳 𝗻𝗲𝘄 𝗱𝗮𝘁𝗮. B...",
+      "link": "https://x.com/milvusio/status/2136118451936919761",
+      "summary": "Adding a new column to a 𝟯𝟬 𝗚𝗕 𝗟𝗮𝗻𝗰𝗲 𝘁𝗮𝗯𝗹𝗲 wrote only ~𝟱 𝗠𝗕 𝗼𝗳 𝗻𝗲𝘄 𝗱𝗮𝘁𝗮. But what happens to the search indexes? In this clip from our recent webinar, 𝗦𝗵𝗲𝗿𝗶𝗳 𝗟𝗼𝘂𝗶𝘀, Solutions Architect at Zilliz, explains how 𝗶𝗻𝗰𝗿𝗲𝗺𝗲𝗻𝘁𝗮𝗹 𝗿𝗲𝗳𝗿𝗲𝘀𝗵 works in Zilliz ",
+      "image": "",
+      "sourceId": "x-milvusio",
+      "sourceName": "Milvus(@milvusio)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-24T15:15:00.000Z",
       "keywords": [
         "AI"
       ]
@@ -4896,82 +4981,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "ee8b1c5bd7a18200",
-      "title": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-      "link": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-      "summary": "Article URL: https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/ Comments URL: https://news.ycombinator.com/item?id=51034657 Points: 1 # Comments: 0",
-      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/02_General_Category_1505x922.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T07:51:25.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "7f652a386dafa1f2",
-      "title": "Claude Code之父：人类想点子的速度赶不上AI了",
-      "link": "https://www.tmtpost.com/8251731.html",
-      "summary": "说好的解放双手，怎么连脑子都快不够用了？",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/12b6e48a8db2e955091aa94f2a8cad41_1798097950.jpg",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:50:00.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "5a7efe875e3f9210",
-      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-      "link": "https://www.ifanr.com/1704327",
-      "summary": "AI 越无所不能，越应该成全人的自由自在。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-9.jpg",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "lang": "zh",
-      "category": "产品应用",
-      "publishedAt": "2026-12-24T07:49:27.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8d24153a34f4b40a",
-      "title": "凭借低成本、“闪电速度”的推理服务，比特小鹿拓展AI基础设施业务",
-      "link": "https://www.tmtpost.com/8249690.html",
-      "summary": "在斯坦福大学举行的NEX-T演示活动上，这家总部位于新加坡、纳斯达克上市公司的工程师向投资者、企业家和科研人员展示了如何利用公司平台将一句文本提示词转化为游戏。随着全球AI基础设施需求不断增长，比特小鹿正以价格亲民的算力和便捷易用的推理服务吸引越来越多的用户。",
-      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/2t35y46ejyt3.png",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:44:09.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "e287f8f9762fcc54",
-      "title": "Claude Code之父自曝已告别命令行",
-      "link": "https://www.qbitai.com/2026/12/519147.html",
-      "summary": "95%任务在云端运行",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-17.jpg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T07:39:15.000Z",
-      "keywords": [
-        "Claude"
       ]
     }
   ]
