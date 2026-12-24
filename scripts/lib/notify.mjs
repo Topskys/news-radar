@@ -2,6 +2,7 @@ import nodemailer from 'nodemailer';
 import { summarizeEmailSummaries } from './email-summary.mjs';
 
 export const EMAIL_BRAND = 'News Radar Daily';
+const EMAIL_SITE_URL = 'https://topskys.github.io/news-radar/';
 const EMAIL_LOGO_URL = 'https://topskys.github.io/news-radar/icon.svg';
 
 /** 转义 Telegram HTML / 邮件 HTML 中的用户可控内容。 */
@@ -44,13 +45,13 @@ function buildPlainList(items) {
     .join('\n\n');
 }
 
-export function buildEmailHtml({ items, summaries = [], today = formatToday() }) {
+export function buildEmailHtml({ items, summaries = [] }) {
   const listHtml = items
     .map((item, index) => {
       const summary = summaries[index] ?? item.summary ?? '';
       return `
         <li style="margin-bottom:16px">
-          <strong>${index + 1}. <a href="${escapeHtml(item.link)}" style="color:#2563eb">${escapeHtml(item.title)}</a></strong>
+          <strong><a href="${escapeHtml(item.link)}" style="color:#2563eb">${escapeHtml(item.title)}</a></strong>
           <div style="color:#6b7280;font-size:12px;margin-top:4px">
             ${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}
           </div>
@@ -63,14 +64,14 @@ export function buildEmailHtml({ items, summaries = [], today = formatToday() })
       <table role="presentation" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-bottom:18px">
         <tr>
           <td style="vertical-align:middle;padding-right:10px">
-            <img src="${EMAIL_LOGO_URL}" width="30" height="30" alt="News Radar" style="display:block;border:0;width:30px;height:30px">
+            <a href="${EMAIL_SITE_URL}" target="_blank" rel="noopener noreferrer" style="text-decoration:none"><img src="${EMAIL_LOGO_URL}" width="30" height="30" alt="News Radar" style="display:block;border:0;width:30px;height:30px"></a>
           </td>
           <td style="vertical-align:middle">
-            <h1 style="margin:0;font-size:22px;line-height:1.3;color:#111827">${escapeHtml(EMAIL_BRAND)} · ${escapeHtml(today)}</h1>
+            <h1 style="margin:0;font-size:22px;line-height:1.3;color:#111827;font-weight:700"><a href="${EMAIL_SITE_URL}" target="_blank" rel="noopener noreferrer" style="color:#111827;text-decoration:none;font-weight:700">${escapeHtml(EMAIL_BRAND)}</a></h1>
           </td>
         </tr>
       </table>
-      <ol style="padding-left:20px">${listHtml}</ol>
+      <ol style="padding-left:22px;margin:0">${listHtml}</ol>
       <p style="color:#9ca3af;font-size:12px">由 news-radar 自动生成 · 仅推送本次新增内容</p>
     </div>`;
 }
@@ -143,8 +144,12 @@ export async function sendEmail(items, env, limit = 10) {
 
   const today = formatToday();
   const subject = buildEmailSubject(today);
+  const fromAddress = String(env.MAIL_FROM || env.SMTP_USER).trim();
+  const from = /<[^>]+>/.test(fromAddress)
+    ? fromAddress
+    : { name: EMAIL_BRAND, address: fromAddress };
   await transporter.sendMail({
-    from: env.MAIL_FROM || env.SMTP_USER,
+    from,
     to: env.MAIL_TO || env.SMTP_USER,
     subject,
     text: buildPlainList(selected),
