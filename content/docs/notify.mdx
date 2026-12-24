@@ -41,6 +41,16 @@ description: 如何配置 Telegram Bot 与邮件推送渠道
 | `OPENROUTER_API_KEY` | OpenRouter API Key（优先使用其免费模型）                  |
 | `NVIDIA_API_KEY`     | NVIDIA API Key（OpenRouter 未配置或失败时的备用免费模型） |
 
+## 测试邮件
+
+不需要等到每日推送时间，可以在 Actions 页面手动运行 `Aggregate AI News` 时勾选 `test_email`，或使用命令行：
+
+```bash
+gh workflow run "Aggregate AI News" --ref main -f test_email=true
+```
+
+该模式会立即向 `MAIL_TO` 发送当前待推送队列中最新 10 条资讯，并正常走动态免费模型摘要流程，但**不会修改**待推送队列、`lastPushAt` 和下次定时推送时间。运行日志中可以看到摘要模型与发送结果。
+
 ## 本地测试
 
 把上述变量写入 `.env.local`（该文件已被 Git 忽略）：

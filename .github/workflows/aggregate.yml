@@ -5,6 +5,12 @@ on:
     # 每小时执行一次（UTC）
     - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: '仅发送测试邮件（不修改推送队列和上次推送时间）'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -53,6 +59,7 @@ jobs:
           MAIL_FROM: ${{ secrets.MAIL_FROM || secrets.MAIL_FRPM }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          TEST_EMAIL: ${{ github.event.inputs.test_email || 'false' }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
 
       - name: Build static site

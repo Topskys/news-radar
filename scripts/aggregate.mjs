@@ -5,7 +5,7 @@ import { enrichCoverImages } from './lib/cover.mjs';
 import { processFeeds } from './lib/process.mjs';
 import { enrichArticleSummaries } from './lib/summary.mjs';
 import { readState, writeState } from './lib/state.mjs';
-import { notifyAll } from './lib/notify.mjs';
+import { notifyAll, sendEmail } from './lib/notify.mjs';
 import { buildDigest } from './lib/digest.mjs';
 
 const ROOT = process.cwd();
@@ -112,6 +112,7 @@ async function main() {
   // 汇总推送：新增条目先进入待推送队列，达到推送间隔后一次性发送最新 pushLimit 条
   const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 1440);
   const pushLimit = Number(config.pushLimit) || 10;
+  const testEmailOnly = process.env.TEST_EMAIL === 'true';
   const pendingById = new Map();
   for (const item of [...state.pending, ...newItems]) pendingById.set(item.id, item);
   const pending = [...pendingById.values()]
@@ -120,10 +121,11 @@ async function main() {
 
   const lastPushMs = state.lastPushAt ? Date.parse(state.lastPushAt) : Number.NaN;
   const digestDue =
-    state.firstRun ||
-    Number.isNaN(lastPushMs) ||
-    startedAt.getTime() - lastPushMs >= pushIntervalMinutes * 60_000;
-  const toPush = state.firstRun || !digestDue ? [] : pending.slice(0, pushLimit);
+    !testEmailOnly &&
+    (state.firstRun ||
+      Number.isNaN(lastPushMs) ||
+      startedAt.getTime() - lastPushMs >= pushIntervalMinutes * 60_000);
+  const toPush = testEmailOnly || state.firstRun || !digestDue ? [] : pending.slice(0, pushLimit);
   const pendingRemaining =
     state.firstRun || digestDue ? Math.max(0, pending.length - toPush.length) : pending.length;
 
@@ -191,7 +193,15 @@ async function main() {
   let lastPushAt = state.lastPushAt;
   let notifications;
 
-  if (state.firstRun) {
+  if (testEmailOnly) {
+    const testItems = pending.slice(0, pushLimit);
+    notifications =
+      testItems.length > 0
+        ? [await sendEmail(testItems, process.env, pushLimit)]
+        : [{ channel: 'email', status: 'empty' }];
+    pendingAfterPush = pending;
+    lastPushAt = state.lastPushAt;
+  } else if (state.firstRun) {
     notifications = [{ channel: 'all', status: 'skipped (first run)' }];
     pendingAfterPush = [];
     lastPushAt = startedAt.toISOString();
