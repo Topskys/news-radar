@@ -14,6 +14,8 @@ export type DailyDigest = {
 };
 
 export const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
+/** 抖音 AI 技术视频允许参与今日摘要；B 站热词只作热搜展示。 */
+const DIGEST_EXCLUDED_SOURCE_IDS = new Set(['bilibili-hot']);
 
 const HEADLINE_COUNT = 1;
 const FEATURED_COUNT = 6;
@@ -433,6 +435,17 @@ function digestTitleOverlap(sentence: string, title: string) {
   return total > 0 ? hits / total : 0;
 }
 
+function cleanDouyinSummary(summary: string) {
+  const raw = String(summary ?? '');
+  const parts = raw.split(' · ');
+  if (parts.length <= 1) return raw.trim();
+  const contentIndex = parts.findIndex(
+    (part, index) =>
+      index > 0 && !/^(?:作者|热度|点赞|评论|收藏|分享|时长)(?:\s|$)/u.test(part.trim()),
+  );
+  return contentIndex >= 0 ? parts.slice(contentIndex).join(' · ').trim() : '';
+}
+
 function extractDigestGist(rawSummary: string, title: string) {
   const text = cleanDigestText(rawSummary);
   if (!text) return '';
@@ -471,7 +484,12 @@ function selectDigestStories(pool: NewsItem[]) {
     }))
     .filter(({ title }) => title.length >= 6)
     .map((entry) => {
-      const gist = extractDigestGist(entry.item.summary, entry.title);
+      const gist = extractDigestGist(
+        entry.item.sourceId === 'douyin-hot'
+          ? cleanDouyinSummary(entry.item.summary)
+          : entry.item.summary,
+        entry.title,
+      );
       let score = 0;
       if (PRIMARY_AND_EDITORIAL_SOURCES.has(entry.item.sourceId)) score += 40;
       if (EDITORIAL_SOURCE_IDS.has(entry.item.sourceId)) score += 6;
@@ -519,7 +537,7 @@ function selectDigestStories(pool: NewsItem[]) {
  * 纯规则推导、不依赖外部接口，数据更新后摘要自动同步。
  */
 export function buildDailyDigest(items: NewsItem[], now: number): DailyDigest {
-  const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
+  const candidates = items.filter((item) => !DIGEST_EXCLUDED_SOURCE_IDS.has(item.sourceId));
   const recent = candidates.filter((item) => {
     const timestamp = Date.parse(item.publishedAt);
     return Number.isFinite(timestamp) && now - timestamp <= DIGEST_WINDOW_HOURS * 3_600_000;

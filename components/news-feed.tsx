@@ -34,6 +34,11 @@ const LANG_OPTIONS = [
 const MOBILE_QUERY = '(max-width: 639px)';
 const DESKTOP_QUERY = '(min-width: 1024px)';
 
+function getFeedSourceRank(sourceId: string) {
+  if (sourceId === 'douyin-hot') return 0;
+  return HOT_SEARCH_SOURCE_IDS.has(sourceId) ? 2 : 1;
+}
+
 function subscribeColumnCount(callback: () => void) {
   const mobile = window.matchMedia(MOBILE_QUERY);
   const desktop = window.matchMedia(DESKTOP_QUERY);
@@ -347,12 +352,8 @@ export default function NewsFeed() {
       }
       return true;
     });
-    // 普通资讯优先，热搜条目置后；组内保持原有发布时间顺序（sort 稳定）。
-    return filtered.sort(
-      (a, b) =>
-        Number(HOT_SEARCH_SOURCE_IDS.has(a.sourceId)) -
-        Number(HOT_SEARCH_SOURCE_IDS.has(b.sourceId)),
-    );
+    // 抖音 AI 技术热门视频置顶，普通资讯随后，其他热搜词置后；组内保持原有发布时间顺序（sort 稳定）。
+    return filtered.sort((a, b) => getFeedSourceRank(a.sourceId) - getFeedSourceRank(b.sourceId));
   }, [
     data.items,
     curated,

@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { getCategoryDotClass } from '@/lib/category-color';
-import { formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
+import { formatRelativeTime, formatTime, isVideoItem, type NewsItem } from '@/lib/news-data';
 
 function FeaturedThumb({ item }: { item: NewsItem }) {
   const [failed, setFailed] = useState(false);
@@ -21,6 +21,18 @@ function FeaturedThumb({ item }: { item: NewsItem }) {
         className="h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-105"
         onError={() => setFailed(true)}
       />
+      {isVideoItem(item) && (
+        <span
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          aria-hidden="true"
+        >
+          <span className="flex size-5 items-center justify-center rounded-full bg-black/60 text-white shadow-sm ring-1 ring-white/20">
+            <svg viewBox="0 0 24 24" fill="currentColor" className="ml-0.5 size-3">
+              <path d="M8 5.5v13l10.5-6.5L8 5.5Z" />
+            </svg>
+          </span>
+        </span>
+      )}
     </span>
   );
 }

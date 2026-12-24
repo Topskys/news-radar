@@ -55,6 +55,14 @@ export function cleanSummary(value: string) {
   return value.replace(/点击查看原文\s*>?/g, '').trim();
 }
 
+/** 判断条目是否为视频内容：抖音技术视频或常见视频站点链接。 */
+export function isVideoItem(item: Pick<NewsItem, 'sourceId' | 'link'>) {
+  if (item.sourceId === 'douyin-hot') return true;
+  return /(?:douyin\.com|iesdouyin\.com)\/video\/|(?:youtube\.com\/watch|youtu\.be\/)|(?:bilibili\.com\/video\/)|(?:tiktok\.com\/)/i.test(
+    item.link,
+  );
+}
+
 export function formatTime(value: string) {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return '';

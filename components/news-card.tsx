@@ -2,7 +2,13 @@
 
 import { useState, type CSSProperties } from 'react';
 import { getCategoryDotClass } from '@/lib/category-color';
-import { cleanSummary, formatRelativeTime, formatTime, type NewsItem } from '@/lib/news-data';
+import {
+  cleanSummary,
+  formatRelativeTime,
+  formatTime,
+  isVideoItem,
+  type NewsItem,
+} from '@/lib/news-data';
 
 const HEART_BURST_PARTICLES: Array<{ x: string; y: string; className: string }> = [
   { x: '0px', y: '-14px', className: 'size-1.5 bg-amber-400' },
@@ -26,6 +32,7 @@ function NewsCover({
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const image = item.image?.trim();
+  const video = isVideoItem(item);
 
   // 没有封面时不再渲染大块占位，卡片改为紧凑文字卡。
   if (!image) return null;
@@ -59,6 +66,18 @@ function NewsCover({
         onLoad={() => setLoaded(true)}
         onError={() => setFailed(true)}
       />
+      {video && (
+        <span
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          aria-hidden="true"
+        >
+          <span className="flex size-11 items-center justify-center rounded-full bg-black/55 text-white shadow-lg ring-1 ring-white/25 backdrop-blur-sm transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-safe:group-hover:scale-110">
+            <svg viewBox="0 0 24 24" fill="currentColor" className="ml-0.5 size-5">
+              <path d="M8 5.5v13l10.5-6.5L8 5.5Z" />
+            </svg>
+          </span>
+        </span>
+      )}
     </div>
   );
 }

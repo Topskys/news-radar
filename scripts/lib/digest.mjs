@@ -1,4 +1,6 @@
 const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
+/** 抖音 AI 技术视频允许参与今日摘要；B 站热词仍只作热搜展示。 */
+const DIGEST_EXCLUDED_SOURCE_IDS = new Set(['bilibili-hot']);
 const DIGEST_WINDOW_HOURS = 24;
 const WEEKLY_WINDOW_HOURS = 24 * 7;
 const HOUR_MS = 3_600_000;
@@ -131,7 +133,7 @@ function resolveAddedAt(item, firstSeen, now) {
  * 若窗口内为空则退回最近资讯，保证摘要不为空。
  */
 export function buildRecentNewPool(items, { now = Date.now(), firstSeen } = {}) {
-  const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
+  const candidates = items.filter((item) => !DIGEST_EXCLUDED_SOURCE_IDS.has(item.sourceId));
   const recent = candidates.filter((item) => {
     const addedAt = resolveAddedAt(item, firstSeen, now);
     return Number.isFinite(addedAt) && now - addedAt <= DIGEST_WINDOW_HOURS * HOUR_MS;
@@ -198,6 +200,18 @@ function cleanTitle(value) {
     .replace(/\s+/g, ' ')
     .replace(/^[#\d.\-•\s]+/, '')
     .trim();
+}
+
+/** 去掉抖音视频摘要里的固定前缀和互动元数据，保留视频描述正文。 */
+function cleanDouyinSummary(summary) {
+  const raw = String(summary ?? '');
+  const parts = raw.split(' · ');
+  if (parts.length <= 1) return raw.trim();
+  const contentIndex = parts.findIndex(
+    (part, index) =>
+      index > 0 && !/^(?:作者|热度|点赞|评论|收藏|分享|时长)(?:\s|$)/u.test(part.trim()),
+  );
+  return contentIndex >= 0 ? parts.slice(contentIndex).join(' · ').trim() : '';
 }
 
 function isChineseText(value) {
@@ -319,7 +333,12 @@ function selectStories(pool, limit = 3) {
     .filter(({ title }) => title.length >= 6)
     .map((entry) => ({
       ...entry,
-      gist: extractGist(entry.item.summary, entry.title),
+      gist: extractGist(
+        entry.item.sourceId === 'douyin-hot'
+          ? cleanDouyinSummary(entry.item.summary)
+          : entry.item.summary,
+        entry.title,
+      ),
     }))
     .map((entry) => ({ ...entry, score: storyScore(entry) }))
     .sort((a, b) => {
@@ -543,8 +562,25 @@ function backfillWeeklyTopicCounts(names, items, now) {
   return resolved.sort((a, b) => b.count - a.count);
 }
 
+function buildTavilyQuery(items) {
+  const videos = (Array.isArray(items) ? items : [])
+    .filter((item) => item?.sourceId === 'douyin-hot')
+    .slice(0, 4);
+  if (videos.length === 0) return DIGEST_TAVILY_QUERY;
+  const clues = videos
+    .map((item) => {
+      const title = cleanTitle(item.title);
+      const desc = shorten(cleanDouyinSummary(item.summary), 30);
+      return desc ? `${title}（${desc}）` : title;
+    })
+    .filter(Boolean)
+    .join('；');
+  if (!clues) return DIGEST_TAVILY_QUERY;
+  return `${DIGEST_TAVILY_QUERY} 可参考以下本地抓取的抖音 AI 技术热门视频线索（若与今日 AI 主题相关可纳入摘要）：${clues}`;
+}
+
 /** 调用 Tavily Search API 获取同时包含今日摘要与本周热词的 answer（只发一次请求，不重试）。 */
-async function requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs }) {
+async function requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs, items }) {
   const doFetch = typeof fetchImpl === 'function' ? fetchImpl : globalThis.fetch;
   if (typeof doFetch !== 'function') throw new Error('fetch 不可用');
   const envTimeout = Number(env?.DIGEST_TAVILY_TIMEOUT_MS);
@@ -562,7 +598,7 @@ async function requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs }) {
       Authorization: `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-      query: DIGEST_TAVILY_QUERY,
+      query: buildTavilyQuery(items),
       topic: 'news',
       days: 7,
       search_depth: 'advanced',
@@ -604,7 +640,7 @@ export async function buildDigest(
   if (!apiKey) return rule;
 
   try {
-    const answer = await requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs });
+    const answer = await requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs, items });
     const parsed = parseTavilyAnswer(answer);
     if (!parsed) throw new Error('Tavily 返回内容无法解析');
 

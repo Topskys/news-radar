@@ -188,8 +188,9 @@ const DOUYIN_BOT_FALLBACK_UA =
 
 const DOUYIN_HOT_LIST_TIMEOUT_MS = 12000;
 const DOUYIN_DETAIL_TIMEOUT_MS = 15000;
-const DOUYIN_MAX_DETAIL_FETCHES = 10;
+const DOUYIN_MAX_DETAIL_FETCHES = 14;
 const DOUYIN_DETAIL_CONCURRENCY = 4;
+const DOUYIN_MAX_ITEMS = 10;
 
 /** 候选热词：AI 主题词，或抖音「科技/知识」类话题标签（6000）。 */
 const DOUYIN_AI_TOPIC =
@@ -647,7 +648,7 @@ async function fetchDouyinTechVideos(source, limit) {
   const ranked = [...collected.values()].sort(
     (a, b) => b.relevance - a.relevance || b.heatValue - a.heatValue || b.likesValue - a.likesValue,
   );
-  const maxItems = Math.min(15, Number(limit) > 0 ? Number(limit) : 30);
+  const maxItems = Math.min(DOUYIN_MAX_ITEMS, Number(limit) > 0 ? Number(limit) : 30);
   return ranked.slice(0, maxItems).map((entry) => entry.item);
 }
 
