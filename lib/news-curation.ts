@@ -5,6 +5,8 @@ export type DailyDigest = {
   total: number;
   summary: string;
   topics: Array<{ name: string; count: number }>;
+  /** 聚合脚本生成的近 7 天热词；旧版 digest.json 或前端兜底时可能缺省。 */
+  weeklyTopics?: Array<{ name: string; count: number }>;
   /** 聚合脚本生成：ai=模型生成，rule=规则摘要；前端兜底时缺省。 */
   source?: 'ai' | 'rule';
   model?: string | null;
@@ -530,6 +532,7 @@ export function buildDailyDigest(items: NewsItem[], now: number): DailyDigest {
       total: 0,
       summary: '暂时还没有可汇总的资讯，稍后再来看看。',
       topics: [],
+      weeklyTopics: buildWeeklyTopics(items, now),
     };
   }
 
@@ -568,5 +571,6 @@ export function buildDailyDigest(items: NewsItem[], now: number): DailyDigest {
     total: pool.length,
     summary,
     topics: topics.slice(0, 4),
+    weeklyTopics: buildWeeklyTopics(items, now),
   };
 }

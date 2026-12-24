@@ -1,7 +1,35 @@
 const HOT_SEARCH_SOURCE_IDS = new Set(['bilibili-hot', 'douyin-hot']);
 const DIGEST_WINDOW_HOURS = 24;
+const WEEKLY_WINDOW_HOURS = 24 * 7;
 const HOUR_MS = 3_600_000;
+const WEEK_MS = WEEKLY_WINDOW_HOURS * HOUR_MS;
 const MAX_SUMMARY_LENGTH = 360;
+const MIN_AI_SUMMARY_LENGTH = 20;
+const WEEKLY_TOPICS_LIMIT = 10;
+const MAX_WEEKLY_TOPIC_LENGTH = 20;
+const DEFAULT_TAVILY_TIMEOUT_MS = 30_000;
+const TAVILY_ENDPOINT = 'https://api.tavily.com/search';
+const DIGEST_TAVILY_QUERY =
+  '请使用简体中文，基于近 7 天（今日摘要聚焦过去 24 小时）的 AI 领域新闻，只输出以下固定结构，不要列表、Markdown 或额外解释：先输出今日摘要正文（不超过 300 字，一段话）；再单独一行输出「【本周热词】」，下一行输出 5-10 个本周 AI 领域热词，用中文顿号「、」分隔；不要编造，不要解释。';
+/** 优先参考中文 AI 科技媒体与重点一手来源，提升摘要质量与时效性。 */
+const DIGEST_DOMAINS = [
+  'qbitai.com',
+  'jiqizhixin.com',
+  '36kr.com',
+  'ifanr.com',
+  'infoq.cn',
+  'tmtpost.com',
+  'juejin.cn',
+  'techcrunch.com',
+  'theverge.com',
+  'openai.com',
+  'anthropic.com',
+  'deepmind.google',
+];
+const TAVILY_REJECTION_PATTERN =
+  /(?:sources?\s+(?:do not|don't|did not|don't seem)|insufficient information|无法(?:确认|确定|概括|判断|提供|回答)|证据不足|没有提供.*(?:信息|新闻)|现有(?:来源|材料).{0,12}(?:没有|未|无法)|未找到.{0,8}(?:相关|足够)|cannot (?:confirm|answer|provide)|not enough (?:information|evidence))/i;
+const WEEKLY_TOPIC_MARKER =
+  /(?:【\s*本周热词\s*】|\[\s*本周热词\s*\]|【\s*Weekly\s*Topics\s*】|\bWeekly\s*Topics\s*[:：]|本周热词\s*[:：]|(?:^|[\r\n])\s*#{0,6}\s*本周热词(?=\s*(?:$|[\r\n:：]|[:：])))/iu;
 
 /** 与前端 lib/news-curation.ts 保持一致的资讯话题词典。 */
 const DIGEST_TOPICS = [
@@ -112,16 +140,21 @@ export function buildRecentNewPool(items, { now = Date.now(), firstSeen } = {}) 
   return { items: candidates, scope: 'all' };
 }
 
-function collectTopics(pool) {
+function countTopics(pool) {
   const topicCounts = new Map();
   for (const item of pool) {
-    const text = `${item.title} ${item.summary}`;
+    const text = `${item.title ?? ''} ${item.summary ?? ''}`;
     for (const topic of DIGEST_TOPICS) {
       if (topic.pattern.test(text)) {
         topicCounts.set(topic.name, (topicCounts.get(topic.name) ?? 0) + 1);
       }
     }
   }
+  return topicCounts;
+}
+
+function collectTopics(pool) {
+  const topicCounts = countTopics(pool);
   return DIGEST_TOPICS.map((topic, index) => ({
     name: topic.name,
     count: topicCounts.get(topic.name) ?? 0,
@@ -129,6 +162,34 @@ function collectTopics(pool) {
   }))
     .filter((topic) => topic.count > 0)
     .sort((a, b) => b.count - a.count || a.index - b.index)
+    .map(({ name, count }) => ({ name, count }));
+}
+
+/**
+ * 近 7 天热词统计池：排除热搜源，取近 7 天资讯；不足 10 条时退回全部候选，
+ * 与前端 lib/news-curation.ts 的 buildWeeklyTopics 保持同口径。
+ */
+function getWeeklyPool(items, now) {
+  const candidates = items.filter((item) => !HOT_SEARCH_SOURCE_IDS.has(item.sourceId));
+  const weekly = candidates.filter((item) => {
+    const timestamp = toTimestamp(item.publishedAt);
+    return Number.isFinite(timestamp) && now - timestamp <= WEEK_MS;
+  });
+  return weekly.length >= 10 ? weekly : candidates;
+}
+
+/** 基于近 7 天资讯池统计本周热词，按热度排序取前 10，并带上出现次数。 */
+export function buildWeeklyTopics(items, now = Date.now(), limit = WEEKLY_TOPICS_LIMIT) {
+  const pool = getWeeklyPool(items, now);
+  const topicCounts = countTopics(pool);
+  return DIGEST_TOPICS.map((topic, index) => ({
+    name: topic.name,
+    count: topicCounts.get(topic.name) ?? 0,
+    index,
+  }))
+    .filter((topic) => topic.count > 0)
+    .sort((a, b) => b.count - a.count || a.index - b.index)
+    .slice(0, limit)
     .map(({ name, count }) => ({ name, count }));
 }
 
@@ -310,6 +371,7 @@ function buildSummary(pool, scope) {
 export function buildRuleDigest(items, now = Date.now(), firstSeen) {
   const { items: pool, scope } = buildRecentNewPool(items, { now, firstSeen });
   const topics = collectTopics(pool);
+  const weeklyTopics = buildWeeklyTopics(items, now);
   return {
     generatedAt: new Date(now).toISOString(),
     source: 'rule',
@@ -319,13 +381,252 @@ export function buildRuleDigest(items, now = Date.now(), firstSeen) {
     total: pool.length,
     summary: buildSummary(pool, scope),
     topics: topics.slice(0, 4),
+    weeklyTopics,
   };
 }
 
+function stripWeeklyMarkerSection(text) {
+  const value = String(text ?? '');
+  const match = WEEKLY_TOPIC_MARKER.exec(value);
+  if (!match) return value;
+  return value.slice(0, match.index);
+}
+
+/** 清理 AI 摘要中的 Markdown、标记与可能残留的「本周热词」段落。 */
+function cleanAiSummary(value) {
+  let text = String(value ?? '');
+  text = text.replace(/```[a-zA-Z0-9_-]*\s*/g, ' ').replace(/```/g, ' ');
+  text = stripWeeklyMarkerSection(text);
+  text = text
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/^\s{0,3}#{1,6}\s*/gm, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/~~([^~]+)~~/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/^\s*(?:[-*+•]|\d+[.)、])\s+/gm, '');
+  text = cleanText(text);
+  return text
+    .replace(/^(?:【\s*今日摘要\s*】|\[\s*今日摘要\s*\]|今日摘要\s*[:：]?|摘要\s*[:：]?)\s*/u, '')
+    .trim();
+}
+
+function cleanTopicName(value) {
+  let name = String(value ?? '')
+    .replace(/^[\s>|]+/u, '')
+    .replace(/^(?:(?:\d{1,2}[.)、]|[-*+•·]|#{1,6})\s*)+/u, '')
+    .replace(/^["'“”‘’`*_]+|["'“”‘’`*_]+$/gu, '')
+    .trim();
+  // 去掉「Agent：说明」形式的解释尾巴。
+  name = name.replace(/[:：].*$/u, '').trim();
+  name = name
+    .replace(/^[\[【(（]|[\]】)）]$/gu, '')
+    .replace(/[。；;，,、\s]+$/u, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return name;
+}
+
+function parseTopicList(raw) {
+  const result = [];
+  const push = (value) => {
+    const name = cleanTopicName(value);
+    if (!name || name.length > MAX_WEEKLY_TOPIC_LENGTH) return;
+    if (!/[\p{L}\p{N}]/u.test(name)) return;
+    if (/^(?:暂无|无|none|null|n\/a)$/i.test(name)) return;
+    result.push(name);
+  };
+  const pushString = (value) => {
+    for (const part of String(value ?? '').split(/[,，、;；|]+/)) push(part);
+  };
+  if (Array.isArray(raw)) {
+    for (const entry of raw) {
+      if (entry && typeof entry === 'object') {
+        push(entry.name ?? entry.topic ?? entry.word ?? entry.title ?? '');
+      } else {
+        pushString(entry);
+      }
+    }
+    return result;
+  }
+  if (typeof raw === 'string') {
+    for (const line of raw.split(/[\r\n]+/)) {
+      if (line.trim()) pushString(line);
+    }
+  }
+  return result;
+}
+
+function tryParseJsonObject(raw) {
+  const text = String(raw ?? '').trim();
+  if (!text) return null;
+  const unfenced = text
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  const candidates = [unfenced];
+  const start = unfenced.indexOf('{');
+  const end = unfenced.lastIndexOf('}');
+  if (start >= 0 && end > start && (start !== 0 || end !== unfenced.length - 1)) {
+    candidates.push(unfenced.slice(start, end + 1));
+  }
+  for (const candidate of candidates) {
+    try {
+      const parsed = JSON.parse(candidate);
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return parsed;
+    } catch {
+      // 尝试下一种候选
+    }
+  }
+  return null;
+}
+
+/** 解析 Tavily answer：兼容 JSON 与带「本周热词」分隔标记的文本；缺少标记时保留摘要。 */
+function parseTavilyAnswer(content) {
+  const raw = Array.isArray(content)
+    ? content.map((part) => (typeof part === 'string' ? part : (part?.text ?? ''))).join('')
+    : String(content ?? '');
+  if (!raw.trim()) return null;
+
+  const parsed = tryParseJsonObject(raw);
+  if (parsed) {
+    let summary = parsed.summary ?? parsed['今日摘要'] ?? parsed.todaySummary ?? '';
+    if (typeof summary !== 'string') summary = '';
+    const weeklyRaw = parsed.weeklyTopics ?? parsed.weekly_topics ?? parsed['本周热词'] ?? [];
+    let weeklyTopics = parseTopicList(weeklyRaw);
+    const marker = WEEKLY_TOPIC_MARKER.exec(summary);
+    if (marker) {
+      const tail = summary.slice(marker.index + marker[0].length);
+      summary = summary.slice(0, marker.index);
+      if (weeklyTopics.length === 0) weeklyTopics = parseTopicList(tail);
+    }
+    if (summary.trim()) return { summary, weeklyTopics };
+    return null;
+  }
+
+  const marker = WEEKLY_TOPIC_MARKER.exec(raw);
+  if (marker && marker.index > 0) {
+    return {
+      summary: raw.slice(0, marker.index),
+      weeklyTopics: parseTopicList(raw.slice(marker.index + marker[0].length)),
+    };
+  }
+  // 看起来像 JSON 却无法解析时按格式异常处理，避免把原始 JSON 当成摘要。
+  if (/^\s*[{[]/.test(raw)) return null;
+  return { summary: raw, weeklyTopics: [] };
+}
+
+/** 用规则词典在近 7 天资讯池中的匹配数回填热词出现次数，未匹配时至少为 1。 */
+function backfillWeeklyTopicCounts(names, items, now) {
+  const pool = getWeeklyPool(items, now);
+  const topicCounts = countTopics(pool);
+  const texts = pool.map((item) => `${item.title ?? ''} ${item.summary ?? ''}`.toLowerCase());
+  const seen = new Set();
+  const resolved = [];
+  for (const rawName of names) {
+    const name = cleanTopicName(rawName ?? '');
+    if (!name || name.length > MAX_WEEKLY_TOPIC_LENGTH) continue;
+    const key = name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const dictionaryTopic = DIGEST_TOPICS.find((entry) => entry.name.toLowerCase() === key);
+    let count = 0;
+    if (dictionaryTopic) {
+      count = topicCounts.get(dictionaryTopic.name) ?? 0;
+    } else {
+      count = texts.reduce((total, text) => total + (text.includes(key) ? 1 : 0), 0);
+    }
+    resolved.push({ name, count: Math.max(1, count) });
+    if (resolved.length >= WEEKLY_TOPICS_LIMIT) break;
+  }
+  return resolved.sort((a, b) => b.count - a.count);
+}
+
+/** 调用 Tavily Search API 获取同时包含今日摘要与本周热词的 answer（只发一次请求，不重试）。 */
+async function requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs }) {
+  const doFetch = typeof fetchImpl === 'function' ? fetchImpl : globalThis.fetch;
+  if (typeof doFetch !== 'function') throw new Error('fetch 不可用');
+  const envTimeout = Number(env?.DIGEST_TAVILY_TIMEOUT_MS);
+  const effectiveTimeout =
+    Number.isFinite(timeoutMs) && timeoutMs > 0
+      ? timeoutMs
+      : Number.isFinite(envTimeout) && envTimeout > 0
+        ? envTimeout
+        : DEFAULT_TAVILY_TIMEOUT_MS;
+
+  const response = await doFetch(TAVILY_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      query: DIGEST_TAVILY_QUERY,
+      topic: 'news',
+      days: 7,
+      search_depth: 'advanced',
+      max_results: 8,
+      include_answer: 'advanced',
+      include_domains: DIGEST_DOMAINS,
+      include_domains_mode: 'prefer',
+    }),
+    signal: AbortSignal.timeout(effectiveTimeout),
+  });
+
+  let data = null;
+  try {
+    data = await response.json();
+  } catch {
+    data = null;
+  }
+  if (!response.ok) {
+    const message = data?.error?.message || data?.detail?.error || `HTTP ${response.status}`;
+    throw new Error(`Tavily ${message}`);
+  }
+  const answer = data?.answer;
+  if (typeof answer !== 'string' || !answer.trim()) throw new Error('Tavily 未返回有效内容');
+  return answer;
+}
+
 /**
- * 生成首页「今日摘要」：汇总过去 24 小时内首次收录的资讯（多条、跨分类），
- * 不调用外部搜索，避免摘要偏离本站新增数据。
+ * 生成首页「今日摘要」与「本周热词」：通过 Tavily Search（include_answer=advanced）
+ * 单次请求同时生成两者，并切割 answer；未配置 Key、失败或返回无效时回退规则摘要。
  */
-export async function buildDigest(items, { now = Date.now(), firstSeen } = {}) {
-  return buildRuleDigest(items, now, firstSeen);
+export async function buildDigest(
+  items,
+  { now = Date.now(), firstSeen, env = process.env, fetchImpl, timeoutMs } = {},
+) {
+  const rule = buildRuleDigest(items, now, firstSeen);
+  const { items: pool } = buildRecentNewPool(items, { now, firstSeen });
+  if (pool.length === 0) return rule;
+  const apiKey = String(env?.TAVILY_API_KEY || env?.NEXT_PUBLIC_TAVILY_API_KEY || '').trim();
+  if (!apiKey) return rule;
+
+  try {
+    const answer = await requestTavilyAnswer({ apiKey, env, fetchImpl, timeoutMs });
+    const parsed = parseTavilyAnswer(answer);
+    if (!parsed) throw new Error('Tavily 返回内容无法解析');
+
+    const summary = cleanAiSummary(parsed.summary);
+    const chineseChars = (summary.match(/[\u4e00-\u9fff]/g) ?? []).length;
+    if (!isChineseText(summary) || chineseChars < 6) throw new Error('Tavily 未返回中文摘要');
+    if (summary.length < MIN_AI_SUMMARY_LENGTH) throw new Error('Tavily 返回的摘要过短');
+    if (TAVILY_REJECTION_PATTERN.test(summary)) throw new Error('Tavily 未找到足够的当日资讯');
+    const finalSummary =
+      summary.length <= MAX_SUMMARY_LENGTH ? summary : shorten(summary, MAX_SUMMARY_LENGTH - 1);
+
+    const backfilled =
+      parsed.weeklyTopics.length > 0
+        ? backfillWeeklyTopicCounts(parsed.weeklyTopics, items, now)
+        : [];
+    const weeklyTopics = backfilled.length > 0 ? backfilled : buildWeeklyTopics(items, now);
+    return { ...rule, source: 'ai', model: 'Tavily', summary: finalSummary, weeklyTopics };
+  } catch (error) {
+    console.warn(
+      '[digest] Tavily 摘要生成失败，已回退规则摘要:',
+      error instanceof Error ? error.message : String(error),
+    );
+    return rule;
+  }
 }

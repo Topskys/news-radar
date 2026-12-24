@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fetchAllSources } from './lib/fetch.mjs';
 import { enrichCoverImages } from './lib/cover.mjs';
 import { processFeeds } from './lib/process.mjs';
+import { enrichArticleSummaries } from './lib/summary.mjs';
 import { readState, writeState } from './lib/state.mjs';
 import { notifyAll } from './lib/notify.mjs';
 import { buildDigest } from './lib/digest.mjs';
@@ -71,6 +72,14 @@ async function main() {
   });
 
   const { items, stats } = processFeeds(results, config);
+  const summaryStats = await enrichArticleSummaries(items, {
+    cachePath: path.join(ROOT, 'data/summary-cache.json'),
+    concurrency: config.summaryConcurrency || 5,
+    skipSourceIds: new Set(
+      sources.filter((source) => source.type && source.type !== 'rss').map((source) => source.id),
+    ),
+  });
+  console.log('[aggregate] 原文 AI 摘要:', JSON.stringify(summaryStats));
   const state = await readState();
   const nowMs = startedAt.getTime();
   const newItems = state.firstRun ? [] : items.filter((item) => !state.seen.has(item.id));

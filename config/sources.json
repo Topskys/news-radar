@@ -249,9 +249,14 @@
     },
     {
       "id": "douyin-hot",
-      "name": "抖音热搜",
+      "name": "抖音 AI 技术热门视频",
       "type": "douyin-hot",
-      "url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+      "url": "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383&channel=channel_pc_web&detail_list=1&board_type=0",
+      "fallbackUrls": [
+        "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383&channel=channel_pc_web&detail_list=1&board_type=1",
+        "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383&channel=channel_pc_web&detail_list=1&board_type=2",
+        "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383&channel=channel_pc_web&detail_list=1&board_type=3"
+      ],
       "lang": "zh",
       "category": "行业资讯",
       "enabled": true

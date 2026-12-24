@@ -25,6 +25,7 @@ import { NewsFeedSkeleton } from './news-feed-skeleton';
 import { NewsHistoryDialog } from './news-history';
 
 const PAGE_SIZE = 20;
+const MAX_WEEKLY_TOPICS = 10;
 const LANG_OPTIONS = [
   { value: 'zh', label: '中文' },
   { value: 'en', label: '英文' },
@@ -52,6 +53,29 @@ function getColumnCountSnapshot() {
 
 function getColumnCountServerSnapshot() {
   return 2;
+}
+
+function normalizeWeeklyTopics(value: unknown): Array<{ name: string; count: number }> {
+  if (!Array.isArray(value)) return [];
+  const seen = new Set<string>();
+  const topics: Array<{ name: string; count: number }> = [];
+  for (const entry of value) {
+    if (!entry || typeof entry !== 'object') continue;
+    const record = entry as { name?: unknown; count?: unknown };
+    const name = typeof record.name === 'string' ? record.name.trim() : '';
+    if (!name || seen.has(name)) continue;
+    let count = 1;
+    if (record.count !== undefined && record.count !== null) {
+      if (typeof record.count !== 'number' || !Number.isFinite(record.count) || record.count <= 0) {
+        continue;
+      }
+      count = record.count;
+    }
+    seen.add(name);
+    topics.push({ name, count });
+    if (topics.length >= MAX_WEEKLY_TOPICS) break;
+  }
+  return topics;
 }
 
 type FilterOption = { value: string; label: string; count?: number };
@@ -271,26 +295,28 @@ export default function NewsFeed() {
     () => buildDailyDigest(data.items, curationNow),
     [data.items, curationNow],
   );
-  const weeklyTopics = useMemo(
-    () => buildWeeklyTopics(data.items, curationNow),
-    [data.items, curationNow],
-  );
+  const weeklyTopics = useMemo(() => {
+    const generated = normalizeWeeklyTopics(generatedDigest?.weeklyTopics);
+    if (generated.length > 0) return generated;
+    return ruleDigest.weeklyTopics ?? buildWeeklyTopics(data.items, curationNow);
+  }, [generatedDigest, ruleDigest, data.items, curationNow]);
   const digest = useMemo(() => {
-    if (!generatedDigest?.summary.trim()) return ruleDigest;
+    if (!generatedDigest?.summary.trim()) return { ...ruleDigest, weeklyTopics };
     const summary = generatedDigest.summary.trim();
     // 规则兜底逻辑与聚合脚本一致；若生成时与当前数据存在差异，仍以生成快照为准。
-    if (summary === ruleDigest.summary) return ruleDigest;
+    if (summary === ruleDigest.summary) return { ...ruleDigest, weeklyTopics };
     return {
       ...ruleDigest,
       summary,
       topics: generatedDigest.topics.length > 0 ? generatedDigest.topics : ruleDigest.topics,
+      weeklyTopics,
       windowHours: generatedDigest.windowHours,
       total: generatedDigest.total,
       source: generatedDigest.source,
       model: generatedDigest.model,
       generatedAt: generatedDigest.generatedAt,
     };
-  }, [generatedDigest, ruleDigest]);
+  }, [generatedDigest, ruleDigest, weeklyTopics]);
 
   const activeFilterCount =
     Number(lang !== 'all') +
@@ -438,78 +464,74 @@ export default function NewsFeed() {
 
       {!loading && !error && (
         <>
-          {!hasAnyCondition && (
-            <>
-              <NewsDigestSection
-                digest={digest}
-                weeklyTopics={weeklyTopics}
-                now={now}
-                updatedAt={data.updatedAt}
+          <NewsDigestSection
+            digest={digest}
+            weeklyTopics={weeklyTopics}
+            now={now}
+            updatedAt={data.updatedAt}
+          />
+
+          {curated.headline.length > 0 && (
+            <section aria-labelledby="headline-heading" className="mt-8">
+              <SectionHeading
+                id="headline-heading"
+                icon={
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-3.5"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 22c4.2 0 7-2.8 7-7 0-2.7-1.6-5.1-4-7.5-.3 1.9-1.4 3.1-3 3.8.3-2.7-.8-5.5-3.4-7.8.2 2.2-.8 4.2-2.4 6.1C5 11.6 5 13.4 5 15c0 4.2 2.8 7 7 7Z" />
+                    <path d="M12 18c1.7 0 2.8-1.1 2.8-2.7 0-1.3-.8-2.3-2.8-3.8-2 1.5-2.8 2.5-2.8 3.8 0 1.6 1.1 2.7 2.8 2.7Z" />
+                  </svg>
+                }
+                title="今日头条"
+                description="近 24 小时最值得关注的要闻"
               />
+              {curated.headline.map((item) => (
+                <NewsCard
+                  key={item.id}
+                  item={item}
+                  layout="horizontal"
+                  favorite={favoriteIds.has(item.id)}
+                  onToggleFavorite={toggleFavorite}
+                  onOpen={recordRead}
+                  now={now}
+                  priority
+                />
+              ))}
+            </section>
+          )}
 
-              {curated.headline.length > 0 && (
-                <section aria-labelledby="headline-heading" className="mt-8">
-                  <SectionHeading
-                    id="headline-heading"
-                    icon={
-                      <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.8"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="size-3.5"
-                        aria-hidden="true"
-                      >
-                        <path d="M12 22c4.2 0 7-2.8 7-7 0-2.7-1.6-5.1-4-7.5-.3 1.9-1.4 3.1-3 3.8.3-2.7-.8-5.5-3.4-7.8.2 2.2-.8 4.2-2.4 6.1C5 11.6 5 13.4 5 15c0 4.2 2.8 7 7 7Z" />
-                        <path d="M12 18c1.7 0 2.8-1.1 2.8-2.7 0-1.3-.8-2.3-2.8-3.8-2 1.5-2.8 2.5-2.8 3.8 0 1.6 1.1 2.7 2.8 2.7Z" />
-                      </svg>
-                    }
-                    title="今日头条"
-                    description="近 24 小时最值得关注的要闻"
-                  />
-                  {curated.headline.map((item) => (
-                    <NewsCard
-                      key={item.id}
-                      item={item}
-                      layout="horizontal"
-                      favorite={favoriteIds.has(item.id)}
-                      onToggleFavorite={toggleFavorite}
-                      onOpen={recordRead}
-                      now={now}
-                      priority
-                    />
-                  ))}
-                </section>
-              )}
-
-              {curated.featured.length > 0 && (
-                <section aria-labelledby="featured-heading" className="mt-8">
-                  <SectionHeading
-                    id="featured-heading"
-                    icon={
-                      <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.8"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="size-3.5"
-                        aria-hidden="true"
-                      >
-                        <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
-                        <path d="M19 3v3M17.5 4.5h3" />
-                      </svg>
-                    }
-                    title="精选推荐"
-                    description="综合内容深度、来源质量与时效挑选"
-                  />
-                  <NewsFeaturedList items={curated.featured} now={now} onOpen={recordRead} />
-                </section>
-              )}
-            </>
+          {curated.featured.length > 0 && (
+            <section aria-labelledby="featured-heading" className="mt-8">
+              <SectionHeading
+                id="featured-heading"
+                icon={
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-3.5"
+                    aria-hidden="true"
+                  >
+                    <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
+                    <path d="M19 3v3M17.5 4.5h3" />
+                  </svg>
+                }
+                title="精选推荐"
+                description="综合内容深度、来源质量与时效挑选"
+              />
+              <NewsFeaturedList items={curated.featured} now={now} onOpen={recordRead} />
+            </section>
           )}
 
           <section
@@ -739,17 +761,6 @@ export default function NewsFeed() {
               title={hasAnyCondition ? '筛选结果' : '全部资讯'}
               description={
                 hasAnyCondition ? `找到 ${visible.length} 条匹配资讯` : '按发布时间、热搜排序'
-              }
-              action={
-                hasAnyCondition ? (
-                  <button
-                    type="button"
-                    onClick={clearAll}
-                    className="rounded-full border border-fd-border px-2.5 py-1 text-xs text-fd-muted-foreground transition-colors hover:border-fd-primary/50 hover:text-fd-foreground"
-                  >
-                    清除筛选
-                  </button>
-                ) : undefined
               }
             />
 

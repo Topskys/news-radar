@@ -46,6 +46,20 @@ export function useNewsData({ includeMeta = true }: { includeMeta?: boolean } = 
   return { data, meta, loading, error };
 }
 
+function isValidWeeklyTopics(value: unknown) {
+  if (value === undefined) return true;
+  if (!Array.isArray(value)) return false;
+  return value.every((entry) => {
+    if (!entry || typeof entry !== 'object') return false;
+    const topic = entry as { name?: unknown; count?: unknown };
+    return (
+      typeof topic.name === 'string' &&
+      (topic.count === undefined ||
+        (typeof topic.count === 'number' && Number.isFinite(topic.count)))
+    );
+  });
+}
+
 function isDigestPayload(value: unknown): value is DailyDigest {
   if (!value || typeof value !== 'object') return false;
   const digest = value as Partial<DailyDigest>;
@@ -54,7 +68,8 @@ function isDigestPayload(value: unknown): value is DailyDigest {
     digest.summary.trim().length > 0 &&
     typeof digest.windowHours === 'number' &&
     typeof digest.total === 'number' &&
-    Array.isArray(digest.topics)
+    Array.isArray(digest.topics) &&
+    isValidWeeklyTopics(digest.weeklyTopics)
   );
 }
 
