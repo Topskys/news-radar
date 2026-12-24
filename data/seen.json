@@ -2609,7 +2609,18 @@
     "c0e7b656761c4684",
     "887eb3050ac993b8",
     "96060a3c773d7849",
-    "23b921ba8c7283ee"
+    "23b921ba8c7283ee",
+    "08281ab9952d195f",
+    "8c0910a402a601c7",
+    "d47bfffbf88b86e2",
+    "b26b90da7b58db46",
+    "e37d79673452eb93",
+    "1cd79dc75fe632fe",
+    "4a5be59f04d23ae6",
+    "a4e7d9aa51fbd87b",
+    "a3ed0ca74bb4e39d",
+    "40b800f30eaebeda",
+    "3076367097fd260b"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3053,11 +3064,38 @@
     "c0e7b656761c4684": "2026-12-24T00:45:00.676Z",
     "887eb3050ac993b8": "2026-12-24T00:45:00.676Z",
     "96060a3c773d7849": "2026-12-24T00:45:00.676Z",
-    "23b921ba8c7283ee": "2026-12-24T00:45:00.676Z"
+    "23b921ba8c7283ee": "2026-12-24T00:45:00.676Z",
+    "08281ab9952d195f": "2026-12-24T01:04:00.292Z",
+    "dd6c858aba62429c": "2026-12-24T00:52:42.000Z",
+    "8c0910a402a601c7": "2026-12-24T01:04:00.292Z",
+    "d47bfffbf88b86e2": "2026-12-24T01:04:00.292Z",
+    "b26b90da7b58db46": "2026-12-24T01:04:00.292Z",
+    "e37d79673452eb93": "2026-12-24T01:04:00.292Z",
+    "1cd79dc75fe632fe": "2026-12-24T01:04:00.292Z",
+    "4a5be59f04d23ae6": "2026-12-24T01:04:00.292Z",
+    "a4e7d9aa51fbd87b": "2026-12-24T01:04:00.292Z",
+    "a3ed0ca74bb4e39d": "2026-12-24T01:04:00.292Z",
+    "40b800f30eaebeda": "2026-12-24T01:04:00.292Z",
+    "3076367097fd260b": "2026-12-24T01:04:00.292Z"
   },
-  "lastRunAt": "2026-12-24T00:45:00.676Z",
+  "lastRunAt": "2026-12-24T01:04:00.292Z",
   "lastPushAt": "2026-12-23T06:53:23.598Z",
   "pending": [
+    {
+      "id": "08281ab9952d195f",
+      "title": "AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路",
+      "link": "https://www.infoq.cn/article/YAUuIQdtXST0KjXFB0Y7",
+      "summary": "",
+      "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "efd319fe6df67341",
       "title": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
@@ -3072,6 +3110,40 @@
       "keywords": [
         "AI",
         "智能体"
+      ]
+    },
+    {
+      "id": "8c0910a402a601c7",
+      "title": "Edge AI Daily 早报（12月24日）",
+      "link": "https://www.tmtpost.com/8251138.html",
+      "summary": "OpenAI将GPT-6.3 Astra接入金融服务版ChatGPT并重构金融文档检索，单任务成本较Claude Fable 5.2低约七成；微软在Copilot全线引入Claude Opus 5.6与Sonnet 5.6；谷歌DeepMind推出安全监督智能体，将攻击成功率压至0.445%。Anthropic因预训练过滤移除对自身批评引争议，结构调整化输出不再保证JSON匹配。",
+      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t35y4hrtg3.png",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T00:50:18.000Z",
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI",
+        "Claude",
+        "智能体"
+      ]
+    },
+    {
+      "id": "d47bfffbf88b86e2",
+      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "link": "https://github.com/Dayyoung/snshero-ep3/",
+      "summary": "Article URL: https://github.com/Dayyoung/snshero-ep3/ Comments URL: https://news.ycombinator.com/item?id=51031362 Points: 1 # Comments: 1",
+      "image": "https://opengraph.githubassets.com/85a78b29b0f59d6064eed19d1ab8cc45b70bd268f3bd4ebc18d8d8353f66ffc5/Dayyoung/snshero-ep3",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T00:47:33.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -3169,6 +3241,21 @@
       ]
     },
     {
+      "id": "b26b90da7b58db46",
+      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
+      "link": "https://juejin.cn/post/7722404239180300338",
+      "summary": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cd48e67b895a42b192009611c9210b01~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5p-z5p2J:q75.awebp?rk3s=f64ab15b&x-expires=1798676124&x-signature=9XJuMt0bl42HzUy%2FRV1XXJ%2FQoD4%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T00:15:25.000Z",
+      "keywords": [
+        "GPT"
+      ]
+    },
+    {
       "id": "7e65236aed4b52c3",
       "title": "AI as Like a Greeting Card",
       "link": "https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card/",
@@ -3181,6 +3268,21 @@
       "publishedAt": "2026-12-23T23:51:44.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "e37d79673452eb93",
+      "title": "如何让 ChatGPT 引用你（基于 Ahrefs 数据）",
+      "link": "https://juejin.cn/post/7722320783218327567",
+      "summary": "Ahrefs 基于 137k 域名与 ChatGPT 引文数据，分析 ChatGPT 如何发现、抓取与引用网页，并给出让内容更容易被引用的实操方法。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/52bdb07034ea428c8ebc5437373cd9db~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&x-expires=1798674184&x-signature=OAYQgI0kcb0zzSTQsQ7r%2FzRWpIU%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T23:43:05.000Z",
+      "keywords": [
+        "GPT"
       ]
     },
     {
@@ -3244,6 +3346,23 @@
       ]
     },
     {
+      "id": "1cd79dc75fe632fe",
+      "title": "为 AI 智能体带来实时安全监督",
+      "link": "https://juejin.cn/post/7722361902844182528",
+      "summary": "Google DeepMind 介绍内置安全监督智能体：在自主智能体执行动作前检查，结合确定性规则、大模型评审和持续状态跟踪来防范提示注入。",
+      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/10fc65fa23dd438b94af668ffede62c4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&x-expires=1798673441&x-signature=ChQDJbzC4OUeqNTF8xakXF2pMgI%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T23:30:41.000Z",
+      "keywords": [
+        "AI",
+        "大模型",
+        "智能体"
+      ]
+    },
+    {
       "id": "0a18c968c0b24df0",
       "title": "Can You Run Local AI on a 6GB GPU?",
       "link": "https://korybecker.substack.com/p/can-you-run-local-ai-on-a-6gb-gpu",
@@ -3276,6 +3395,22 @@
       ]
     },
     {
+      "id": "4a5be59f04d23ae6",
+      "title": "认识新的 Gemini 智能体，为你抢先一步",
+      "link": "https://juejin.cn/post/7722371130855948323",
+      "summary": "Google 介绍新的 Gemini 智能体：在一个连续对话里主动整理收件箱和日程，在后台处理日常杂事，并每天早上给出个性化概览。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T23:19:27.000Z",
+      "keywords": [
+        "Gemini",
+        "智能体"
+      ]
+    },
+    {
       "id": "18d4d40cfb358a07",
       "title": "Tests as data Ensuring AI-generated code does what we want",
       "link": "https://martinfowler.com/articles/tests-as-data.html",
@@ -3303,6 +3438,21 @@
       "publishedAt": "2026-12-23T23:14:23.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "a4e7d9aa51fbd87b",
+      "title": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 肯让它们为你干活",
+      "link": "https://juejin.cn/post/7722632142378778659",
+      "summary": "Simon Willison 试用 Claude Sonnet 5.6 和 Opus 5.6：价格与前代相同，能力明显提升，并获假期 2 倍用量与一次免费重置。",
+      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b4d17e9c5dd342588071c24315679da6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&x-expires=1798672267&x-signature=rJxueCP7QXuo5J%2B%2Bmyzm22%2BuP7o%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T23:11:07.000Z",
+      "keywords": [
+        "Claude"
       ]
     },
     {
@@ -3363,6 +3513,22 @@
       "publishedAt": "2026-12-23T22:44:44.000Z",
       "keywords": [
         "Claude"
+      ]
+    },
+    {
+      "id": "a3ed0ca74bb4e39d",
+      "title": "为什么 AI 记忆应保留智能体历史，不要把它摘要掉",
+      "link": "https://juejin.cn/post/7722318003694796835",
+      "summary": "Memgraph 讨论 AI 记忆为什么应保留智能体会话历史：保留原始历史，用记忆文件与结构化事实做索引，只检索要紧部分，必要时回到证据。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f316bb3aac0146e6a77f00a29734ae41~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5o6Y6YeR5a6J5Lic5bC8:q75.awebp?rk3s=f64ab15b&x-expires=1798670394&x-signature=g89ss%2F8fSp69lnhgzz8yst1eMe0%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T22:39:54.000Z",
+      "keywords": [
+        "AI",
+        "智能体"
       ]
     },
     {
@@ -4276,6 +4442,21 @@
       ]
     },
     {
+      "id": "40b800f30eaebeda",
+      "title": "2026 年度大事件复盘",
+      "link": "https://juejin.cn/post/7722381974254452787",
+      "summary": "有些事情发生好像过去了很久，当他确实是在今年发生的。 22 件大事核实全表 # 图中日期 事件 核实结论 一句话 1 1 月 OpenClaw 诞生 ✅ 属实 开源个人 AI 助手，自建后连接聊天应用",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d6f1b0f23a5447b897d4085a84a42d10~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oCV5rWq54yr:q75.awebp?rk3s=f64ab15b&x-expires=1798648580&x-signature=nx5Ttgxf4Bb3deIJStNWa0Lf4v4%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T16:36:20.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "a627ede716474714",
       "title": "帮转，前几天也遇到了类似的问题，GitHub 误封账号现在还挺多的",
       "link": "https://x.com/dotey/status/2135775389926777125",
@@ -4304,6 +4485,23 @@
       "keywords": [
         "AI",
         "机器人"
+      ]
+    },
+    {
+      "id": "3076367097fd260b",
+      "title": "实测 5 大 AI Agent 画图工具（12 任务）：Mermaid 129 个 foreignObject 盲区与真实权衡",
+      "link": "https://juejin.cn/post/7722382025471000627",
+      "summary": "让 Claude Code / Codex / Cursor 画架构图时，大家第一反应往往是 Mermaid。但它为什么一遇到复杂流程图、ERD 就连线重叠、标签被裁切？我们没有靠截图“体感评测”，而",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-23T16:24:06.000Z",
+      "keywords": [
+        "AI",
+        "Claude",
+        "Agent"
       ]
     },
     {
@@ -4428,176 +4626,6 @@
       "publishedAt": "2026-12-23T15:26:14.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "967a12bf8fe199aa",
-      "title": "The Year Mathematics Changed Forever",
-      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "sourceId": "quanta",
-      "sourceName": "Quanta Magazine",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:18:59.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "5998c93a595b856c",
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:13:22.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
-      ]
-    },
-    {
-      "id": "b4c8e5dc81c0af36",
-      "title": "Show HN: Which chips do AI agents pick?",
-      "link": "https://socketindex.com/",
-      "summary": "Hi all, Using a custom simulation of a PCB design harness across a few of the major models, I observed that, even when a catalogue lookup was available, a majority of the time the model already had a specific part number in mind for a particular function. It would seem that model priors are, and wil",
-      "image": "https://socketindex.com/og.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:10:46.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "09d7e77f6e976fa9",
-      "title": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built th...",
-      "link": "https://x.com/GoogleDeepMind/status/2135754506176516497",
-      "summary": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. Your browser does not support the video tag. 🔗 View on Twitter 💬39🔄14❤️247👀12853📊55 ⚡ Power",
-      "image": "",
-      "sourceId": "x-googledeepmind",
-      "sourceName": "Google DeepMind(@GoogleDeepMind)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-23T15:08:49.000Z",
-      "keywords": [
-        "Gemini"
-      ]
-    },
-    {
-      "id": "d859cff89b97b80f",
-      "title": "AI Money: Noncommutative Monetary Theory",
-      "link": "https://wium.ai/",
-      "summary": "Article URL: https://wium.ai Comments URL: https://news.ycombinator.com/item?id=51024079 Points: 2 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T15:08:09.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "72ca9e46c8cfe395",
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The arti",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-23T15:06:09.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "e6ff256ffd3e2806",
-      "title": "Beating Minecraft via LLM",
-      "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
-      "summary": "We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks — if these new …read more",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png",
-      "sourceId": "hackaday",
-      "sourceName": "Hackaday",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-23T15:00:35.000Z",
-      "keywords": [
-        "AI",
-        "LLM"
-      ]
-    },
-    {
-      "id": "eb02eb3945dd131c",
-      "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:59:03.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "b48348d59a99e224",
-      "title": "Unsloth Desktop: open-source app for running and training AI models",
-      "link": "https://unsloth.ai/docs/desktop",
-      "summary": "Article URL: https://unsloth.ai/docs/desktop Comments URL: https://news.ycombinator.com/item?id=51023907 Points: 1 # Comments: 0",
-      "image": "https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F2815821428-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Forganizations%252FHpyELzcNe0topgVLGCZY%252Fsites%252Fsite_mXXTe%252Fsocialpreview%252FOeFDVbzp4cgwaId7PbvL%252Funsloth%2520docs%2520pic.png%3Falt%3Dmedia%26token%3Df34a6bcc-db15-449a-bc2d-e0e8f52fe953&width=1200&height=630&sign=9a9d6aae5e35625d4a32adaf8cf74290&sv=3",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:55:11.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "a6d8e7e012d17ade",
-      "title": "Why Study Computer Science When AI Can Write Code?",
-      "link": "https://inflected.org/posts/renewed-cs-degree/",
-      "summary": "Article URL: https://inflected.org/posts/renewed-cs-degree/ Comments URL: https://news.ycombinator.com/item?id=51023899 Points: 2 # Comments: 0",
-      "image": "https://inflected.org/posts/renewed-cs-degree/cover.png",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:54:43.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "56dcf01c2443a63b",
-      "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
-      "link": "https://github.com/jmckinley/tokenmire",
-      "summary": "Article URL: https://github.com/jmckinley/tokenmire Comments URL: https://news.ycombinator.com/item?id=51023746 Points: 1 # Comments: 0",
-      "image": "https://opengraph.githubassets.com/0517a966c8887c95a27306c96b19d6aa64e8b751c682e0b30c393ea2bf756d09/jmckinley/tokenmire",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-23T14:44:37.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
       ]
     }
   ]
