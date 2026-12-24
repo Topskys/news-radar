@@ -2776,7 +2776,11 @@
     "8e00c8ab29ab30e2",
     "ee43add9cfca1a4d",
     "121a946bc07936b6",
-    "cb03368dadc2acf7"
+    "cb03368dadc2acf7",
+    "569b1ed068a1cbb4",
+    "02d88e908512972d",
+    "7b8e453422d2e806",
+    "8aeb564d494a5a3c"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3390,9 +3394,13 @@
     "ee43add9cfca1a4d": "2026-12-24T14:27:22.712Z",
     "121a946bc07936b6": "2026-12-24T14:27:22.712Z",
     "08814cdcdf6ec287": "2026-12-22T17:41:14.000Z",
-    "cb03368dadc2acf7": "2026-12-24T14:40:54.044Z"
+    "cb03368dadc2acf7": "2026-12-24T14:40:54.044Z",
+    "569b1ed068a1cbb4": "2026-12-24T14:50:05.598Z",
+    "02d88e908512972d": "2026-12-24T14:50:05.598Z",
+    "7b8e453422d2e806": "2026-12-24T14:50:05.598Z",
+    "8aeb564d494a5a3c": "2026-12-24T14:50:05.598Z"
   },
-  "lastRunAt": "2026-12-24T14:40:54.044Z",
+  "lastRunAt": "2026-12-24T14:50:05.598Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
     {
@@ -3468,6 +3476,67 @@
       "publishedAt": "2026-12-24T16:04:25.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "569b1ed068a1cbb4",
+      "title": "I'm 17 and never liked coding. Thanks to AI, I have a job as an engineer",
+      "link": "https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12",
+      "summary": "Article URL: https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12 Comments URL: https://news.ycombinator.com/item?id=51038182 Points: 1 # Comments: 1",
+      "image": "https://i.insider.com/6b296440bf37b7eb32edfde9?width=1200&format=jpeg",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:34:59.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "02d88e908512972d",
+      "title": "三代模型，一条长线：面壁智能要把AI带进生活现场",
+      "link": "https://www.tmtpost.com/8252328.html",
+      "summary": "全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/089abbe140be24272831cd107c45c9c9_1798122572.jpg",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-24T14:29:27.000Z",
+      "keywords": [
+        "AI",
+        "智能体"
+      ]
+    },
+    {
+      "id": "7b8e453422d2e806",
+      "title": "Show HN: Forge Node – Privacy oriented, AI supported, smart home and automation",
+      "link": "https://github.com/AleksandarDamnjanovic/Forge-Node",
+      "summary": "Article URL: https://github.com/AleksandarDamnjanovic/Forge-Node Comments URL: https://news.ycombinator.com/item?id=51038097 Points: 1 # Comments: 0",
+      "image": "https://opengraph.githubassets.com/cd24143c5f6c7638d5ebe4fa5d26e3f12059b0f227e42d7a594a3db1c0c804da/AleksandarDamnjanovic/Forge-Node",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-24T14:28:31.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "8aeb564d494a5a3c",
+      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "link": "https://juejin.cn/post/7722734622572003362",
+      "summary": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b07204a924054c0081c5015cfcacf0f9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&x-expires=1798727274&x-signature=qz2LDatFeqNc8xctOwHHOBjk8Fg%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-24T14:27:54.000Z",
+      "keywords": [
+        "Claude"
       ]
     },
     {
@@ -4864,70 +4933,6 @@
       "category": "行业资讯",
       "publishedAt": "2026-12-24T06:56:15.000Z",
       "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "406a243a47ae1bd8",
-      "title": "有很多朋友说技术网红需要一定的创造力，我觉得不需要，只需要有充足的 token 就行了，其他创意都交给 AI 就行了，我用 gemini 直接让它提供十个 mind blowing，越宏大越好，宇宙 ...",
-      "link": "https://x.com/vikingmute/status/2135992847077962230",
-      "summary": "有很多朋友说技术网红需要一定的创造力，我觉得不需要，只需要有充足的 token 就行了，其他创意都交给 AI 就行了，我用 gemini 直接让它提供十个 mind blowing，越宏大越好，宇宙 文明啥的构思 并且“做视频换流量”的真实 ROI 要越高越好： 它给我的是：文明残骸原地重生 / 从大爆炸到咖啡 / 宇宙热寂倒计时 / 暴雨深夜飙车/ 无缝穿出大气层等等 并且按难度进行排名附带实现方式 并且悄悄的告诉我秘笈： “如果真要做这一行，最聪明的策略从来不是硬刚工程难题，而是用最轻的壳，包最宏大的视觉： 能用“首尾帧视频”演出来的，绝不写代码（比如复刻文明、历史奇观） 必须显得“可交互",
-      "image": "https://pbs.twimg.com/profile_images/725179208528322560/TPjU7qop_200x200.jpg",
-      "sourceId": "x-vikingmute",
-      "sourceName": "Viking(@vikingmute)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:55:54.000Z",
-      "keywords": [
-        "AI",
-        "Gemini"
-      ]
-    },
-    {
-      "id": "360fb500e6da89c4",
-      "title": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
-      "link": "https://x.com/op7418/status/2135991930563764303",
-      "summary": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好 Your browser does not support the video tag. 🔗 View on Twitter 💬11🔄2❤️14👀3354📊11 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-op7418",
-      "sourceName": "歸藏(guizang.ai)(@op7418)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T06:52:15.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "eeb73a399d0a8dac",
-      "title": "没有公网 IP，如何远程访问本地大模型？SwanArc + Open WebUI 实测",
-      "link": "https://juejin.cn/post/7722487177738764331",
-      "summary": "没有公网IP，如何远程使用家里的本地大模型？本文实测SwanArc异地组网访问Open WebUI，详解节点与域名配置、手机热点远程对话、知识库原文核对及常见问题排查。",
-      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e3b61e0bef5c4cad87fd8c3622b96f7c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgU3dhbkFyY-aKgOacr-eslOiusA==:q75.awebp?rk3s=f64ab15b&x-expires=1798699859&x-signature=Nb1Mc5El5FSBf8EV%2BSCPJ7T%2BbiA%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T06:50:59.000Z",
-      "keywords": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "aa30d4af62232fa5",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTec",
-      "image": "",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T06:45:15.000Z",
-      "keywords": [
-        "Gemini",
         "Agent"
       ]
     }
