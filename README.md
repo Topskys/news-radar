@@ -12,7 +12,7 @@
 - **收藏**：卡片星标一键收藏，本地持久化，可切换到「仅看收藏」视图
 - **阅读历史**：点击文章标题自动记录阅读历史，保存在当前浏览器，可通过首页弹窗查看、移除或清空记录
 - **数据统计**：独立页面 `/stats` 展示发布/阅读趋势、分类与语言分布、来源排行、常读来源及聚合运行状态
-- **汇总推送**：新增条目先进入待推送队列，默认每天汇总发送一次 Telegram / 邮件（`pushIntervalMinutes: 1440`，可调；单次最多 `pushLimit` 条），首次运行不推送历史
+- **汇总推送**：新增条目先进入待推送队列，默认每天汇总发送一次 Telegram / 邮件（`pushIntervalMinutes: 1440`，可调；单次最多 `pushLimit` 条），首次运行不推送历史。邮件发送前会动态选择 OpenRouter / NVIDIA 当前的免费模型，为每篇文章生成中文摘要，失败时自动回退原始摘要
 - **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
 - **定时运行**：GitHub Actions cron（默认每小时一次）或手动触发
 
@@ -48,6 +48,8 @@ pnpm run build  # 静态产物输出到 out/
 | `SMTP_PASS`                  | 否   | 邮箱密码或应用专用密码                      |
 | `MAIL_FROM`                  | 否   | 发件人，留空则等于 `SMTP_USER`              |
 | `MAIL_TO`                    | 否   | 收件人，多个用逗号分隔                      |
+| `OPENROUTER_API_KEY`         | 否   | 邮件文章摘要的 OpenRouter Key（免费模型）   |
+| `NVIDIA_API_KEY`             | 否   | OpenRouter 不可用时的 NVIDIA Key（备用）    |
 | `NEXT_PUBLIC_TAVILY_API_KEY` | 否   | 浏览器端 AI 搜索使用的 Tavily Key（会公开） |
 
 未配置的渠道会被跳过；配置方法见站点 `/docs/notify`。

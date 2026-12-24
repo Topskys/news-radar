@@ -1,4 +1,8 @@
 import nodemailer from 'nodemailer';
+import { summarizeEmailSummaries } from './email-summary.mjs';
+
+export const EMAIL_BRAND = 'News Radar Daily';
+const EMAIL_LOGO_URL = 'https://topskys.github.io/news-radar/icon.svg';
 
 /** 转义 Telegram HTML / 邮件 HTML 中的用户可控内容。 */
 export function escapeHtml(value) {
@@ -23,6 +27,14 @@ function formatDate(iso) {
       }).format(date);
 }
 
+export function formatToday(date = new Date()) {
+  return new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai' }).format(date);
+}
+
+export function buildEmailSubject(today = formatToday()) {
+  return `${EMAIL_BRAND} · ${today}`;
+}
+
 function buildPlainList(items) {
   return items
     .map((item, index) => {
@@ -30,6 +42,37 @@ function buildPlainList(items) {
       return `${index + 1}. ${item.title}\n   ${meta}\n   ${item.link}`;
     })
     .join('\n\n');
+}
+
+export function buildEmailHtml({ items, summaries = [], today = formatToday() }) {
+  const listHtml = items
+    .map((item, index) => {
+      const summary = summaries[index] ?? item.summary ?? '';
+      return `
+        <li style="margin-bottom:16px">
+          <strong>${index + 1}. <a href="${escapeHtml(item.link)}" style="color:#2563eb">${escapeHtml(item.title)}</a></strong>
+          <div style="color:#6b7280;font-size:12px;margin-top:4px">
+            ${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}
+          </div>
+          <div style="margin-top:4px;font-size:13px">${escapeHtml(summary)}</div>
+        </li>`;
+    })
+    .join('');
+
+  return `<div style="font-family:sans-serif;max-width:640px;margin:auto">
+      <table role="presentation" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-bottom:18px">
+        <tr>
+          <td style="vertical-align:middle;padding-right:10px">
+            <img src="${EMAIL_LOGO_URL}" width="30" height="30" alt="News Radar" style="display:block;border:0;width:30px;height:30px">
+          </td>
+          <td style="vertical-align:middle">
+            <h1 style="margin:0;font-size:22px;line-height:1.3;color:#111827">${escapeHtml(EMAIL_BRAND)} · ${escapeHtml(today)}</h1>
+          </td>
+        </tr>
+      </table>
+      <ol style="padding-left:20px">${listHtml}</ol>
+      <p style="color:#9ca3af;font-size:12px">由 news-radar 自动生成 · 仅推送本次新增内容</p>
+    </div>`;
 }
 
 /** Telegram 推送：未配置凭证则跳过；失败向上抛出由调用方降级。 */
@@ -44,8 +87,8 @@ export async function sendTelegram(items, env, limit = 10) {
     const meta = `${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}`;
     return `${index + 1}. <a href="${escapeHtml(item.link)}">${escapeHtml(item.title)}</a>\n   ${meta}`;
   });
-  const today = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai' }).format(new Date());
-  let text = `<b>🤖 AI 资讯速递 · ${escapeHtml(today)}</b>\n\n${lines.join('\n\n')}`;
+  const today = formatToday();
+  let text = `<b>${escapeHtml(EMAIL_BRAND)} · ${escapeHtml(today)}</b>\n\n${lines.join('\n\n')}`;
   if (text.length > 4000) text = `${text.slice(0, 3990)}\n…`;
 
   const response = await fetch(
@@ -68,13 +111,28 @@ export async function sendTelegram(items, env, limit = 10) {
   return { channel: 'telegram', status: 'sent', count: selected.length };
 }
 
-/** 邮件推送：未配置 SMTP 则跳过；失败向上抛出由调用方降级。 */
+/** 邮件推送：未配置 SMTP 则跳过；发送前用免费模型总结每篇文章，失败回退原始摘要。 */
 export async function sendEmail(items, env, limit = 10) {
   const hasSmtp = env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS && (env.MAIL_TO || env.SMTP_USER);
   if (!hasSmtp) return { channel: 'email', status: 'skipped' };
   if (items.length === 0) return { channel: 'email', status: 'empty' };
 
   const selected = items.slice(0, limit);
+  const summaryResult = await summarizeEmailSummaries(selected, { env }).catch((error) => ({
+    status: 'fallback',
+    provider: null,
+    model: null,
+    summaries: selected.map((item) => String(item.summary ?? '').trim()),
+    error: error instanceof Error ? error.message : String(error),
+  }));
+  if (summaryResult.status === 'ok') {
+    console.log(`[notify] 邮件摘要模型: ${summaryResult.provider}/${summaryResult.model}`);
+  } else if (summaryResult.status === 'fallback') {
+    console.warn(`[notify] 邮件摘要生成失败，已使用原文摘要: ${summaryResult.error ?? '未知错误'}`);
+  } else if (summaryResult.status === 'skipped') {
+    console.log('[notify] 邮件摘要: 未配置 OPENROUTER_API_KEY 或 NVIDIA_API_KEY，使用原文摘要');
+  }
+
   const port = Number(env.SMTP_PORT || 587);
   const transporter = nodemailer.createTransport({
     host: env.SMTP_HOST,
@@ -83,33 +141,25 @@ export async function sendEmail(items, env, limit = 10) {
     auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
   });
 
-  const today = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai' }).format(new Date());
-  const listHtml = selected
-    .map(
-      (item, index) => `
-        <li style="margin-bottom:16px">
-          <strong>${index + 1}. <a href="${escapeHtml(item.link)}" style="color:#2563eb">${escapeHtml(item.title)}</a></strong>
-          <div style="color:#6b7280;font-size:12px;margin-top:4px">
-            ${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}
-          </div>
-          <div style="margin-top:4px;font-size:13px">${escapeHtml(item.summary)}</div>
-        </li>`,
-    )
-    .join('');
-
+  const today = formatToday();
+  const subject = buildEmailSubject(today);
   await transporter.sendMail({
     from: env.MAIL_FROM || env.SMTP_USER,
     to: env.MAIL_TO || env.SMTP_USER,
-    subject: `AI 资讯速递 · ${today}`,
+    subject,
     text: buildPlainList(selected),
-    html: `<div style="font-family:sans-serif;max-width:640px;margin:auto">
-      <h2>🤖 AI 资讯速递 · ${escapeHtml(today)}</h2>
-      <ol style="padding-left:20px">${listHtml}</ol>
-      <p style="color:#9ca3af;font-size:12px">由 news-radar 自动生成 · 仅推送本次新增内容</p>
-    </div>`,
+    html: buildEmailHtml({ items: selected, summaries: summaryResult.summaries, today }),
   });
 
-  return { channel: 'email', status: 'sent', count: selected.length };
+  return {
+    channel: 'email',
+    status: 'sent',
+    count: selected.length,
+    summaryStatus: summaryResult.status,
+    ...(summaryResult.provider
+      ? { summaryProvider: summaryResult.provider, summaryModel: summaryResult.model }
+      : {}),
+  };
 }
 
 /** 依次推送，任一渠道失败不影响其他渠道。 */
