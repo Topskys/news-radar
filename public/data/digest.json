@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T15:47:40.645Z",
+  "generatedAt": "2026-12-24T15:58:14.321Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 157,
+  "total": 163,
   "summary": "今日 AI 领域焦点集中在监管博弈、前沿模型能力突破及开源生态动态。Sam Altman 紧急发声称 AI 已出现质的变化，模型在重要方面已比人更聪明，提议设立双重使命的联邦机构以限制模型智能上限并保护公众；与此同时，OpenAI 与 Anthropic 正洽售因安全风险可能永不公开的内部模型给企业，引发关于未发布模型安全边界的讨论。技术层面，OpenAI 预览 GPT-Ada 生成可编辑 3D 动画及从零设计 CPU 核心，导致 Cadence 和 Synopsys 股价大幅下跌；Claude 3D Builds 进入公测，允许用自然语言描述物体并 3D 打印。开源方面，智谱 GLM-5.4 权重开放，Kimi K3.2 Flash 在 Code Arena 占据开源第一",
   "topics": [
     {
       "name": "Agent",
-      "count": 50
+      "count": 55
     },
     {
       "name": "OpenAI",
@@ -17,11 +17,11 @@
     },
     {
       "name": "Claude",
-      "count": 18
+      "count": 19
     },
     {
       "name": "安全",
-      "count": 17
+      "count": 19
     }
   ],
   "weeklyTopics": [
@@ -31,10 +31,6 @@
     },
     {
       "name": "Claude 3D Builds",
-      "count": 2
-    },
-    {
-      "name": "Muse",
       "count": 2
     },
     {
@@ -63,6 +59,10 @@
     },
     {
       "name": "JEPA",
+      "count": 1
+    },
+    {
+      "name": "Muse",
       "count": 1
     }
   ]
