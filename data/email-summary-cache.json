@@ -5,11 +5,23 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "0c9504c95742c19d": {
+    "summary": "国产大模型年终报告在Bilibili热搜位居第2位，热度达到1103015。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
   "221d5fba85d45453": {
     "summary": "科技行业的古怪之处逐年减少，尤其是随着AI在线下变得更加普及。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "332a1b72e86f7b94": {
+    "summary": "该文章探讨AI代理需要许可单以及谁应当签署，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
   },
   "3729b2ee32c1c6dc": {
     "summary": "极客邦科技通过全员AI效率大赛，将散点式AI应用沉淀为可复用的组织能力。内容负责人构建五层AI工作架构，聚焦管理动作而非工具本身，经验显性化与流程化是突破个体产能瓶颈的关键。",
@@ -23,6 +35,24 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "582ed0d2f22677fc": {
+    "summary": "该项目利用AI代理对SaaS公司进行排名，但原始摘要仅提供了网站链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "653ba95c394e613f": {
+    "summary": "极客邦科技通过「小力神杯」AI效率先锋大赛，从166个业务案例中筛选出12个量化提效标杆，将零散AI实践沉淀为可复用的组织能力，覆盖研发、内容、运营等多职能，并将大赛方法论产品化以支持企业定制化落地。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "6f2ce68e81124354": {
+    "summary": "Edge AI早报涵盖OpenAI推进语音入口与900亿美元算力投入、Anthropic测试Claude跨项目消息、微软以Aion替换Windows本地模型，以及特斯拉辅助驾驶获德国放行和Neuralink完成首例植入等多项动态。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
   "87f30bbd2a7afdf6": {
     "summary": "轻智能终端正成为AI落地关键路径，上海海思提出以开放生态赋能硬件开发者重构IoT设备。轻智能强调在极低成本下实现语音与视觉感知，吹风机案例揭示其隐式交互与自适应决策本质。",
     "provider": "openrouter",
@@ -34,6 +64,30 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "990e57a8e92a6c79": {
+    "summary": "该文章探讨如何限制能够生成代码并被编译执行的AI，担忧AI可能通过生成的代码将自身导出，但原始摘要未提供更多具体细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "afaf098dbf5f1e7c": {
+    "summary": "该文章主张教导AI无条件的爱，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "c5f5e37bf6d2ba6e": {
+    "summary": "Antigravity重置了Gemini配额，圣诞节快乐。变更后重置系统保持每周刷新时间不变，若原配额应在几天内重置则时间不变，重置应仅带来正面影响。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "c9c1943192d0212d": {
+    "summary": "早报提及京东方获批量产iPad Air OLED、OpenAI揭秘Agent用中文求婚办婚礼、高盛预测明年消费电子仍将上涨，此外SpaceX计划2027年采购约2500亿美元英伟达芯片。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
   },
   "d16eb0d7d02908f5": {
     "summary": "面壁智能将愿景调整为“AI for Lives”，聚焦通用底座之上的普惠落地，并发布支持多模态持续交互的MiniCPM-o 5.5模型，已实现在iPad端实时运行。AI自研Infra已覆盖算子生成到芯片适配全栈。",
@@ -58,5 +112,11 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "f711296275fd16a6": {
+    "summary": "该文章探讨面对AI愤怒应当如何应对，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T00:40:32.100Z"
   }
 }
