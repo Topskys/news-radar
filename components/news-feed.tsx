@@ -433,6 +433,25 @@ export default function NewsFeed() {
               </svg>
             </button>
             <a
+              href={`${BASE_PATH}/timeline/`}
+              aria-label="资讯时间线"
+              title="资讯时间线"
+              className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-4"
+                aria-hidden="true"
+              >
+                <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+              </svg>
+            </a>
+            <a
               href={`${BASE_PATH}/stats/`}
               aria-label="数据统计"
               title="数据统计"
