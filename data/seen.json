@@ -2864,7 +2864,17 @@
     "2df0a3cb99f5bcc7",
     "1acf6c45938100b6",
     "bdd4bd1a37a595f4",
-    "7b8ebbcd15afd236"
+    "7b8ebbcd15afd236",
+    "ae9b21e95df266c7",
+    "b4740c2a70ff8bb8",
+    "83508bd5c276408b",
+    "7082790fa0cc54a3",
+    "d5f3c9e2d78fd49f",
+    "9643689345efc4dc",
+    "c515345fcfb194c4",
+    "09fd99c7cf2caa8b",
+    "822953b9668cb9ca",
+    "51336cecf519ded8"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -3567,11 +3577,51 @@
     "2df0a3cb99f5bcc7": "2026-12-25T00:39:55.798Z",
     "1acf6c45938100b6": "2026-12-25T00:39:55.798Z",
     "bdd4bd1a37a595f4": "2026-12-25T00:39:55.798Z",
-    "7b8ebbcd15afd236": "2026-12-25T00:39:55.798Z"
+    "7b8ebbcd15afd236": "2026-12-25T00:39:55.798Z",
+    "ae9b21e95df266c7": "2026-12-25T02:03:55.826Z",
+    "b4740c2a70ff8bb8": "2026-12-25T02:03:55.826Z",
+    "83508bd5c276408b": "2026-12-25T02:03:55.826Z",
+    "7082790fa0cc54a3": "2026-12-25T02:03:55.826Z",
+    "d5f3c9e2d78fd49f": "2026-12-25T02:03:55.826Z",
+    "9643689345efc4dc": "2026-12-25T02:03:55.826Z",
+    "c515345fcfb194c4": "2026-12-25T02:03:55.826Z",
+    "09fd99c7cf2caa8b": "2026-12-25T02:03:55.826Z",
+    "822953b9668cb9ca": "2026-12-25T02:03:55.826Z",
+    "51336cecf519ded8": "2026-12-25T02:03:55.826Z"
   },
-  "lastRunAt": "2026-12-25T00:39:55.798Z",
+  "lastRunAt": "2026-12-25T02:03:55.826Z",
   "lastPushAt": "2026-12-24T08:09:02.541Z",
   "pending": [
+    {
+      "id": "ae9b21e95df266c7",
+      "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+      "link": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP",
+      "summary": "AReno 是蚂蚁开源的训推一体后训练引擎，通过统一计算图、算子与参数，消除传统拼装式架构（vLLM/SGLang + Megatron/FSDP + Ray）导致的训推割裂与一致性错位，实测逐 token 平均对数概率差异为 0。 训推共享计算图与算子，避免数值路径分化；参数全生命周期一致，消解加载/导出引入的偏差；架构原生支持动态批处理与细粒度调度协同。 适合 AI Infra 工程师、大模型训练系统开发者、推理优化工程师阅读。",
+      "image": "https://static001.infoq.cn/resource/image/73/7d/73899yyd88e7159bff978e4cc4a7377d.jpg",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-25T09:19:49.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b4740c2a70ff8bb8",
+      "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+      "link": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX",
+      "summary": "2026 年 AI 产业进入价值兑现期，技术重心从模型调用转向 Agent 工程化落地。实验表明，工程框架升级可使任务首次通过率提升13个百分点，显著优于单纯模型迭代。技术演进主线聚焦 Agent 的稳定性、可观测性与业务闭环嵌入能力。 Agent 工程化取代模型 API 接入成为建设核心；固定模型下，工程配置优化带来13%首过率提升；工程能力决定 Agent 在真实业务闭环中的交付质量。 适合AI 架构师、MLOps 工程师、技术决策者阅读",
+      "image": "https://static001.infoq.cn/resource/image/c5/89/c592a18b64c6bbe2d85d052b0a6fba89.jpg",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中国",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-25T09:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "653ba95c394e613f",
       "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
@@ -3583,6 +3633,113 @@
       "lang": "zh",
       "category": "技术前沿",
       "publishedAt": "2026-12-25T08:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "83508bd5c276408b",
+      "title": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
+      "link": "https://www.tmtpost.com/8248947.html",
+      "summary": "一场 AI 生产力实测以及背后的思考。",
+      "image": "https://images.tmtpost.com/uploads/images/2026/12/1ad0858d058f115accc10b809fae53a2_1798163776.jpg",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-25T01:49:22.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "7082790fa0cc54a3",
+      "title": "实际数值肯定是要高于7.5% 毕竟采样统计一定是会小于实际数据量",
+      "link": "https://x.com/yangyi/status/2136276279825740049",
+      "summary": "实际数值肯定是要高于7.5% 毕竟采样统计一定是会小于实际数据量 ejfkdev@ejfkdev 我好奇两个事情，一个是哥飞群的回本率，哥飞做了匿名投票，有棚友让ai结合统计学规律分析得出7000人整体回本率在7.5%，哥飞表示不认可ai统计学的算法。第二个事情是做网站广告订阅如果能赚钱，哥飞可以让他社群成员以线上兼职的形式给他做网站来回本，哥飞自己收入也能滚雪球，几次提议哥飞都拒绝了。 🔗 View Quoted Tweet 💬0🔄0❤️0👀146 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/profile_images/1774410437897175040/0WaJYExJ_200x200.jpg",
+      "sourceId": "x-yangyixxxx",
+      "sourceName": "Yangyi(@Yangyixxxx)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-25T01:42:09.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "d5f3c9e2d78fd49f",
+      "title": "不愧是大厂挖来的测试总监，出的这 5 道 AI 测试面试题恐怖如斯！",
+      "link": "https://juejin.cn/post/7722780640399917106",
+      "summary": "大家好，我是狂师。 最近问 AI 测试岗面试怎么准备的同学明显多了。我把今年大厂真实面经里出现频率最高的 5 道题整理了出来，从开场自我介绍一路问到模型输出断言，每道都带真题原文和完整答题思路。 第一",
+      "image": "https://image.kjdaohang.com/img/20261217205055264.webp",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-25T01:23:41.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9643689345efc4dc",
+      "title": "PayPal 复盘企业级 MCP Gateway：支撑 200 服务、3,318 工具、月调 360 万次的身份治理与两步发现架构 PayPal 的 https://t.co/Ff3zGEMVhs ...",
+      "link": "https://x.com/shao__meng/status/2136267235228328229",
+      "summary": "PayPal 复盘企业级 MCP Gateway：支撑 200 服务、3,318 工具、月调 360 万次的身份治理与两步发现架构 PayPal 的 Cosmos.AI Agentic Platform 团队复盘了自 2025.07 起搭建企业级 MCP Gateway 的工程实践。如今这套网关已承载近 200 个活跃 MCP Server、3,318 个可调用工具，单月工具调用量超过 360 万次。 developer.paypal.com/community/blog… # 为什么需要统一网关，同时绝不「压平身份」 团队最初的需求只是给 AI 客户端一个统一接入点，但落到每周都在变化的企业",
+      "image": "https://pbs.twimg.com/media/HaWLtEoWIAAjonw.jpg?name=orig",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-25T01:06:13.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "c515345fcfb194c4",
+      "title": "Flutter Scene 0.25，惊艳你的 3D 世界观！AI 时代，为什么还要用 Flutter？",
+      "link": "https://juejin.cn/post/7722741374046846991",
+      "summary": "哈哈哈，最近又有一堆人问我，都 AI 时代了为什么还要用 Flutter？且不说项目 3 个端还是 5 个端的成本，其实就光 Flutter 现在原生能做的这些 3D 效果，还是无缝原生交互的就已经很",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/302ca3fd6da34ed2ac1d11cff9ba455a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5oGL54yrZGXlsI_pg60=:q75.awebp?rk3s=f64ab15b&x-expires=1798765436&x-signature=jSIsSIjJnVKRodfDOfCW9NakJy4%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-25T01:03:56.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "09fd99c7cf2caa8b",
+      "title": "Gemini 圣诞节用量重置 🥳",
+      "link": "https://x.com/geekbb/status/2136265904711463296",
+      "summary": "Gemini 圣诞节用量重置 🥳 💬2🔄0❤️1👀327📊2 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HaWKbM8acAAzIlw.png?name=orig",
+      "sourceId": "x-geekbb",
+      "sourceName": "Geek(@geekbb)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-25T01:00:56.000Z",
+      "keywords": [
+        "Gemini"
+      ]
+    },
+    {
+      "id": "822953b9668cb9ca",
+      "title": "为什么不能只靠 AI 建好评测？Morgan Linton：Evals 本质是人类对齐，模型写不出真正好的任务指令 https://t.co/syngoTsuPl # 核心判断：评测考的是「人类到...",
+      "link": "https://x.com/shao__meng/status/2136262448235549069",
+      "summary": "为什么不能只靠 AI 建好评测？Morgan Linton：Evals 本质是人类对齐，模型写不出真正好的任务指令 blog.morganlinton.com/essays/why-you… # 核心判断：评测考的是「人类到底想要什么」 Linton 认为，做评测之所以让人更贴近模型前沿，是因为评测的核心在于明确人类对模型的真实期望。哪怕未来模型具备近乎完美的自我改进能力，它也无法百分之百确定：在所有可能回答里，哪一个才是当下提问的这个人类最偏好的答案。 构建评测时必须回答几个高度依赖人类判断的问题：成功和失败长什么样；质量到底怎么权衡效率、安全、准确度、风格以及其他十来个维度；如何处理人类习",
+      "image": "https://pbs.twimg.com/media/HaWHWR3WAAA2vIx.jpg?name=orig",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-25T00:47:12.000Z",
       "keywords": [
         "AI"
       ]
@@ -3635,6 +3792,21 @@
         "OpenAI",
         "Claude",
         "智能体"
+      ]
+    },
+    {
+      "id": "51336cecf519ded8",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为\"墙墙猫公园\"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（via） 数学末日 上周，网上出现了一个叫做\"数学末日\"的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚，46道！ 你能相信吗，2026年一年人类未解的数学难题少了近50%。 这",
+      "image": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp",
+      "sourceId": "ruanyifeng",
+      "sourceName": "阮一峰的网络日志",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-25T00:21:46.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -4949,156 +5121,6 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2026-12-24T14:28:31.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8aeb564d494a5a3c",
-      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "link": "https://juejin.cn/post/7722734622572003362",
-      "summary": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。",
-      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b07204a924054c0081c5015cfcacf0f9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&x-expires=1798727274&x-signature=qz2LDatFeqNc8xctOwHHOBjk8Fg%3D",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T14:27:54.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "6208f210c7c5d87d",
-      "title": "新一代碳基大模型正式发布",
-      "link": "https://search.bilibili.com/all?keyword=%E6%96%B0%E4%B8%80%E4%BB%A3%E7%A2%B3%E5%9F%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
-      "summary": "Bilibili 热搜第 8 位 · 热度 1379960",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T14:27:26.277Z",
-      "keywords": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "2083f66942925031",
-      "title": "用AI制作咒术回战真结局",
-      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%92%92%E6%9C%AF%E5%9B%9E%E6%88%98%E7%9C%9F%E7%BB%93%E5%B1%80",
-      "summary": "Bilibili 热搜第 11 位 · 热度 1184193",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T14:27:26.277Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "64554697a0d5a566",
-      "title": "AI集体结婚的真相是什么",
-      "link": "https://search.bilibili.com/all?keyword=AI%E9%9B%86%E4%BD%93%E7%BB%93%E5%A9%9A%E7%9A%84%E7%9C%9F%E7%9B%B8%E6%98%AF%E4%BB%80%E4%B9%88",
-      "summary": "Bilibili 热搜第 22 位 · 热度 894260",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T14:27:26.277Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "9c3dcf43320f239d",
-      "title": "多模态模型Hy4.1 flash开源",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A8%A1%E5%9E%8BHy4.1%20flash%E5%BC%80%E6%BA%90",
-      "summary": "Bilibili 热搜第 48 位 · 热度 471787",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T14:27:26.277Z",
-      "keywords": [
-        "多模态"
-      ]
-    },
-    {
-      "id": "7fada27cba923f45",
-      "title": "[$] The beginning of the 7.5 merge window",
-      "link": "https://lwn.net/Articles/1115624/",
-      "summary": "In the 7.4 kernel release announcement, Linus Torvalds said, with regard to the next development cycle: \"I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly\". In this case, \"randomly\" appears to mean merging nearly 16,000 commits over the course of",
-      "image": "",
-      "sourceId": "lwn",
-      "sourceName": "LWN.net",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T14:26:02.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "cb03368dadc2acf7",
-      "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
-      "link": "https://www.tmtpost.com/8250297.html",
-      "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
-      "image": "https://images.tmtpost.com/uploads/images/2026/12/49e50bf043c1cbea1567cd86de4f097d_1798122296.jpg",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-24T14:24:53.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "05a5f7cdca5d9223",
-      "title": "Security updates for Thursday",
-      "link": "https://lwn.net/Articles/1116405/",
-      "summary": "Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl",
-      "image": "",
-      "sourceId": "lwn",
-      "sourceName": "LWN.net",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T14:03:54.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "57cfbf9b34a1e941",
-      "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
-      "link": "https://juejin.cn/post/7722734622571905058",
-      "summary": "NOCA 一天涨了 2957 颗星。Lite 模式不接模型跑通：命令 57ms 回包，审计库每请求一行，password 字段自动 [redacted]，第二个会话直接被拒。安全控制全在模型外面。",
-      "image": "",
-      "sourceId": "juejin",
-      "sourceName": "稀土掘金",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-24T14:01:37.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "8edc730311ba2fed",
-      "title": "Terence Tao warns about AI coding",
-      "link": "https://digg.com/ai/xfwo2pye",
-      "summary": "Article URL: https://digg.com/ai/xfwo2pye Comments URL: https://news.ycombinator.com/item?id=51037777 Points: 2 # Comments: 1",
-      "image": "https://digg.com/ai/xfwo2pye/opengraph-image?d05e320490a96d63",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-24T14:01:20.000Z",
       "keywords": [
         "AI"
       ]
