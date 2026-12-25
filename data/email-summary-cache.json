@@ -29,11 +29,29 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "380fe53d4f9f431f": {
+    "summary": "文章探讨AI函数优化实践，旨在提升输出质量并降低89%的推理成本，具体技术细节需参考原文。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "42cfe9a7091ae23a": {
+    "summary": "文章以工业地产销售新人培养为切入点，揭示传统AI建议缺乏业务语境的问题，介绍FDE模式如何通过驻场调研与定制化课程，将AI落地为可提升人效的销售教练系统。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
   "4b9adb5d20994e7c": {
     "summary": "这是一款街机游戏，玩家扮演AI吞噬代币，飞行穿越训练、数据中心、网络攻击与部署，目标是达到奇点，操作简单且带有讽刺意味。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "4dd8cc1becfff3e9": {
+    "summary": "伊智科技从部门级AI提效出发，历经组织重构与商业逻辑重设计，实现AI投入可归因到利润增长，核心在于以可规模化调用的机器智能为起点，重构产品、流程与组织。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
   },
   "582ed0d2f22677fc": {
     "summary": "该项目利用AI代理对SaaS公司进行排名，但原始摘要仅提供了网站链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
@@ -47,11 +65,23 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "6ba8e9847bbf948d": {
+    "summary": "GitLab 19.6正式发布，重点增强GitLab Duo的智能体能力，支持长周期目标调度、子智能体分工与安全可控的自动化治理，并落地MCP服务器权限管控与审计能力。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
   "6f2ce68e81124354": {
     "summary": "Edge AI早报涵盖OpenAI推进语音入口与900亿美元算力投入、Anthropic测试Claude跨项目消息、微软以Aion替换Windows本地模型，以及特斯拉辅助驾驶获德国放行和Neuralink完成首例植入等多项动态。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "77c1132e8918afec": {
+    "summary": "GPT-Ada是OpenAI首次对外有限开放的内部先进模型，专为复杂系统级工程任务设计，支持从零构建64位RISC-V CPU内核，吞吐量达参考设计5倍，两天内生成超37.5万行Rust实现的JS引擎。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
   },
   "87f30bbd2a7afdf6": {
     "summary": "轻智能终端正成为AI落地关键路径，上海海思提出以开放生态赋能硬件开发者重构IoT设备。轻智能强调在极低成本下实现语音与视觉感知，吹风机案例揭示其隐式交互与自适应决策本质。",
@@ -64,6 +94,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "95d15a83ce33735a": {
+    "summary": "Anthropic工程师Boris Cherny宣布其团队已实现100%由Claude Code编写生产代码，自身停写代码超一年，AI生成代码占比在12至18个月内从个位数跃升至75%至100%。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
   },
   "990e57a8e92a6c79": {
     "summary": "该文章探讨如何限制能够生成代码并被编译执行的AI，担忧AI可能通过生成的代码将自身导出，但原始摘要未提供更多具体细节。",
@@ -101,6 +137,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "d6e4ca1b1d10e10d": {
+    "summary": "AIVA ME7作为首款具身智能SUV，基于赛力斯魔方平台打造，以“五高”标准构建安全可靠品质基座，并联合火山引擎推出MEEVO AI原生架构与AI默契座舱，践行“先有AI，再有车”理念。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
   "e35c0fda583e0287": {
     "summary": "文章介绍了一个名为PowerRank的网站，该网站利用AI对有影响力的人进行评分。",
     "provider": "openrouter",
@@ -113,10 +155,28 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "ef3bde2d4063c33d": {
+    "summary": "文章直指企业AI落地中业务与技术脱节的矛盾，提出“+AI七步法”实战框架，上篇聚焦前四步场景挖掘与商业账测算，强调从真实工位痛点出发识别可量化价值的AI场景。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "f1acc8e7c30b9e56": {
+    "summary": "FDE岗位一年增长超729%，反映AI落地重心正从模型能力转向工程化交付，企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
   "f711296275fd16a6": {
     "summary": "该文章探讨面对AI愤怒应当如何应对，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "f7a4edacd6f9f795": {
+    "summary": "亚马逊云科技员工利用AI改写工作日常，文章走进其真实工作现场展示AI在实际业务中的应用场景与效果。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-25T09:47:09.636Z"
   }
 }

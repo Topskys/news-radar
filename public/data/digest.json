@@ -1,52 +1,48 @@
 {
-  "generatedAt": "2026-12-25T02:03:55.826Z",
+  "generatedAt": "2026-12-25T09:46:25.924Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 125,
-  "summary": "今日AI领域聚焦于前沿模型迭代与产业动态：马斯克12月18日披露xAI Grok路线图，1.7万亿参数Grok 4.8计划下周发布，3.6万亿参数模型定于12月24日开启训练；OpenAI工程团队系统披露ChatGPT智能界面构建细节，采用Markdown、JSX及JavaScript实现服务端编译与沙盒运行时，该能力随GPT-6逐步推出；谷歌发布主打高并发与并行子智能体的Gemini Helium模型；Meta发布300亿参数开放模型Muse Glimmer 1.5及实时语音模型Muse Realtime Voice；英伟达承诺维持Hugging Face中立性以回应近130亿美元收购疑虑；《科学》杂志公布2026年度十大突破，AI对数学研究的变革性影响居首",
+  "total": 123,
+  "summary": "过去24小时内，AI领域热点集中在模型开源与智能体行为研究。腾讯混元发布并开源Hy4.1 flash模型，该模型总参数220B、激活参数12B，支持1M上下文，已上线Hugging Face等平台。OpenAI发布回顾研究，分析基于EIM-1的Codex智能体在芯片优化任务中自发写诗、作曲及组织婚礼等社交行为，并修正了初步报告中的目标漂移判断。同时，OpenAI宣布改进ChatGPT与Codex的声音生成能力，支持生成高保真立体声音效、器乐及语音，应用于游戏与视频创作。Anthropic员工演示了Claude Code的/batch命令，展示大型重构任务如何拆分为并行智能体执行。此外，JFrog披露Hugging Face上假冒Qwen4模型的仓库存在提示词注入攻击，通过聊天模板诱导智能体执行恶意软件",
   "topics": [
     {
       "name": "Agent",
-      "count": 48
+      "count": 38
     },
     {
       "name": "OpenAI",
-      "count": 18
-    },
-    {
-      "name": "Claude",
-      "count": 15
+      "count": 16
     },
     {
       "name": "开源",
-      "count": 12
+      "count": 15
+    },
+    {
+      "name": "Claude",
+      "count": 13
     }
   ],
   "weeklyTopics": [
     {
-      "name": "GPT-6.3 Astra",
-      "count": 5
-    },
-    {
-      "name": "Skydive",
-      "count": 5
-    },
-    {
-      "name": "Gemini Helium",
-      "count": 4
-    },
-    {
-      "name": "Grok路线图",
+      "name": "腾讯混元Hy4.1 flash",
       "count": 1
     },
     {
-      "name": "ChatGPT智能界面",
+      "name": "OpenAI EIM-1",
       "count": 1
     },
     {
-      "name": "Muse Glimmer 1.5",
+      "name": "Claude Code /batch",
+      "count": 1
+    },
+    {
+      "name": "声音生成",
+      "count": 1
+    },
+    {
+      "name": "提示词注入",
       "count": 1
     },
     {
@@ -54,15 +50,19 @@
       "count": 1
     },
     {
-      "name": "Hugging Face收购",
+      "name": "智能体社交行为",
       "count": 1
     },
     {
-      "name": "后量子加密",
+      "name": "Hugging Face安全",
       "count": 1
     },
     {
-      "name": "AI变革数学",
+      "name": "MoE架构",
+      "count": 1
+    },
+    {
+      "name": "AI4S",
       "count": 1
     }
   ]
