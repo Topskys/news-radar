@@ -139,7 +139,8 @@
       "url": "https://www.infoq.cn/feed",
       "lang": "zh",
       "category": "技术前沿",
-      "enabled": true
+      "enabled": true,
+      "timezoneOffsetMinutes": -480
     },
     {
       "id": "tmtpost",

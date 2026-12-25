@@ -675,6 +675,17 @@ const CUSTOM_FETCHERS = {
   },
 };
 
+/**
+ * 部分订阅源把本地时间直接标成 GMT（例如 InfoQ），解析后整体偏移 8 小时。
+ * 通过 source.timezoneOffsetMinutes 显式纠正，避免条目跨天出现在「明天」的时间线上。
+ */
+function applyTimezoneOffset(value, offsetMinutes) {
+  if (!value || !offsetMinutes) return value ?? null;
+  const timestamp = Date.parse(value);
+  if (!Number.isFinite(timestamp)) return value;
+  return new Date(timestamp + offsetMinutes * 60_000).toISOString();
+}
+
 async function fetchRssSource(source, limit) {
   const urls = [
     source.url,
@@ -691,7 +702,10 @@ async function fetchRssSource(source, limit) {
           link,
           summary: item.contentSnippet || item.summary || item.content || '',
           image: pickImage(item, link || feed.link || url),
-          publishedAt: item.isoDate || item.pubDate || null,
+          publishedAt: applyTimezoneOffset(
+            item.isoDate || item.pubDate || null,
+            source.timezoneOffsetMinutes,
+          ),
         };
       });
     } catch (error) {

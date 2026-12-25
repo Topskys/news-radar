@@ -88,6 +88,9 @@ export function processFeeds(results, config) {
   const seenUrls = new Set();
   const seenTitles = new Set();
   const items = [];
+  const nowMs = Date.now();
+  // 允许 30 分钟时钟误差；超出的「未来时间」多为源站时区标注错误，回落到当前时间。
+  const FUTURE_TOLERANCE_MS = 30 * 60_000;
   let fetched = 0;
   let filtered = 0;
 
@@ -102,6 +105,10 @@ export function processFeeds(results, config) {
     for (const feedItem of result.items) {
       const item = toNewsItem(feedItem, result.source, keywords);
       if (!item.title || !item.link) continue;
+      const publishedMs = Date.parse(item.publishedAt);
+      if (Number.isFinite(publishedMs) && publishedMs > nowMs + FUTURE_TOLERANCE_MS) {
+        item.publishedAt = new Date(nowMs).toISOString();
+      }
       if (keywords.length > 0 && item.keywords.length === 0) continue;
       filtered++;
 
