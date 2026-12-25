@@ -1,3 +1,6 @@
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+
 const OPENROUTER_MODELS_URL = 'https://openrouter.ai/api/v1/models';
 const OPENROUTER_CHAT_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const DEFAULT_NVIDIA_BASE_URL = 'https://integrate.api.nvidia.com/v1';
@@ -5,6 +8,7 @@ const DEFAULT_TIMEOUT_MS = 20_000;
 const MAX_MODEL_ATTEMPTS = 4;
 const MAX_SUMMARY_LENGTH = 260;
 const PROMPT_SUMMARY_LIMIT = 600;
+const CACHE_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 
 const OPENROUTER_EXCLUDE_PATTERN =
   /(?:embed|rerank|moderation|guard|whisper|tts|speech|audio|music|lyria|image|video|clip|ocr|diffusion|toolcall|detector|translat)/i;
@@ -430,43 +434,165 @@ async function summarizeWithNvidia(items, apiKey, { env, timeoutMs, fetchImpl, e
   return null;
 }
 
+async function loadSummaryCache(cachePath) {
+  if (!cachePath) return {};
+  try {
+    const parsed = JSON.parse(await readFile(cachePath, 'utf8'));
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+async function saveSummaryCache(cachePath, cache) {
+  if (!cachePath) return;
+  await mkdir(path.dirname(cachePath), { recursive: true });
+  await writeFile(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
+}
+
+function cacheKeyOf(item) {
+  const id = typeof item?.id === 'string' ? item.id.trim() : '';
+  return id || null;
+}
+
+function pruneSummaryCache(cache, currentIds, now) {
+  const pruned = {};
+  for (const id of Object.keys(cache).sort()) {
+    const entry = cache[id];
+    if (!entry || typeof entry !== 'object') continue;
+    const updatedAt = Date.parse(entry.updatedAt);
+    if (
+      currentIds.has(id) ||
+      (Number.isFinite(updatedAt) && now - updatedAt < CACHE_RETENTION_MS)
+    ) {
+      const summary = typeof entry.summary === 'string' ? entry.summary.trim() : '';
+      if (!summary) continue;
+      pruned[id] = {
+        summary,
+        ...(typeof entry.provider === 'string' && entry.provider
+          ? { provider: entry.provider }
+          : {}),
+        ...(typeof entry.model === 'string' && entry.model ? { model: entry.model } : {}),
+        updatedAt:
+          typeof entry.updatedAt === 'string' ? entry.updatedAt : new Date(now).toISOString(),
+      };
+    }
+  }
+  return pruned;
+}
+
 /**
  * 为邮件中的每篇文章生成中文摘要：运行时拉取 OpenRouter / NVIDIA 模型列表，
  * 动态选择当前可用的免费模型，不写死模型 ID；失败时回退原始摘要。
+ * 传入 cachePath 时按文章 id 复用已生成的摘要，只对未命中的条目调用模型。
  */
 export async function summarizeEmailSummaries(
   items,
-  { env = process.env, fetchImpl, timeoutMs } = {},
+  { env = process.env, fetchImpl, timeoutMs, cachePath } = {},
 ) {
-  const originals = (Array.isArray(items) ? items : []).map((item) =>
+  const list = Array.isArray(items) ? items : [];
+  const originals = list.map((item) =>
     String(item?.summary ?? '')
       .replace(/\s+/g, ' ')
       .trim(),
   );
   if (originals.length === 0) {
-    return { status: 'empty', summaries: originals, provider: null, model: null };
+    return {
+      status: 'empty',
+      summaries: originals,
+      provider: null,
+      model: null,
+      fromCache: 0,
+      generated: 0,
+    };
+  }
+
+  const now = Date.now();
+  const cache = await loadSummaryCache(cachePath);
+  const summaries = [...originals];
+  const pending = [];
+  let fromCache = 0;
+
+  for (let index = 0; index < list.length; index++) {
+    const item = list[index];
+    const key = cacheKeyOf(item);
+    const entry = key ? cache[key] : null;
+    const cachedSummary = entry && typeof entry.summary === 'string' ? entry.summary.trim() : '';
+    if (cachedSummary) {
+      summaries[index] = cachedSummary;
+      fromCache++;
+    } else {
+      pending.push({ index, item, key });
+    }
+  }
+
+  if (pending.length === 0) {
+    return {
+      status: 'cached',
+      summaries,
+      provider: null,
+      model: null,
+      fromCache,
+      generated: 0,
+    };
   }
 
   const timeout = resolveTimeout(env, timeoutMs);
   const errors = [];
   const openRouterKey = apiKeyOf(env?.OPENROUTER_API_KEY);
   const nvidiaKey = apiKeyOf(env?.NVIDIA_API_KEY || env?.NVIDIA_NIM_API_KEY);
+  const pendingItems = pending.map((entry) => entry.item);
 
   for (const runner of [
     () =>
-      summarizeWithOpenRouter(items, openRouterKey, { env, timeoutMs: timeout, fetchImpl, errors }),
-    () => summarizeWithNvidia(items, nvidiaKey, { env, timeoutMs: timeout, fetchImpl, errors }),
+      summarizeWithOpenRouter(pendingItems, openRouterKey, {
+        env,
+        timeoutMs: timeout,
+        fetchImpl,
+        errors,
+      }),
+    () =>
+      summarizeWithNvidia(pendingItems, nvidiaKey, {
+        env,
+        timeoutMs: timeout,
+        fetchImpl,
+        errors,
+      }),
   ]) {
     try {
       const result = await runner();
-      if (result) {
-        return {
-          status: 'ok',
-          provider: result.provider,
-          model: result.model,
-          summaries: result.summaries,
-        };
+      if (!result) continue;
+      for (let offset = 0; offset < pending.length; offset++) {
+        const { index, key } = pending[offset];
+        const summary = result.summaries[offset];
+        summaries[index] = summary;
+        if (cachePath && key) {
+          cache[key] = {
+            summary,
+            provider: result.provider,
+            model: result.model,
+            updatedAt: new Date(now).toISOString(),
+          };
+        }
       }
+      if (cachePath) {
+        const currentIds = new Set(list.map(cacheKeyOf).filter(Boolean));
+        await saveSummaryCache(cachePath, pruneSummaryCache(cache, currentIds, now)).catch(
+          (error) => {
+            console.warn(
+              `[email-summary] 写入摘要缓存失败: ${error instanceof Error ? error.message : String(error)}`,
+            );
+          },
+        );
+      }
+      return {
+        status: 'ok',
+        provider: result.provider,
+        model: result.model,
+        summaries,
+        fromCache,
+        generated: pending.length,
+      };
     } catch (error) {
       errors.push(formatError(error));
     }
@@ -477,7 +603,9 @@ export async function summarizeEmailSummaries(
     status: hasKey ? 'fallback' : 'skipped',
     provider: null,
     model: null,
-    summaries: originals,
+    summaries,
+    fromCache,
+    generated: 0,
     error: errors.length > 0 ? errors.join('; ') : undefined,
   };
 }

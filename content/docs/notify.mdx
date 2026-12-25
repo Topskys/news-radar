@@ -41,6 +41,12 @@ description: 如何配置 Telegram Bot 与邮件推送渠道
 | `OPENROUTER_API_KEY` | OpenRouter API Key（优先使用其免费模型）                  |
 | `NVIDIA_API_KEY`     | NVIDIA API Key（OpenRouter 未配置或失败时的备用免费模型） |
 
+生成的摘要会按文章 `id` 缓存在 `data/email-summary-cache.json`，重复发送或测试同一篇文章时直接复用，不会再次调用模型；缓存默认保留 30 天并随数据一起提交。
+
+### SMTP 失败重试
+
+邮件发送使用 20 秒连接/握手超时；遇到网络错误（如 `ETIMEDOUT`、`ECONNECTION`）或 SMTP `4xx` 临时错误时会自动重试最多 2 次（间隔 3 秒、6 秒）。认证失败、收件人无效等 `5xx` 错误不会重试。日志会记录每次重试及最终使用的尝试次数。
+
 ## 测试邮件
 
 不需要等到每日推送时间，可以在 Actions 页面手动运行 `Aggregate AI News` 时勾选 `test_email`，或使用命令行：

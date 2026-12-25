@@ -1,9 +1,41 @@
+import path from 'node:path';
 import nodemailer from 'nodemailer';
 import { summarizeEmailSummaries } from './email-summary.mjs';
 
 export const EMAIL_BRAND = 'News Radar Daily';
 const EMAIL_SITE_URL = 'https://topskys.github.io/news-radar/';
 const EMAIL_LOGO_URL = 'https://topskys.github.io/news-radar/icon.svg';
+const SMTP_TIMEOUT_MS = 20_000;
+const SMTP_MAX_ATTEMPTS = 3;
+const SMTP_RETRY_DELAY_MS = 3_000;
+const RETRYABLE_SMTP_CODES = new Set([
+  'ETIMEDOUT',
+  'ESOCKET',
+  'ECONNECTION',
+  'ECONNRESET',
+  'ECONNREFUSED',
+  'ENETUNREACH',
+  'EHOSTUNREACH',
+  'ENOTFOUND',
+  'EAI_AGAIN',
+  'EPIPE',
+  'ESTREAM',
+  'EDNS',
+]);
+
+function sleep(ms) {
+  return new Promise((resolve) => {
+    setTimeout(resolve, ms);
+  });
+}
+
+function isRetryableSmtpError(error) {
+  if (!error || typeof error !== 'object') return false;
+  const code = typeof error.code === 'string' ? error.code.toUpperCase() : '';
+  if (RETRYABLE_SMTP_CODES.has(code)) return true;
+  const responseCode = Number(error.responseCode);
+  return Number.isFinite(responseCode) && responseCode >= 400 && responseCode < 500;
+}
 
 /** 转义 Telegram HTML / 邮件 HTML 中的用户可控内容。 */
 export function escapeHtml(value) {
@@ -119,17 +151,34 @@ export async function sendEmail(items, env, limit = 10) {
   if (items.length === 0) return { channel: 'email', status: 'empty' };
 
   const selected = items.slice(0, limit);
-  const summaryResult = await summarizeEmailSummaries(selected, { env }).catch((error) => ({
+  const summaryCachePath =
+    String(env.EMAIL_SUMMARY_CACHE_PATH || '').trim() ||
+    path.join(process.cwd(), 'data/email-summary-cache.json');
+  const summaryResult = await summarizeEmailSummaries(selected, {
+    env,
+    cachePath: summaryCachePath,
+  }).catch((error) => ({
     status: 'fallback',
     provider: null,
     model: null,
     summaries: selected.map((item) => String(item.summary ?? '').trim()),
+    fromCache: 0,
+    generated: 0,
     error: error instanceof Error ? error.message : String(error),
   }));
+  const cachedNote = summaryResult.fromCache
+    ? `（缓存命中 ${summaryResult.fromCache}/${selected.length}）`
+    : '';
   if (summaryResult.status === 'ok') {
-    console.log(`[notify] 邮件摘要模型: ${summaryResult.provider}/${summaryResult.model}`);
+    console.log(
+      `[notify] 邮件摘要模型: ${summaryResult.provider}/${summaryResult.model}${cachedNote}`,
+    );
+  } else if (summaryResult.status === 'cached') {
+    console.log(`[notify] 邮件摘要: 全部命中缓存 (${summaryResult.fromCache}/${selected.length})`);
   } else if (summaryResult.status === 'fallback') {
-    console.warn(`[notify] 邮件摘要生成失败，已使用原文摘要: ${summaryResult.error ?? '未知错误'}`);
+    console.warn(
+      `[notify] 邮件摘要生成失败，已使用原文摘要${cachedNote}: ${summaryResult.error ?? '未知错误'}`,
+    );
   } else if (summaryResult.status === 'skipped') {
     console.log('[notify] 邮件摘要: 未配置 OPENROUTER_API_KEY 或 NVIDIA_API_KEY，使用原文摘要');
   }
@@ -140,6 +189,9 @@ export async function sendEmail(items, env, limit = 10) {
     port,
     secure: port === 465,
     auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
+    connectionTimeout: SMTP_TIMEOUT_MS,
+    greetingTimeout: SMTP_TIMEOUT_MS,
+    socketTimeout: SMTP_TIMEOUT_MS * 2,
   });
 
   const today = formatToday();
@@ -148,22 +200,42 @@ export async function sendEmail(items, env, limit = 10) {
   const from = /<[^>]+>/.test(fromAddress)
     ? fromAddress
     : { name: EMAIL_BRAND, address: fromAddress };
-  await transporter.sendMail({
+  const message = {
     from,
     to: env.MAIL_TO || env.SMTP_USER,
     subject,
     text: buildPlainList(selected),
     html: buildEmailHtml({ items: selected, summaries: summaryResult.summaries, today }),
-  });
+  };
+
+  let sentAttempt = 0;
+  for (let attempt = 1; attempt <= SMTP_MAX_ATTEMPTS; attempt++) {
+    sentAttempt = attempt;
+    try {
+      await transporter.sendMail(message);
+      if (attempt > 1) console.log(`[notify] 邮件第 ${attempt} 次尝试发送成功`);
+      break;
+    } catch (error) {
+      const messageText = error instanceof Error ? error.message : String(error);
+      if (attempt >= SMTP_MAX_ATTEMPTS || !isRetryableSmtpError(error)) throw error;
+      const waitMs = SMTP_RETRY_DELAY_MS * attempt;
+      console.warn(
+        `[notify] 邮件发送失败（第 ${attempt}/${SMTP_MAX_ATTEMPTS} 次）: ${messageText}，${waitMs / 1000}s 后重试`,
+      );
+      await sleep(waitMs);
+    }
+  }
 
   return {
     channel: 'email',
     status: 'sent',
     count: selected.length,
+    attempts: sentAttempt,
     summaryStatus: summaryResult.status,
     ...(summaryResult.provider
       ? { summaryProvider: summaryResult.provider, summaryModel: summaryResult.model }
       : {}),
+    ...(summaryResult.fromCache ? { summaryFromCache: summaryResult.fromCache } : {}),
   };
 }
 
