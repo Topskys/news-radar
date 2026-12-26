@@ -124,7 +124,7 @@ export function processFeeds(results, config) {
   // 抖音 AI 技术视频置顶展示（最多 10 条），同时确保不会因总条数截断而被丢弃。
   const videoItems = items.filter((item) => item.sourceId === 'douyin-hot').slice(0, 10);
   const videoIds = new Set(videoItems.map((item) => item.id));
-  const maxItems = config.maxItems || 300;
+  const maxItems = config.maxItems || 1000;
   const limited = [...videoItems, ...items.filter((item) => !videoIds.has(item.id))].slice(
     0,
     maxItems,

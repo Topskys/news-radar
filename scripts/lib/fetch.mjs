@@ -648,7 +648,7 @@ async function fetchDouyinTechVideos(source, limit) {
   const ranked = [...collected.values()].sort(
     (a, b) => b.relevance - a.relevance || b.heatValue - a.heatValue || b.likesValue - a.likesValue,
   );
-  const maxItems = Math.min(DOUYIN_MAX_ITEMS, Number(limit) > 0 ? Number(limit) : 30);
+  const maxItems = Math.min(DOUYIN_MAX_ITEMS, Number(limit) > 0 ? Number(limit) : 60);
   return ranked.slice(0, maxItems).map((entry) => entry.item);
 }
 
@@ -719,7 +719,7 @@ async function fetchRssSource(source, limit) {
  * 抓取并解析单个订阅源（默认 RSS/Atom，也支持内置 JSON 热搜适配器）。
  * 任何失败都被转换为 error 字段，保证不会中断整体聚合。
  */
-export async function fetchSource(source, limit = 30) {
+export async function fetchSource(source, limit = 60) {
   try {
     const customFetcher = CUSTOM_FETCHERS[source.type];
     const items = customFetcher
@@ -738,7 +738,7 @@ export async function fetchSource(source, limit = 30) {
 /**
  * 以固定并发数抓取所有源，结果顺序不保证。
  */
-export async function fetchAllSources(sources, { concurrency = 5, limit = 30 } = {}) {
+export async function fetchAllSources(sources, { concurrency = 5, limit = 60 } = {}) {
   const results = [];
   let cursor = 0;
 

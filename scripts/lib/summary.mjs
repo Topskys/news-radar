@@ -3,6 +3,9 @@ import path from 'node:path';
 
 const MAX_HTML_BYTES = 1_500_000;
 const MAX_SUMMARY_LENGTH = 300;
+// 单次运行最多抓取的页面数，避免条数放大后单轮耗时超出 CI 时限；
+// 未抓取的条目不会写入缓存，下一轮会继续补抓。
+const MAX_FETCHES_PER_RUN = 300;
 const NEGATIVE_TTL_MS = 24 * 60 * 60 * 1000;
 const CACHE_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 const PAGE_USER_AGENT =
@@ -286,7 +289,10 @@ export async function enrichArticleSummaries(
     tasks.push(item);
   }
 
-  const queue = interleaveByHost(tasks);
+  const ordered = interleaveByHost(tasks);
+  const queue =
+    ordered.length > MAX_FETCHES_PER_RUN ? ordered.slice(0, MAX_FETCHES_PER_RUN) : ordered;
+  const deferred = ordered.length - queue.length;
   let cursor = 0;
   let fetched = 0;
   let found = 0;
@@ -330,6 +336,7 @@ export async function enrichArticleSummaries(
     total: items.length,
     fromCache,
     skippedRecentMiss,
+    deferred,
     fetched,
     found,
     failed: fetched - found,

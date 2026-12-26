@@ -23,8 +23,8 @@
     "机器人",
     "自动驾驶"
   ],
-  "maxItems": 300,
-  "perSourceLimit": 30,
+  "maxItems": 1000,
+  "perSourceLimit": 60,
   "pushLimit": 10,
   "pushIntervalMinutes": 1440,
   "concurrency": 5,

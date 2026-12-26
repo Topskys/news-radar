@@ -68,13 +68,13 @@ async function main() {
 
   const results = await fetchAllSources(sources, {
     concurrency: config.concurrency || 5,
-    limit: config.perSourceLimit || 30,
+    limit: config.perSourceLimit || 60,
   });
 
   const { items, stats } = processFeeds(results, config);
   const summaryStats = await enrichArticleSummaries(items, {
     cachePath: path.join(ROOT, 'data/summary-cache.json'),
-    concurrency: config.summaryConcurrency || 5,
+    concurrency: config.summaryConcurrency || 8,
     skipSourceIds: new Set(
       sources.filter((source) => source.type && source.type !== 'rss').map((source) => source.id),
     ),
@@ -97,7 +97,7 @@ async function main() {
   const digestPromise = buildDigest(items, { now: nowMs, firstSeen });
   const coverStats = await enrichCoverImages(items, {
     cachePath: path.join(ROOT, 'data/image-cache.json'),
-    concurrency: 6,
+    concurrency: 8,
     skipSourceIds: new Set(
       sources.filter((source) => source.type && source.type !== 'rss').map((source) => source.id),
     ),
