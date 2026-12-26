@@ -35,11 +35,35 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
   },
+  "3e08614775d87469": {
+    "summary": "提问者询问为何在线零售商阻止 AI 访问，指出大语言模型在获取商品链接时常被拦截。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
   "42cfe9a7091ae23a": {
     "summary": "文章以工业地产销售新人培养为切入点，揭示传统AI建议缺乏业务语境的问题，介绍FDE模式如何通过驻场调研与定制化课程，将AI落地为可提升人效的销售教练系统。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "451769893057b79b": {
+    "summary": "作者因 AI 能够编写代码，转而开始撰写书籍。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "490ebb08b0984435": {
+    "summary": "建议每隔数月删除 20% 至 30% 的代理规则与技能，因为模型变得更智能，旧防护措施可能成为限制。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "496dd7e422478255": {
+    "summary": "文章探讨 AI 能力强大却鲜有使用的现象，关联经济影响。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
   },
   "4b9adb5d20994e7c": {
     "summary": "这是一款街机游戏，玩家扮演AI吞噬代币，飞行穿越训练、数据中心、网络攻击与部署，目标是达到奇点，操作简单且带有讽刺意味。",
@@ -83,6 +107,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
   },
+  "834b82f505b3f7c5": {
+    "summary": "企业在构建 AI SRE 方案时，需权衡自研与采购的利弊及影响因素。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
   "87f30bbd2a7afdf6": {
     "summary": "轻智能终端正成为AI落地关键路径，上海海思提出以开放生态赋能硬件开发者重构IoT设备。轻智能强调在极低成本下实现语音与视觉感知，吹风机案例揭示其隐式交互与自适应决策本质。",
     "provider": "openrouter",
@@ -95,6 +125,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "91a7fb9bf025b7de": {
+    "summary": "德国配音演员担忧被 AI 替代，恐失去配音工作机会。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
   "95d15a83ce33735a": {
     "summary": "Anthropic工程师Boris Cherny宣布其团队已实现100%由Claude Code编写生产代码，自身停写代码超一年，AI生成代码占比在12至18个月内从个位数跃升至75%至100%。",
     "provider": "openrouter",
@@ -106,6 +142,18 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "9fe8de9127405591": {
+    "summary": "ABS Core 推出 AI 代理动作拦截机制，在执行前进行拒绝并提供签名收据。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "abee339eda1be3ec": {
+    "summary": "AI 披露项目发布 2026 年年度回顾，总结相关披露情况与进展。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
   },
   "afaf098dbf5f1e7c": {
     "summary": "该文章主张教导AI无条件的爱，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
@@ -160,6 +208,18 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "ef60580d0f9d739e": {
+    "summary": "小国可以参与验证美国和中国的人工智能系统，涉及 AI 安全验证问题。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "f15f3cfa88fc5e29": {
+    "summary": "中国艺术类学位因 AI 发展面临挑战，相关趋势引发对教育领域未来的担忧。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-26T15:28:58.869Z"
   },
   "f1acc8e7c30b9e56": {
     "summary": "FDE岗位一年增长超729%，反映AI落地重心正从模型能力转向工程化交付，企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环。",

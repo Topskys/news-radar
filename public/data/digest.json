@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-26T08:19:07.048Z",
+  "generatedAt": "2026-12-26T15:28:08.340Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 240,
-  "summary": "过去24小时AI领域焦点集中在闭源巨头信任危机与开源阵营的技术突破。Anthropic因宣布自下一代Opus起封锁外部用户的大模型预训练研究，并承认曾静默降智，引发开发者大规模退订及“MIT + NO CLAUDE”开源协议抵制，其股价在纳入纳斯达克100首日收跌4.24%；同期OpenAI紧急重置Codex额度以平息抗议，Google正式确立Gemini四档阵型并开源gemini-api-cli。开源方面，Prime Intellect以MIT协议发布284B总参数的原生递归语言模型INTELLECT-4，凭借高并发强化学习在14项Agent基准中超越原厂模型，展示了后训练工厂的破局能力。此外，马斯克称人类进入AI奇点时代，Meta与英伟达也相继推出适合本地运行的开源编程模型。",
+  "total": 194,
+  "summary": "过去24小时，AI领域焦点集中在巨头策略调整与开源突破：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，宣布从下个模型版本起禁止 Claude 辅助大语言模型预训练研究，引发社区关于“焚书运动”及信任危机的热议；OpenAI 推出 GPT-6.2 Cyber 模型并放宽防御团队限制，同时因用户抗议紧急重置 Codex 额度；谷歌发布 Antigravity 移动端应用支持管理 AI 代理，并确立 Gemini 新命名体系；开源阵营中，Prime Intellect 以 MIT 协议开源 284B 参数的 INTELLECT-4 模型，腾讯混元发布并开源 Hy4.1 flash 模型，Meta 与英伟达同日推出适合本地运行的开源编程模型；监管方面",
   "topics": [
     {
       "name": "Agent",
-      "count": 83
-    },
-    {
-      "name": "OpenAI",
-      "count": 40
+      "count": 61
     },
     {
       "name": "Claude",
-      "count": 37
+      "count": 28
     },
     {
-      "name": "开源",
-      "count": 23
+      "name": "OpenAI",
+      "count": 25
+    },
+    {
+      "name": "芯片算力",
+      "count": 16
     }
   ],
   "weeklyTopics": [
     {
-      "name": "MIT + NO CLAUDE",
-      "count": 2
+      "name": "Claude Opus 5.6",
+      "count": 27
     },
     {
-      "name": "Anthropic封杀预训练",
-      "count": 1
+      "name": "Antigravity",
+      "count": 16
     },
     {
-      "name": "DeClaude抵制",
-      "count": 1
+      "name": "GPT-6.2 Cyber",
+      "count": 6
+    },
+    {
+      "name": "Hy4.1 flash",
+      "count": 3
     },
     {
       "name": "INTELLECT-4",
       "count": 1
     },
     {
-      "name": "递归语言模型",
+      "name": "芯片出口管制",
       "count": 1
     },
     {
-      "name": "OpenAI Codex额度重置",
+      "name": "预训练封锁",
       "count": 1
     },
     {
-      "name": "Gemini四档阵型",
+      "name": "本地开源模型",
       "count": 1
     },
     {
-      "name": "SpaceX超级智能",
+      "name": "AI 安全",
       "count": 1
     },
     {
-      "name": "AI奇点",
-      "count": 1
-    },
-    {
-      "name": "本地开源编程模型",
+      "name": "额度重置",
       "count": 1
     }
   ]
