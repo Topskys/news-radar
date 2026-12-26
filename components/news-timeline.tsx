@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import { getCategoryDotClass } from '@/lib/category-color';
 import {
   BASE_PATH,
@@ -20,8 +20,9 @@ import {
 import { useNewsData } from '@/lib/use-news-data';
 import { useNow } from '@/lib/use-now';
 
-const INITIAL_DAYS = 5;
+const INITIAL_DAYS = 2;
 const DAYS_PER_PAGE = 5;
+const NAV_INITIAL_DAYS = 10;
 
 function TimelineEntry({ item }: { item: NewsItem }) {
   const video = isVideoItem(item);
@@ -98,14 +99,39 @@ export default function NewsTimeline() {
   const { data, loading, error } = useNewsData({ includeMeta: false });
   const now = useNow();
   const [dayCount, setDayCount] = useState(INITIAL_DAYS);
+  const [navExpanded, setNavExpanded] = useState(false);
   const sentinelRef = useRef<HTMLDivElement>(null);
 
   const days = useMemo(() => groupNewsByDay(data.items), [data.items]);
   const visibleDays = days.slice(0, dayCount);
+  const navDays = navExpanded ? days : days.slice(0, NAV_INITIAL_DAYS);
   const videoCount = useMemo(
     () => data.items.filter((item) => isVideoItem(item)).length,
     [data.items],
   );
+
+  function jumpToDay(event: MouseEvent<HTMLAnchorElement>, dateKey: string, index: number) {
+    event.preventDefault();
+    window.history.replaceState(null, '', `#day-${dateKey}`);
+    const scrollToTarget = () => {
+      const target = document.getElementById(`day-${dateKey}`);
+      if (!target) return;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const rect = target.getBoundingClientRect();
+      const farJump = rect.top > window.innerHeight * 2 || rect.bottom < -window.innerHeight * 2;
+      target.scrollIntoView({
+        behavior: reduceMotion || farJump ? 'auto' : 'smooth',
+        block: 'start',
+      });
+    };
+    if (index + 1 > dayCount) {
+      // 目标日期尚未渲染时先扩大渲染范围，等这一帧提交后再滚动到锚点。
+      setDayCount(index + 1);
+      requestAnimationFrame(() => requestAnimationFrame(scrollToTarget));
+    } else {
+      scrollToTarget();
+    }
+  }
 
   useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -178,16 +204,27 @@ export default function NewsTimeline() {
             aria-label="按日期跳转"
             className="mt-4 flex items-center gap-1.5 overflow-x-auto rounded-xl border border-fd-border bg-fd-card px-3 py-2"
           >
-            {days.map((day) => (
+            {navDays.map((day, index) => (
               <a
                 key={day.dateKey}
                 href={`#day-${day.dateKey}`}
+                onClick={(event) => jumpToDay(event, day.dateKey, index)}
                 className="shrink-0 rounded-full border border-fd-border px-2.5 py-1 text-xs text-fd-muted-foreground transition-colors hover:border-fd-primary/50 hover:text-fd-foreground"
               >
                 {formatDayShort(day.dateKey)}
                 <span className="ml-1 tabular-nums opacity-60">{day.items.length}</span>
               </a>
             ))}
+            {days.length > NAV_INITIAL_DAYS && (
+              <button
+                type="button"
+                aria-expanded={navExpanded}
+                onClick={() => setNavExpanded((current) => !current)}
+                className="shrink-0 rounded-full px-1.5 py-1 text-xs text-fd-primary transition-colors hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+              >
+                {navExpanded ? '收起' : `展开全部 ${days.length} 天`}
+              </button>
+            )}
           </nav>
 
           <div className="mt-4 space-y-4">
