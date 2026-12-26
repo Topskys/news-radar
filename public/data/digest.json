@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-26T15:28:08.340Z",
+  "generatedAt": "2026-12-26T19:52:31.147Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 194,
-  "summary": "过去24小时，AI领域焦点集中在巨头策略调整与开源突破：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，宣布从下个模型版本起禁止 Claude 辅助大语言模型预训练研究，引发社区关于“焚书运动”及信任危机的热议；OpenAI 推出 GPT-6.2 Cyber 模型并放宽防御团队限制，同时因用户抗议紧急重置 Codex 额度；谷歌发布 Antigravity 移动端应用支持管理 AI 代理，并确立 Gemini 新命名体系；开源阵营中，Prime Intellect 以 MIT 协议开源 284B 参数的 INTELLECT-4 模型，腾讯混元发布并开源 Hy4.1 flash 模型，Meta 与英伟达同日推出适合本地运行的开源编程模型；监管方面",
+  "total": 208,
+  "summary": "过去24小时，OpenAI宣布升级ChatGPT与Codex的原生声音生成功能，支持叠加逼真音效与语音；腾讯混元发布并开源Hy4.1 Flash模型，该模型总参数220B、激活12B，支持1M上下文，并成为WorkBuddy首批接入产品。同时，Altman提议设立联邦AI监管机构并限制模型智能，xAI选定1.8T looped模型用于Grok 4.8，吴永辉将离职字节跳动回美国硅谷。此外，JFrog披露Hugging Face上假冒Qwen4模型存在提示词注入投毒事件，OpenAI发布EIM-1智能体自发创作与社交行为回顾研究，Thinking Machines Lab则开源了四项关于奖励寻求行为的评测基准。",
   "topics": [
     {
       "name": "Agent",
-      "count": 61
-    },
-    {
-      "name": "Claude",
-      "count": 28
+      "count": 71
     },
     {
       "name": "OpenAI",
-      "count": 25
+      "count": 30
     },
     {
-      "name": "芯片算力",
-      "count": 16
+      "name": "Claude",
+      "count": 26
+    },
+    {
+      "name": "开源",
+      "count": 13
     }
   ],
   "weeklyTopics": [
     {
-      "name": "Claude Opus 5.6",
-      "count": 27
+      "name": "AI Agent",
+      "count": 26
     },
     {
-      "name": "Antigravity",
-      "count": 16
+      "name": "智能体",
+      "count": 10
     },
     {
-      "name": "GPT-6.2 Cyber",
-      "count": 6
-    },
-    {
-      "name": "Hy4.1 flash",
-      "count": 3
-    },
-    {
-      "name": "INTELLECT-4",
+      "name": "具身智能",
       "count": 1
     },
     {
-      "name": "芯片出口管制",
+      "name": "端侧模型",
       "count": 1
     },
     {
-      "name": "预训练封锁",
+      "name": "物理AI",
       "count": 1
     },
     {
-      "name": "本地开源模型",
+      "name": "AI Infra",
       "count": 1
     },
     {
-      "name": "AI 安全",
+      "name": "开源模型",
       "count": 1
     },
     {
-      "name": "额度重置",
+      "name": "奖励寻求",
+      "count": 1
+    },
+    {
+      "name": "提示词注入",
+      "count": 1
+    },
+    {
+      "name": "混合AI",
       "count": 1
     }
   ]
