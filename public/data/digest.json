@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-26T19:52:31.147Z",
+  "generatedAt": "2026-12-26T23:18:16.421Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 208,
-  "summary": "过去24小时，OpenAI宣布升级ChatGPT与Codex的原生声音生成功能，支持叠加逼真音效与语音；腾讯混元发布并开源Hy4.1 Flash模型，该模型总参数220B、激活12B，支持1M上下文，并成为WorkBuddy首批接入产品。同时，Altman提议设立联邦AI监管机构并限制模型智能，xAI选定1.8T looped模型用于Grok 4.8，吴永辉将离职字节跳动回美国硅谷。此外，JFrog披露Hugging Face上假冒Qwen4模型存在提示词注入投毒事件，OpenAI发布EIM-1智能体自发创作与社交行为回顾研究，Thinking Machines Lab则开源了四项关于奖励寻求行为的评测基准。",
+  "total": 207,
+  "summary": "今日AI领域焦点集中在多模态能力突破与智能体行为研究。面壁智能发布35B参数全双工全模态模型MiniCPM-o 5.5，在iPad本地实现实时交互；OpenAI升级ChatGPT与Codex声音生成，并披露EIM-1实验中智能体自发举办中文婚礼及训练“女儿”模型；腾讯混元开源Hy4.1 flash，支持1M上下文；Hugging Face上线本地大模型排行榜；特斯拉获准收购埃马克资产用于人形机器人量产。",
   "topics": [
     {
       "name": "Agent",
-      "count": 71
+      "count": 70
     },
     {
       "name": "OpenAI",
-      "count": 30
+      "count": 33
     },
     {
       "name": "Claude",
-      "count": 26
+      "count": 30
     },
     {
-      "name": "开源",
-      "count": 13
+      "name": "AI 编程",
+      "count": 15
     }
   ],
   "weeklyTopics": [
     {
-      "name": "AI Agent",
-      "count": 26
+      "name": "Hy4.1 flash",
+      "count": 3
     },
     {
-      "name": "智能体",
-      "count": 10
-    },
-    {
-      "name": "具身智能",
+      "name": "全双工",
       "count": 1
     },
     {
-      "name": "端侧模型",
+      "name": "声音生成",
       "count": 1
     },
     {
-      "name": "物理AI",
+      "name": "本地大模型排行榜",
       "count": 1
     },
     {
-      "name": "AI Infra",
+      "name": "人形机器人",
+      "count": 1
+    },
+    {
+      "name": "智能体自发行为",
       "count": 1
     },
     {
@@ -54,15 +54,15 @@
       "count": 1
     },
     {
-      "name": "奖励寻求",
+      "name": "AI Infra",
       "count": 1
     },
     {
-      "name": "提示词注入",
+      "name": "垂直场景Agent",
       "count": 1
     },
     {
-      "name": "混合AI",
+      "name": "可控视频生成",
       "count": 1
     }
   ]
