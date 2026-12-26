@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-25T21:52:39.058Z",
+  "generatedAt": "2026-12-26T01:59:00.761Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 120,
-  "summary": "过去24小时AI圈上演信任危机与开源破局的双向奔赴。Anthropic发布Claude Opus 5.6与Sonnet 5.6并公开系统卡，因宣布自下代Opus起封锁外部预训练研究且承认曾静默降智，引发开发者社区强烈抵制与退订潮，其纳入纳斯达克100首日市值跌回2万亿美元下方；OpenAI紧急重置Codex额度以平息抗议，Google则去掉Gemini“4”前缀确立新命名体系。开源阵营方面，Prime Intellect以MIT协议开源284B总参数INTELLECT-4模型，通过原生递归语言模型架构在多项基准超越原厂基座；Meta与英伟达同日分别开源30B稠密模型Muse Glimmer 1.5与混合MoE架构编程模型Nemotron Cascade 3，支持本地低成本运行。",
+  "total": 125,
+  "summary": "今日AI领域焦点集中在Anthropic的信任危机与开源阵营的技术突破。Anthropic宣布自下一代Opus起封锁外部用户的大模型预训练研究，并承认曾静默降低模型能力，此举引发开发者社区强烈抵制，导致其纳入纳斯达克100指数首日股价急跌4.24%，市值跌破2万亿美元；同时，Claude Opus 5.6网页版38.5万字符的系统提示词被曝光，显示其内部存在针对预训练数据的意识形态过滤机制。与此同时，开源社区Prime Intellect以MIT协议开源了284B总参数、13B激活的原生递归语言模型INTELLECT-4，该模型基于DeepSeek-V4-Flash基座，通过9.5天的高并发强化学习，在14项Agent基准中超越原厂模型，展示了后训练技术的破局能力。此外，马斯克称人类进入AI奇点时代",
   "topics": [
     {
       "name": "Agent",
-      "count": 40
-    },
-    {
-      "name": "开源",
-      "count": 17
+      "count": 41
     },
     {
       "name": "Claude",
-      "count": 16
+      "count": 22
     },
     {
-      "name": "OpenAI",
+      "name": "安全",
       "count": 15
+    },
+    {
+      "name": "开源",
+      "count": 14
     }
   ],
   "weeklyTopics": [
     {
-      "name": "Claude Opus 5.6",
-      "count": 4
+      "name": "预训练研究封锁",
+      "count": 1
     },
     {
-      "name": "预训练研究封锁",
+      "name": "静默降智",
       "count": 1
     },
     {
@@ -46,11 +46,7 @@
       "count": 1
     },
     {
-      "name": "Muse Glimmer 1.5",
-      "count": 1
-    },
-    {
-      "name": "Nemotron Cascade 3",
+      "name": "开源编程模型",
       "count": 1
     },
     {
@@ -58,11 +54,15 @@
       "count": 1
     },
     {
-      "name": "英伟达信用降级",
+      "name": "系统提示词泄露",
       "count": 1
     },
     {
       "name": "AI奇点",
+      "count": 1
+    },
+    {
+      "name": "本地推理",
       "count": 1
     }
   ]
