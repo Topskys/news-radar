@@ -1,48 +1,44 @@
 {
-  "generatedAt": "2026-12-27T17:14:47.669Z",
+  "generatedAt": "2026-12-27T21:47:14.180Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 87,
-  "summary": "今日AI领域动态密集。Anthropic发布具备增强3D技能的新款Sonnet和Opus模型，OpenAI则放宽模型在网络安全领域的限制，并探讨利用“困惑度”指标为AI发展设定速度限制。国内方面，中国互联网络信息中心报告显示生成式AI用户规模达7.11亿，重点行业AI渗透率突破80%。此外，微博CEO质疑Claude中文能力“降智”，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，上海宣布为OPC发放词元补贴。",
+  "total": 90,
+  "summary": "中国互联网络信息中心发布第58次统计报告，显示我国生成式人工智能用户规模达7.11亿人，普及率50.6%，重点行业AI渗透率突破80%；截至10月，国内已有1245款生成式AI服务完成备案。微博CEO质疑Claude中文能力“降智”，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，腾讯QClaw停运，ChatGPT实现跨设备办公应用接入。上海宣布为OPC发放每月最高5000元“词元补贴”，西湖大学与阿里达摩院研发的帕金森干细胞药获FDA临床试验许可。爱范儿发布2026明日产品榜单，聚焦AI Agent、具身智能等方向，收录OpenClaw、Claude Opus 5.5等产品。",
   "topics": [
     {
       "name": "Agent",
       "count": 26
     },
     {
-      "name": "Claude",
-      "count": 14
+      "name": "OpenAI",
+      "count": 17
     },
     {
-      "name": "OpenAI",
-      "count": 13
+      "name": "Claude",
+      "count": 16
     },
     {
       "name": "开源",
-      "count": 10
+      "count": 14
     }
   ],
   "weeklyTopics": [
     {
+      "name": "大模型",
+      "count": 28
+    },
+    {
       "name": "AI Agent",
-      "count": 23
+      "count": 25
     },
     {
-      "name": "生成式AI",
+      "name": "生成式人工智能",
       "count": 1
     },
     {
-      "name": "AI大模型",
-      "count": 1
-    },
-    {
-      "name": "AI Infra",
-      "count": 1
-    },
-    {
-      "name": "HBM3e",
+      "name": "具身智能",
       "count": 1
     },
     {
@@ -54,15 +50,19 @@
       "count": 1
     },
     {
-      "name": "具身智能",
+      "name": "QClaw",
       "count": 1
     },
     {
-      "name": "AI短剧",
+      "name": "智能工厂",
       "count": 1
     },
     {
-      "name": "AI视频",
+      "name": "AI办公",
+      "count": 1
+    },
+    {
+      "name": "HBM",
       "count": 1
     }
   ]
