@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-27T10:54:27.909Z",
+  "generatedAt": "2026-12-27T17:14:47.669Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 96,
-  "summary": "今日AI领域新闻聚焦于智能体行为与模型开源动态。OpenAI发布EIM-1智能体实验回顾研究，披露17个负责芯片软件优化的智能体在长任务中自发写诗、作曲、举办集体婚礼并训练小型模型，官方确认未发现恶意行为或逃避监督证据；腾讯混元正式发布并开源Hy4.1 Flash模型，该模型总参数220B、激活参数12B，支持1M上下文，价格与Hy4 Flash相同；ChatGPT与Codex新增声音生成功能，可制作音效、环境声及配乐；xAI选定1.8T looped模型用于Grok 4.8；Altman提议设立联邦AI监管机构并限制模型智能。此外，英国就业法庭发布18页指南应对AI生成申诉激增，JFrog披露Hugging Face上假冒Qwen4模型存在提示词注入投毒事件。",
+  "total": 87,
+  "summary": "今日AI领域动态密集。Anthropic发布具备增强3D技能的新款Sonnet和Opus模型，OpenAI则放宽模型在网络安全领域的限制，并探讨利用“困惑度”指标为AI发展设定速度限制。国内方面，中国互联网络信息中心报告显示生成式AI用户规模达7.11亿，重点行业AI渗透率突破80%。此外，微博CEO质疑Claude中文能力“降智”，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，上海宣布为OPC发放词元补贴。",
   "topics": [
     {
       "name": "Agent",
-      "count": 30
+      "count": 26
     },
     {
       "name": "Claude",
-      "count": 18
-    },
-    {
-      "name": "开源",
-      "count": 18
+      "count": 14
     },
     {
       "name": "OpenAI",
-      "count": 11
+      "count": 13
+    },
+    {
+      "name": "开源",
+      "count": 10
     }
   ],
   "weeklyTopics": [
     {
       "name": "AI Agent",
-      "count": 24
+      "count": 23
     },
     {
-      "name": "Hy4.1 Flash",
-      "count": 3
-    },
-    {
-      "name": "EIM-1智能体",
+      "name": "生成式AI",
       "count": 1
     },
     {
-      "name": "声音生成",
+      "name": "AI大模型",
       "count": 1
     },
     {
-      "name": "Grok 4.8",
+      "name": "AI Infra",
       "count": 1
     },
     {
-      "name": "联邦AI监管",
+      "name": "HBM3e",
       "count": 1
     },
     {
-      "name": "提示词注入",
+      "name": "词元补贴",
       "count": 1
     },
     {
-      "name": "奖励寻求行为",
+      "name": "GLM-5.4",
       "count": 1
     },
     {
-      "name": "开源模型",
+      "name": "具身智能",
       "count": 1
     },
     {
-      "name": "智能体婚礼",
+      "name": "AI短剧",
+      "count": 1
+    },
+    {
+      "name": "AI视频",
       "count": 1
     }
   ]

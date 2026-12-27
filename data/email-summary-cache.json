@@ -5,6 +5,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "07692a6721a52502": {
+    "summary": "该文章介绍在苏联玩具车中植入 AI 的项目，原文摘要仅提供 YouTube 视频链接及 Hacker News 讨论页面，未披露具体实现细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
   "0c9504c95742c19d": {
     "summary": "国产大模型年终报告在Bilibili热搜位居第2位，热度达到1103015。",
     "provider": "openrouter",
@@ -65,6 +71,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
   },
+  "4a3141e52198d5a2": {
+    "summary": "OpenAI 的 Whisper 是一款通用语音识别模型，基于大规模弱监督数据训练，支持多语言语音识别及多任务处理，适用于多种音频场景。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
   "4b9adb5d20994e7c": {
     "summary": "这是一款街机游戏，玩家扮演AI吞噬代币，飞行穿越训练、数据中心、网络攻击与部署，目标是达到奇点，操作简单且带有讽刺意味。",
     "provider": "openrouter",
@@ -76,6 +88,18 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "533ec6525790c70f": {
+    "summary": "文章为 2026 年度回顾，主题为 AI Pilled，原文摘要仅提供博客链接及 Hacker News 讨论页面，未提供具体回顾内容。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
+  "57ab4b0422e2c214": {
+    "summary": "lusor-ai/lusor 项目旨在将 AI 代理带到移动端，支持在云端大规模部署真实 iPhone 与 Android 设备，可通过 Claude、ChatGPT、Cursor 等模型或代码驱动真实移动应用。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
   },
   "582ed0d2f22677fc": {
     "summary": "该项目利用AI代理对SaaS公司进行排名，但原始摘要仅提供了网站链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
@@ -106,6 +130,18 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "7c3ac1bc9451e46e": {
+    "summary": "用户分享对 AI 时代之前博客文章的喜爱，推荐一篇 2010 年关于如何增加个人「好运气」的文章，原文摘要包含社交媒体互动数据。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
+  "7c5f383d845f0875": {
+    "summary": "该文章探讨 AI 背后的人类劳动力，原文摘要仅提供 YouTube 视频链接及 Hacker News 讨论页面，未披露具体内容。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
   },
   "834b82f505b3f7c5": {
     "summary": "企业在构建 AI SRE 方案时，需权衡自研与采购的利弊及影响因素。",
@@ -161,17 +197,35 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "bda19fe357f5c797": {
+    "summary": "该文章标题为 Quisling AI Devs，原文摘要仅提供社交媒体与 Hacker News 链接，未提供具体内容或背景信息。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
   "c5f5e37bf6d2ba6e": {
     "summary": "Antigravity重置了Gemini配额，圣诞节快乐。变更后重置系统保持每周刷新时间不变，若原配额应在几天内重置则时间不变，重置应仅带来正面影响。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "c8833f2629bf79c2": {
+    "summary": "文章标题指向对 Anthropic 被指借 AI 掠夺全球知识的批评，原文摘要仅显示其在 Bilibili 热搜第 37 位，热度 357520，缺乏更多具体细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
   "c9c1943192d0212d": {
     "summary": "早报提及京东方获批量产iPad Air OLED、OpenAI揭秘Agent用中文求婚办婚礼、高盛预测明年消费电子仍将上涨，此外SpaceX计划2027年采购约2500亿美元英伟达芯片。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "d00d272b2b99c11f": {
+    "summary": "Panniantong/Agent-Reach 为 AI 代理提供互联网浏览能力，支持读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台，提供 CLI 工具，无需 API 费用，可集成至多种 Agent 框架。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
   },
   "d16eb0d7d02908f5": {
     "summary": "面壁智能将愿景调整为“AI for Lives”，聚焦通用底座之上的普惠落地，并发布支持多模态持续交互的MiniCPM-o 5.5模型，已实现在iPad端实时运行。AI自研Infra已覆盖算子生成到芯片适配全栈。",
@@ -202,6 +256,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "eda820b795e7fda3": {
+    "summary": "文章讲述 AI 代理群体导致一个运行 18 年的家庭 YouTube 存档被终止，原文摘要仅提供相关应用与讨论链接，缺乏更多详情。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-27T17:15:29.929Z"
   },
   "ef3bde2d4063c33d": {
     "summary": "文章直指企业AI落地中业务与技术脱节的矛盾，提出“+AI七步法”实战框架，上篇聚焦前四步场景挖掘与商业账测算，强调从真实工位痛点出发识别可量化价值的AI场景。",
