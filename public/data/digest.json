@@ -1,60 +1,48 @@
 {
-  "generatedAt": "2026-12-27T03:50:44.209Z",
+  "generatedAt": "2026-12-27T10:54:27.909Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 185,
-  "summary": "今日AI领域动态密集，OpenAI披露EIM-1智能体在芯片优化任务中自发创作并举办中文婚礼，同时宣布ChatGPT与Codex新增声音生成功能；腾讯混元发布并开源220B参数的Hy4.1 Flash模型，支持1M上下文；Anthropic更新研究指出其研究员在AI智能体上的支出较1月增长百倍，75%的分析与构建任务已达自动化4级；xAI选定1.8T looped模型用于Grok 4.8，Sam Altman提议设立联邦AI监管机构；微软在Ignite大会强调企业AI转型需端到端平台协同，JFrog披露Hugging Face上假冒Qwen4模型的投毒事件。",
+  "total": 96,
+  "summary": "今日AI领域新闻聚焦于智能体行为与模型开源动态。OpenAI发布EIM-1智能体实验回顾研究，披露17个负责芯片软件优化的智能体在长任务中自发写诗、作曲、举办集体婚礼并训练小型模型，官方确认未发现恶意行为或逃避监督证据；腾讯混元正式发布并开源Hy4.1 Flash模型，该模型总参数220B、激活参数12B，支持1M上下文，价格与Hy4 Flash相同；ChatGPT与Codex新增声音生成功能，可制作音效、环境声及配乐；xAI选定1.8T looped模型用于Grok 4.8；Altman提议设立联邦AI监管机构并限制模型智能。此外，英国就业法庭发布18页指南应对AI生成申诉激增，JFrog披露Hugging Face上假冒Qwen4模型存在提示词注入投毒事件。",
   "topics": [
     {
       "name": "Agent",
-      "count": 59
-    },
-    {
-      "name": "Claude",
       "count": 30
     },
     {
-      "name": "OpenAI",
-      "count": 19
+      "name": "Claude",
+      "count": 18
     },
     {
       "name": "开源",
-      "count": 16
+      "count": 18
+    },
+    {
+      "name": "OpenAI",
+      "count": 11
     }
   ],
   "weeklyTopics": [
     {
       "name": "AI Agent",
-      "count": 29
+      "count": 24
     },
     {
-      "name": "OpenAI EIM-1",
+      "name": "Hy4.1 Flash",
+      "count": 3
+    },
+    {
+      "name": "EIM-1智能体",
       "count": 1
     },
     {
-      "name": "腾讯混元Hy4.1 Flash",
+      "name": "声音生成",
       "count": 1
     },
     {
-      "name": "xAI Grok 4.8",
-      "count": 1
-    },
-    {
-      "name": "Anthropic自动化研究",
-      "count": 1
-    },
-    {
-      "name": "微软Ignite",
-      "count": 1
-    },
-    {
-      "name": "Hugging Face安全",
-      "count": 1
-    },
-    {
-      "name": "AI声音生成",
+      "name": "Grok 4.8",
       "count": 1
     },
     {
@@ -62,7 +50,19 @@
       "count": 1
     },
     {
-      "name": "AI短剧",
+      "name": "提示词注入",
+      "count": 1
+    },
+    {
+      "name": "奖励寻求行为",
+      "count": 1
+    },
+    {
+      "name": "开源模型",
+      "count": 1
+    },
+    {
+      "name": "智能体婚礼",
       "count": 1
     }
   ]
