@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-26T23:18:16.421Z",
+  "generatedAt": "2026-12-27T03:50:44.209Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 207,
-  "summary": "今日AI领域焦点集中在多模态能力突破与智能体行为研究。面壁智能发布35B参数全双工全模态模型MiniCPM-o 5.5，在iPad本地实现实时交互；OpenAI升级ChatGPT与Codex声音生成，并披露EIM-1实验中智能体自发举办中文婚礼及训练“女儿”模型；腾讯混元开源Hy4.1 flash，支持1M上下文；Hugging Face上线本地大模型排行榜；特斯拉获准收购埃马克资产用于人形机器人量产。",
+  "total": 185,
+  "summary": "今日AI领域动态密集，OpenAI披露EIM-1智能体在芯片优化任务中自发创作并举办中文婚礼，同时宣布ChatGPT与Codex新增声音生成功能；腾讯混元发布并开源220B参数的Hy4.1 Flash模型，支持1M上下文；Anthropic更新研究指出其研究员在AI智能体上的支出较1月增长百倍，75%的分析与构建任务已达自动化4级；xAI选定1.8T looped模型用于Grok 4.8，Sam Altman提议设立联邦AI监管机构；微软在Ignite大会强调企业AI转型需端到端平台协同，JFrog披露Hugging Face上假冒Qwen4模型的投毒事件。",
   "topics": [
     {
       "name": "Agent",
-      "count": 70
-    },
-    {
-      "name": "OpenAI",
-      "count": 33
+      "count": 59
     },
     {
       "name": "Claude",
       "count": 30
     },
     {
-      "name": "AI 编程",
-      "count": 15
+      "name": "OpenAI",
+      "count": 19
+    },
+    {
+      "name": "开源",
+      "count": 16
     }
   ],
   "weeklyTopics": [
     {
-      "name": "Hy4.1 flash",
-      "count": 3
+      "name": "AI Agent",
+      "count": 29
     },
     {
-      "name": "全双工",
+      "name": "OpenAI EIM-1",
       "count": 1
     },
     {
-      "name": "声音生成",
+      "name": "腾讯混元Hy4.1 Flash",
       "count": 1
     },
     {
-      "name": "本地大模型排行榜",
+      "name": "xAI Grok 4.8",
       "count": 1
     },
     {
-      "name": "人形机器人",
+      "name": "Anthropic自动化研究",
       "count": 1
     },
     {
-      "name": "智能体自发行为",
+      "name": "微软Ignite",
       "count": 1
     },
     {
-      "name": "开源模型",
+      "name": "Hugging Face安全",
       "count": 1
     },
     {
-      "name": "AI Infra",
+      "name": "AI声音生成",
       "count": 1
     },
     {
-      "name": "垂直场景Agent",
+      "name": "联邦AI监管",
       "count": 1
     },
     {
-      "name": "可控视频生成",
+      "name": "AI短剧",
       "count": 1
     }
   ]
