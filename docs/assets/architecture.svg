@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="architecture-title architecture-desc" xml:lang="zh-CN">
+  <title id="architecture-title">News Radar 架构</title>
+  <desc id="architecture-desc">News Radar 由 GitHub Actions 每小时调度，从 120 多个中英文资讯源并发抓取，经过过滤排序、内容增强、编排与队列调度，最终发行 News Radar Daily 邮件日报与 Telegram 推送，并生成静态数据部署到 GitHub Pages。运行规则与状态通过配置文件与缓存持久化，并随工作流自动提交回仓库。</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+    <pattern id="dot-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f2"/>
+    </pattern>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <rect width="1200" height="760" fill="url(#dot-grid)"/>
+
+  <!-- Subtle radar rings -->
+  <g fill="none" stroke="#e6edf7" stroke-width="1.5">
+    <circle cx="1176" cy="8" r="150"/>
+    <circle cx="1176" cy="8" r="230"/>
+    <circle cx="1176" cy="8" r="310"/>
+  </g>
+
+  <!-- Header -->
+  <g>
+    <g fill="none" stroke="#2563eb" stroke-linecap="round">
+      <circle cx="64" cy="52" r="14" stroke-width="2.2"/>
+      <circle cx="64" cy="52" r="7.2" stroke-width="1.9"/>
+      <circle cx="64" cy="52" r="1.9" fill="#2563eb" stroke="none"/>
+      <path d="M64 31 V35.5 M85.5 52 H81" stroke-width="2.2"/>
+    </g>
+    <text x="94" y="57" font-size="29" font-weight="700" fill="#0f172a">News Radar</text>
+    <text x="94" y="81" font-size="13" fill="#64748b">AI 资讯聚合与日报 · Architecture Overview</text>
+
+    <rect x="920" y="35" width="224" height="36" rx="18" fill="#eff5ff" stroke="#d5e2fb" stroke-width="1.2"/>
+    <g transform="translate(938,44)" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="9" r="7.5"/>
+      <path d="M9 5 V9 L12 11"/>
+    </g>
+    <text x="962" y="58" font-size="12.5" font-weight="600" fill="#1d4ed8">GitHub Actions · 每小时运行</text>
+  </g>
+
+  <!-- Sources rail -->
+  <g>
+    <rect x="56" y="112" width="1088" height="96" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="80" y="150" font-size="16" font-weight="700" fill="#0f172a">资讯源</text>
+    <text x="80" y="173" font-size="12" fill="#64748b">120+ 中英文源 · RSS / Atom / JSON</text>
+    <line x1="280" y1="130" x2="280" y2="190" stroke="#e2e8f0" stroke-width="1.2"/>
+
+    <!-- Chips row 1 -->
+    <g font-size="12.5" fill="#334155">
+      <rect x="296" y="128" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="314" cy="143" r="3" fill="#2563eb"/>
+      <text x="326" y="148">RSS / Atom</text>
+
+      <rect x="508" y="128" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="526" cy="143" r="3" fill="#2563eb"/>
+      <text x="538" y="148">官方博客</text>
+
+      <rect x="720" y="128" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="738" cy="143" r="3" fill="#2563eb"/>
+      <text x="750" y="148">科技媒体</text>
+
+      <rect x="932" y="128" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="950" cy="143" r="3" fill="#2563eb"/>
+      <text x="962" y="148">开源社区</text>
+
+      <!-- Chips row 2 -->
+      <rect x="296" y="164" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="314" cy="179" r="3" fill="#0f766e"/>
+      <text x="326" y="184">社区与社媒</text>
+
+      <rect x="508" y="164" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="526" cy="179" r="3" fill="#0f766e"/>
+      <text x="538" y="184">Release 追踪</text>
+
+      <rect x="720" y="164" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="738" cy="179" r="3" fill="#d97706"/>
+      <text x="750" y="184">Bilibili 热搜</text>
+
+      <rect x="932" y="164" width="200" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="950" cy="179" r="3" fill="#d97706"/>
+      <text x="962" y="184">抖音 AI 视频</text>
+    </g>
+  </g>
+
+  <!-- Sources to pipeline -->
+  <line x1="600" y1="212" x2="600" y2="244" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipeline step 1 -->
+  <g>
+    <rect x="56" y="252" width="192" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="72" y="268" width="34" height="24" rx="12" fill="#eff5ff"/>
+    <text x="89" y="284" font-size="11" font-weight="700" class="mono" fill="#2563eb" text-anchor="middle">01</text>
+    <g transform="translate(204,266)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12 V18 A3 3 0 0 0 7 21 H17 A3 3 0 0 0 20 18 V12"/>
+      <line x1="12" y1="2.5" x2="12" y2="14.5"/>
+      <path d="M7 10 L12 14.5 L17 10"/>
+    </g>
+    <text x="72" y="336" font-size="18" font-weight="700" fill="#0f172a">采集与合并</text>
+    <text x="72" y="354" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">COLLECT &amp; MERGE</text>
+    <text x="72" y="384" font-size="12.5" fill="#475569">并发抓取全部启用源</text>
+    <text x="72" y="404" font-size="12.5" fill="#475569">备用地址与超时容错</text>
+    <text x="72" y="424" font-size="12.5" fill="#475569">统一清洗与字段规整</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <line x1="250" y1="347" x2="276" y2="347" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipeline step 2 -->
+  <g>
+    <rect x="280" y="252" width="192" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="296" y="268" width="34" height="24" rx="12" fill="#eff5ff"/>
+    <text x="313" y="284" font-size="11" font-weight="700" class="mono" fill="#2563eb" text-anchor="middle">02</text>
+    <g transform="translate(428,266)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 4 H21 L14 12 V20 L10 18 V12 Z"/>
+    </g>
+    <text x="296" y="336" font-size="18" font-weight="700" fill="#0f172a">过滤与排序</text>
+    <text x="296" y="354" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">FILTER &amp; RANK</text>
+    <text x="296" y="384" font-size="12.5" fill="#475569">关键词过滤 · URL 去重</text>
+    <text x="296" y="404" font-size="12.5" fill="#475569">按发布时间排序并截断</text>
+    <text x="296" y="424" font-size="12.5" fill="#475569">抖音 AI 视频置顶 10 条</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <line x1="474" y1="347" x2="500" y2="347" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipeline step 3 -->
+  <g>
+    <rect x="504" y="252" width="192" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="520" y="268" width="34" height="24" rx="12" fill="#eff5ff"/>
+    <text x="537" y="284" font-size="11" font-weight="700" class="mono" fill="#2563eb" text-anchor="middle">03</text>
+    <g transform="translate(652,266)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 L14.2 9.8 L21 12 L14.2 14.2 L12 21 L9.8 14.2 L3 12 L9.8 9.8 Z"/>
+      <path d="M19 3 V7 M17 5 H21" stroke-width="1.6"/>
+    </g>
+    <text x="520" y="336" font-size="18" font-weight="700" fill="#0f172a">增强与编排</text>
+    <text x="520" y="354" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">ENRICH &amp; CURATE</text>
+    <text x="520" y="384" font-size="12.5" fill="#475569">原文 AI 摘要与封面图</text>
+    <text x="520" y="404" font-size="12.5" fill="#475569">按文章 id 缓存 30 天</text>
+    <text x="520" y="424" font-size="12.5" fill="#475569">今日摘要 · 本周热词</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <line x1="698" y1="347" x2="724" y2="347" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipeline step 4 -->
+  <g>
+    <rect x="728" y="252" width="192" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="744" y="268" width="34" height="24" rx="12" fill="#eff5ff"/>
+    <text x="761" y="284" font-size="11" font-weight="700" class="mono" fill="#2563eb" text-anchor="middle">04</text>
+    <g transform="translate(876,266)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 11 L21 3 L14 21 L11 13 Z"/>
+      <line x1="11" y1="13" x2="21" y2="3"/>
+    </g>
+    <text x="744" y="336" font-size="18" font-weight="700" fill="#0f172a">队列与调度</text>
+    <text x="744" y="354" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">QUEUE &amp; SCHEDULE</text>
+    <text x="744" y="384" font-size="12.5" fill="#475569">新增条目进入待推送队列</text>
+    <text x="744" y="404" font-size="12.5" fill="#475569">达到间隔取最新 10 条</text>
+    <text x="744" y="424" font-size="12.5" fill="#475569">首次运行仅初始化状态</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <line x1="922" y1="347" x2="948" y2="347" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Pipeline step 5 (highlight) -->
+  <g>
+    <rect x="952" y="252" width="192" height="190" rx="14" fill="#2563eb"/>
+    <rect x="968" y="268" width="34" height="24" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+    <text x="985" y="284" font-size="11" font-weight="700" class="mono" fill="#ffffff" text-anchor="middle">05</text>
+    <g transform="translate(1100,266)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 11 L22 2 L15 22 L11 14 Z"/>
+      <line x1="11" y1="14" x2="22" y2="2"/>
+    </g>
+    <text x="968" y="336" font-size="18" font-weight="700" fill="#ffffff">出刊与分发</text>
+    <text x="968" y="354" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#bfdbfe">PUBLISH &amp; DELIVER</text>
+    <text x="968" y="384" font-size="12.5" fill="#e0ecff">News Radar Daily 日报</text>
+    <text x="968" y="404" font-size="12.5" fill="#e0ecff">Telegram 频道推送</text>
+    <text x="968" y="424" font-size="12.5" fill="#e0ecff">静态站点 · JSON 与文档</text>
+  </g>
+
+  <!-- Flow: publish to delivery panel -->
+  <line x1="1048" y1="442" x2="1048" y2="482" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+
+  <!-- Support & state panel -->
+  <g>
+    <rect x="56" y="486" width="492" height="210" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="80" y="520" font-size="16" font-weight="700" fill="#0f172a">运行支撑</text>
+    <text x="80" y="538" font-size="11.5" fill="#64748b">配置驱动 · 状态与缓存回写</text>
+
+    <g>
+      <circle cx="86" cy="565" r="3" fill="#0f766e"/>
+      <text x="98" y="570" font-size="12.5" font-weight="600" class="mono" fill="#0f172a">config/sources.json</text>
+      <text x="98" y="588" font-size="11.2" fill="#64748b">源清单 · 关键词 · 限额</text>
+
+      <circle cx="86" cy="635" r="3" fill="#0f766e"/>
+      <text x="98" y="640" font-size="12.5" font-weight="600" class="mono" fill="#0f172a">data/*-cache.json</text>
+      <text x="98" y="658" font-size="11.2" fill="#64748b">摘要 / 封面 / 邮件摘要 · 30 天</text>
+
+      <circle cx="312" cy="565" r="3" fill="#0f766e"/>
+      <text x="324" y="570" font-size="12.5" font-weight="600" class="mono" fill="#0f172a">data/seen.json</text>
+      <text x="324" y="588" font-size="11.2" fill="#64748b">pending · lastPushAt · firstSeen</text>
+
+      <circle cx="312" cy="635" r="3" fill="#0f766e"/>
+      <text x="324" y="640" font-size="12.5" font-weight="600" class="mono" fill="#0f172a">GitHub Actions</text>
+      <text x="324" y="658" font-size="11.2" fill="#64748b">定时触发 · 状态自动提交</text>
+    </g>
+  </g>
+
+  <!-- Rules & state connection -->
+  <g>
+    <line x1="368" y1="484" x2="368" y2="450" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+    <line x1="384" y1="448" x2="384" y2="482" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+    <text x="396" y="470" font-size="11.5" font-weight="600" fill="#0f766e">规则 · 状态</text>
+  </g>
+
+  <!-- Delivery & artifacts panel -->
+  <g>
+    <rect x="572" y="486" width="572" height="210" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="596" y="520" font-size="16" font-weight="700" fill="#0f172a">分发与产物</text>
+    <text x="596" y="538" font-size="11.5" fill="#64748b">一条流水线，多种出口</text>
+
+    <!-- Item 1: email -->
+    <g>
+      <rect x="596" y="555" width="26" height="26" rx="7" fill="#eff5ff"/>
+      <g transform="translate(601,560)" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="3" width="18" height="13" rx="2.2"/>
+        <path d="M2 6 L10 11 L18 6"/>
+      </g>
+      <text x="632" y="567" font-size="13" font-weight="600" fill="#0f172a">News Radar Daily</text>
+      <text x="632" y="582" font-size="10.5" fill="#64748b">邮件日报 · SMTP 重试</text>
+    </g>
+
+    <!-- Item 2: telegram -->
+    <g>
+      <rect x="596" y="601" width="26" height="26" rx="7" fill="#eff5ff"/>
+      <g transform="translate(601,606)" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 9 L18 2 L12 18 L9 12 Z"/>
+        <line x1="9" y1="12" x2="18" y2="2"/>
+      </g>
+      <text x="632" y="613" font-size="13" font-weight="600" fill="#0f172a">Telegram</text>
+      <text x="632" y="628" font-size="10.5" fill="#64748b">Bot API · 即时推送</text>
+    </g>
+
+    <!-- Item 3: pages -->
+    <g>
+      <rect x="596" y="647" width="26" height="26" rx="7" fill="#eff5ff"/>
+      <g transform="translate(601,652)" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9" cy="9" r="7.5"/>
+        <line x1="1.5" y1="9" x2="16.5" y2="9"/>
+        <path d="M9 1.5 C11.3 4 12.2 6.3 12.2 9 C12.2 11.7 11.3 14 9 16.5 C6.7 14 5.8 11.7 5.8 9 C5.8 6.3 6.7 4 9 1.5 Z"/>
+      </g>
+      <text x="632" y="659" font-size="13" font-weight="600" fill="#0f172a">GitHub Pages</text>
+      <text x="632" y="674" font-size="10.5" fill="#64748b">Next.js 静态站点</text>
+    </g>
+
+    <!-- Item 4: static json -->
+    <g>
+      <rect x="866" y="555" width="26" height="26" rx="7" fill="#ecfdf5"/>
+      <g transform="translate(871,560)" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 2 H11 L16 7 V16 A1.8 1.8 0 0 1 14.2 17.8 H4 A1.8 1.8 0 0 1 2.2 16 V3.8 A1.8 1.8 0 0 1 4 2 Z"/>
+        <path d="M11 2 V7 H16"/>
+        <line x1="5.5" y1="10.5" x2="12.5" y2="10.5"/>
+        <line x1="5.5" y1="13.5" x2="11" y2="13.5"/>
+      </g>
+      <text x="902" y="567" font-size="13" font-weight="600" fill="#0f172a">public/data</text>
+      <text x="902" y="582" font-size="10.5" fill="#64748b">news · digest · meta</text>
+    </g>
+
+    <!-- Item 5: docs -->
+    <g>
+      <rect x="866" y="601" width="26" height="26" rx="7" fill="#ecfdf5"/>
+      <g transform="translate(871,606)" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 3.5 A1.8 1.8 0 0 1 4.8 1.7 H15.5 V15.5 H4.8 A1.8 1.8 0 0 0 3 17.3 Z"/>
+        <line x1="3" y1="17.3" x2="3" y2="3.5"/>
+        <line x1="6.5" y1="6.5" x2="12" y2="6.5"/>
+        <line x1="6.5" y1="10" x2="12" y2="10"/>
+      </g>
+      <text x="902" y="613" font-size="13" font-weight="600" fill="#0f172a">Fumadocs</text>
+      <text x="902" y="628" font-size="10.5" fill="#64748b">使用文档 · /docs</text>
+    </g>
+
+    <!-- Item 6: commit back -->
+    <g>
+      <rect x="866" y="647" width="26" height="26" rx="7" fill="#ecfdf5"/>
+      <g transform="translate(871,652)" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="5.5" cy="4.5" r="2.2"/>
+        <circle cx="12.5" cy="13.5" r="2.2"/>
+        <path d="M5.5 6.7 V9.5 C5.5 11 6.5 12 8 12 H8.5"/>
+        <path d="M12.5 11.3 V8.5 C12.5 7 11.5 6 10 6 H9.5"/>
+      </g>
+      <text x="902" y="659" font-size="13" font-weight="600" fill="#0f172a">Git 自动提交</text>
+      <text x="902" y="674" font-size="10.5" fill="#64748b">状态与缓存回写仓库</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="56" y="734" font-size="11.5" fill="#94a3b8">News Radar · 零服务器 · 零数据库 · 自动聚合与静态部署</text>
+  <g>
+    <line x1="944" y1="730" x2="968" y2="730" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+    <text x="980" y="734" font-size="11.5" fill="#64748b">主流程</text>
+    <line x1="1042" y1="730" x2="1066" y2="730" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+    <text x="1078" y="734" font-size="11.5" fill="#64748b">规则 / 状态</text>
+  </g>
+</svg>

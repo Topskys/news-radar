@@ -1,75 +1,104 @@
 # News Radar
 
-零服务器、零数据库的 AI 资讯聚合平台。定时抓取中英文 AI 资讯源，过滤去重后生成静态站点部署到 GitHub Pages，并定期把新增内容汇总推送到 Telegram 与邮箱。
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Node.js](https://img.shields.io/badge/Node.js-24-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-automated-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
-## 功能
+> 零服务器、零数据库的 AI 资讯聚合与日报平台
 
-- **自动订阅**：在 `config/sources.json` 中维护 RSS/Atom 源与 JSON 热搜源（Bilibili、抖音），支持中英混合、按分类与语言组织
-- **今日摘要**：首页顶部汇总过去 24 小时内首次收录的多条资讯内容，提取标题与摘要要点串成一段动态综述（纯本地生成，不依赖外部搜索）
-- **AI 搜索**：Ctrl+K 搜索框集成 Tavily 风格的 AI 搜索——自然语言提问，返回 AI 摘要与引用来源，并优先检索订阅源
-- **智能过滤**：中英双语关键词过滤，URL 规范化去重，按发布时间排序；封面优先取订阅源媒体，缺失时抓取原文解析 `og:image` 或正文配图
-- **站内筛选**：搜索框支持按语言、分类与订阅源过滤，订阅源可多选并支持逐项移除
-- **收藏**：卡片星标一键收藏，本地持久化，可切换到「仅看收藏」视图
-- **阅读历史**：点击文章标题自动记录阅读历史，保存在当前浏览器，可通过首页弹窗查看、移除或清空记录
-- **数据统计**：独立页面 `/stats` 展示发布/阅读趋势、分类与语言分布、来源排行、常读来源及聚合运行状态
-- **汇总推送**：新增条目先进入待推送队列，默认每天汇总发送一次 Telegram / 邮件（`pushIntervalMinutes: 1440`，可调；单次最多 `pushLimit` 条），首次运行不推送历史。邮件发送前会动态选择 OpenRouter / NVIDIA 当前的免费模型，为每篇文章生成中文摘要，失败时自动回退原始摘要
-- **静态站点**：Next.js 16 + Fumadocs 16，静态导出后由 GitHub Pages 托管
-- **定时运行**：GitHub Actions cron（默认每小时一次）或手动触发
+News Radar 定时抓取中英文 AI 资讯源，经过清洗、过滤、去重与内容增强后，生成静态资讯站并通过 Telegram 与邮件日报 **News Radar Daily** 推送每日精选。站点由 GitHub Pages 托管，抓取、构建、部署与状态回写全部由 GitHub Actions 完成，无需维护服务器或数据库。
 
-## 本地开发
+在线站点：<https://topskys.github.io/news-radar/>
+
+## 功能特性
+
+- **多源聚合**：在 `config/sources.json` 中集中管理 120+ 个中英文资讯源，支持 RSS / Atom、Bilibili 热搜、抖音 AI 技术热门视频等类型，可按语言、分类与启用状态配置。
+- **内容处理**：清洗 HTML 与追踪参数、中英文关键词过滤、URL 规范化去重、按发布时间排序；支持单源限流、单源关键词覆盖与备用订阅地址。抖音 AI 技术视频最多保留 10 条并置顶。
+- **内容增强**：抓取原文 AI 摘要与封面图，按文章 `id` 缓存并定期清理；生成「今日摘要 / 本周热词」，配置 Tavily 时由模型生成，失败或未配置时自动回退为规则摘要。
+- **站点体验**：首页提供今日摘要、本周热词、今日头条、精选推荐与全部资讯流；支持按语言、分类、来源筛选及关键词搜索；`Ctrl+K` 集成站内搜索与 Tavily AI 问答；收藏与阅读历史保存在浏览器本地；另提供 `/timeline` 资讯时间线与 `/stats` 数据统计页。
+- **消息推送**：新增资讯先进入待推送队列，达到推送间隔后汇总发送至 Telegram 与邮箱，渠道之间相互独立。
+- **News Radar Daily**：邮件日报默认每日一期，使用动态选择的 OpenRouter / NVIDIA 免费模型为文章生成中文摘要，并按文章 `id` 缓存；支持深色标题、原生有序列表、纯文本版本、SMTP 超时重试与测试邮件模式。
+- **工程化**：Next.js 16 静态导出 + Fumadocs 16 文档站；ESLint、Prettier、TypeScript 类型检查、Husky、Commitlint 与自动生成的 CHANGELOG；GitHub Actions 每小时聚合、构建并部署。
+
+## 工作流程
+
+[![News Radar 架构：GitHub Actions 驱动资讯抓取、过滤、内容增强、队列推送与静态站点部署](./docs/assets/architecture.svg)](./docs/assets/architecture.svg)
+
+1. **抓取**：并发拉取所有启用源，单源失败不影响整体任务，超时与错误记录在 `meta.json`。
+2. **清洗与筛选**：过滤非 AI 内容与无效条目，规范化 URL 后去重，按发布时间排序并按配置截断。
+3. **内容增强**：抓取原文 AI 摘要与封面；结合过去 24 小时首次收录资讯和近 7 天话题生成今日摘要与本周热词。
+4. **状态与推送**：对比 `data/seen.json` 计算新增条目并进入待推送队列；达到推送间隔后取最新 `pushLimit` 条发送。
+5. **构建与部署**：导出静态站点到 `out/` 并部署至 GitHub Pages，同时提交状态、缓存与生成数据，供下一轮运行使用。
+
+## 技术栈
+
+| 类别     | 技术                                                                              |
+| -------- | --------------------------------------------------------------------------------- |
+| 站点     | Next.js 16（App Router、静态导出）、React 19、TypeScript 6、Tailwind CSS 4        |
+| 文档     | Fumadocs 16、MDX                                                                  |
+| 聚合脚本 | Node.js 24（ESM）、`rss-parser`、`nodemailer`                                     |
+| 内容服务 | Tavily Search API、OpenRouter / NVIDIA 免费模型                                   |
+| 工程化   | pnpm、ESLint 10、Prettier、Husky、lint-staged、Commitlint、conventional-changelog |
+| 自动化   | GitHub Actions、GitHub Pages                                                      |
+
+## 快速开始
+
+环境要求：Node.js 24+、pnpm 12+。
 
 ```bash
 pnpm install
-pnpm dev        # http://localhost:3000
-pnpm aggregate  # 抓一次数据，写入 public/data 与 data/seen.json
-pnpm run build  # 静态产物输出到 out/
+cp .env.example .env.local   # Windows PowerShell: Copy-Item .env.example .env.local
+pnpm aggregate               # 执行一次抓取，生成 public/data 并写入状态与缓存
+pnpm dev                     # 启动开发服务器 http://localhost:3000
 ```
 
-复制 `.env.example` 为 `.env.local` 可本地测试推送渠道，该文件不会入库。
+> `pnpm aggregate` 会访问外部资讯源，并在已配置推送渠道且达到推送间隔时真实发送消息。仅本地浏览时可先不配置 `.env.local` 中的推送变量。
 
-## 部署到 GitHub Pages
+### 常用命令
 
-1. 把代码推送到 GitHub 仓库（当前分支 `main`）。
-2. 仓库 **Settings → Pages → Build and deployment** 中，Source 选择 **GitHub Actions**。
-3. 在 **Settings → Secrets and variables → Actions → New repository secret** 添加推送所需密钥（见下表）。
-4. 在 Actions 页面手动运行一次 `Aggregate AI News`，确认成功后访问 `https://<用户名>.github.io/<仓库名>/`。
+| 命令                | 说明                                                          |
+| ------------------- | ------------------------------------------------------------- |
+| `pnpm dev`          | 启动本地开发服务器                                            |
+| `pnpm aggregate`    | 执行一次资讯抓取、摘要生成、数据写入与推送判断                |
+| `pnpm build`        | 构建静态站点到 `out/`                                         |
+| `pnpm start`        | 使用 `serve` 本地预览 `out/`                                  |
+| `pnpm lint`         | ESLint 检查（Next.js Core Web Vitals 规则）                   |
+| `pnpm lint:fix`     | ESLint 自动修复                                               |
+| `pnpm format`       | Prettier 格式化                                               |
+| `pnpm format:check` | Prettier 格式校验                                             |
+| `pnpm types:check`  | Next.js 类型生成与 TypeScript 类型检查                        |
+| `pnpm check`        | 执行 `lint`、`format:check` 与 `types:check`，CI 使用同一入口 |
+| `pnpm changelog`    | 根据提交历史重新生成并格式化 `CHANGELOG.md`                   |
 
-> 站点使用项目站点路径，`NEXT_PUBLIC_BASE_PATH` 由 workflow 自动注入为 `/${{ github.event.repository.name }}`。如果使用自定义域名，请把 workflow 中该行改为空字符串并重新构建。
+## 配置说明
 
-### Secrets
+### 环境变量
 
-| Secret                       | 必填 | 说明                                        |
-| ---------------------------- | ---- | ------------------------------------------- |
-| `TELEGRAM_BOT_TOKEN`         | 否   | Telegram Bot Token                          |
-| `TELEGRAM_CHAT_ID`           | 否   | 目标聊天/频道 ID                            |
-| `SMTP_HOST`                  | 否   | SMTP 服务器                                 |
-| `SMTP_PORT`                  | 否   | 端口，默认 587；465 使用 SSL                |
-| `SMTP_USER`                  | 否   | 邮箱账号                                    |
-| `SMTP_PASS`                  | 否   | 邮箱密码或应用专用密码                      |
-| `MAIL_FROM`                  | 否   | 发件人，留空则等于 `SMTP_USER`              |
-| `MAIL_TO`                    | 否   | 收件人，多个用逗号分隔                      |
-| `OPENROUTER_API_KEY`         | 否   | 邮件文章摘要的 OpenRouter Key（免费模型）   |
-| `NVIDIA_API_KEY`             | 否   | OpenRouter 不可用时的 NVIDIA Key（备用）    |
-| `NEXT_PUBLIC_TAVILY_API_KEY` | 否   | 浏览器端 AI 搜索使用的 Tavily Key（会公开） |
+所有配置均为可选，未配置的推送渠道会被自动跳过。完整说明见 [推送配置](./content/docs/notify.mdx)。
 
-未配置的渠道会被跳过；配置方法见站点 `/docs/notify`。
+| 变量                         | 用途                                                          |
+| ---------------------------- | ------------------------------------------------------------- |
+| `TELEGRAM_BOT_TOKEN`         | Telegram Bot Token                                            |
+| `TELEGRAM_CHAT_ID`           | Telegram 目标聊天或频道 ID                                    |
+| `SMTP_HOST`                  | SMTP 服务器地址                                               |
+| `SMTP_PORT`                  | SMTP 端口，默认 `587`；`465` 使用 SSL                         |
+| `SMTP_USER`                  | 邮箱账号                                                      |
+| `SMTP_PASS`                  | 邮箱密码或应用专用密码                                        |
+| `MAIL_FROM`                  | 发件人地址，留空时等于 `SMTP_USER`                            |
+| `MAIL_TO`                    | 收件人地址，多个地址用逗号分隔                                |
+| `OPENROUTER_API_KEY`         | 邮件中文摘要使用的 OpenRouter Key（优先使用免费模型）         |
+| `NVIDIA_API_KEY`             | OpenRouter 不可用时的 NVIDIA 备用 Key                         |
+| `TAVILY_API_KEY`             | 聚合阶段生成今日摘要与本周热词使用（服务端）                  |
+| `NEXT_PUBLIC_TAVILY_API_KEY` | 浏览器端 AI 搜索使用。**该变量会进入前端产物，对访客公开**    |
+| `NEXT_PUBLIC_BASE_PATH`      | 站点路径前缀，例如 `/news-radar`；本地留空，CI 构建时自动注入 |
+| `TEST_EMAIL`                 | 设为 `true` 时仅发送测试邮件，不修改待推送队列与 `lastPushAt` |
 
-## 今日摘要
+> 请勿提交 `.env.local` 或任何密钥。Tavily 未配置 API Key 时，AI 搜索会使用无密钥额度（按请求 IP 限流）。
 
-聚合脚本会在抓取完成后，从过去 24 小时内首次收录的资讯（依据 `data/seen.json` 中的 `firstSeen` 时间，缺少记录时以发布时间回退）中挑选多条代表性内容，清理并提取每条资讯的标题与摘要要点，串成一段中文动态综述写入 `public/data/digest.json`。摘要不输出条数、来源数等统计数字，完全在本地生成，不调用外部搜索，确保内容与本站新增资讯一致。
+### 资讯源配置
 
-## AI 搜索
-
-Ctrl+K 搜索框使用 [Tavily Search API](https://tavily.com)：勾选「使用 AI 搜索」后输入问题会自动请求，返回跟随提问语言的 AI 摘要和引用来源（最多 3 条），`topic=news` 且优先匹配 `config/sources.json` 中的订阅源域名。勾选状态会记住，无需每次重选。
-
-- 默认用 **keyless** 模式（无需账号和密钥，但按请求 IP 限流）
-- 若额度不足，可设置 `NEXT_PUBLIC_TAVILY_API_KEY`（免费注册每月 1000 credits）。本地写入 `.env.local`，CI 写入同名 GitHub Secret，并在 workflow 的构建步骤注入
-- **注意**：`NEXT_PUBLIC_` 变量会进入浏览器 JS 包，任何访客都能看到该 Key。请把它视为公开凭证，设置用量上限；若要保密，需改为服务端代理（静态 Pages 不适用）
-- Tavily 不可用时，页面下方的本地筛选仍可正常使用
-
-## 自定义资讯源
-
-编辑 `config/sources.json`：
+编辑 `config/sources.json` 增删资讯源，无需修改代码：
 
 ```json
 {
@@ -79,77 +108,121 @@ Ctrl+K 搜索框使用 [Tavily Search API](https://tavily.com)：勾选「使用
   "lang": "zh",
   "category": "技术前沿",
   "enabled": true,
-  "keywords": ["AI", "大模型"]
+  "type": "rss",
+  "keywords": ["AI", "大模型"],
+  "fallbackUrls": ["https://example.com/feed-backup.xml"]
 }
 ```
 
-- `lang` 只能是 `zh` 或 `en`
-- `type` 可选，默认按 RSS/Atom 抓取；设为 `bilibili-hot` 或 `douyin-hot` 时使用内置 JSON 热搜适配器
-- `fallbackUrls` 可选，主地址失败时按顺序尝试的备用 RSS/Atom 地址
-- `keywords` 可选，配置后覆盖全局关键词对该源的过滤规则
-- 把 `enabled` 设为 `false` 可临时停用某个源
+| 字段                    | 说明                                                     |
+| ----------------------- | -------------------------------------------------------- |
+| `id`                    | 唯一标识，用于状态记录与筛选                             |
+| `name`                  | 展示名称                                                 |
+| `url`                   | RSS / Atom 或 JSON 接口地址                              |
+| `lang`                  | 语言，仅支持 `zh` 或 `en`                                |
+| `category`              | 分类，如厂商动态、技术前沿、开源社区、行业资讯、产品应用 |
+| `enabled`               | 设为 `false` 可临时停用该源                              |
+| `type`                  | 可选，默认 `rss`；支持 `bilibili-hot`、`douyin-hot`      |
+| `keywords`              | 可选，配置后覆盖全局关键词过滤规则                       |
+| `fallbackUrls`          | 可选，主地址失败时依次尝试的备用地址                     |
+| `timezoneOffsetMinutes` | 可选，用于纠正源发布时间所在时区，避免时间线条目跨天     |
 
-## 代码质量
+全局配置项：`keywords`（全局关键词）、`maxItems`（单次最多保留条目数，默认 1000）、`perSourceLimit`（单源抓取上限，默认 60）、`pushLimit`（单次推送条数，默认 10）、`pushIntervalMinutes`（推送间隔，默认 1440 分钟）、`concurrency`（抓取并发，默认 5）、`summaryConcurrency`（摘要并发，默认 8）。
 
-```bash
-pnpm run lint        # ESLint 检查（Next.js core-web-vitals 规则）
-pnpm run lint:fix    # 自动修复
-pnpm run format      # Prettier 格式化
-pnpm run check       # lint + 格式校验 + 类型检查
-```
+### 推送与邮件
 
-Husky 在 `pre-commit` 阶段只运行 `lint-staged`（对暂存文件执行 ESLint 与 Prettier），类型检查放到 CI 的 `pnpm run check`，避免每次提交都等 `tsc`。
-
-> 项目使用 TypeScript 6：Next 16 生成的脚手架默认带 TS 7，但 `typescript-eslint` 尚不支持 TS 7，会导致 ESLint 配置加载失败，因此固定为 6.0.x。
-
-## 提交规范
-
-提交信息必须通过 commitlint 校验（Angular / Conventional Commits 规范），并由 Husky 在 `commit-msg` 阶段执行：
-
-```
-<type>(<scope>): <subject>
-```
-
-例如：
-
-```
-feat(aggregator): 添加 RSS 并发抓取
-fix(notify): 修复 Telegram 消息未转义问题
-docs(readme): 补充部署说明
-ci: 添加 GitHub Pages 部署流程
-```
-
-允许的类型：`feat` `fix` `docs` `style` `refactor` `perf` `test` `build` `ci` `chore` `revert`。
-
-`pre-commit` 阶段由 lint-staged 对暂存文件执行 ESLint 与 Prettier；类型检查在 CI 的 `pnpm run check` 中执行。
-
-## 更新日志
-
-`CHANGELOG.md` 由 [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) 根据 Conventional Commits 提交记录自动生成，中文分组标题与类型映射配置在 `changelog.config.mjs`。
+- 新增条目进入待推送队列（最多 100 条），按发布时间倒序排列；首次运行只初始化状态，不推送历史内容。
+- 达到 `pushIntervalMinutes` 后取队列最新 `pushLimit` 条发送；Telegram 与邮件独立执行，未配置的渠道跳过。
+- 邮件主题为 `News Radar Daily · YYYY/MM/DD`，HTML 与纯文本双版本；文章摘要按 `id` 缓存在 `data/email-summary-cache.json`，默认保留 30 天。
+- 邮件发送带连接/握手超时与 SMTP 临时错误重试（最多 3 次尝试），认证失败等 `5xx` 错误不会重试。
+- 需要立即验证邮件时，可手动触发测试邮件：
 
 ```bash
-pnpm changelog  # 按 Git 提交历史重新生成并格式化 CHANGELOG.md
+gh workflow run "Aggregate AI News" --ref main -f test_email=true
 ```
 
-发布新版本时，先更新 `package.json` 的 `version` 并提交，再执行 `pnpm changelog` 生成对应版本的记录，最后提交 `CHANGELOG.md` 并打上 `vX.Y.Z` 标签。
+测试模式会向 `MAIL_TO` 发送待推送队列中最新的 10 条资讯，但**不会修改**待推送队列、`lastPushAt` 或下次定时推送时间。
 
-## 目录结构
+## 部署到 GitHub Pages
 
+1. 将代码推送到 GitHub 仓库的 `main` 分支。
+2. 在仓库 **Settings → Pages → Build and deployment** 中，将 **Source** 设为 **GitHub Actions**。
+3. 在 **Settings → Secrets and variables → Actions** 中添加所需 Secret（见[环境变量](#环境变量)）。
+4. 在 **Actions** 页面手动运行一次 `Aggregate AI News`，完成后访问 `https://<用户名>.github.io/<仓库名>/`。
+
+工作流 `Aggregate AI News` 的执行顺序为：
+
+```text
+checkout → pnpm run check → pnpm run aggregate → pnpm run build
+→ upload Pages artifact → commit generated state → deploy to GitHub Pages
 ```
-app/                 首页与 Fumadocs 路由
-components/          资讯流组件
-config/sources.json  资讯源配置
-content/docs/        文档内容（sources.mdx 自动生成）
-data/seen.json       已读状态（自动回写）
-public/data/         生成的 JSON 数据
-scripts/             聚合与推送脚本
-changelog.config.mjs CHANGELOG 生成配置
-.github/workflows/   定时聚合与 Pages 部署
-docs/                SPEC / SDD / PLAN
+
+- 默认每整点（UTC）运行一次，也支持在 Actions 页面或通过 `gh workflow run` 手动触发。
+- 站点默认部署在项目路径下，workflow 会自动将 `NEXT_PUBLIC_BASE_PATH` 设为 `/${{ github.event.repository.name }}`。如果使用自定义域名，请将该环境变量改为空字符串后重新构建。
+- 聚合产生的状态与数据会由 workflow 自动提交回仓库（带 `[skip ci]`），包括 `data/seen.json`、`data/image-cache.json`、`data/summary-cache.json`、`data/email-summary-cache.json`、`public/data/*` 与 `content/docs/sources.mdx`。
+
+## 数据与缓存
+
+| 文件                            | 说明                                                   |
+| ------------------------------- | ------------------------------------------------------ |
+| `public/data/news.json`         | 当前聚合后的资讯列表                                   |
+| `public/data/digest.json`       | 今日摘要与本周热词                                     |
+| `public/data/meta.json`         | 最近运行时间、统计信息、资讯源状态与摘要元数据         |
+| `data/seen.json`                | 已读集合、首次收录时间、待推送队列与 `lastPushAt`      |
+| `data/summary-cache.json`       | 原文 AI 摘要缓存，按文章 `id` 存储，默认保留 30 天     |
+| `data/image-cache.json`         | 封面图缓存，按文章 `id` 存储，默认保留 30 天           |
+| `data/email-summary-cache.json` | 邮件日报中文摘要缓存，按文章 `id` 存储，默认保留 30 天 |
+
+## 项目结构
+
+```text
+.
+├── app/                     # Next.js 路由：首页、/timeline、/stats、/docs、API 与 OG 资源
+├── components/              # 资讯卡片、摘要、筛选搜索、时间线、统计、历史等 UI 组件
+├── lib/                     # 前端数据、筛选、Tavily 搜索、本地存储与时间线工具
+├── scripts/
+│   ├── aggregate.mjs        # 聚合入口：抓取 → 处理 → 摘要/封面 → 推送 → 写状态
+│   └── lib/                 # fetch / process / summary / cover / digest / notify / state
+├── config/sources.json      # 资讯源与全局聚合配置
+├── content/docs/            # Fumadocs 文档内容（sources.mdx 自动生成）
+├── docs/                    # SPEC / SDD / PLAN / UI 优化等设计文档与架构图
+├── data/                    # 运行状态与摘要/封面/邮件缓存
+├── public/data/             # 构建读取的静态数据 JSON
+├── .github/workflows/       # 定时聚合、构建与 GitHub Pages 部署
+├── .env.example             # 环境变量示例
+├── CHANGELOG.md             # conventional-changelog 生成的更新日志
+└── AGENTS.md                # 仓库与 Fumadocs 协作约定
 ```
 
-## 设计与规格
+## 开发规范
 
-- [SPEC.md](./docs/SPEC.md) — 需求规格
-- [SDD.md](./docs/SDD.md) — 软件设计说明
-- [PLAN.md](./docs/PLAN.md) — SDLC 阶段与任务清单
+- **提交前检查**：运行 `pnpm run check`，确保 ESLint、Prettier 与 TypeScript 检查通过；CI 使用同一命令。
+- **提交信息**：遵循 Conventional Commits，并通过 commitlint 校验：
+
+  ```text
+  <type>(<scope>): <subject>
+  ```
+
+  常用类型：`feat`、`fix`、`docs`、`style`、`refactor`、`perf`、`test`、`build`、`ci`、`chore`、`revert`。例如：
+
+  ```text
+  feat(aggregate): 支持备用 RSS 地址自动切换
+  fix(notify): 修复邮件标题链接颜色
+  docs(readme): 重写项目说明
+  ```
+
+- **Git Hooks**：Husky 在 `commit-msg` 阶段校验提交信息；`pre-commit` 阶段由 lint-staged 对暂存文件执行 ESLint 与 Prettier。完整的类型检查由 `pnpm run check` 和 CI 执行。
+- **更新日志**：`CHANGELOG.md` 由 `pnpm changelog` 按提交历史生成。发布版本时先更新 `package.json` 的 `version` 并提交，再生成更新日志、提交 `CHANGELOG.md` 并打上 `vX.Y.Z` 标签。
+- **TypeScript 版本**：项目固定在 TypeScript 6.0.x，以兼容当前 `typescript-eslint`，请勿随意升级到 TS 7。
+
+## 文档
+
+| 文档                                     | 说明                                   |
+| ---------------------------------------- | -------------------------------------- |
+| [需求规格（SPEC）](./docs/SPEC.md)       | 项目背景、功能需求、验收标准           |
+| [软件设计说明（SDD）](./docs/SDD.md)     | 架构、数据流与模块设计                 |
+| [实施计划（PLAN）](./docs/PLAN.md)       | SDLC 阶段与任务清单                    |
+| [UI 优化计划](./docs/UI-OPTIMIZATION.md) | 首页与交互优化方向                     |
+| [站点使用指南](./content/docs/index.mdx) | 功能入口与工作流程概览                 |
+| [推送配置](./content/docs/notify.mdx)    | Telegram、SMTP、邮件摘要与测试邮件说明 |
+| [订阅源清单](./content/docs/sources.mdx) | 当前启用的资讯源列表（自动生成）       |
