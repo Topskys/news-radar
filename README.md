@@ -33,18 +33,14 @@ News Radar 定时抓取中英文 AI 资讯源，经过清洗、过滤、去重�
 
 ## 技术栈
 
-| 类别     | 技术                                                                              |
-| -------- | --------------------------------------------------------------------------------- |
-| 站点     | Next.js 16（App Router、静态导出）、React 19、TypeScript 6、Tailwind CSS 4        |
-| 文档     | Fumadocs 16、MDX                                                                  |
-| 聚合脚本 | Node.js 24（ESM）、`rss-parser`、`nodemailer`                                     |
-| 内容服务 | Tavily Search API、OpenRouter / NVIDIA 免费模型                                   |
-| 工程化   | pnpm、ESLint 10、Prettier、Husky、lint-staged、Commitlint、conventional-changelog |
-| 自动化   | GitHub Actions、GitHub Pages                                                      |
+Next.js 16、React 19、TypeScript 6、Tailwind CSS、Fumadocs 16、MDX、Tavily Search API、OpenRouter / NVIDIA 免费模型
 
 ## 快速开始
 
-环境要求：Node.js 24+、pnpm 12+。
+环境要求：
+
+- Node.js 24+
+- pnpm 12+
 
 ```bash
 pnpm install
@@ -53,7 +49,7 @@ pnpm aggregate               # 执行一次抓取，生成 public/data 并写入
 pnpm dev                     # 启动开发服务器 http://localhost:3000
 ```
 
-> `pnpm aggregate` 会访问外部资讯源，并在已配置推送渠道且达到推送间隔时真实发送消息。仅本地浏览时可先不配置 `.env.local` 中的推送变量。
+`pnpm aggregate` 会访问外部资讯源，并在已配置推送渠道且达到推送间隔时真实发送消息。仅本地浏览时可先不配置 `.env.local` 中的推送变量。
 
 ### 常用命令
 
