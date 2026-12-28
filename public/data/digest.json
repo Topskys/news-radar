@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T21:47:14.180Z",
+  "generatedAt": "2026-12-28T01:54:06.550Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
   "total": 90,
-  "summary": "中国互联网络信息中心发布第58次统计报告，显示我国生成式人工智能用户规模达7.11亿人，普及率50.6%，重点行业AI渗透率突破80%；截至10月，国内已有1245款生成式AI服务完成备案。微博CEO质疑Claude中文能力“降智”，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，腾讯QClaw停运，ChatGPT实现跨设备办公应用接入。上海宣布为OPC发放每月最高5000元“词元补贴”，西湖大学与阿里达摩院研发的帕金森干细胞药获FDA临床试验许可。爱范儿发布2026明日产品榜单，聚焦AI Agent、具身智能等方向，收录OpenClaw、Claude Opus 5.5等产品。",
+  "summary": "过去24小时AI领域动态集中在开源模型、智能体安全与行业监管。蚂蚁集团开源560亿参数大模型及终端编码Agent Ling-Harness，后者支持长时任务并内置运行时无需Node.js；JFrog披露Hugging Face上出现假冒Qwen4模型投毒事件，通过提示词注入诱导智能体执行恶意软件；奥特曼提议设立专门监管机构为AI能力设上限，并指出OpenAI已主动放慢能力提升速度。此外，顶尖AI智能体在日常任务中仍有约三成失败率，特斯拉Cybercab完成首次私人交付售价29990美元，微软Ignite 2026强调Azure平台在大规模运行AI及智能体研发中的端到端协同作用。",
   "topics": [
     {
       "name": "Agent",
-      "count": 26
+      "count": 27
     },
     {
       "name": "OpenAI",
@@ -17,52 +17,52 @@
     },
     {
       "name": "Claude",
-      "count": 16
+      "count": 14
     },
     {
       "name": "开源",
-      "count": 14
+      "count": 12
     }
   ],
   "weeklyTopics": [
     {
-      "name": "大模型",
-      "count": 28
-    },
-    {
-      "name": "AI Agent",
-      "count": 25
-    },
-    {
-      "name": "生成式人工智能",
+      "name": "开源大模型",
       "count": 1
     },
     {
-      "name": "具身智能",
+      "name": "智能体安全",
       "count": 1
     },
     {
-      "name": "词元补贴",
+      "name": "提示词注入",
       "count": 1
     },
     {
-      "name": "GLM-5.4",
+      "name": "AI监管",
       "count": 1
     },
     {
-      "name": "QClaw",
+      "name": "终端编码Agent",
       "count": 1
     },
     {
-      "name": "智能工厂",
+      "name": "芯片出口管制",
       "count": 1
     },
     {
-      "name": "AI办公",
+      "name": "Cybercab",
       "count": 1
     },
     {
-      "name": "HBM",
+      "name": "Azure AI",
+      "count": 1
+    },
+    {
+      "name": "模型投毒",
+      "count": 1
+    },
+    {
+      "name": "能力上限",
       "count": 1
     }
   ]
