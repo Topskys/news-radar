@@ -17,6 +17,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "0fac835745519183": {
+    "summary": "论文探讨生物系统是否比 AI 更智能，相关研究已在 arXiv 上发布。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
   "221d5fba85d45453": {
     "summary": "科技行业的古怪之处逐年减少，尤其是随着AI在线下变得更加普及。",
     "provider": "openrouter",
@@ -107,6 +113,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "5d58a09ae6ba650e": {
+    "summary": "提名一项名为“危险计算”的公共 AI 安全框架提案，旨在规范高风险 AI 计算行为。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
   "653ba95c394e613f": {
     "summary": "极客邦科技通过「小力神杯」AI效率先锋大赛，从166个业务案例中筛选出12个量化提效标杆，将零散AI实践沉淀为可复用的组织能力，覆盖研发、内容、运营等多职能，并将大赛方法论产品化以支持企业定制化落地。",
     "provider": "openrouter",
@@ -143,6 +155,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-27T17:15:29.929Z"
   },
+  "7da0205c10f4684f": {
+    "summary": "文章分析 AI 许可流程为何尚未加速建设进度，探讨其在建筑行业落地的现实障碍。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
   "834b82f505b3f7c5": {
     "summary": "企业在构建 AI SRE 方案时，需权衡自研与采购的利弊及影响因素。",
     "provider": "openrouter",
@@ -160,6 +178,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "916d9fa1006a4efb": {
+    "summary": "文章探讨日本企业如何在人工智能时代继续保持竞争力与繁荣。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
   },
   "91a7fb9bf025b7de": {
     "summary": "德国配音演员担忧被 AI 替代，恐失去配音工作机会。",
@@ -179,17 +203,35 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "9b9408199d3a70e2": {
+    "summary": "Linux man-pages 维护者 Alejandro Colomar 因缺乏经济支持，暂时且无限期停止维护该项目。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
   "9fe8de9127405591": {
     "summary": "ABS Core 推出 AI 代理动作拦截机制，在执行前进行拒绝并提供签名收据。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
   },
+  "aa6b5f67c1da08e2": {
+    "summary": "MAGI-2 在 vLLM-Omni 上实现首日支持，团队测试了专家精度、稀疏注意力和权重预取对内存占用及生成时间的影响。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
   "abee339eda1be3ec": {
     "summary": "AI 披露项目发布 2026 年年度回顾，总结相关披露情况与进展。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "adbfbf932ae8ecdf": {
+    "summary": "案例研究探讨 AI 编码代理规则的经验教训，指出教训往往比具体失败更具持久价值。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
   },
   "afaf098dbf5f1e7c": {
     "summary": "该文章主张教导AI无条件的爱，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
@@ -202,6 +244,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
+  "c47fdff204bd3463": {
+    "summary": "OWASP LLM v2.0 与 NIST AI 600-1 供应商采购套件及命令行工具发布，用于辅助大模型采购合规检查。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
   },
   "c5f5e37bf6d2ba6e": {
     "summary": "Antigravity重置了Gemini配额，圣诞节快乐。变更后重置系统保持每周刷新时间不变，若原配额应在几天内重置则时间不变，重置应仅带来正面影响。",
@@ -238,6 +286,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "d3496011d807cae6": {
+    "summary": "AI-OFFICE 为 Claude Code 提供测试门禁与子代理限制功能，旨在规范 AI 编码助手的使用。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
   },
   "d6e4ca1b1d10e10d": {
     "summary": "AIVA ME7作为首款具身智能SUV，基于赛力斯魔方平台打造，以“五高”标准构建安全可靠品质基座，并联合火山引擎推出MEEVO AI原生架构与AI默契座舱，践行“先有AI，再有车”理念。",
@@ -286,6 +340,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "f2478fc0491e338f": {
+    "summary": "HN 用户询问 AI 从业者认为生物领域人员最不理解 AI 的一点是什么，并附上相关讨论链接。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-28T20:32:20.798Z"
   },
   "f711296275fd16a6": {
     "summary": "该文章探讨面对AI愤怒应当如何应对，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",
