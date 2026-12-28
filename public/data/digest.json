@@ -1,48 +1,56 @@
 {
-  "generatedAt": "2026-12-28T09:11:46.582Z",
+  "generatedAt": "2026-12-28T15:44:44.493Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 99,
-  "summary": "12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议，确立了分级分类治理机制。过去24小时，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，腾讯QClaw停运，ChatGPT实现跨设备办公应用接入，上海启动OPC词元补贴，中国互联网络信息中心披露生成式AI用户达7.11亿。本周，AI Agent、大模型、具身智能、AI办公、AI视频、生成式AI备案、HBM3e、智能体安全、AI Infra、词元补贴成为行业核心议题。",
+  "total": 116,
+  "summary": "12月28日，中国《人工智能法（草案）》提请十四届全国人大常委会初次审议，该草案共6章81条，旨在建立分级分类治理机制与全生命周期安全风险防治体系。同日，Anthropic发布具备增强3D技能的新版Sonnet和Opus模型；OpenAI放宽其模型在网络安全专业领域的使用限制，并认为“困惑度”指标或能为AI发展设定速度限制，尽管研究者指出其存在盲点。此外，马斯克重申其预测，称2027年AI将在几乎所有方面超越人类。本周AI领域聚焦于立法监管、模型能力迭代及前沿安全治理。",
   "topics": [
     {
       "name": "Agent",
-      "count": 32
-    },
-    {
-      "name": "开源",
-      "count": 16
+      "count": 24
     },
     {
       "name": "Claude",
-      "count": 15
+      "count": 13
     },
     {
-      "name": "OpenAI",
-      "count": 13
+      "name": "开源",
+      "count": 12
+    },
+    {
+      "name": "安全",
+      "count": 10
     }
   ],
   "weeklyTopics": [
     {
-      "name": "大模型",
-      "count": 27
+      "name": "OpenAI",
+      "count": 76
+    },
+    {
+      "name": "Anthropic",
+      "count": 34
     },
     {
       "name": "AI Agent",
-      "count": 20
+      "count": 25
     },
     {
-      "name": "具身智能",
+      "name": "网络安全",
+      "count": 2
+    },
+    {
+      "name": "人工智能法草案",
       "count": 1
     },
     {
-      "name": "AI办公",
+      "name": "3D技能",
       "count": 1
     },
     {
-      "name": "AI视频",
+      "name": "马斯克",
       "count": 1
     },
     {
@@ -50,19 +58,11 @@
       "count": 1
     },
     {
-      "name": "HBM3e",
+      "name": "Hugging Face",
       "count": 1
     },
     {
-      "name": "智能体安全",
-      "count": 1
-    },
-    {
-      "name": "AI Infra",
-      "count": 1
-    },
-    {
-      "name": "词元补贴",
+      "name": "AI奇点",
       "count": 1
     }
   ]
