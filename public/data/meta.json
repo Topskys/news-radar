@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-28T01:54:06.550Z",
-  "finishedAt": "2026-12-28T01:54:55.805Z",
+  "lastRunAt": "2026-12-28T09:11:46.582Z",
+  "finishedAt": "2026-12-28T09:12:31.778Z",
   "domains": [
     "openai.com",
     "anthropic.com",
@@ -55,13 +55,13 @@
   ],
   "stats": {
     "sources": 122,
-    "ok": 113,
-    "failed": 9,
-    "fetched": 3943,
-    "filtered": 2621,
-    "deduped": 2604,
+    "ok": 114,
+    "failed": 8,
+    "fetched": 3993,
+    "filtered": 2640,
+    "deduped": 2623,
     "kept": 1000,
-    "new": 29,
+    "new": 48,
     "pushed": 0,
     "pending": 100,
     "digestDue": false,
@@ -70,22 +70,23 @@
   "digest": {
     "source": "ai",
     "model": "Tavily",
-    "generatedAt": "2026-12-28T01:54:06.550Z"
+    "generatedAt": "2026-12-28T09:11:46.582Z"
   },
   "sources": [
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+    },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "lang": "en",
       "status": "ok",
       "count": 20
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 60
     },
     {
       "id": "openai",
@@ -95,12 +96,18 @@
       "count": 60
     },
     {
-      "id": "deepmind",
-      "name": "Google DeepMind",
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
       "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      "status": "ok",
+      "count": 60
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
     },
     {
       "id": "anthropic",
@@ -111,11 +118,12 @@
       "error": "Status code 404"
     },
     {
-      "id": "verge-ai",
-      "name": "The Verge AI",
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
       "lang": "en",
-      "status": "ok",
-      "count": 10
+      "status": "error",
+      "count": 0,
+      "error": "Status code 429"
     },
     {
       "id": "ars-ai",
@@ -125,27 +133,18 @@
       "count": 20
     },
     {
-      "id": "venturebeat-ai",
-      "name": "VentureBeat AI",
-      "lang": "en",
-      "status": "error",
-      "count": 0,
-      "error": "Status code 429"
-    },
-    {
-      "id": "36kr",
-      "name": "36氪",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
-    },
-    {
       "id": "ifanr",
       "name": "爱范儿",
       "lang": "zh",
       "status": "ok",
       "count": 20
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "lang": "zh",
+      "status": "ok",
+      "count": 10
     },
     {
       "id": "jiqizhixin",
@@ -163,9 +162,9 @@
       "count": 20
     },
     {
-      "id": "qbitai",
-      "name": "量子位",
-      "lang": "zh",
+      "id": "github-ai",
+      "name": "GitHub AI & ML",
+      "lang": "en",
       "status": "ok",
       "count": 10
     },
@@ -177,25 +176,26 @@
       "count": 10
     },
     {
-      "id": "github-ai",
-      "name": "GitHub AI & ML",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "hn-ai",
-      "name": "Hacker News · AI",
-      "lang": "en",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "id": "microsoft-ai",
       "name": "Microsoft AI Blog",
       "lang": "en",
       "status": "ok",
       "count": 10
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+    },
+    {
+      "id": "nvidia-genai",
+      "name": "NVIDIA Generative AI Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 60
     },
     {
       "id": "marktechpost",
@@ -212,6 +212,13 @@
       "count": 10
     },
     {
+      "id": "claude-code",
+      "name": "Claude Code Releases",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "id": "infoq-cn",
       "name": "InfoQ 中国",
       "lang": "zh",
@@ -219,22 +226,8 @@
       "count": 20
     },
     {
-      "id": "nvidia-genai",
-      "name": "NVIDIA Generative AI Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 60
-    },
-    {
       "id": "the-decoder",
       "name": "The Decoder",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code Releases",
       "lang": "en",
       "status": "ok",
       "count": 10
@@ -250,9 +243,15 @@
       "id": "juejin",
       "name": "稀土掘金",
       "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "No whitespace between attributes\nLine: 0\nColumn: 54\nChar: h"
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "lang": "zh",
+      "status": "ok",
+      "count": 15
     },
     {
       "id": "baoyu-blog",
@@ -267,13 +266,6 @@
       "lang": "zh",
       "status": "ok",
       "count": 6
-    },
-    {
-      "id": "tmtpost",
-      "name": "钛媒体",
-      "lang": "zh",
-      "status": "ok",
-      "count": 19
     },
     {
       "id": "supertechfans",
@@ -297,20 +289,6 @@
       "count": 50
     },
     {
-      "id": "tiktok-openai",
-      "name": "TikTok · OpenAI",
-      "lang": "en",
-      "status": "ok",
-      "count": 11
-    },
-    {
-      "id": "douyin-hot",
-      "name": "抖音 AI 技术热门视频",
-      "lang": "zh",
-      "status": "ok",
-      "count": 0
-    },
-    {
       "id": "meituan-tech",
       "name": "美团技术团队",
       "lang": "zh",
@@ -318,18 +296,11 @@
       "count": 10
     },
     {
-      "id": "x-op7418",
-      "name": "歸藏(guizang.ai)(@op7418)",
+      "id": "douyin-hot",
+      "name": "抖音 AI 技术热门视频",
       "lang": "zh",
       "status": "ok",
-      "count": 50
-    },
-    {
-      "id": "x-imxiaohu",
-      "name": "小互(@imxiaohu)",
-      "lang": "zh",
-      "status": "ok",
-      "count": 50
+      "count": 0
     },
     {
       "id": "x-dotey",
@@ -346,15 +317,15 @@
       "count": 50
     },
     {
-      "id": "x-pmbackttfuture",
-      "name": "AI产品黄叔(@PMbackttfuture)",
+      "id": "x-imxiaohu",
+      "name": "小互(@imxiaohu)",
       "lang": "zh",
       "status": "ok",
       "count": 50
     },
     {
-      "id": "x-hitw93",
-      "name": "Tw93(@HiTw93)",
+      "id": "x-op7418",
+      "name": "歸藏(guizang.ai)(@op7418)",
       "lang": "zh",
       "status": "ok",
       "count": 50
@@ -367,8 +338,29 @@
       "count": 50
     },
     {
+      "id": "x-pmbackttfuture",
+      "name": "AI产品黄叔(@PMbackttfuture)",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
       "id": "x-vikingmute",
       "name": "Viking(@vikingmute)",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-hitw93",
+      "name": "Tw93(@HiTw93)",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-geekbb",
+      "name": "Geek(@geekbb)",
       "lang": "zh",
       "status": "ok",
       "count": 50
@@ -386,6 +378,14 @@
       "lang": "zh",
       "status": "ok",
       "count": 50
+    },
+    {
+      "id": "hn-ai",
+      "name": "Hacker News · AI",
+      "lang": "en",
+      "status": "error",
+      "count": 0,
+      "error": "Request timed out after 15000ms"
     },
     {
       "id": "x-catwu",
@@ -409,15 +409,15 @@
       "count": 50
     },
     {
-      "id": "x-ericjing-ai",
-      "name": "Eric Jing(@ericjing_ai)",
+      "id": "x-skywork-ai",
+      "name": "Skywork(@Skywork_ai)",
       "lang": "zh",
       "status": "ok",
       "count": 50
     },
     {
-      "id": "x-skywork-ai",
-      "name": "Skywork(@Skywork_ai)",
+      "id": "x-ericjing-ai",
+      "name": "Eric Jing(@ericjing_ai)",
       "lang": "zh",
       "status": "ok",
       "count": 50
@@ -430,15 +430,15 @@
       "count": 50
     },
     {
-      "id": "x-txhunyuan",
-      "name": "Hunyuan(@TXhunyuan)",
-      "lang": "zh",
+      "id": "tiktok-openai",
+      "name": "TikTok · OpenAI",
+      "lang": "en",
       "status": "ok",
-      "count": 50
+      "count": 13
     },
     {
-      "id": "x-kling-ai",
-      "name": "Kling AI(@Kling_ai)",
+      "id": "x-txhunyuan",
+      "name": "Hunyuan(@TXhunyuan)",
       "lang": "zh",
       "status": "ok",
       "count": 50
@@ -458,6 +458,13 @@
       "count": 39
     },
     {
+      "id": "x-kling-ai",
+      "name": "Kling AI(@Kling_ai)",
+      "lang": "zh",
+      "status": "ok",
+      "count": 50
+    },
+    {
       "id": "x-fishaudio",
       "name": "Fish Audio(@FishAudio)",
       "lang": "zh",
@@ -472,15 +479,15 @@
       "count": 50
     },
     {
-      "id": "x-hailuo-ai",
-      "name": "Hailuo AI (MiniMax)(@Hailuo_AI)",
+      "id": "x-milvusio",
+      "name": "Milvus(@milvusio)",
       "lang": "zh",
       "status": "ok",
       "count": 50
     },
     {
-      "id": "x-milvusio",
-      "name": "Milvus(@milvusio)",
+      "id": "x-hailuo-ai",
+      "name": "Hailuo AI (MiniMax)(@Hailuo_AI)",
       "lang": "zh",
       "status": "ok",
       "count": 50
@@ -507,13 +514,6 @@
       "count": 50
     },
     {
-      "id": "x-drjimfan",
-      "name": "Jim Fan(@DrJimFan)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "id": "youtube-hungyilee",
       "name": "Hung-yi Lee",
       "lang": "en",
@@ -528,13 +528,6 @@
       "count": 50
     },
     {
-      "id": "x-andrewyng",
-      "name": "Andrew Ng(@AndrewYNg)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "id": "x-lilianweng",
       "name": "Lilian Weng(@lilianweng)",
       "lang": "en",
@@ -542,8 +535,15 @@
       "count": 32
     },
     {
-      "id": "x-anthropicai",
-      "name": "Anthropic(@AnthropicAI)",
+      "id": "x-drjimfan",
+      "name": "Jim Fan(@DrJimFan)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-andrewyng",
+      "name": "Andrew Ng(@AndrewYNg)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -556,8 +556,8 @@
       "count": 49
     },
     {
-      "id": "x-chatgptapp",
-      "name": "ChatGPT(@ChatGPTapp)",
+      "id": "x-anthropicai",
+      "name": "Anthropic(@AnthropicAI)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -577,15 +577,22 @@
       "count": 50
     },
     {
-      "id": "x-googledeepmind",
-      "name": "Google DeepMind(@GoogleDeepMind)",
+      "id": "x-claudeai",
+      "name": "Claude(@claudeai)",
       "lang": "en",
       "status": "ok",
       "count": 50
     },
     {
-      "id": "x-claudeai",
-      "name": "Claude(@claudeai)",
+      "id": "x-chatgptapp",
+      "name": "ChatGPT(@ChatGPTapp)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-googledeepmind",
+      "name": "Google DeepMind(@GoogleDeepMind)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -598,15 +605,15 @@
       "count": 50
     },
     {
-      "id": "x-nvidiaai",
-      "name": "NVIDIA AI(@NVIDIAAI)",
+      "id": "x-aiatmeta",
+      "name": "AI at Meta(@AIatMeta)",
       "lang": "en",
       "status": "ok",
       "count": 50
     },
     {
-      "id": "x-aiatmeta",
-      "name": "AI at Meta(@AIatMeta)",
+      "id": "x-nvidiaai",
+      "name": "NVIDIA AI(@NVIDIAAI)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -619,25 +626,11 @@
       "count": 50
     },
     {
-      "id": "x-xai",
-      "name": "xAI(@xai)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "id": "x-cursor-ai",
       "name": "Cursor(@cursor_ai)",
       "lang": "en",
       "status": "ok",
       "count": 50
-    },
-    {
-      "id": "x-huggingface",
-      "name": "Hugging Face(@huggingface)",
-      "lang": "en",
-      "status": "ok",
-      "count": 49
     },
     {
       "id": "x-groqinc",
@@ -647,8 +640,22 @@
       "count": 28
     },
     {
+      "id": "x-huggingface",
+      "name": "Hugging Face(@huggingface)",
+      "lang": "en",
+      "status": "ok",
+      "count": 49
+    },
+    {
       "id": "x-boltdotnew",
       "name": "bolt.new(@boltdotnew)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-xai",
+      "name": "xAI(@xai)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -661,12 +668,18 @@
       "count": 50
     },
     {
-      "id": "x-geekbb",
-      "name": "Geek(@geekbb)",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Request timed out after 15000ms"
+      "id": "x-ollama",
+      "name": "ollama(@ollama)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "id": "x-firecrawl-dev",
+      "name": "Firecrawl(@firecrawl_dev)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
     },
     {
       "id": "x-langchainai",
@@ -683,22 +696,8 @@
       "count": 50
     },
     {
-      "id": "x-ollama",
-      "name": "ollama(@ollama)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "id": "x-deeplearningai",
       "name": "DeepLearning.AI(@DeepLearningAI)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
-      "id": "x-firecrawl-dev",
-      "name": "Firecrawl(@firecrawl_dev)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -711,15 +710,8 @@
       "count": 50
     },
     {
-      "id": "x-openrouterai",
-      "name": "OpenRouter(@OpenRouterAI)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
-    },
-    {
-      "id": "x-figma",
-      "name": "Figma(@figma)",
+      "id": "x-browser-use",
+      "name": "Browser Use(@browser_use)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -732,6 +724,13 @@
       "count": 50
     },
     {
+      "id": "x-openrouterai",
+      "name": "OpenRouter(@OpenRouterAI)",
+      "lang": "en",
+      "status": "ok",
+      "count": 50
+    },
+    {
       "id": "simon-willison",
       "name": "Simon Willison",
       "lang": "en",
@@ -739,8 +738,8 @@
       "count": 30
     },
     {
-      "id": "x-browser-use",
-      "name": "Browser Use(@browser_use)",
+      "id": "x-figma",
+      "name": "Figma(@figma)",
       "lang": "en",
       "status": "ok",
       "count": 50
@@ -764,7 +763,7 @@
       "name": "GitHub Trending - Daily",
       "lang": "en",
       "status": "ok",
-      "count": 11
+      "count": 13
     },
     {
       "id": "sean-goedecke",
@@ -788,11 +787,12 @@
       "count": 15
     },
     {
-      "id": "krebs-security",
-      "name": "Krebs on Security",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
+      "id": "aihot-daily",
+      "name": "AIHOT 日报",
+      "lang": "zh",
+      "status": "error",
+      "count": 0,
+      "error": "Status code 406"
     },
     {
       "id": "brendan-gregg",
@@ -802,19 +802,18 @@
       "count": 10
     },
     {
-      "id": "aihot-daily",
-      "name": "AIHOT 日报",
-      "lang": "zh",
-      "status": "error",
-      "count": 0,
-      "error": "Status code 406"
-    },
-    {
       "id": "schneier-security",
       "name": "Schneier on Security",
       "lang": "en",
       "status": "ok",
       "count": 10
+    },
+    {
+      "id": "hackaday",
+      "name": "Hackaday",
+      "lang": "en",
+      "status": "ok",
+      "count": 7
     },
     {
       "id": "nature",
@@ -825,11 +824,11 @@
       "error": "Status code 503"
     },
     {
-      "id": "hackaday",
-      "name": "Hackaday",
+      "id": "x-notebooklm",
+      "name": "NotebookLM(@NotebookLM)",
       "lang": "en",
       "status": "ok",
-      "count": 7
+      "count": 50
     },
     {
       "id": "cnbc-finance",
@@ -846,11 +845,18 @@
       "count": 5
     },
     {
-      "id": "github-karpathy",
-      "name": "Andrej Karpathy · GitHub",
+      "id": "css-tricks",
+      "name": "CSS-Tricks",
       "lang": "en",
       "status": "ok",
-      "count": 0
+      "count": 15
+    },
+    {
+      "id": "nvidia-cuda",
+      "name": "NVIDIA CUDA Technical Blog",
+      "lang": "en",
+      "status": "ok",
+      "count": 60
     },
     {
       "id": "x-notionhq",
@@ -860,18 +866,18 @@
       "count": 50
     },
     {
-      "id": "css-tricks",
-      "name": "CSS-Tricks",
+      "id": "github-karpathy",
+      "name": "Andrej Karpathy · GitHub",
       "lang": "en",
       "status": "ok",
-      "count": 15
+      "count": 0
     },
     {
-      "id": "github-torvalds",
-      "name": "Linus Torvalds · GitHub",
+      "id": "krebs-security",
+      "name": "Krebs on Security",
       "lang": "en",
       "status": "ok",
-      "count": 30
+      "count": 10
     },
     {
       "id": "uv-releases",
@@ -881,18 +887,11 @@
       "count": 10
     },
     {
-      "id": "vllm-releases",
-      "name": "vLLM Releases",
+      "id": "github-torvalds",
+      "name": "Linus Torvalds · GitHub",
       "lang": "en",
       "status": "ok",
-      "count": 10
-    },
-    {
-      "id": "triton-releases",
-      "name": "Triton Releases",
-      "lang": "en",
-      "status": "ok",
-      "count": 10
+      "count": 30
     },
     {
       "id": "neovim-releases",
@@ -909,15 +908,22 @@
       "count": 10
     },
     {
-      "id": "nvidia-cuda",
-      "name": "NVIDIA CUDA Technical Blog",
-      "lang": "en",
-      "status": "ok",
-      "count": 60
-    },
-    {
       "id": "rust-releases",
       "name": "Rust Releases",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "triton-releases",
+      "name": "Triton Releases",
+      "lang": "en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "vllm-releases",
+      "name": "vLLM Releases",
       "lang": "en",
       "status": "ok",
       "count": 10
@@ -928,13 +934,6 @@
       "lang": "en",
       "status": "ok",
       "count": 10
-    },
-    {
-      "id": "x-notebooklm",
-      "name": "NotebookLM(@NotebookLM)",
-      "lang": "en",
-      "status": "ok",
-      "count": 50
     }
   ]
 }

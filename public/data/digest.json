@@ -1,32 +1,56 @@
 {
-  "generatedAt": "2026-12-28T01:54:06.550Z",
+  "generatedAt": "2026-12-28T09:11:46.582Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 90,
-  "summary": "过去24小时AI领域动态集中在开源模型、智能体安全与行业监管。蚂蚁集团开源560亿参数大模型及终端编码Agent Ling-Harness，后者支持长时任务并内置运行时无需Node.js；JFrog披露Hugging Face上出现假冒Qwen4模型投毒事件，通过提示词注入诱导智能体执行恶意软件；奥特曼提议设立专门监管机构为AI能力设上限，并指出OpenAI已主动放慢能力提升速度。此外，顶尖AI智能体在日常任务中仍有约三成失败率，特斯拉Cybercab完成首次私人交付售价29990美元，微软Ignite 2026强调Azure平台在大规模运行AI及智能体研发中的端到端协同作用。",
+  "total": 99,
+  "summary": "12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会初次审议，确立了分级分类治理机制。过去24小时，智谱开放GLM-5.4权重，百度发布个人智能体“小搭”，腾讯QClaw停运，ChatGPT实现跨设备办公应用接入，上海启动OPC词元补贴，中国互联网络信息中心披露生成式AI用户达7.11亿。本周，AI Agent、大模型、具身智能、AI办公、AI视频、生成式AI备案、HBM3e、智能体安全、AI Infra、词元补贴成为行业核心议题。",
   "topics": [
     {
       "name": "Agent",
-      "count": 27
-    },
-    {
-      "name": "OpenAI",
-      "count": 17
-    },
-    {
-      "name": "Claude",
-      "count": 14
+      "count": 32
     },
     {
       "name": "开源",
-      "count": 12
+      "count": 16
+    },
+    {
+      "name": "Claude",
+      "count": 15
+    },
+    {
+      "name": "OpenAI",
+      "count": 13
     }
   ],
   "weeklyTopics": [
     {
-      "name": "开源大模型",
+      "name": "大模型",
+      "count": 27
+    },
+    {
+      "name": "AI Agent",
+      "count": 20
+    },
+    {
+      "name": "具身智能",
+      "count": 1
+    },
+    {
+      "name": "AI办公",
+      "count": 1
+    },
+    {
+      "name": "AI视频",
+      "count": 1
+    },
+    {
+      "name": "生成式AI备案",
+      "count": 1
+    },
+    {
+      "name": "HBM3e",
       "count": 1
     },
     {
@@ -34,35 +58,11 @@
       "count": 1
     },
     {
-      "name": "提示词注入",
+      "name": "AI Infra",
       "count": 1
     },
     {
-      "name": "AI监管",
-      "count": 1
-    },
-    {
-      "name": "终端编码Agent",
-      "count": 1
-    },
-    {
-      "name": "芯片出口管制",
-      "count": 1
-    },
-    {
-      "name": "Cybercab",
-      "count": 1
-    },
-    {
-      "name": "Azure AI",
-      "count": 1
-    },
-    {
-      "name": "模型投毒",
-      "count": 1
-    },
-    {
-      "name": "能力上限",
+      "name": "词元补贴",
       "count": 1
     }
   ]
