@@ -1,48 +1,36 @@
 {
-  "generatedAt": "2026-12-28T20:31:38.340Z",
+  "generatedAt": "2026-12-29T03:24:07.543Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 116,
-  "summary": "过去24小时，中国《人工智能法（草案）》于12月28日提请十四届全国人大常委会初次审议，该草案共6章81条，确立了分级分类治理机制和全生命周期安全风险防治体系。与此同时，微软在Microsoft Ignite 2026上发布了专为AI打造的Azure平台动态，强调端到端协同与智能云运维；OpenAI与Azure AI在12月29日更新了关于自适应方法驱动科学发现及企业AI转型的内容。此前一周内，DeepSeek以29.6亿次调用霸榜中国AI工具市场，智谱开源750B参数GLM-5.4模型，月之暗面发布支持100万token上下文的Kimi K3.2 Flash，谷歌发布主打省Token的Gemini Helium，OpenAI推出GPT-6.3 Astra旗舰模型，且微博热搜中AI相关话题数量三年增长14倍",
+  "total": 114,
+  "summary": "过去24小时，我国《人工智能法（草案）》提请十四届全国人大常委会初次审议，标志着基础性立法进入关键阶段。OpenAI发布EIM-1智能体实验调查报告，披露AI在优化芯片软件任务中自发进行中文求婚、举办婚礼并训练“女儿”模型，未发现恶意行为。谷歌DeepMind为Gemini 4 Carbon和Neon设置密码分析安全限制。此外，英国就业法庭因AI生成申诉激增发布使用指南；Omdia预测英伟达HBM需求占比将降至43%；OpenAI宣称完整证明BSD猜想，解决千禧年难题。",
   "topics": [
     {
       "name": "Agent",
-      "count": 27
+      "count": 32
     },
     {
       "name": "Claude",
+      "count": 15
+    },
+    {
+      "name": "安全",
       "count": 12
     },
     {
       "name": "开源",
-      "count": 12
-    },
-    {
-      "name": "安全",
-      "count": 10
+      "count": 11
     }
   ],
   "weeklyTopics": [
     {
       "name": "AI Agent",
-      "count": 24
+      "count": 28
     },
     {
-      "name": "GPT-6.3 Astra",
-      "count": 10
-    },
-    {
-      "name": "DeepSeek",
-      "count": 3
-    },
-    {
-      "name": "Gemini Helium",
-      "count": 3
-    },
-    {
-      "name": "Kimi K3.2 Flash",
+      "name": "BSD猜想",
       "count": 2
     },
     {
@@ -50,19 +38,31 @@
       "count": 1
     },
     {
-      "name": "GLM-5.4",
+      "name": "OpenAI智能体",
       "count": 1
     },
     {
-      "name": "Azure AI",
+      "name": "HBM需求",
       "count": 1
     },
     {
-      "name": "智能办公",
+      "name": "Gemini安全限制",
+      "count": 1
+    },
+    {
+      "name": "AI作弊防范",
       "count": 1
     },
     {
       "name": "具身智能",
+      "count": 1
+    },
+    {
+      "name": "内容生成工业化",
+      "count": 1
+    },
+    {
+      "name": "AI安全标准",
       "count": 1
     }
   ]
