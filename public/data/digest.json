@@ -1,37 +1,33 @@
 {
-  "generatedAt": "2026-12-30T16:46:10.831Z",
+  "generatedAt": "2026-12-30T22:37:57.735Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 147,
-  "summary": "12月29日，谷歌公开承认旗下两款Gemini 4旗舰模型（Carbon与Hyden）的代码副本在圣诞期间遭黑客窃取，母公司Alphabet向SEC提交重大网络安全事件报告，FBI已介入调查。谷歌声明称未发现模型篡改、内部人员参与或数据泄露，但刻意回避了核心资产“模型权重”是否失窃的问题，引发安全界对AI核心资产防护失效的担忧。受此影响，Alphabet股价收跌1.6%，而网络安全板块逆势大涨，身份安全龙头Okta涨幅近5%。此外，谷歌另一款未发布的模型Gemini 4 Neon 2被曝出价格仅为前代一半，且代码能力据称超越竞品，市场关注其正式发布的动向。",
+  "total": 150,
+  "summary": "谷歌于12月30日紧急发公告承认，12月24日至25日圣诞期间，黑客利用员工登录凭证漏洞入侵其独立云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen两款模型代码副本。这是全球顶级AI公司首次公开承认核心模型代码被盗，Alphabet股价应声大跌并已向SEC提交8-K文件，FBI介入调查。由于谷歌未明确否认模型权重失窃，且近期已发现多起针对AI公司的模型窃取行动，业界担忧若权重泄露将导致安全限制被移除，极大改变科技博弈格局。同期网络安全板块逆势大涨，而谷歌此前刚限制Gemini破解加密系统，此次事件凸显了顶级AI公司在核心资产保护上的严峻挑战。",
   "topics": [
     {
       "name": "Agent",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Claude",
       "count": 16
     },
     {
-      "name": "开源",
-      "count": 15
+      "name": "AI 编程",
+      "count": 16
     },
     {
-      "name": "AI 编程",
+      "name": "开源",
       "count": 15
     }
   ],
   "weeklyTopics": [
     {
-      "name": "AI Agent",
-      "count": 23
-    },
-    {
-      "name": "Gemini 4 Carbon",
-      "count": 4
+      "name": "Gemini 4",
+      "count": 7
     },
     {
       "name": "模型权重",
@@ -42,27 +38,23 @@
       "count": 3
     },
     {
-      "name": "网络安全事件",
+      "name": "代码副本",
+      "count": 2
+    },
+    {
+      "name": "网络安全",
       "count": 1
     },
     {
-      "name": "身份凭证漏洞",
+      "name": "FBI",
       "count": 1
     },
     {
-      "name": "代码蒸馏",
+      "name": "身份凭证",
       "count": 1
     },
     {
-      "name": "零日漏洞",
-      "count": 1
-    },
-    {
-      "name": "Okta",
-      "count": 1
-    },
-    {
-      "name": "Gemini 4 Neon 2",
+      "name": "8-K文件",
       "count": 1
     }
   ]
