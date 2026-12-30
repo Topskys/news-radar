@@ -53,11 +53,23 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
   },
+  "4186ef1f02864e8e": {
+    "summary": "文章分析Flutter设备重连后旧回调覆盖新状态的问题，并建议使用Dart Completer固定返回顺序。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
   "42cfe9a7091ae23a": {
     "summary": "文章以工业地产销售新人培养为切入点，揭示传统AI建议缺乏业务语境的问题，介绍FDE模式如何通过驻场调研与定制化课程，将AI落地为可提升人效的销售教练系统。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "444e6a2bc894cb68": {
+    "summary": "Bilibili热搜第3位，热度719069，文章涉及黎曼猜想被用作国产AI训练素材。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
   },
   "451769893057b79b": {
     "summary": "作者因 AI 能够编写代码，转而开始撰写书籍。",
@@ -137,6 +149,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "70dab11829541791": {
+    "summary": "文章报道一名攻击者窃取了谷歌两款旗舰AI模型的代码副本，引用SEC文件。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
   "77c1132e8918afec": {
     "summary": "GPT-Ada是OpenAI首次对外有限开放的内部先进模型，专为复杂系统级工程任务设计，支持从零构建64位RISC-V CPU内核，吞吐量达参考设计5倍，两天内生成超37.5万行Rust实现的JS引擎。",
     "provider": "openrouter",
@@ -161,11 +179,29 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-28T20:32:20.798Z"
   },
+  "7ec95aeba0552f42": {
+    "summary": "文章提到最强Gemini被“零元购”，并指向2026年AI圈的荒诞收尾。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
   "834b82f505b3f7c5": {
     "summary": "企业在构建 AI SRE 方案时，需权衡自研与采购的利弊及影响因素。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "840a833f6b44e7d1": {
+    "summary": "文章探讨AI时代现实世界研究的价值，来源为Undark网站的观点文章。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
+  "85a3f0ab39499d9a": {
+    "summary": "文章讨论面对他人声称AI生成了论文改进时应如何回应，来源于MathOverflow。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
   },
   "87f30bbd2a7afdf6": {
     "summary": "轻智能终端正成为AI落地关键路径，上海海思提出以开放生态赋能硬件开发者重构IoT设备。轻智能强调在极低成本下实现语音与视觉感知，吹风机案例揭示其隐式交互与自适应决策本质。",
@@ -178,6 +214,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
+  },
+  "90437e5976a10bd2": {
+    "summary": "早报涵盖美芯片出口法案、Gemini端侧测试、代码外流等多项AI动态，并提及小鹏机器人量产计划。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
   },
   "916d9fa1006a4efb": {
     "summary": "文章探讨日本企业如何在人工智能时代继续保持竞争力与繁荣。",
@@ -239,6 +281,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "bad160b34971083a": {
+    "summary": "Bilibili热搜第2位，热度1546870，文章聚焦Claude Opus 5.6的十项高难实测。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
   "bda19fe357f5c797": {
     "summary": "该文章标题为 Quisling AI Devs，原文摘要仅提供社交媒体与 Hacker News 链接，未提供具体内容或背景信息。",
     "provider": "openrouter",
@@ -299,6 +347,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
   },
+  "d868024a7c87b831": {
+    "summary": "路透社报道称，谷歌确认黑客在数据泄露中窃取了两款Gemini AI模型的代码。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
   "e35c0fda583e0287": {
     "summary": "文章介绍了一个名为PowerRank的网站，该网站利用AI对有影响力的人进行评分。",
     "provider": "openrouter",
@@ -346,6 +400,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-28T20:32:20.798Z"
+  },
+  "f68e045a334b4001": {
+    "summary": "Bilibili热搜第6位，热度394087，文章探讨每年最强AI模型的排名情况。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-30T01:06:15.116Z"
   },
   "f711296275fd16a6": {
     "summary": "该文章探讨面对AI愤怒应当如何应对，但原始摘要仅提供了文章链接及Hacker News的评论和得分信息，缺乏具体内容细节。",

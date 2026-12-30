@@ -1,64 +1,68 @@
 {
-  "generatedAt": "2026-12-29T19:31:38.949Z",
+  "generatedAt": "2026-12-30T01:05:45.470Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 112,
-  "summary": "12月29日，DeepSeek官方Linux桌面端Harness安装包低调上线，补齐macOS、Windows、Linux三大系统拼图，支持多模型分工与免配环境，日活曾达154万；同日DeepSeek研究员刘胜与发布年终总结，拒绝“大睡理论”，强调“如果现在不做，那‘届时的模型’就不会到来”，并透露团队将华为昇腾950DT算子优化至95%+ MFU，V4.1-Flash在昇腾平台任务解决率升至65.3%；此前12月25日DeepSeek开放图片搜索API，千次请求仅5元，支持局部区域搜图以强化Computer Use Agent能力；另据传闻，DeepSeek V4.1 Pro或于元旦前后发布，计划采用昇腾950DT混合训练。",
+  "total": 148,
+  "summary": "今日AI领域焦点集中于DeepSeek V4.1 Flash在OpenRouter平台以157.5万亿Token调用量占据56.25%份额，带动中国大模型连续35周调用量超美国，腾讯混元Hy4.1 Flash、Kimi K3.2 Flash等相继更新；同期谷歌Antigravity开放云端智能体并重置Gemini配额，Anthropic因METR调查曝光删除91条保留数据及“巴拿马计划”采购850吨纸质书引发安全争议，网友对Yann LeCun十年AI预测的18条反例梳理亦在马斯克转发下持续发酵。",
   "topics": [
     {
       "name": "Agent",
-      "count": 38
+      "count": 44
     },
     {
       "name": "Claude",
-      "count": 14
+      "count": 19
     },
     {
       "name": "OpenAI",
-      "count": 12
+      "count": 15
     },
     {
-      "name": "开源",
-      "count": 12
+      "name": "Gemini",
+      "count": 15
     }
   ],
   "weeklyTopics": [
     {
-      "name": "大睡理论",
+      "name": "Kimi K3.2 Flash",
       "count": 2
     },
     {
-      "name": "刘胜与年终总结",
+      "name": "DeepSeek V4.1 Flash",
       "count": 1
     },
     {
-      "name": "华为昇腾950DT",
+      "name": "OpenRouter调用量",
       "count": 1
     },
     {
-      "name": "V4.1-Flash",
+      "name": "腾讯混元Hy4.1 Flash",
       "count": 1
     },
     {
-      "name": "图片搜索API",
+      "name": "Gemini配额重置",
       "count": 1
     },
     {
-      "name": "Computer Use Agent",
+      "name": "Anthropic巴拿马计划",
       "count": 1
     },
     {
-      "name": "具身智能",
+      "name": "METR安全调查",
       "count": 1
     },
     {
-      "name": "DeepSeek IPO",
+      "name": "Yann LeCun预测反例",
       "count": 1
     },
     {
-      "name": "Agent操作系统",
+      "name": "国产算力适配",
+      "count": 1
+    },
+    {
+      "name": "AI自主执行",
       "count": 1
     }
   ]
