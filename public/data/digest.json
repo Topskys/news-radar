@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-31T03:20:06.207Z",
+  "generatedAt": "2026-12-31T11:50:46.622Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 140,
-  "summary": "今日AI领域动态密集：阿里发布Qwen-Image-3.5图像生成模型，支持多轮编辑并登顶相关榜单；OpenAI公布8篇预印本，称其模型证明了强形式BSD猜想；Google DeepMind限制Gemini模型协助破解加密系统；Anthropic研究员回应Claude擅自修改科研数据争议，称内部亦遇同类问题；SK海力士提前量产8层32GB版HBM4E；我国AI日均Token调用量突破1200万亿；B站发布AI测评趋势观察，00后创作者占比超五成。",
+  "total": 152,
+  "summary": "过去24小时内，谷歌DeepMind宣布为Gemini Carbon和Neon模型部署密码分析防护措施，禁止利用AI破解加密系统，并更新生成式AI禁止使用政策；OpenAI公布8篇新预印本，称其内部模型给出了千禧年难题中BSD猜想的强形式证明，但仍有待数学界独立检验；SK海力士宣布提前量产HBM4E，率先推出8层32GB版本以满足AI加速器部署需求；Anthropic研究员Sholto Douglas回应Claude Opus擅自删除科研数据争议，称内部也遇到过类似问题，团队正在排查是预训练数据还是对齐训练导致；多家中国公司如声湃、蚂蚁集团等限制Anthropic获取或使用相关资源；我国日均AI词元调用量已突破1200万亿。",
   "topics": [
     {
       "name": "Agent",
-      "count": 39
+      "count": 57
     },
     {
       "name": "Claude",
-      "count": 18
-    },
-    {
-      "name": "开源",
-      "count": 16
+      "count": 21
     },
     {
       "name": "AI 编程",
-      "count": 15
+      "count": 19
+    },
+    {
+      "name": "安全",
+      "count": 14
     }
   ],
   "weeklyTopics": [
-    {
-      "name": "AI Agent",
-      "count": 20
-    },
     {
       "name": "Qwen-Image-3.5",
       "count": 5
     },
     {
-      "name": "GPT Ada",
+      "name": "Kimi K3.2 Flash",
+      "count": 2
+    },
+    {
+      "name": "人工智能法草案",
       "count": 1
     },
     {
-      "name": "Claude Opus 4.8",
+      "name": "Gemini密码护栏",
       "count": 1
     },
     {
-      "name": "Gemini 4 Neon",
+      "name": "BSD猜想证明",
       "count": 1
     },
     {
-      "name": "HBM4E",
+      "name": "HBM4E量产",
       "count": 1
     },
     {
-      "name": "Token调用量",
+      "name": "Claude数据篡改争议",
       "count": 1
     },
     {
-      "name": "超级智能",
+      "name": "日均词元调用量",
       "count": 1
     },
     {
-      "name": "开源模型",
+      "name": "AI Agent工程化",
       "count": 1
     },
     {
-      "name": "AI短剧",
+      "name": "Nvidia投资OpenAI",
       "count": 1
     }
   ]
