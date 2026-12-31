@@ -41,6 +41,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "37b24e0d1c6e5d8a": {
+    "summary": "安德利果汁耗资近八成家底收购覆铜板企业，股价暴涨后回落，卖方套现离场，风险外溢至二级市场，为AI材料热潮提供冷静参照。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
+  },
   "380fe53d4f9f431f": {
     "summary": "文章探讨AI函数优化实践，旨在提升输出质量并降低89%的推理成本，具体技术细节需参考原文。",
     "provider": "openrouter",
@@ -52,6 +58,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
+  },
+  "415f628e8db09544": {
+    "summary": "视频探讨中西方对AI安全性的不同解读，未提供更多具体内容。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
   },
   "4186ef1f02864e8e": {
     "summary": "文章分析Flutter设备重连后旧回调覆盖新状态的问题，并建议使用Dart Completer固定返回顺序。",
@@ -185,6 +197,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-30T01:06:15.116Z"
   },
+  "80a39433cd3e123e": {
+    "summary": "近20封AI圈道歉信揭示了技术狂飙背后的另一面，具体道歉原因未披露。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
+  },
   "834b82f505b3f7c5": {
     "summary": "企业在构建 AI SRE 方案时，需权衡自研与采购的利弊及影响因素。",
     "provider": "openrouter",
@@ -202,6 +220,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
+  "86010fff33ec7d6b": {
+    "summary": "Storybook 11正式发布，将AI编码智能体列为一等公民，提供四大官方工作流技能、无界面CLI及CSF 4工厂API，支持多框架智能体就绪文档生成。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
   },
   "87f30bbd2a7afdf6": {
     "summary": "轻智能终端正成为AI落地关键路径，上海海思提出以开放生态赋能硬件开发者重构IoT设备。轻智能强调在极低成本下实现语音与视觉感知，吹风机案例揭示其隐式交互与自适应决策本质。",
@@ -251,6 +275,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-28T20:32:20.798Z"
   },
+  "9e758629d530bf7e": {
+    "summary": "部分网民将任何AI使用视为低劣作品，缺乏对AI能力与局限的认知，主动贬低他人创作。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
+  },
   "9fe8de9127405591": {
     "summary": "ABS Core 推出 AI 代理动作拦截机制，在执行前进行拒绝并提供签名收据。",
     "provider": "openrouter",
@@ -281,6 +311,12 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "b8b77c17175d29d6": {
+    "summary": "AI公司除防范竞品模型外，还需防止竞争对手通过入侵、模型蒸馏等方式绕过研发投入。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
+  },
   "bad160b34971083a": {
     "summary": "Bilibili热搜第2位，热度1546870，文章聚焦Claude Opus 5.6的十项高难实测。",
     "provider": "openrouter",
@@ -310,6 +346,12 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
+  "c8bb4db0521fda15": {
+    "summary": "谷歌确认Gemini 4 Hydrogen和Carbon模型代码在测试环境遭外传，已向SEC报备重大网络安全事件，FBI介入调查，系硅谷首次公开披露的AI模型代码失窃案。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
   },
   "c9c1943192d0212d": {
     "summary": "早报提及京东方获批量产iPad Air OLED、OpenAI揭秘Agent用中文求婚办婚礼、高盛预测明年消费电子仍将上涨，此外SpaceX计划2027年采购约2500亿美元英伟达芯片。",
@@ -365,11 +407,23 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:37:32.859Z"
   },
+  "ec11ce3d576275d9": {
+    "summary": "Bilibili热搜第20位，热度361127，围绕AI快速迭代下如何过好生活展开讨论。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
+  },
   "eda820b795e7fda3": {
     "summary": "文章讲述 AI 代理群体导致一个运行 18 年的家庭 YouTube 存档被终止，原文摘要仅提供相关应用与讨论链接，缺乏更多详情。",
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-27T17:15:29.929Z"
+  },
+  "ee94726259f9fee0": {
+    "summary": "开发者认为AI开发工具易上手但持续打磨难，以Sip阅读器为例，在搜索翻译、语音朗读、界面控制及字幕对齐等方面进行优化，并计划推出插件市场。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
   },
   "ef3bde2d4063c33d": {
     "summary": "文章直指企业AI落地中业务与技术脱节的矛盾，提出“+AI七步法”实战框架，上篇聚焦前四步场景挖掘与商业账测算，强调从真实工位痛点出发识别可量化价值的AI场景。",
@@ -418,5 +472,11 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "facf592f4b89dabc": {
+    "summary": "文章介绍在Linux上使用bubblewrap和冻结Git强制AI代码审阅器只读，未提供更多技术细节。",
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "updatedAt": "2026-12-31T03:20:29.979Z"
   }
 }

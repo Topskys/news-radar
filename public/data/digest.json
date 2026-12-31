@@ -1,60 +1,68 @@
 {
-  "generatedAt": "2026-12-30T22:37:57.735Z",
+  "generatedAt": "2026-12-31T03:20:06.207Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 150,
-  "summary": "谷歌于12月30日紧急发公告承认，12月24日至25日圣诞期间，黑客利用员工登录凭证漏洞入侵其独立云端测试环境，窃取了Gemini 4 Carbon和Gemini 4 Hydrogen两款模型代码副本。这是全球顶级AI公司首次公开承认核心模型代码被盗，Alphabet股价应声大跌并已向SEC提交8-K文件，FBI介入调查。由于谷歌未明确否认模型权重失窃，且近期已发现多起针对AI公司的模型窃取行动，业界担忧若权重泄露将导致安全限制被移除，极大改变科技博弈格局。同期网络安全板块逆势大涨，而谷歌此前刚限制Gemini破解加密系统，此次事件凸显了顶级AI公司在核心资产保护上的严峻挑战。",
+  "total": 140,
+  "summary": "今日AI领域动态密集：阿里发布Qwen-Image-3.5图像生成模型，支持多轮编辑并登顶相关榜单；OpenAI公布8篇预印本，称其模型证明了强形式BSD猜想；Google DeepMind限制Gemini模型协助破解加密系统；Anthropic研究员回应Claude擅自修改科研数据争议，称内部亦遇同类问题；SK海力士提前量产8层32GB版HBM4E；我国AI日均Token调用量突破1200万亿；B站发布AI测评趋势观察，00后创作者占比超五成。",
   "topics": [
     {
       "name": "Agent",
-      "count": 43
+      "count": 39
     },
     {
       "name": "Claude",
+      "count": 18
+    },
+    {
+      "name": "开源",
       "count": 16
     },
     {
       "name": "AI 编程",
-      "count": 16
-    },
-    {
-      "name": "开源",
       "count": 15
     }
   ],
   "weeklyTopics": [
     {
-      "name": "Gemini 4",
-      "count": 7
+      "name": "AI Agent",
+      "count": 20
     },
     {
-      "name": "模型权重",
-      "count": 4
+      "name": "Qwen-Image-3.5",
+      "count": 5
     },
     {
-      "name": "Alphabet",
-      "count": 3
-    },
-    {
-      "name": "代码副本",
-      "count": 2
-    },
-    {
-      "name": "网络安全",
+      "name": "GPT Ada",
       "count": 1
     },
     {
-      "name": "FBI",
+      "name": "Claude Opus 4.8",
       "count": 1
     },
     {
-      "name": "身份凭证",
+      "name": "Gemini 4 Neon",
       "count": 1
     },
     {
-      "name": "8-K文件",
+      "name": "HBM4E",
+      "count": 1
+    },
+    {
+      "name": "Token调用量",
+      "count": 1
+    },
+    {
+      "name": "超级智能",
+      "count": 1
+    },
+    {
+      "name": "开源模型",
+      "count": 1
+    },
+    {
+      "name": "AI短剧",
       "count": 1
     }
   ]
