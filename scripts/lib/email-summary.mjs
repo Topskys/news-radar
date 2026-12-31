@@ -4,8 +4,8 @@ import path from 'node:path';
 const OPENROUTER_MODELS_URL = 'https://openrouter.ai/api/v1/models';
 const OPENROUTER_CHAT_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const DEFAULT_NVIDIA_BASE_URL = 'https://integrate.api.nvidia.com/v1';
-const DEFAULT_TIMEOUT_MS = 20_000;
-const MAX_MODEL_ATTEMPTS = 4;
+const DEFAULT_TIMEOUT_MS = 30_000;
+const MAX_MODEL_ATTEMPTS = 6;
 const MAX_SUMMARY_LENGTH = 260;
 const PROMPT_SUMMARY_LIMIT = 600;
 const CACHE_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
@@ -448,23 +448,28 @@ async function requestChatCompletion({
   if (typeof doFetch !== 'function') throw new Error('fetch 不可用');
   const requestMessages = messages ?? buildMessages(items ?? []);
   const tokenBudget = maxTokens ?? Math.min(4096, Math.max(1200, (items?.length ?? 0) * 220));
-  const response = await doFetch(url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${apiKey}`,
-      ...headers,
-    },
-    body: JSON.stringify({
-      model,
-      messages: requestMessages,
-      temperature: 0.2,
-      max_tokens: tokenBudget,
-      stream: false,
-      ...(reasoning ? { reasoning } : {}),
-    }),
-    signal: AbortSignal.timeout(timeoutMs),
-  });
+  let response;
+  try {
+    response = await doFetch(url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`,
+        ...headers,
+      },
+      body: JSON.stringify({
+        model,
+        messages: requestMessages,
+        temperature: 0.2,
+        max_tokens: tokenBudget,
+        stream: false,
+        ...(reasoning ? { reasoning } : {}),
+      }),
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+  } catch (error) {
+    throw new Error(`${model}: ${formatError(error)}`);
+  }
 
   let data = null;
   try {

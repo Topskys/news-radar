@@ -319,12 +319,14 @@ export async function sendEmail(candidates, env = process.env, limit = 10, optio
 
   const smtpHost = String(env.SMTP_HOST).trim();
   const resolvedHost = await resolveSmtpHost(smtpHost);
+  const smtpUser = String(env.SMTP_USER).trim();
+  const smtpPass = String(env.SMTP_PASS).trim();
   const port = Number(env.SMTP_PORT || 587);
   const transporter = nodemailer.createTransport({
     host: resolvedHost,
     port,
     secure: port === 465,
-    auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
+    auth: { user: smtpUser, pass: smtpPass },
     connectionTimeout: SMTP_TIMEOUT_MS,
     greetingTimeout: SMTP_TIMEOUT_MS,
     socketTimeout: SMTP_TIMEOUT_MS * 2,
@@ -333,13 +335,13 @@ export async function sendEmail(candidates, env = process.env, limit = 10, optio
 
   const today = formatToday();
   const subject = buildEmailSubject(today);
-  const fromAddress = String(env.MAIL_FROM || env.SMTP_USER).trim();
+  const fromAddress = String(env.MAIL_FROM || smtpUser).trim();
   const from = /<[^>]+>/.test(fromAddress)
     ? fromAddress
     : { name: EMAIL_BRAND, address: fromAddress };
   const message = {
     from,
-    to: env.MAIL_TO || env.SMTP_USER,
+    to: String(env.MAIL_TO || smtpUser).trim(),
     subject,
     text: buildEmailText({
       items: selectedItems,
