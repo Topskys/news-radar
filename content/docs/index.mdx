@@ -3,16 +3,16 @@ title: 概览
 description: News Radar 是一个基于 GitHub Actions 的零服务器 AI 资讯聚合平台
 ---
 
-News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重后，在首页展示聚合结果，并定期把新增内容**汇总**推送到 Telegram 与邮箱。整个平台没有服务器和数据库，站点由 GitHub Pages 托管。
+News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重后，在首页展示聚合结果，并每天把新增内容**汇总**推送到 Telegram 与邮箱。整个平台没有服务器和数据库，站点由 GitHub Pages 托管。
 
 ## 工作流程
 
-1. GitHub Actions 按 cron 定时触发（默认每小时一次，也可手动触发）。
+1. GitHub Actions 每天按 cron 定时触发两次：北京时间 **10:00** 与 **22:00**（UTC 02:00 / 14:00），也可手动触发（支持测试邮件与强制推送）。
 2. 聚合脚本读取 `config/sources.json`，并发抓取所有启用的资讯源。
 3. 对条目做 AI 关键词过滤、URL 规范化去重、按时间排序。
 4. 与 `data/seen.json` 对比，算出本次新增条目，同时记录每条资讯的首次收录时间。
-5. 生成 `public/data/news.json`、`meta.json`、`digest.json` 与订阅源文档（今日摘要基于过去 24 小时内首次收录的资讯内容生成）。
-6. 新增条目进入待推送队列，达到推送间隔后汇总推送到 Telegram / 邮箱（未配置则跳过）。
+5. 生成 `public/data/news.json`、`meta.json`、`digest.json`、订阅源文档（今日摘要基于过去 24 小时内首次收录的资讯内容生成），并根据 GitHub Trending Daily 自动生成 GitHub 仓库排行榜页面（`/docs/github-ranking`）。
+6. 新增条目进入待推送队列（最多 100 条）。22:00 轮只抓取聚合、更新站点并积累队列；北京时间 **10:00** 轮使用动态选择的 OpenRouter / NVIDIA 免费模型从队列中挑选最重要的最多 `pushLimit` 条（默认 10 条），生成中文导语、每篇中文摘要与入选理由后推送到 Telegram / 邮箱（未配置的渠道跳过；首次运行只初始化不推送；所有渠道失败时保留队列与 `lastPushAt` 下次重试）。
 7. 构建 Next.js 静态站点并部署到 GitHub Pages。
 
 ## 快速开始
@@ -21,9 +21,15 @@ News Radar 定时抓取中英文 AI 资讯源，经过关键词过滤与去重�
 - 查看历史与统计：首页右上角的时钟图标打开「阅读历史」弹窗，柱状图图标进入独立的「数据统计」页面 `/stats`
 - 用自然语言提问：按 Ctrl+K 打开搜索框，勾选「使用 AI 搜索」后输入问题
 - 查看当前订阅的源：[订阅源](/docs/sources)
+- 查看 GitHub 每日热榜：[GitHub 仓库排行榜](/docs/github-ranking)
 - 配置推送渠道：[推送配置](/docs/notify)
 
 <Cards>
   <Card title="订阅源" href="/docs/sources" description="当前订阅的中英文资讯源清单" />
+  <Card
+    title="GitHub 仓库排行榜"
+    href="/docs/github-ranking"
+    description="GitHub Trending Daily 热榜仓库与中文简介"
+  />
   <Card title="推送配置" href="/docs/notify" description="Telegram 与邮件推送的密钥配置" />
 </Cards>

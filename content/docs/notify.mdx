@@ -3,7 +3,7 @@ title: 推送配置
 description: 如何配置 Telegram Bot 与邮件推送渠道
 ---
 
-推送采用**汇总模式**：新增资讯先进入待推送队列，默认每 **1440 分钟**（即每天一次，`config/sources.json` 的 `pushIntervalMinutes`）汇总发送一次，单次最多发送 `pushLimit` 条（默认 10 条）。首次运行不会推送历史数据。两个渠道互相独立：未配置凭证的渠道会自动跳过，某个渠道发送失败也不会影响站点构建与部署。
+推送采用**汇总模式**：新增资讯先进入待推送队列（最多 100 条），GitHub Actions 每天北京时间 **10:00** 执行一次汇总推送（`config/sources.json` 的 `pushHour`，默认 10），22:00 轮只抓取聚合、更新站点并积累待推送队列，不发邮件。首次运行只初始化状态，不会推送历史数据。两个渠道互相独立：未配置凭证的渠道会自动跳过，某个渠道发送失败也不会影响站点构建与部署。
 
 ## Telegram Bot
 
@@ -32,16 +32,18 @@ description: 如何配置 Telegram Bot 与邮件推送渠道
 
 > Gmail 等邮箱需要使用「应用专用密码」，不能直接使用登录密码。
 
-### 邮件内文章摘要
+### 邮件内容与 AI 精选
 
-发送邮件前会调用免费大模型，为本次推送的每篇文章生成中文摘要。系统会在运行时读取 OpenRouter `/models` 或 NVIDIA `/models` 列表，自动选择当前可用的免费文本模型，不写死模型名称；某个模型限流或失败时会自动尝试下一个，全部失败则回退为原始摘要，不影响邮件发送。
+邮件主题仍为 `News Radar Daily · YYYY/MM/DD`，同时提供 HTML 与纯文本双版本。HTML 邮件使用标题深色链接、原生 `<ol>` 有序列表，头部只展示 logo 与 `News Radar Daily`（不显示日期）。
+
+发送前会从待推送队列（最多 100 条）中调用免费大模型挑选最重要的最多 `pushLimit` 条（默认 10 条），生成中文导语、每篇中文摘要与入选理由。系统会在运行时读取 OpenRouter `/models` 或 NVIDIA `/models` 列表，动态选择当前可用的免费文本模型，不写死模型名称；某个模型限流或失败时会自动尝试下一个，模型全部不可用或失败时按规则回退为原文摘要，不影响邮件发送。
 
 | Secret               | 说明                                                      |
 | -------------------- | --------------------------------------------------------- |
 | `OPENROUTER_API_KEY` | OpenRouter API Key（优先使用其免费模型）                  |
 | `NVIDIA_API_KEY`     | NVIDIA API Key（OpenRouter 未配置或失败时的备用免费模型） |
 
-生成的摘要会按文章 `id` 缓存在 `data/email-summary-cache.json`，重复发送或测试同一篇文章时直接复用，不会再次调用模型；缓存默认保留 30 天并随数据一起提交。
+生成的摘要仍按文章 `id` 缓存在 `data/email-summary-cache.json`，重复发送或测试同一篇文章时直接复用，不会再次调用模型；缓存默认保留 30 天并随数据一起提交。
 
 ### SMTP 失败重试
 
@@ -51,13 +53,19 @@ description: 如何配置 Telegram Bot 与邮件推送渠道
 
 ## 测试邮件
 
-不需要等到每日推送时间，可以在 Actions 页面手动运行 `Aggregate AI News` 时勾选 `test_email`，或使用命令行：
+不需要等到每天 10:00 的推送时间，可以在 Actions 页面手动运行 `Aggregate AI News` 时勾选 `test_email`，或使用命令行：
 
 ```bash
 gh workflow run "Aggregate AI News" --ref main -f test_email=true
 ```
 
-该模式会立即向 `MAIL_TO` 发送当前待推送队列中最新 10 条资讯，并正常走动态免费模型摘要流程，但**不会修改**待推送队列、`lastPushAt` 和下次定时推送时间。运行日志中可以看到摘要模型与发送结果。
+该模式会立即向 `MAIL_TO` 发送待推送队列经 AI 精选后的最多 10 条资讯，并走动态免费模型摘要流程，但**不会修改**待推送队列与 `lastPushAt`。运行日志中可以看到精选模型、摘要模型与发送结果。
+
+如需在 10:00 窗口之外立即执行一次正常推送（消耗队列并更新 `lastPushAt`），可手动触发 `force_push=true`：
+
+```bash
+gh workflow run "Aggregate AI News" --ref main -f force_push=true
+```
 
 ## 本地测试
 
@@ -74,9 +82,10 @@ MAIL_FROM=
 MAIL_TO=
 OPENROUTER_API_KEY=
 NVIDIA_API_KEY=
+GITHUB_TOKEN=
 ```
 
-然后运行 `pnpm aggregate`。日志末尾会打印每个渠道的推送结果。
+然后运行 `pnpm aggregate`。日志末尾会打印每个渠道的推送结果。`GITHUB_TOKEN` 为可选项，本地拉取 GitHub 仓库元数据时使用；在 GitHub Actions 中会自动注入。
 
 ## 今日摘要
 

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T15:59:40.536Z",
+  "repos": {
+    "0x0funky/agent-sprite-forge": {
+      "summary": {
+        "text": "Agent Sprite Forge 提供将请求转化为 2D 游戏美术的代理技能，包括角色、动作、地图及可在浏览器运行的完整游戏。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "08a0bb0b3fb657f1",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "bittersecurity/decepticon": {
+      "summary": {
+        "text": "Decepticon 是面向红队的自主黑客 Agent，支持 Docker Compose v2 部署，适用于 macOS、Linux 与 WSL2 环境。项目提供安装脚本与上线命令，用于自动化渗透测试流程。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "3981a4d922e96fe7",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "coreyhaines31/marketingskills": {
+      "summary": {
+        "text": "marketingskills 是面向 Claude Code 和 AI 代理的营销技能集合，涵盖转化率优化、文案、SEO、分析与增长工程。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "aa88c4d4007d6af0",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "firecrawl/firecrawl": {
+      "summary": {
+        "text": "Firecrawl 定位为 Agent 知识基础设施，将 AI Agent 连接至互联网及其 Alexandria 资料库，旨在提升 Agent 智能水平。项目提供官方网站与相关部署文档。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "22090ce2a2c64ca3",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "infiniflow/ragflow": {
+      "summary": {
+        "text": "RAGFlow 是一个原生代理数据库，从检索增强生成引擎发展为上下文基础设施，旨在支撑 RAG 应用构建。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "1cea04719472962c",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "mattpocock/skills": {
+      "summary": {
+        "text": "skills 收录作者日常工程实践中使用的代理技能，主张真实工程而非随意编码，涉及 GSD、BMAD 和 Spec-Kit 等方法。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "85d3c12e5589ec96",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "nousresearch/hermes-agent": {
+      "summary": {
+        "text": "Nous Research 推出的自我进化 AI Agent Hermes，可记录用户偏好、检索历史对话，并将复杂任务转化为可复用技能。项目提供文档、Discord 社区及多语言支持，采用 MIT 许可证。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "4221c15b07f198c4",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "obra/superpowers": {
+      "summary": {
+        "text": "Superpowers 是一套面向编程 Agent 的完整软件开发方法论，基于可组合技能与初始指令构建，旨在确保 Agent 能够有效使用这些技能。仓库包含方法论说明与目录结构。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "1ac2be4b59a9612c",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "opendatalab/mineru": {
+      "summary": {
+        "text": "MinerU 可将 PDF、Office 文档及 LaTeX、EPUB 等复杂文件转换为 LLM 友好的 Markdown 或 JSON，适用于 Agent 工作流。项目提供在线文档，支持多种常见文档格式解析。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "e41ce6b3e1043412",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "pbakaus/impeccable": {
+      "summary": {
+        "text": "Impeccable 为编程 Agent 提供设计词汇，用于引导 Agent 输出更精良的代码，并在审计与审查阶段拦截低质量内容，防止 AI 生成的劣质代码交付。项目附带官方网站。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "bf1ebea2de611e77",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "thisnick/agent-wechat": {
+      "summary": {
+        "text": "Agent WeChat 项目已暂停，作者已移除发布下载并暂停问题与拉取请求，目前不再分享更多信息。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "d8ac323b820f6f9c",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "togg53192-cmd/jailbreaks": {
+      "summary": {
+        "text": "该仓库收录 68 条跨 22 家提供商的提示词，涵盖系统提示、角色锁定、工作区策略及 Agent 运行规范，面向前沿、开源权重与免费隐秘模型，作为越狱提示词的精选集合。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "2ec7821aad18a029",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    },
+    "yushui2022/moltskin-browser": {
+      "summary": {
+        "text": "Moltskin 是基于修补版 Chromium 的开源反指纹浏览器，提供隔离配置文件、代理与本地运行时，适用于多账号管理及 Claude、GPT/Codex 等 AI Agent 场景。项目提供中英文及法语界面。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "4bca46d771f07a3d",
+        "updatedAt": "2026-12-31T15:59:40.536Z"
+      }
+    }
+  }
+}

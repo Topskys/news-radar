@@ -7,11 +7,33 @@ import { enrichArticleSummaries } from './lib/summary.mjs';
 import { readState, writeState } from './lib/state.mjs';
 import { notifyAll, sendEmail } from './lib/notify.mjs';
 import { buildDigest } from './lib/digest.mjs';
+import { updateGithubRanking } from './lib/github-ranking.mjs';
 
 const ROOT = process.cwd();
 const CONFIG_PATH = path.join(ROOT, 'config/sources.json');
 const DATA_DIR = path.join(ROOT, 'public/data');
 const DOCS_DIR = path.join(ROOT, 'content/docs');
+const SHANGHAI_TIME_ZONE = 'Asia/Shanghai';
+const SHANGHAI_PARTS_FORMAT = new Intl.DateTimeFormat('en-GB', {
+  timeZone: SHANGHAI_TIME_ZONE,
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  hour12: false,
+});
+
+function getShanghaiParts(date) {
+  if (!(date instanceof Date) || Number.isNaN(date.getTime())) {
+    return { dayKey: '', hour: Number.NaN };
+  }
+  const parts = SHANGHAI_PARTS_FORMAT.formatToParts(date);
+  const get = (type) => parts.find((part) => part.type === type)?.value || '';
+  return {
+    dayKey: `${get('year')}-${get('month')}-${get('day')}`,
+    hour: Number(get('hour')),
+  };
+}
 
 async function readConfig() {
   const raw = await readFile(CONFIG_PATH, 'utf8');
@@ -109,23 +131,28 @@ async function main() {
     JSON.stringify({ source: digest.source, model: digest.model, total: digest.total }),
   );
 
-  // 汇总推送：新增条目先进入待推送队列，达到推送间隔后一次性发送最新 pushLimit 条
-  const pushIntervalMinutes = Math.max(1, Number(config.pushIntervalMinutes) || 1440);
+  // 汇总推送：新增条目先进入待推送队列，每天固定推送小时（北京时间）由 AI 精选后发送
+  const configuredPushHour = Number(config.pushHour);
+  const pushHour =
+    Number.isInteger(configuredPushHour) && configuredPushHour >= 0 && configuredPushHour <= 23
+      ? configuredPushHour
+      : 10;
   const pushLimit = Number(config.pushLimit) || 10;
   const testEmailOnly = process.env.TEST_EMAIL === 'true';
+  const forcePush = process.env.FORCE_PUSH === 'true';
   const pendingById = new Map();
   for (const item of [...state.pending, ...newItems]) pendingById.set(item.id, item);
   const pending = [...pendingById.values()]
     .sort((a, b) => (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0))
     .slice(0, 100);
 
-  const lastPushMs = state.lastPushAt ? Date.parse(state.lastPushAt) : Number.NaN;
+  const nowShanghai = getShanghaiParts(startedAt);
+  const lastPushShanghai = getShanghaiParts(state.lastPushAt ? new Date(state.lastPushAt) : null);
   const digestDue =
     !testEmailOnly &&
-    (state.firstRun ||
-      Number.isNaN(lastPushMs) ||
-      startedAt.getTime() - lastPushMs >= pushIntervalMinutes * 60_000);
-  const toPush = testEmailOnly || state.firstRun || !digestDue ? [] : pending.slice(0, pushLimit);
+    !state.firstRun &&
+    (forcePush ||
+      (nowShanghai.hour === pushHour && lastPushShanghai.dayKey !== nowShanghai.dayKey));
 
   await mkdir(DATA_DIR, { recursive: true });
   await writeFile(
@@ -192,10 +219,9 @@ async function main() {
   let notifications;
 
   if (testEmailOnly) {
-    const testItems = pending.slice(0, pushLimit);
     notifications =
-      testItems.length > 0
-        ? [await sendEmail(testItems, process.env, pushLimit)]
+      pending.length > 0
+        ? [await sendEmail(pending, process.env, pushLimit)]
         : [{ channel: 'email', status: 'empty' }];
     pendingAfterPush = pending;
     lastPushAt = state.lastPushAt;
@@ -204,13 +230,19 @@ async function main() {
     pendingAfterPush = [];
     lastPushAt = startedAt.toISOString();
   } else if (digestDue) {
-    if (toPush.length > 0) {
-      notifications = await notifyAll(toPush, process.env, pushLimit);
-      const delivered = notifications.some((result) => result.status === 'sent');
-      if (delivered) {
-        pendingAfterPush = pending.slice(pushLimit);
+    if (pending.length > 0) {
+      notifications = await notifyAll(pending, process.env, pushLimit);
+      const deliveredIds = new Set();
+      for (const result of notifications) {
+        if (result.status !== 'sent' || !Array.isArray(result.selectedIds)) continue;
+        for (const id of result.selectedIds) {
+          if (typeof id === 'string' && id) deliveredIds.add(id);
+        }
+      }
+      if (deliveredIds.size > 0) {
+        pendingAfterPush = pending.filter((item) => !deliveredIds.has(item.id));
         lastPushAt = startedAt.toISOString();
-        pushedCount = toPush.length;
+        pushedCount = deliveredIds.size;
       } else {
         pendingAfterPush = pending;
         lastPushAt = state.lastPushAt;
@@ -233,6 +265,26 @@ async function main() {
     lastPushAt,
     firstSeen,
   });
+
+  const trendingResult = results.find((result) => result.source.id === 'github-trending');
+  const trendingItems = trendingResult?.items ?? [];
+  if (trendingItems.length > 0) {
+    try {
+      const rankingStats = await updateGithubRanking({
+        trendingItems,
+        env: process.env,
+        now: startedAt,
+      });
+      console.log('[aggregate] GitHub 仓库排行榜:', JSON.stringify(rankingStats));
+    } catch (error) {
+      console.warn(
+        '[aggregate] GitHub 仓库排行榜更新失败:',
+        error instanceof Error ? error.message : String(error),
+      );
+    }
+  } else {
+    console.warn('[aggregate] GitHub Trending 无数据，保留现有仓库排行榜页面');
+  }
 
   console.log('[aggregate] 摘要:', JSON.stringify({ ...meta.stats, savedCount }));
   console.log('[aggregate] 推送:', JSON.stringify(notifications));
