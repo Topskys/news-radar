@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-31T16:06:56.986Z",
+  "generatedAt": "2026-12-31T16:10:31.076Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 162,
+  "total": 151,
   "summary": "今日阿里Qwen团队发布图像生成与编辑模型Qwen-Image-3.5，支持文生图、图生图及多轮编辑，单次请求支持最多10张参考图，原生渲染数十种语言文字，该模型在Artificial Analysis图像编辑榜单升至第5，助力Alibaba升至总榜第2。B站“AI无限竞技场”发布2026 AI测评趋势观察，00后创作者占比超五成，生活兴趣类测评平均播放量为学术跑分内容的2.5倍。马斯克转发网友对Yann LeCun过去十年AI预测争议的梳理，指出其18个判断反例。腾讯科技旗下企鹅智库发布《2026年度AI趋势报告》，复盘AI研发工作流中人类决策占比变化，并预测2027年趋势。",
   "topics": [
     {
       "name": "Agent",
-      "count": 59
+      "count": 51
     },
     {
       "name": "Claude",
-      "count": 24
+      "count": 25
     },
     {
       "name": "AI 编程",
@@ -21,7 +21,7 @@
     },
     {
       "name": "开源",
-      "count": 14
+      "count": 13
     }
   ],
   "weeklyTopics": [

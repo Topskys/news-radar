@@ -1,4 +1,11 @@
 {
+  "0521267e047cb6d2": {
+    "summary": "腾讯云专家指出黑客已大规模使用 Agent 攻击，而企业仍运行 20 年前代码库，攻防失衡加剧；建议引入 AI 驱动的持续威胁建模与自动化修补流水线。",
+    "reason": "揭示生成式 AI 赋能攻击方的现实风险，倒逼企业升级安全架构。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "061a482580fface9": {
     "summary": "2025年中国智能媒体生产与处理市场规模达7.83亿元，同比激增427%，音视频AI实时互动市场达1.55亿元，增长223%。视频AI价值重心正从单点效果转向业务嵌入稳定性与商业可验证性。",
     "provider": "openrouter",
@@ -34,6 +41,13 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "34b33d5dd1a3af32": {
+    "summary": "Anthropic 面临集体诉讼，原告指控其未经同意秘密扫描 Claude 用户本地计算机文件，侵犯隐私权；案件已提交法院请求集体诉讼资格。",
+    "reason": "头部大模型厂商隐私合规风险显性化，影响企业级采购信任。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
   },
   "3729b2ee32c1c6dc": {
     "summary": "极客邦科技通过全员AI效率大赛，将散点式AI应用沉淀为可复用的组织能力。内容负责人构建五层AI工作架构，聚焦管理动作而非工具本身，经验显性化与流程化是突破个体产能瓶颈的关键。",
@@ -119,6 +133,13 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
   },
+  "5006f3ee6302e4be": {
+    "summary": "地平线联合 400 台机器人完成大规模数据采集，标志具身智能进入\"干中学\"时代；预判 2027 为具身智能商业化分水岭，视触觉融合将撬动下一个千万小时数据。",
+    "reason": "量化具身智能数据里程碑，给出明确商业化时间窗口与技术路径。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "533ec6525790c70f": {
     "summary": "文章为 2026 年度回顾，主题为 AI Pilled，原文摘要仅提供博客链接及 Hacker News 讨论页面，未提供具体回顾内容。",
     "provider": "openrouter",
@@ -166,6 +187,13 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-30T01:06:15.116Z"
+  },
+  "76fd2e7e7c94f302": {
+    "summary": "龙蜥社区提出 Agent 原生操作系统设计，要求内核提供任务级状态快照、幂等性保障与动态调度权限模型；Agent 深度参与 OS 自身研发运维，形成自举演进闭环。",
+    "reason": "操作系统层面原生支持 Agent 长周期任务，标志着基础设施向智能体工作负载转型。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
   },
   "77c1132e8918afec": {
     "summary": "GPT-Ada是OpenAI首次对外有限开放的内部先进模型，专为复杂系统级工程任务设计，支持从零构建64位RISC-V CPU内核，吞吐量达参考设计5倍，两天内生成超37.5万行Rust实现的JS引擎。",
@@ -257,6 +285,13 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
   },
+  "9384ae7b45abf30a": {
+    "summary": "Tiiny 团队发布 OpenFrogNano-4B，基于 Qwen3.5-4 训练的 40 亿参数开源编程 Agent，通过 Loop RL 在 SWE-bench Verified 达 61.33% avg@3，同规模 SOTA；完整开源训练检查点、794 合成任务数据集及 RL 工具链，Apache-2.0 许可。",
+    "reason": "小参数开源模型在软件工程基准超越闭源大模型，降低 Agent 落地门槛。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "95d15a83ce33735a": {
     "summary": "Anthropic工程师Boris Cherny宣布其团队已实现100%由Claude Code编写生产代码，自身停写代码超一年，AI生成代码占比在12至18个月内从个位数跃升至75%至100%。",
     "provider": "openrouter",
@@ -287,6 +322,13 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-26T15:28:58.869Z"
   },
+  "a87b854c3ab3954f": {
+    "summary": "货拉拉基于 Harness 落地数据开发 AI Agent MOSS，采用\"项目—任务\"模型串联 8 阶段 6 闸门 4 编排，用证据链与前置校验保障可信交付，探讨人机边界与规范强制力。",
+    "reason": "大规模数据工程场景 Agent 化交付的标杆实践，可复制到同类研发流程。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "aa6b5f67c1da08e2": {
     "summary": "MAGI-2 在 vLLM-Omni 上实现首日支持，团队测试了专家精度、稀疏注意力和权重预取对内存占用及生成时间的影响。",
     "provider": "openrouter",
@@ -311,6 +353,13 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
   },
+  "b83c9ad35f56817c": {
+    "summary": "针对多轮长上下文 Agent 推理耗时，给出 KV Cache 优化全链路指南：系统提示词、技能文档、工具返回累积导致单次上下文超 30k token，通过分层缓存、增量更新与压缩策略将首包延迟降低 40% 以上。",
+    "reason": "解决 Agent 生产落地的核心性能瓶颈，工程复用价值高。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "b8b77c17175d29d6": {
     "summary": "AI公司除防范竞品模型外，还需防止竞争对手通过入侵、模型蒸馏等方式绕过研发投入。",
     "provider": "openrouter",
@@ -329,6 +378,13 @@
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-27T17:15:29.929Z"
   },
+  "c3abe531a5a6d1e3": {
+    "summary": "Anthropic 本周成功抵御黑客攻击，CEO Dario Amodei 承诺明年将安全提升为\"首要任务\"，并调动核心开发人员转岗安全工程；承认运气成分但强调系统性投入。",
+    "reason": "头部实验室安全姿态转向，折射行业对模型供应链安全的重视度提升。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
+  },
   "c47fdff204bd3463": {
     "summary": "OWASP LLM v2.0 与 NIST AI 600-1 供应商采购套件及命令行工具发布，用于辅助大模型采购合规检查。",
     "provider": "openrouter",
@@ -340,6 +396,13 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T00:40:32.100Z"
+  },
+  "c6effd7a310eec97": {
+    "summary": "Meta 在路易斯安那农村建设的 AI 数据中心年耗电量预计达新奥尔良市 3 倍，当地电力公司计划新建三座燃气电厂满足需求，引发能源与环保争议。",
+    "reason": "巨型模型训练能耗外溢性冲击区域电网与碳排放目标，关乎基建可持续性。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
   },
   "c8833f2629bf79c2": {
     "summary": "文章标题指向对 Anthropic 被指借 AI 掠夺全球知识的批评，原文摘要仅显示其在 Bilibili 热搜第 37 位，热度 357520，缺乏更多具体细节。",
@@ -472,6 +535,13 @@
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "updatedAt": "2026-12-25T09:47:09.636Z"
+  },
+  "f8c2b17043fb454a": {
+    "summary": "InfoQ 发布 2026 Java 趋势报告：Java 21 仍为生产主力，Java 25 进入早期采用；AI 编程从补全转向 Agent 工作流，稳定 API 让大模型更易生成高质量代码；Leyden、Valhalla 等项目优化启动与内存。",
+    "reason": "企业级主流语言生态适配 AI Agent 范式，确认长期技术栈投资价值。",
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "updatedAt": "2026-12-31T16:10:48.011Z"
   },
   "facf592f4b89dabc": {
     "summary": "文章介绍在Linux上使用bubblewrap和冻结Git强制AI代码审阅器只读，未提供更多技术细节。",
