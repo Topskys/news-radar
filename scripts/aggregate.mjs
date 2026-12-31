@@ -126,8 +126,6 @@ async function main() {
       Number.isNaN(lastPushMs) ||
       startedAt.getTime() - lastPushMs >= pushIntervalMinutes * 60_000);
   const toPush = testEmailOnly || state.firstRun || !digestDue ? [] : pending.slice(0, pushLimit);
-  const pendingRemaining =
-    state.firstRun || digestDue ? Math.max(0, pending.length - toPush.length) : pending.length;
 
   await mkdir(DATA_DIR, { recursive: true });
   await writeFile(
@@ -160,8 +158,8 @@ async function main() {
       failed: results.filter((result) => result.error).length,
       ...stats,
       new: newItems.length,
-      pushed: toPush.length,
-      pending: pendingRemaining,
+      pushed: 0,
+      pending: pending.length,
       digestDue,
       firstRun: state.firstRun,
     },
@@ -179,7 +177,6 @@ async function main() {
       ...(result.error ? { error: result.error } : {}),
     })),
   };
-  await writeFile(path.join(DATA_DIR, 'meta.json'), `${JSON.stringify(meta, null, 2)}\n`);
 
   await mkdir(DOCS_DIR, { recursive: true });
   await writeFile(
@@ -191,6 +188,7 @@ async function main() {
 
   let pendingAfterPush = pending;
   let lastPushAt = state.lastPushAt;
+  let pushedCount = 0;
   let notifications;
 
   if (testEmailOnly) {
@@ -208,8 +206,16 @@ async function main() {
   } else if (digestDue) {
     if (toPush.length > 0) {
       notifications = await notifyAll(toPush, process.env, pushLimit);
-      pendingAfterPush = pending.slice(pushLimit);
-      lastPushAt = startedAt.toISOString();
+      const delivered = notifications.some((result) => result.status === 'sent');
+      if (delivered) {
+        pendingAfterPush = pending.slice(pushLimit);
+        lastPushAt = startedAt.toISOString();
+        pushedCount = toPush.length;
+      } else {
+        pendingAfterPush = pending;
+        lastPushAt = state.lastPushAt;
+        console.warn('[aggregate] 推送未成功，保留待推送队列与 lastPushAt，下一轮将重试');
+      }
     } else {
       notifications = [{ channel: 'all', status: 'empty' }];
       pendingAfterPush = [];
@@ -217,6 +223,10 @@ async function main() {
   } else {
     notifications = [{ channel: 'all', status: 'buffered', count: pending.length }];
   }
+
+  meta.stats.pushed = pushedCount;
+  meta.stats.pending = pendingAfterPush.length;
+  await writeFile(path.join(DATA_DIR, 'meta.json'), `${JSON.stringify(meta, null, 2)}\n`);
 
   const savedCount = await writeState(allIds, startedAt.toISOString(), {
     pending: pendingAfterPush,

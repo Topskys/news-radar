@@ -29,6 +29,56 @@ function sleep(ms) {
   });
 }
 
+function truncate(value, maxLength = 300) {
+  const text = String(value ?? '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return text.length > maxLength ? `${text.slice(0, maxLength - 1)}…` : text;
+}
+
+/** 汇总错误的关键字段，避免只有空 message 时日志没有任何诊断信息。 */
+export function describeError(error) {
+  if (error === undefined || error === null) return '未知错误';
+  if (typeof error === 'string') return truncate(error) || '未知错误';
+  if (error instanceof Error) {
+    const base = [error.name, error.message].filter(Boolean).join(': ') || 'Error';
+    const parts = [base];
+    for (const key of ['code', 'originalCode', 'command', 'responseCode', 'errno', 'syscall']) {
+      const value = error[key];
+      if (value !== undefined && value !== null && value !== '') {
+        parts.push(`${key}=${truncate(value, 80)}`);
+      }
+    }
+    if (error.response) parts.push(`response=${truncate(error.response)}`);
+    if (error.cause) parts.push(`cause=${describeError(error.cause)}`);
+    if (!error.message && error.stack) {
+      parts.push(`stack=${truncate(error.stack)}`);
+    }
+    return truncate(parts.join(' | '), 600);
+  }
+  if (typeof error === 'object') {
+    const parts = [];
+    for (const key of [
+      'name',
+      'message',
+      'code',
+      'originalCode',
+      'command',
+      'responseCode',
+      'errno',
+      'syscall',
+      'response',
+    ]) {
+      const value = error[key];
+      if (value !== undefined && value !== null && value !== '') {
+        parts.push(`${key}=${truncate(value, 120)}`);
+      }
+    }
+    return parts.length ? truncate(parts.join(' | '), 600) : truncate(String(error)) || '未知错误';
+  }
+  return truncate(error) || '未知错误';
+}
+
 function isRetryableSmtpError(error) {
   if (!error || typeof error !== 'object') return false;
   const code = typeof error.code === 'string' ? error.code.toUpperCase() : '';
@@ -164,7 +214,7 @@ export async function sendEmail(items, env, limit = 10) {
     summaries: selected.map((item) => String(item.summary ?? '').trim()),
     fromCache: 0,
     generated: 0,
-    error: error instanceof Error ? error.message : String(error),
+    error: describeError(error),
   }));
   const cachedNote = summaryResult.fromCache
     ? `（缓存命中 ${summaryResult.fromCache}/${selected.length}）`
@@ -216,7 +266,7 @@ export async function sendEmail(items, env, limit = 10) {
       if (attempt > 1) console.log(`[notify] 邮件第 ${attempt} 次尝试发送成功`);
       break;
     } catch (error) {
-      const messageText = error instanceof Error ? error.message : String(error);
+      const messageText = describeError(error);
       if (attempt >= SMTP_MAX_ATTEMPTS || !isRetryableSmtpError(error)) throw error;
       const waitMs = SMTP_RETRY_DELAY_MS * attempt;
       console.warn(
@@ -251,7 +301,7 @@ export async function notifyAll(items, env, limit = 10) {
       results.push({
         channel: send === sendTelegram ? 'telegram' : 'email',
         status: 'failed',
-        error: error instanceof Error ? error.message : String(error),
+        error: describeError(error),
       });
     }
   }

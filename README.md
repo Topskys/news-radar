@@ -130,7 +130,7 @@ pnpm dev                     # 启动开发服务器 http://localhost:3000
 - 新增条目进入待推送队列（最多 100 条），按发布时间倒序排列；首次运行只初始化状态，不推送历史内容。
 - 达到 `pushIntervalMinutes` 后取队列最新 `pushLimit` 条发送；Telegram 与邮件独立执行，未配置的渠道跳过。
 - 邮件主题为 `News Radar Daily · YYYY/MM/DD`，HTML 与纯文本双版本；文章摘要按 `id` 缓存在 `data/email-summary-cache.json`，默认保留 30 天。
-- 邮件发送带连接/握手超时与 SMTP 临时错误重试（最多 3 次尝试），认证失败等 `5xx` 错误不会重试。
+- 邮件发送带连接/握手超时与 SMTP 临时错误重试（最多 3 次尝试），认证失败等 `5xx` 错误不会重试；若所有渠道均未发送成功，会保留待推送队列与 `lastPushAt`，下一次运行重试。
 - 需要立即验证邮件时，可手动触发测试邮件：
 
 ```bash
