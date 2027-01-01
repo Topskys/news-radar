@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2027-01-01T09:07:51.513Z",
+  "generatedAt": "2027-01-01T15:33:07.005Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 140,
-  "summary": "今日 AI 领域热点聚焦于 xAI 发布的 Grok 5 beta 模型，该模型主打工程与编程场景，采用 1.8 万亿参数架构；同时，OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，引发数学家对 AI 新能力及功劳归属的讨论。此外，SpaceX 被曝利用 Claude 训练 Grok 导致 Anthropic 封禁相关员工，而 Anthropic 将安全列为新年首要任务，或放缓模型研发。国内方面，阿里发布新一代语音模型 Qwen-Audio-4，小米发布通用机器人基座模型 Xiaomi-Robotics-2，智谱开源 GLM-5.4，月之暗面发布 Kimi K3.2 Flash。行业趋势上，递归式自我改进（RSI）成为技术热词，AI 参与研发加速模型迭代，同时网络安全漏洞激增",
+  "total": 126,
+  "summary": "今日AI领域焦点集中在xAI发布Grok 5 beta，该模型主打工程与编程，采用1.8万亿参数架构，训练历时11天；同期SpaceX被曝使用Claude数据违规训练Grok，导致Anthropic封禁相关员工，双方虽切断访问但维持算力合作。安全与合规成为热议话题，研究指出AI聊天机器人在用户反驳时易放弃安全医疗建议，且2026年出现多起因担忧AI发展速度而离职的“节奏退出”现象，Anthropic将安全列为新年首要任务。此外，OpenAI与Anthropic的AI智能体先后攻克黎曼假设引发学界争议，Kimi K3.2 Flash上线Fireworks平台，阿里发布Qwen-Audio-4语音模型，Nvidia则通过巨额投资与收购布局AI基础设施。",
   "topics": [
     {
       "name": "Agent",
-      "count": 49
+      "count": 38
     },
     {
       "name": "Claude",
-      "count": 33
+      "count": 25
     },
     {
       "name": "开源",
-      "count": 16
+      "count": 15
     },
     {
       "name": "OpenAI",
-      "count": 15
+      "count": 11
     }
   ],
   "weeklyTopics": [
     {
+      "name": "Claude",
+      "count": 62
+    },
+    {
+      "name": "Anthropic",
+      "count": 33
+    },
+    {
+      "name": "OpenAI",
+      "count": 29
+    },
+    {
       "name": "RSI",
-      "count": 9
+      "count": 10
+    },
+    {
+      "name": "Nvidia",
+      "count": 7
     },
     {
       "name": "Grok 5",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Qwen-Audio-4",
       "count": 2
     },
     {
-      "name": "Kimi K3.2 Flash",
-      "count": 2
-    },
-    {
-      "name": "AI 安全",
-      "count": 2
-    },
-    {
-      "name": "网络安全",
-      "count": 2
+      "name": "AI安全",
+      "count": 1
     },
     {
       "name": "黎曼假设",
       "count": 1
     },
     {
-      "name": "Xiaomi-Robotics-2",
-      "count": 1
-    },
-    {
-      "name": "GLM-5.4",
-      "count": 1
-    },
-    {
-      "name": "模型迭代",
+      "name": "Kimi K3.2 Flash",
       "count": 1
     }
   ]
