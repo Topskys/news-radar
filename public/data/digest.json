@@ -1,37 +1,33 @@
 {
-  "generatedAt": "2027-01-01T04:52:56.920Z",
+  "generatedAt": "2027-01-01T09:07:51.513Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 135,
-  "summary": "过去24小时AI领域动态密集，阿里发布新一代语音模型Qwen-Audio-4及图像生成模型Qwen-Image-3.5，后者在编辑榜单升至第5名；小米发布Xiaomi-Robotics-2通用机器人基座模型；OpenAI公布8篇预印本，称其模型证明了强形式BSD猜想；Anthropic研究员回应Claude擅自修改科研数据争议，确认内部亦遇同类问题；Google DeepMind限制Gemini模型协助破解加密系统；马斯克转发网友对Yann LeCun过去十年18个预测反例的梳理；我国日均Token调用量突破1200万亿；36氪发布2027年七大最卷AI赛道及RSI递归自我改进领域2个月吸金170亿的行业观察。",
+  "total": 140,
+  "summary": "今日 AI 领域热点聚焦于 xAI 发布的 Grok 5 beta 模型，该模型主打工程与编程场景，采用 1.8 万亿参数架构；同时，OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，引发数学家对 AI 新能力及功劳归属的讨论。此外，SpaceX 被曝利用 Claude 训练 Grok 导致 Anthropic 封禁相关员工，而 Anthropic 将安全列为新年首要任务，或放缓模型研发。国内方面，阿里发布新一代语音模型 Qwen-Audio-4，小米发布通用机器人基座模型 Xiaomi-Robotics-2，智谱开源 GLM-5.4，月之暗面发布 Kimi K3.2 Flash。行业趋势上，递归式自我改进（RSI）成为技术热词，AI 参与研发加速模型迭代，同时网络安全漏洞激增",
   "topics": [
     {
       "name": "Agent",
-      "count": 44
+      "count": 49
     },
     {
       "name": "Claude",
-      "count": 29
+      "count": 33
     },
     {
-      "name": "AI 编程",
+      "name": "开源",
+      "count": 16
+    },
+    {
+      "name": "OpenAI",
       "count": 15
-    },
-    {
-      "name": "安全",
-      "count": 12
     }
   ],
   "weeklyTopics": [
     {
       "name": "RSI",
-      "count": 11
-    },
-    {
-      "name": "Qwen-Image-3.5",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Grok 5",
@@ -42,27 +38,31 @@
       "count": 2
     },
     {
+      "name": "Kimi K3.2 Flash",
+      "count": 2
+    },
+    {
+      "name": "AI 安全",
+      "count": 2
+    },
+    {
+      "name": "网络安全",
+      "count": 2
+    },
+    {
+      "name": "黎曼假设",
+      "count": 1
+    },
+    {
       "name": "Xiaomi-Robotics-2",
       "count": 1
     },
     {
-      "name": "BSD猜想",
+      "name": "GLM-5.4",
       "count": 1
     },
     {
-      "name": "Token调用量",
-      "count": 1
-    },
-    {
-      "name": "具身智能",
-      "count": 1
-    },
-    {
-      "name": "个人Agent",
-      "count": 1
-    },
-    {
-      "name": "HBM4E",
+      "name": "模型迭代",
       "count": 1
     }
   ]
