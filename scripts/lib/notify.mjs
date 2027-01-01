@@ -6,6 +6,7 @@ import { buildRuleEmailDigest, prepareEmailDigest, selectByRule } from './email-
 export const EMAIL_BRAND = 'News Radar Daily';
 const EMAIL_SITE_URL = 'https://topskys.github.io/news-radar/';
 const EMAIL_LOGO_URL = 'https://topskys.github.io/news-radar/icon.svg';
+const EMAIL_DOCUMENT_URL = 'https://topskys.github.io/news-radar/docs/github-ranking/';
 const SMTP_TIMEOUT_MS = 20_000;
 const SMTP_MAX_ATTEMPTS = 3;
 const SMTP_RETRY_DELAY_MS = 3_000;
@@ -166,7 +167,7 @@ function buildEmailText({
   intro = '',
   today = formatToday(),
 } = {}) {
-  const lines = [`${EMAIL_BRAND} · ${today}`];
+  const lines = [`${EMAIL_BRAND} · ${today}`, `Document: ${EMAIL_DOCUMENT_URL}`];
   if (intro) {
     lines.push('', '今日导读', intro);
   }
@@ -222,6 +223,9 @@ export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro
             </td>
             <td style="vertical-align:middle">
               <h1 style="margin:0;font-size:22px;line-height:1.3;color:#111827;font-weight:700"><a href="${EMAIL_SITE_URL}" target="_blank" rel="noopener noreferrer" style="color:#111827;text-decoration:none;font-weight:700">${escapeHtml(EMAIL_BRAND)}</a></h1>
+            </td>
+            <td style="vertical-align:middle;padding-left:14px">
+              <a href="${EMAIL_DOCUMENT_URL}" target="_blank" rel="noopener noreferrer" style="color:#6b7280;text-decoration:none;font-size:13px;font-weight:600">Document</a>
             </td>
           </tr>
         </table>

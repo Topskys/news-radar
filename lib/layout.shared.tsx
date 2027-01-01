@@ -9,6 +9,12 @@ export function baseOptions(): BaseLayoutProps {
       // JSX supported
       title: <Logo />,
     },
+    links: [
+      {
+        text: 'Document',
+        url: '/docs/github-ranking',
+      },
+    ],
     slots: {
       themeSwitch: ThemeToggle,
     },

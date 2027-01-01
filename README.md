@@ -133,7 +133,7 @@ pnpm dev                     # 启动开发服务器 http://localhost:3000
 - 新增条目进入待推送队列（最多 100 条），按发布时间倒序排列；首次运行只初始化状态，不推送历史内容。
 - Actions 每天北京时间 10:00 与 22:00 执行两次；邮件日报固定在 10:00 轮推送，22:00 轮只抓取聚合、更新站点并积累待推送队列。
 - 推送时从队列中用动态选择的免费模型挑选最重要的最多 `pushLimit` 条，生成中文导语、每篇中文摘要与推荐理由；模型不可用或失败时按规则回退为原文摘要。Telegram 与邮件独立执行，未配置凭证的渠道跳过。
-- 邮件主题为 `News Radar Daily · YYYY/MM/DD`，HTML 与纯文本双版本；标题使用深色链接、正文使用原生 `<ol>`，头部只有 logo 与 `News Radar Daily`（不显示日期）。文章摘要按 `id` 缓存在 `data/email-summary-cache.json`，默认保留 30 天。
+- 邮件主题为 `News Radar Daily · YYYY/MM/DD`，HTML 与纯文本双版本；标题使用深色链接、正文使用原生 `<ol>`，头部展示 logo、`News Radar Daily` 与指向 GitHub 仓库排行榜的 `Document` 链接（不显示日期）。文章摘要按 `id` 缓存在 `data/email-summary-cache.json`，默认保留 30 天。
 - 邮件发送带连接/握手超时与 SMTP 临时错误重试（最多 3 次尝试），认证失败等 `5xx` 错误不会重试；若所有渠道均未发送成功，会保留待推送队列与 `lastPushAt`，下一次运行重试。
 - 需要立即验证邮件时，可手动触发测试邮件：
 
