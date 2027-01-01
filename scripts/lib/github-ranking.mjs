@@ -777,26 +777,7 @@ function formatCount(value) {
   return String(Math.round(value));
 }
 
-function escapeMdxCell(value) {
-  return String(value ?? '')
-    .replace(/\r\n?|\n/g, ' ')
-    .replace(/[ \t]+/g, ' ')
-    .trim()
-    .replace(/&/g, '&amp;')
-    .replace(/\\/g, '&#92;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/\{/g, '&#123;')
-    .replace(/\}/g, '&#125;')
-    .replace(/\|/g, '&#124;')
-    .replace(/\*/g, '&#42;')
-    .replace(/_/g, '&#95;')
-    .replace(/`/g, '&#96;')
-    .replace(/\[/g, '&#91;')
-    .replace(/\]/g, '&#93;');
-}
-
-function renderGithubRankingDoc(rows, updatedAt) {
+export function renderGithubRankingDoc(rows, updatedAt) {
   const header = `---
 title: GitHub 仓库排行榜
 description: GitHub Trending 每日热门仓库与 AI 简介
@@ -813,21 +794,23 @@ description: GitHub Trending 每日热门仓库与 AI 简介
 `;
   }
 
-  const tableRows = rows.map((row, index) => {
-    const repoLabel = escapeMdxCell(row.fullName);
-    const repoUrl = `https://github.com/${row.owner}/${row.repo}`;
-    const language = row.metadata?.language ? escapeMdxCell(row.metadata.language) : '—';
-    const stars = formatCount(row.metadata?.stars);
-    const forks = formatCount(row.metadata?.forks);
-    const intro = escapeMdxCell(row.intro);
-    return `| ${index + 1} | [${repoLabel}](${repoUrl}) | ${language} | ${stars} | ${forks} | ${intro} |`;
-  });
+  const items = rows.map((row, index) => ({
+    rank: index + 1,
+    fullName: row.fullName,
+    url: `https://github.com/${row.owner}/${row.repo}`,
+    language: row.metadata?.language || '',
+    stars: formatCount(row.metadata?.stars),
+    forks: formatCount(row.metadata?.forks),
+    intro: row.intro,
+  }));
+  const itemsJson = JSON.stringify(items)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026');
 
   return `${header}
 
-| 排名 | 仓库 | 语言 | Stars | Forks | AI 简介 |
-| --- | --- | --- | --- | --- | --- |
-${tableRows.join('\n')}
+<GithubRanking items={${itemsJson}} />
 
 > 榜单随聚合任务自动更新，数据来源：\`github-trending\` 订阅源。
 `;

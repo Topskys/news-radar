@@ -13,6 +13,8 @@ export function baseOptions(): BaseLayoutProps {
       {
         text: 'Document',
         url: '/docs/github-ranking',
+        // 仅显示在站点顶部导航，避免 DocsLayout 侧边栏与页面树中的排行榜重复选中
+        on: 'nav',
       },
     ],
     slots: {
