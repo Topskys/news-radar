@@ -160,18 +160,8 @@ export function buildEmailSubject(today = formatToday()) {
   return `${EMAIL_BRAND} · ${today}`;
 }
 
-function buildEmailText({
-  items = [],
-  summaries = [],
-  reasons = [],
-  intro = '',
-  today = formatToday(),
-} = {}) {
-  const lines = [`${EMAIL_BRAND} · ${today}`, `Document: ${EMAIL_DOCUMENT_URL}`];
-  if (intro) {
-    lines.push('', '今日导读', intro);
-  }
-  lines.push('');
+function buildEmailText({ items = [], summaries = [], reasons = [], today = formatToday() } = {}) {
+  const lines = [`${EMAIL_BRAND} · ${today}`, `Document: ${EMAIL_DOCUMENT_URL}`, ''];
   const listLines = items.map((item, index) => {
     const summary = summaries[index] ?? item.summary ?? '';
     const reason = reasons[index] ?? item.reason ?? '';
@@ -187,16 +177,20 @@ function buildEmailText({
   return lines.join('\n');
 }
 
-export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro = '' } = {}) {
+export function buildEmailHtml({ items = [], summaries = [], reasons = [] } = {}) {
   const listHtml = items
     .map((item, index) => {
       const summary = summaries[index] ?? item.summary ?? '';
       const reason = reasons[index] ?? item.reason ?? '';
       const reasonHtml = reason
-        ? `<div style="margin-top:8px;padding:8px 10px;background-color:#f9fafb;border-left:3px solid #111827;color:#374151;font-size:13px;line-height:1.6;border-radius:2px"><strong style="color:#111827">推荐理由：</strong>${escapeHtml(reason)}</div>`
+        ? `<div style="margin-top:6px;font-size:13px;line-height:1.65;color:#6b7280"><span style="color:#9ca3af">推荐理由：</span>${escapeHtml(reason)}</div>`
         : '';
+      const divider =
+        index < items.length - 1
+          ? 'margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid #e5e7eb;'
+          : '';
       return `
-        <li style="margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid #e5e7eb">
+        <li style="${divider}">
           <strong><a href="${escapeHtml(item.link)}" style="color:#111827;text-decoration:none;font-weight:700">${escapeHtml(item.title)}</a></strong>
           <div style="color:#6b7280;font-size:12px;line-height:1.5;margin-top:4px">
             ${escapeHtml(formatMeta(item))}
@@ -206,13 +200,6 @@ export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro
         </li>`;
     })
     .join('');
-
-  const introHtml = intro
-    ? `<div style="margin-bottom:20px;padding:14px 16px;background-color:#f9fafb;border:1px solid #e5e7eb;border-radius:8px">
-        <div style="font-size:13px;font-weight:700;color:#111827;margin-bottom:6px">今日导读</div>
-        <p style="margin:0;font-size:14px;line-height:1.7;color:#374151">${escapeHtml(intro)}</p>
-      </div>`
-    : '';
 
   return `<div style="margin:0;padding:24px 16px;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#111827">
       <div style="max-width:640px;margin:0 auto;background-color:#ffffff">
@@ -229,7 +216,6 @@ export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro
             </td>
           </tr>
         </table>
-        ${introHtml}
         <ol style="padding-left:22px;margin:0">${listHtml}</ol>
         <p style="color:#9ca3af;font-size:12px;line-height:1.6;margin:20px 0 0">由 news-radar 自动生成 · 每日编辑精选</p>
       </div>
@@ -357,14 +343,12 @@ export async function sendEmail(candidates, env = process.env, limit = 10, optio
       items: selectedItems,
       summaries,
       reasons,
-      intro: digest.intro ?? '',
       today,
     }),
     html: buildEmailHtml({
       items: selectedItems,
       summaries,
       reasons,
-      intro: digest.intro ?? '',
     }),
   };
 
