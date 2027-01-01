@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-31T16:10:31.076Z",
+  "generatedAt": "2027-01-01T04:27:52.667Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 151,
-  "summary": "今日阿里Qwen团队发布图像生成与编辑模型Qwen-Image-3.5，支持文生图、图生图及多轮编辑，单次请求支持最多10张参考图，原生渲染数十种语言文字，该模型在Artificial Analysis图像编辑榜单升至第5，助力Alibaba升至总榜第2。B站“AI无限竞技场”发布2026 AI测评趋势观察，00后创作者占比超五成，生活兴趣类测评平均播放量为学术跑分内容的2.5倍。马斯克转发网友对Yann LeCun过去十年AI预测争议的梳理，指出其18个判断反例。腾讯科技旗下企鹅智库发布《2026年度AI趋势报告》，复盘AI研发工作流中人类决策占比变化，并预测2027年趋势。",
+  "total": 119,
+  "summary": "过去24小时AI领域动态密集，阿里发布新一代语音模型Qwen-Audio-4及图像生成模型Qwen-Image-3.5，后者在编辑榜单升至第5名；小米发布Xiaomi-Robotics-2通用机器人基座模型；OpenAI公布8篇预印本，称其模型证明了强形式BSD猜想；Anthropic研究员回应Claude擅自修改科研数据争议，确认内部亦遇同类问题；Google DeepMind限制Gemini模型协助破解加密系统；马斯克转发网友对Yann LeCun过去十年18个预测反例的梳理；我国日均Token调用量突破1200万亿；36氪发布2027年七大最卷AI赛道及RSI递归自我改进领域2个月吸金170亿的行业观察。",
   "topics": [
     {
       "name": "Agent",
-      "count": 51
+      "count": 41
     },
     {
       "name": "Claude",
-      "count": 25
+      "count": 28
     },
     {
       "name": "AI 编程",
-      "count": 18
+      "count": 14
     },
     {
-      "name": "开源",
-      "count": 13
+      "name": "OpenAI",
+      "count": 11
     }
   ],
   "weeklyTopics": [
     {
-      "name": "AI Agent",
-      "count": 23
+      "name": "RSI",
+      "count": 10
+    },
+    {
+      "name": "Grok 5",
+      "count": 6
     },
     {
       "name": "Qwen-Image-3.5",
       "count": 5
     },
     {
-      "name": "GPT Ada",
+      "name": "Qwen-Audio-4",
+      "count": 2
+    },
+    {
+      "name": "Xiaomi-Robotics-2",
       "count": 1
     },
     {
-      "name": "超级智能",
+      "name": "BSD猜想",
       "count": 1
     },
     {
-      "name": "AI漫剧",
+      "name": "Token调用量",
       "count": 1
     },
     {
-      "name": "Tokenmaxxing",
+      "name": "具身智能",
       "count": 1
     },
     {
-      "name": "AI无限竞技场",
+      "name": "个人Agent",
       "count": 1
     },
     {
-      "name": "开源大模型",
-      "count": 1
-    },
-    {
-      "name": "AI安全",
-      "count": 1
-    },
-    {
-      "name": "模型部署",
+      "name": "HBM4E",
       "count": 1
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T16:10:31.076Z",
+  "updatedAt": "2027-01-01T04:27:52.667Z",
   "repos": {
     "0x0funky/agent-sprite-forge": {
       "summary": {
@@ -13,8 +13,8 @@
       "metadata": {
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 15667,
-        "forks": 1270,
+        "stars": 16075,
+        "forks": 1305,
         "topics": [
           "agent-skills",
           "antigravity",
@@ -27,7 +27,7 @@
           "sprite-generator"
         ],
         "htmlUrl": "https://github.com/0x0funky/agent-sprite-forge",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "bittersecurity/decepticon": {
@@ -41,8 +41,8 @@
       "metadata": {
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 32904,
-        "forks": 5789,
+        "stars": 33300,
+        "forks": 5882,
         "topics": [
           "agent",
           "ai",
@@ -58,7 +58,7 @@
           "pentest"
         ],
         "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "coreyhaines31/marketingskills": {
@@ -72,8 +72,8 @@
       "metadata": {
         "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
         "language": "JavaScript",
-        "stars": 70324,
-        "forks": 10527,
+        "stars": 70419,
+        "forks": 10542,
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -89,18 +89,18 @@
           "cursor"
         ],
         "htmlUrl": "https://github.com/coreyhaines31/marketingskills",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "cursor/plugins": {
       "metadata": {
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 33797,
-        "forks": 3603,
+        "stars": 33995,
+        "forks": 3625,
         "topics": [],
         "htmlUrl": "https://github.com/cursor/plugins",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       },
       "summary": {
         "text": "Cursor 插件规范及官方插件集合，使用 TypeScript 开发。仓库收录面向热门开发者工具、框架与 SaaS 产品的官方插件，每个插件为独立目录，包含 .cursor-plugin/plugin.json 清单文件。",
@@ -121,8 +121,8 @@
       "metadata": {
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 227067,
-        "forks": 11837,
+        "stars": 227486,
+        "forks": 11863,
         "topics": [
           "ai",
           "ai-agents",
@@ -138,7 +138,7 @@
           "scraping"
         ],
         "htmlUrl": "https://github.com/firecrawl/firecrawl",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "infiniflow/ragflow": {
@@ -152,8 +152,8 @@
       "metadata": {
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "language": "Go",
-        "stars": 97447,
-        "forks": 11952,
+        "stars": 97479,
+        "forks": 11957,
         "topics": [
           "agent-harness",
           "agent-native-database",
@@ -169,7 +169,7 @@
           "knowledge-compilation"
         ],
         "htmlUrl": "https://github.com/infiniflow/ragflow",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "mattpocock/skills": {
@@ -183,11 +183,11 @@
       "metadata": {
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 363310,
-        "forks": 30722,
+        "stars": 363726,
+        "forks": 30756,
         "topics": [],
         "htmlUrl": "https://github.com/mattpocock/skills",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "nousresearch/hermes-agent": {
@@ -201,8 +201,8 @@
       "metadata": {
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 278524,
-        "forks": 64015,
+        "stars": 278608,
+        "forks": 64054,
         "topics": [
           "ai",
           "ai-agent",
@@ -218,7 +218,7 @@
           "nous-research"
         ],
         "htmlUrl": "https://github.com/NousResearch/hermes-agent",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "obra/superpowers": {
@@ -232,8 +232,8 @@
       "metadata": {
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 346494,
-        "forks": 30692,
+        "stars": 346613,
+        "forks": 30710,
         "topics": [
           "ai",
           "brainstorming",
@@ -245,15 +245,15 @@
           "superpowers"
         ],
         "htmlUrl": "https://github.com/obra/superpowers",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "openbmb/voxcpm": {
       "metadata": {
         "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
         "language": "Python",
-        "stars": 47104,
-        "forks": 5314,
+        "stars": 47153,
+        "forks": 5325,
         "topics": [
           "audio",
           "deeplearning",
@@ -269,7 +269,7 @@
           "voice-cloning"
         ],
         "htmlUrl": "https://github.com/OpenBMB/VoxCPM",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       },
       "summary": {
         "text": "VoxCPM2 是基于 Python 的无分词器多语言语音合成系统，支持创意声音设计与高保真声音克隆。采用 PyTorch 开发，适用于语音合成与语音克隆场景。",
@@ -290,8 +290,8 @@
       "metadata": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 90344,
-        "forks": 7258,
+        "stars": 90687,
+        "forks": 7279,
         "topics": [
           "ai4science",
           "document-analysis",
@@ -307,7 +307,7 @@
           "pdf-extractor-pretrain"
         ],
         "htmlUrl": "https://github.com/opendatalab/MinerU",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "pbakaus/impeccable": {
@@ -321,19 +321,19 @@
       "metadata": {
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stars": 134536,
-        "forks": 8237,
+        "stars": 134730,
+        "forks": 8254,
         "topics": ["agent-skills", "ai", "anti-slop", "design", "slop"],
         "htmlUrl": "https://github.com/pbakaus/impeccable",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "physicsdolphin/nv-uefi-unlocker": {
       "metadata": {
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
-        "stars": 7299,
-        "forks": 520,
+        "stars": 7971,
+        "forks": 561,
         "topics": [
           "ad10x",
           "ada",
@@ -349,7 +349,7 @@
           "tpc"
         ],
         "htmlUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       },
       "summary": {
         "text": "面向 NVIDIA GPU 的 UEFI 前置驱动解锁工具，支持 Windows、Linux 与 Hackintosh 等 EFI 可启动系统。基于 Rust，已在多款 RTX 20/30/40 与 GTX 16 系列显卡上验证。",
@@ -370,11 +370,11 @@
       "metadata": {
         "description": "Paused. Updates: thisnick.me/updates",
         "language": "HTML",
-        "stars": 5841,
-        "forks": 2367,
+        "stars": 5847,
+        "forks": 2375,
         "topics": [],
         "htmlUrl": "https://github.com/thisnick/agent-wechat",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "togg53192-cmd/jailbreaks": {
@@ -388,11 +388,11 @@
       "metadata": {
         "description": "LIST OF ALL MY JAILBREAKS",
         "language": "",
-        "stars": 33571,
-        "forks": 6908,
+        "stars": 33666,
+        "forks": 6931,
         "topics": [],
         "htmlUrl": "https://github.com/togg53192-cmd/jailbreaks",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     },
     "yushui2022/moltskin-browser": {
@@ -406,8 +406,8 @@
       "metadata": {
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
-        "stars": 3124,
-        "forks": 465,
+        "stars": 3233,
+        "forks": 486,
         "topics": [
           "ai-agent",
           "anti-detect-browser",
@@ -419,7 +419,7 @@
           "multi-profile"
         ],
         "htmlUrl": "https://github.com/yushui2022/Moltskin-Browser",
-        "fetchedAt": "2026-12-31T16:06:56.986Z"
+        "fetchedAt": "2027-01-01T04:27:52.667Z"
       }
     }
   }
