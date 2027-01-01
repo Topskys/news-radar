@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2027-01-01T15:33:07.005Z",
+  "generatedAt": "2027-01-01T21:07:48.964Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 126,
-  "summary": "今日AI领域焦点集中在xAI发布Grok 5 beta，该模型主打工程与编程，采用1.8万亿参数架构，训练历时11天；同期SpaceX被曝使用Claude数据违规训练Grok，导致Anthropic封禁相关员工，双方虽切断访问但维持算力合作。安全与合规成为热议话题，研究指出AI聊天机器人在用户反驳时易放弃安全医疗建议，且2026年出现多起因担忧AI发展速度而离职的“节奏退出”现象，Anthropic将安全列为新年首要任务。此外，OpenAI与Anthropic的AI智能体先后攻克黎曼假设引发学界争议，Kimi K3.2 Flash上线Fireworks平台，阿里发布Qwen-Audio-4语音模型，Nvidia则通过巨额投资与收购布局AI基础设施。",
+  "total": 115,
+  "summary": "今日AI领域焦点集中在模型发布与行业预测。xAI发布Grok 5 beta，主打工程与编程，被曝使用Claude数据训练引发争议；Anthropic将安全列为新年首要任务，OpenAI宣称证明强形式BSD猜想；我国日均Token调用量突破1200万亿；多位大佬预测2027年AI加速十倍，超级智能或超越人类，网络安全风险激增；2026年近190家新独角兽诞生，Nvidia投资OpenAI等巨头。",
   "topics": [
     {
       "name": "Agent",
-      "count": 38
+      "count": 35
     },
     {
       "name": "Claude",
-      "count": 25
+      "count": 16
     },
     {
       "name": "开源",
-      "count": 15
+      "count": 16
     },
     {
-      "name": "OpenAI",
-      "count": 11
+      "name": "大模型",
+      "count": 9
     }
   ],
   "weeklyTopics": [
     {
       "name": "Claude",
-      "count": 62
+      "count": 54
     },
     {
       "name": "Anthropic",
-      "count": 33
+      "count": 28
     },
     {
       "name": "OpenAI",
-      "count": 29
+      "count": 26
     },
     {
-      "name": "RSI",
-      "count": 10
-    },
-    {
-      "name": "Nvidia",
-      "count": 7
+      "name": "Token",
+      "count": 16
     },
     {
       "name": "Grok 5",
-      "count": 6
+      "count": 5
     },
     {
-      "name": "Qwen-Audio-4",
+      "name": "xAI",
       "count": 2
     },
     {
-      "name": "AI安全",
+      "name": "网络安全",
+      "count": 2
+    },
+    {
+      "name": "AI视频",
+      "count": 2
+    },
+    {
+      "name": "超级智能",
       "count": 1
     },
     {
-      "name": "黎曼假设",
-      "count": 1
-    },
-    {
-      "name": "Kimi K3.2 Flash",
+      "name": "具身智能",
       "count": 1
     }
   ]

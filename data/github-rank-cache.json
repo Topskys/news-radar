@@ -1,33 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:33:07.005Z",
+  "updatedAt": "2027-01-01T21:07:48.964Z",
   "repos": {
     "0x0funky/agent-sprite-forge": {
       "summary": {
-        "text": "基于 Python 的智能体技能集，可将请求转化为 2D 游戏美术资源，包括角色、动作、地图，甚至可在浏览器运行的完整游戏。支持多种 AI 模型与像素图生成相关主题。",
+        "text": "Agent Sprite Forge 是一个面向 Claude Code、Codex、Grok 等 AI 代理的 2D 游戏资产生成工具，支持生成像素角色、精灵图、动画、地图及可在浏览器运行的完整游戏，并可导出至 Godot、Unity 与 Tiled。",
         "provider": "openrouter",
         "model": "nvidia/nemotron-3.5-super-vl:free",
-        "fingerprint": "78d590aee330eff0",
-        "updatedAt": "2026-12-31T16:06:56.986Z"
+        "fingerprint": "b2ee67a2313c8c3b",
+        "updatedAt": "2027-01-01T21:07:48.964Z"
       },
       "metadata": {
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
-        "stars": 16075,
-        "forks": 1305,
+        "stars": 16641,
+        "forks": 1347,
         "topics": [
+          "2d-game",
           "agent-skills",
           "antigravity",
           "claude-code",
+          "claude-skills",
           "codex",
+          "game-assets",
+          "game-development",
+          "gamedev",
           "gemini",
-          "grok",
-          "grok-build",
-          "pixel-art",
-          "sprite-generator"
+          "godot",
+          "grok"
         ],
         "htmlUrl": "https://github.com/0x0funky/agent-sprite-forge",
-        "fetchedAt": "2027-01-01T04:27:52.667Z"
+        "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
     "bytedance/deer-flow": {
@@ -72,8 +75,8 @@
       "metadata": {
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 227486,
-        "forks": 11863,
+        "stars": 228219,
+        "forks": 11917,
         "topics": [
           "ai",
           "ai-agents",
@@ -89,7 +92,7 @@
           "scraping"
         ],
         "htmlUrl": "https://github.com/firecrawl/firecrawl",
-        "fetchedAt": "2027-01-01T04:27:52.667Z"
+        "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
     "hatchet-dev/hatchet": {
@@ -165,11 +168,11 @@
       "metadata": {
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 363726,
-        "forks": 30756,
+        "stars": 364612,
+        "forks": 30832,
         "topics": [],
         "htmlUrl": "https://github.com/mattpocock/skills",
-        "fetchedAt": "2027-01-01T04:27:52.667Z"
+        "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
     "openbmb/minicpm-o": {
@@ -201,8 +204,8 @@
       "metadata": {
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 90687,
-        "forks": 7279,
+        "stars": 90981,
+        "forks": 7305,
         "topics": [
           "ai4science",
           "document-analysis",
@@ -218,15 +221,15 @@
           "pdf-extractor-pretrain"
         ],
         "htmlUrl": "https://github.com/opendatalab/MinerU",
-        "fetchedAt": "2027-01-01T04:27:52.667Z"
+        "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
     "physicsdolphin/nv-uefi-unlocker": {
       "metadata": {
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
-        "stars": 7971,
-        "forks": 561,
+        "stars": 9303,
+        "forks": 632,
         "topics": [
           "ad10x",
           "ada",
@@ -242,7 +245,7 @@
           "tpc"
         ],
         "htmlUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-        "fetchedAt": "2027-01-01T04:27:52.667Z"
+        "fetchedAt": "2027-01-01T21:07:48.964Z"
       },
       "summary": {
         "text": "面向 NVIDIA GPU 的 UEFI 前置驱动解锁工具，支持 Windows、Linux 与 Hackintosh 等 EFI 可启动系统。基于 Rust，已在多款 RTX 20/30/40 与 GTX 16 系列显卡上验证。",
