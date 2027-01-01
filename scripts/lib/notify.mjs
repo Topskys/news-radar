@@ -145,6 +145,12 @@ function formatDate(iso) {
       }).format(date);
 }
 
+function formatMeta(item) {
+  const source = String(item?.sourceName ?? '').trim();
+  const date = formatDate(item?.publishedAt);
+  return [source, date].filter(Boolean).join(' · ');
+}
+
 export function formatToday(date = new Date()) {
   return new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai' }).format(date);
 }
@@ -168,10 +174,10 @@ function buildEmailText({
   const listLines = items.map((item, index) => {
     const summary = summaries[index] ?? item.summary ?? '';
     const reason = reasons[index] ?? item.reason ?? '';
-    const meta = `${item.sourceName ?? ''} · ${item.lang === 'zh' ? '中文' : '英文'} · ${formatDate(item.publishedAt)}`;
+    const meta = formatMeta(item);
     const parts = [`${index + 1}. ${item.title ?? ''}`, `   ${meta}`];
     if (summary) parts.push(`   ${summary}`);
-    if (reason) parts.push(`   值得关注：${reason}`);
+    if (reason) parts.push(`   推荐理由：${reason}`);
     parts.push(`   ${item.link ?? ''}`);
     return parts.join('\n');
   });
@@ -186,13 +192,13 @@ export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro
       const summary = summaries[index] ?? item.summary ?? '';
       const reason = reasons[index] ?? item.reason ?? '';
       const reasonHtml = reason
-        ? `<div style="margin-top:8px;padding:8px 10px;background-color:#f9fafb;border-left:3px solid #111827;color:#374151;font-size:13px;line-height:1.6;border-radius:2px"><strong style="color:#111827">值得关注：</strong>${escapeHtml(reason)}</div>`
+        ? `<div style="margin-top:8px;padding:8px 10px;background-color:#f9fafb;border-left:3px solid #111827;color:#374151;font-size:13px;line-height:1.6;border-radius:2px"><strong style="color:#111827">推荐理由：</strong>${escapeHtml(reason)}</div>`
         : '';
       return `
         <li style="margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid #e5e7eb">
           <strong><a href="${escapeHtml(item.link)}" style="color:#111827;text-decoration:none;font-weight:700">${escapeHtml(item.title)}</a></strong>
           <div style="color:#6b7280;font-size:12px;line-height:1.5;margin-top:4px">
-            ${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}
+            ${escapeHtml(formatMeta(item))}
           </div>
           <div style="margin-top:6px;font-size:14px;line-height:1.7;color:#374151">${escapeHtml(summary)}</div>
           ${reasonHtml}
@@ -207,8 +213,8 @@ export function buildEmailHtml({ items = [], summaries = [], reasons = [], intro
       </div>`
     : '';
 
-  return `<div style="margin:0;padding:24px 12px;background-color:#f3f4f6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#111827">
-      <div style="max-width:640px;margin:0 auto;background-color:#ffffff;border:1px solid #e5e7eb;border-radius:10px;padding:24px">
+  return `<div style="margin:0;padding:24px 16px;background-color:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#111827">
+      <div style="max-width:640px;margin:0 auto;background-color:#ffffff">
         <table role="presentation" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-bottom:18px">
           <tr>
             <td style="vertical-align:middle;padding-right:10px">
@@ -259,7 +265,7 @@ export async function sendTelegram(items, env = process.env, limit = 10, options
       ? options.selectedItems.slice(0, effectiveLimit)
       : selectByRule(list, effectiveLimit);
   const lines = selected.map((item, index) => {
-    const meta = `${escapeHtml(item.sourceName)} · ${item.lang === 'zh' ? '中文' : '英文'} · ${escapeHtml(formatDate(item.publishedAt))}`;
+    const meta = escapeHtml(formatMeta(item));
     return `${index + 1}. <a href="${escapeHtml(item.link)}">${escapeHtml(item.title)}</a>\n   ${meta}`;
   });
   const today = formatToday();

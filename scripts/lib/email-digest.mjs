@@ -200,7 +200,7 @@ function buildRuleIntro(selected, totalCandidates) {
     selected.map((entry) => String(entry.item?.sourceName ?? '').trim()).filter(Boolean),
   );
   const sourceNote = sources.size > 1 ? `，覆盖 ${sources.size} 个来源` : '';
-  return `从 ${totalCandidates} 篇待推送资讯中按来源权重、时效性与主题相关性精选出 ${selected.length} 篇${sourceNote}，以下为今日值得关注的要点。`;
+  return `从 ${totalCandidates} 篇待推送资讯中按来源权重、时效性与主题相关性精选出 ${selected.length} 篇${sourceNote}，以下为今日推荐要点。`;
 }
 
 /** 无可用模型或 AI 失败时的规则回退：按规则排序，保留原文摘要。 */

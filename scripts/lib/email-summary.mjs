@@ -130,13 +130,13 @@ function buildCurationPrompt(candidates, limit) {
     const lang = item?.lang === 'zh' ? '中文' : '英文';
     return `[${index + 1}] 来源：${source} | 语言：${lang}${publishedAt ? ` | 时间：${publishedAt}` : ''}\n标题：${title}\n原始摘要：${summary}`;
   });
-  return `请从下面 ${candidates.length} 篇候选资讯中挑选最重要的最多 ${limit} 篇，组成今天的编辑精选邮件日报，并生成中文导语、每篇中文摘要与入选理由。要求：
+  return `请从下面 ${candidates.length} 篇候选资讯中挑选最重要的最多 ${limit} 篇，组成今天的编辑精选邮件日报，并生成中文导语、每篇中文摘要与推荐理由。要求：
 1. 只输出严格的 JSON 对象，不要 Markdown 代码块或任何解释，格式为：{"intro":"...","items":[{"index":1,"summary":"...","reason":"..."}]}
-2. intro 为 60-140 字中文导语，概括今日值得关注的重点与趋势，不要编造。
+2. intro 为 60-140 字中文导语，概括今日推荐重点与趋势，不要编造。
 3. items 按重要性从高到低排序，最多 ${limit} 条；index 必须是候选编号（1 到 ${candidates.length}），不得重复。
 4. summary 为 45-100 字中文摘要，最多两句；英文文章也必须输出中文，保留关键事实（主体、动作、数字或影响），信息不足时简洁概括标题。
-5. reason 为 15-40 字中文入选理由，说明为何值得关注，不要复述摘要。
-6. 不要输出标题、序号、链接或“摘要：”“值得关注：”之类的前缀。
+5. reason 为 15-40 字中文推荐理由，说明为何推荐，不要复述摘要。
+6. 不要输出标题、序号、链接或“摘要：”“推荐理由：”之类的前缀。
 
 候选资讯：
 ${entries.join('\n\n')}`;
@@ -865,7 +865,7 @@ export async function summarizeEmailSummaries(
 }
 
 /**
- * 让免费模型从候选中挑选最多 limit 篇重点资讯，并生成中文导语、摘要与入选理由。
+ * 让免费模型从候选中挑选最多 limit 篇重点资讯，并生成中文导语、摘要与推荐理由。
  * 复用按 id 缓存的摘要/理由（兼容只有 summary 的旧缓存），失败时返回 fallback 交由调用方走规则回退。
  */
 export async function buildEmailDigestWithAi(
