@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:27:52.667Z",
+  "updatedAt": "2027-01-01T04:52:56.920Z",
   "items": [
     {
       "id": "8abd18d318e8ccc5",
@@ -11,7 +11,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.728Z",
+      "publishedAt": "2027-01-01T04:53:17.653Z",
       "keywords": [
         "AI",
         "GPT",
@@ -29,7 +29,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.728Z",
+      "publishedAt": "2027-01-01T04:53:17.653Z",
       "keywords": [
         "AI",
         "Agent"
@@ -45,70 +45,9 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.728Z",
+      "publishedAt": "2027-01-01T04:53:17.653Z",
       "keywords": [
         "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "2c7b3111701b0646",
-      "title": "firecrawl/firecrawl",
-      "link": "https://github.com/firecrawl/firecrawl",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. https://firecrawl.dev 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Ale",
-      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.727Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "2046f5e50fafe44a",
-      "title": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "summary": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents Ho",
-      "image": "https://opengraph.githubassets.com/4e5dcb64b840e0ded86a13a51caf80b68b28c66f2d78ea659f55ca807ce14ffd/obra/superpowers",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.727Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "53292bf109279396",
-      "title": "infiniflow/ragflow",
-      "link": "https://github.com/infiniflow/ragflow",
-      "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. https://ragflow.io Cloud | Documentation | Roadmap | Discord 📕 Table of Contents 💡 What is RAGFlow? 🎮 Get Started 🔥 Latest Updates 🌟 Key Features 🔎 System Architecture 🏠 L",
-      "image": "https://opengraph.githubassets.com/c8ce0a16be2092796c9b3d17cb79ad9ee38d858d8f89f81e986eb89e14ffe605/infiniflow/ragflow",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.726Z",
-      "keywords": [
-        "Agent",
-        "RAG"
-      ]
-    },
-    {
-      "id": "f1d229086fa491ea",
-      "title": "thisnick/agent-wechat",
-      "link": "https://github.com/thisnick/agent-wechat",
-      "summary": "Paused. Updates: thisnick.me/updates https://thisnick.me/updates/?from=github Agent WeChat is paused I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some us",
-      "image": "https://opengraph.githubassets.com/e16ecfe86c370e1b1a26730efb49214d387c8f424d0482a1a6286b7cd77a12cd/thisnick/agent-wechat",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.726Z",
-      "keywords": [
         "Agent"
       ]
     },
@@ -122,7 +61,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.726Z",
+      "publishedAt": "2027-01-01T04:53:17.652Z",
       "keywords": [
         "AI",
         "Claude",
@@ -139,9 +78,39 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.726Z",
+      "publishedAt": "2027-01-01T04:53:17.652Z",
       "keywords": [
         "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "id": "2c7b3111701b0646",
+      "title": "firecrawl/firecrawl",
+      "link": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. https://firecrawl.dev 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Ale",
+      "image": "https://repository-images.githubusercontent.com/787076358/f9616c09-3701-41ef-b5a6-fdf912ffb15b",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-01T04:53:17.652Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "2046f5e50fafe44a",
+      "title": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents Ho",
+      "image": "https://opengraph.githubassets.com/4e5dcb64b840e0ded86a13a51caf80b68b28c66f2d78ea659f55ca807ce14ffd/obra/superpowers",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-01T04:53:17.652Z",
+      "keywords": [
         "Agent"
       ]
     },
@@ -155,7 +124,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.725Z",
+      "publishedAt": "2027-01-01T04:53:17.651Z",
       "keywords": [
         "AI",
         "Agent"
@@ -171,7 +140,38 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.725Z",
+      "publishedAt": "2027-01-01T04:53:17.651Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "53292bf109279396",
+      "title": "infiniflow/ragflow",
+      "link": "https://github.com/infiniflow/ragflow",
+      "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. https://ragflow.io Cloud | Documentation | Roadmap | Discord 📕 Table of Contents 💡 What is RAGFlow? 🎮 Get Started 🔥 Latest Updates 🌟 Key Features 🔎 System Architecture 🏠 L",
+      "image": "https://opengraph.githubassets.com/c8ce0a16be2092796c9b3d17cb79ad9ee38d858d8f89f81e986eb89e14ffe605/infiniflow/ragflow",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-01T04:53:17.651Z",
+      "keywords": [
+        "Agent",
+        "RAG"
+      ]
+    },
+    {
+      "id": "f1d229086fa491ea",
+      "title": "thisnick/agent-wechat",
+      "link": "https://github.com/thisnick/agent-wechat",
+      "summary": "Paused. Updates: thisnick.me/updates https://thisnick.me/updates/?from=github Agent WeChat is paused I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some us",
+      "image": "https://opengraph.githubassets.com/e16ecfe86c370e1b1a26730efb49214d387c8f424d0482a1a6286b7cd77a12cd/thisnick/agent-wechat",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-01T04:53:17.651Z",
       "keywords": [
         "Agent"
       ]
@@ -186,7 +186,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.724Z",
+      "publishedAt": "2027-01-01T04:53:17.650Z",
       "keywords": [
         "AI",
         "Agent"
@@ -202,70 +202,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-01T04:28:06.724Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "a70f738d992cb64c",
-      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-      "link": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
-      "summary": "知识库评测的价值不止于打分，更在于驱动持续运营。美团闪购商家 AI 助理将知识库评测嵌入日常迭代，形成运营闭环：每轮产出整改清单与双周报告，错题分节点归因到知识、检索或生成，修复后以原问复测验收，入库并生成贡献卡并配套小组激励。半年间问答可用率从 59.3% 升至 95.3%，知识库覆盖率从 66.1% 升至 96.7%。本文介绍这套机制的搭建过程与实际效果。",
-      "image": "https://img.meituan.net/meituantechblog/0ce8b3a5449712693248a1580c5a4ef73039857.png",
-      "sourceId": "meituan-tech",
-      "sourceName": "美团技术团队",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "a28ade9deab952ce",
-      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-      "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-      "summary": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
-      "image": "https://p1.meituan.net/meituantechblog/77f7147a89a68a7f94117933a35f7cbb1319775.png",
-      "sourceId": "meituan-tech",
-      "sourceName": "美团技术团队",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "1cd70ebf9d8ecc9d",
-      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-      "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-      "summary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
-      "image": "https://p0.meituan.net/meituantechblog/92489618f9a65f5c169416b187cf6f2b415180.png",
-      "sourceId": "meituan-tech",
-      "sourceName": "美团技术团队",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "5c4574dad8769bff",
-      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
-      "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
-      "summary": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
-      "image": "https://p0.meituan.net/meituantechblog/1c1d9dd8cb5e604097bc6140e1cd8f95265956.png",
-      "sourceId": "meituan-tech",
-      "sourceName": "美团技术团队",
-      "lang": "zh",
-      "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
+      "publishedAt": "2027-01-01T04:53:17.650Z",
       "keywords": [
         "AI",
         "Agent"
@@ -281,7 +218,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
+      "publishedAt": "2027-01-01T04:53:17.599Z",
       "keywords": [
         "智能体",
         "多模态"
@@ -297,38 +234,147 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-01T04:28:06.656Z",
+      "publishedAt": "2027-01-01T04:53:17.599Z",
       "keywords": [
         "AI"
       ]
     },
     {
-      "id": "e335971367a90e9d",
-      "title": "OpenAI称突破理论物理",
-      "link": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E7%AA%81%E7%A0%B4%E7%90%86%E8%AE%BA%E7%89%A9%E7%90%86",
-      "summary": "Bilibili 热搜第 5 位 · 热度 4353868",
+      "id": "a70f738d992cb64c",
+      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
+      "link": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
+      "summary": "知识库评测的价值不止于打分，更在于驱动持续运营。美团闪购商家 AI 助理将知识库评测嵌入日常迭代，形成运营闭环：每轮产出整改清单与双周报告，错题分节点归因到知识、检索或生成，修复后以原问复测验收，入库并生成贡献卡并配套小组激励。半年间问答可用率从 59.3% 升至 95.3%，知识库覆盖率从 66.1% 升至 96.7%。本文介绍这套机制的搭建过程与实际效果。",
+      "image": "https://img.meituan.net/meituantechblog/0ce8b3a5449712693248a1580c5a4ef73039857.png",
+      "sourceId": "meituan-tech",
+      "sourceName": "美团技术团队",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T04:53:17.598Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "a28ade9deab952ce",
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "summary": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+      "image": "https://p1.meituan.net/meituantechblog/77f7147a89a68a7f94117933a35f7cbb1319775.png",
+      "sourceId": "meituan-tech",
+      "sourceName": "美团技术团队",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T04:53:17.598Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "1cd70ebf9d8ecc9d",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "summary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+      "image": "https://p0.meituan.net/meituantechblog/92489618f9a65f5c169416b187cf6f2b415180.png",
+      "sourceId": "meituan-tech",
+      "sourceName": "美团技术团队",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T04:53:17.598Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "5c4574dad8769bff",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "summary": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "image": "https://p0.meituan.net/meituantechblog/1c1d9dd8cb5e604097bc6140e1cd8f95265956.png",
+      "sourceId": "meituan-tech",
+      "sourceName": "美团技术团队",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T04:53:17.598Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "1e5e4ffc7dd001e7",
+      "title": "OpenAI称推翻彭罗斯两大猜想",
+      "link": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E6%8E%A8%E7%BF%BB%E5%BD%AD%E7%BD%97%E6%96%AF%E4%B8%A4%E5%A4%A7%E7%8C%9C%E6%83%B3",
+      "summary": "Bilibili 热搜第 8 位 · 热度 1665290",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-01T04:27:56.611Z",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
       "keywords": [
         "AI",
         "OpenAI"
       ]
     },
     {
-      "id": "ac61abfac3b06ca0",
-      "title": "耗时一年用AI制作动画版炎拳",
-      "link": "https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3",
-      "summary": "Bilibili 热搜第 10 位 · 热度 1090480",
+      "id": "e335971367a90e9d",
+      "title": "OpenAI称突破理论物理",
+      "link": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E7%AA%81%E7%A0%B4%E7%90%86%E8%AE%BA%E7%89%A9%E7%90%86",
+      "summary": "Bilibili 热搜第 11 位 · 热度 1460168",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-01T04:27:56.611Z",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "c042a399db24bf74",
+      "title": "特斯拉第三代人形机器人亮相",
+      "link": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8",
+      "summary": "Bilibili 热搜第 12 位 · 热度 1460142",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
+      "keywords": [
+        "机器人"
+      ]
+    },
+    {
+      "id": "530d6a5c03602cb4",
+      "title": "AI又创造了一个数学神器",
+      "link": "https://search.bilibili.com/all?keyword=AI%E5%8F%88%E5%88%9B%E9%80%A0%E4%BA%86%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%A6%E7%A5%9E%E5%99%A8",
+      "summary": "Bilibili 热搜第 17 位 · 热度 1357927",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "ac61abfac3b06ca0",
+      "title": "耗时一年用AI制作动画版炎拳",
+      "link": "https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3",
+      "summary": "Bilibili 热搜第 20 位 · 热度 1211215",
+      "image": "",
+      "sourceId": "bilibili-hot",
+      "sourceName": "Bilibili 热搜",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
       "keywords": [
         "AI"
       ]
@@ -337,13 +383,28 @@
       "id": "bdd8c8a2499f50fd",
       "title": "AI动画末日丧尸拍卖行",
       "link": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C",
-      "summary": "Bilibili 热搜第 13 位 · 热度 964713",
+      "summary": "Bilibili 热搜第 26 位 · 热度 1093206",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-01T04:27:56.611Z",
+      "publishedAt": "2027-01-01T04:53:00.506Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "6f1ab792fbee7cb6",
+      "title": "AI Predictions for Software Development in 2027",
+      "link": "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+      "summary": "Article URL: https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027 Comments URL: https://news.ycombinator.com/item?id=51142997 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-01T04:46:55.000Z",
       "keywords": [
         "AI"
       ]
@@ -365,10 +426,25 @@
       ]
     },
     {
+      "id": "7f4d5062022e62db",
+      "title": "Who is this guy?",
+      "link": "https://x.com/hidecloud/status/2138840788050366903",
+      "summary": "Who is this guy? Anthropic@AnthropicAI Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deepl",
+      "image": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "sourceId": "x-hidecloud",
+      "sourceName": "hidecloud(@hidecloud)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-01T03:32:36.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "33cc0e5c8d0cd649",
       "title": "继续玩一下其他的 MR 效果 https://t.co/k4AZgUPquO",
       "link": "https://x.com/op7418/status/2138840699890266290",
-      "summary": "继续玩一下其他的 MR 效果 x.com/op7418/status/… 歸藏(guizang.ai)@op7418 用 6.3 Astra 帮我我桌上的手办动了起来 让凡人修仙传的韩立和温天仁在我的鼠标垫上打了一架 实拍素材 + Blender Cycles + Python + OpenCV 最后有彩蛋，祝大家 2027 新年快乐！ Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬0🔄0❤️1👀254 ⚡ Powered by xgo.ing",
+      "summary": "继续玩一下其他的 MR 效果 x.com/op7418/status/… 歸藏(guizang.ai)@op7418 用 6.3 Astra 帮我我桌上的手办动了起来 让凡人修仙传的韩立和温天仁在我的鼠标垫上打了一架 实拍素材 + Blender Cycles + Python + OpenCV 最后有彩蛋，祝大家 2027 新年快乐！ Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬1🔄0❤️1👀870📊1 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/profile_images/1636981205504786434/xDl77JIw_200x200.jpg",
       "sourceId": "x-op7418",
       "sourceName": "歸藏(guizang.ai)(@op7418)",
@@ -405,6 +481,21 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2027-01-01T03:19:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1224a929e967a4b6",
+      "title": "PolarNPU-Ascend：华为 910C 裸金属核跑出 140 TF/s，真语料打赢 MuonClip 与 AdamW",
+      "link": "https://juejin.cn/post/7725336615183286307",
+      "summary": "单卡910C裸金属Ascend C核实现DualPolarMuon，全5档零OOM提速2.31×-5.46×，FineWeb10B 6/6打赢MuonClip与AdamW，0 AI_CPU。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T03:16:32.000Z",
       "keywords": [
         "AI"
       ]
@@ -547,6 +638,21 @@
       ]
     },
     {
+      "id": "bac2187351d3de8e",
+      "title": "AI 写的关卡生成器，300 关只有 29 关能通",
+      "link": "https://juejin.cn/post/7725337126460424227",
+      "summary": "连通检查 300 关全过，求解器复核只剩 29 关能通关。实测拆出三类死因，给出能塞进生成循环的判定器写法。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T02:26:35.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "6724a0e454462d31",
       "title": "See the following Help Center articles for more details on the two incidents: Removing a fraud prev...",
       "link": "https://x.com/AnthropicAI/status/2138823726552809906",
@@ -573,6 +679,21 @@
       "lang": "zh",
       "category": "行业资讯",
       "publishedAt": "2027-01-01T02:14:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "083ebecbc8e0fffc",
+      "title": "新年首测：inspect_ai 纯符号答案被清零：37/67→67/67",
+      "link": "https://juejin.cn/post/7725342908623110198",
+      "summary": "2027 新年好：inspect_ai 删除标点会把纯符号答案删成空串，67 例原版 37/67，补丁后 67/67。附最小补丁与边界回归。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T02:13:48.000Z",
       "keywords": [
         "AI"
       ]
@@ -675,7 +796,7 @@
       "id": "fde5e60eadce3c70",
       "title": "Free AI Recommendations",
       "link": "https://news.ycombinator.com/item?id=51141577",
-      "summary": "If your AI budget was $0.00, what would you recommend using, and why? Many thanks. :) Comments URL: https://news.ycombinator.com/item?id=51141577 Points: 6 # Comments: 2",
+      "summary": "If your AI budget was $0.00, what would you recommend using, and why? Many thanks. :) Comments URL: https://news.ycombinator.com/item?id=51141577 Points: 7 # Comments: 2",
       "image": "",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -721,7 +842,7 @@
       "id": "89d21443e7e23346",
       "title": "Open Game Master – Self Hosted D&D Server with AI DM",
       "link": "https://opengamemaster.com/",
-      "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 29 # Comments: 19",
+      "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 30 # Comments: 20",
       "image": "https://opengamemaster.com/assets/img/og-image.jpg?v=7e8a9865a7",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -736,7 +857,7 @@
       "id": "fa35ced1d3e0e8e6",
       "title": "AI isn't out of control. Its CEOs are",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 147 # Comments: 34",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 149 # Comments: 34",
       "image": "",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -808,10 +929,26 @@
       ]
     },
     {
+      "id": "d761ab8f29f1816e",
+      "title": "Shannon：先打出 PoC 再写报告",
+      "link": "https://juejin.cn/post/7725362138155597862",
+      "summary": "KeygraphHQ/shannon 是一个 5.6 万 star 的 AI 渗透测试 Agent，用 Temporal 串起源码建模、五类漏洞分析、双流对账、真实利用与报告 14 个 Ag",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T00:57:42.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "75b2805de2f0544f",
       "title": "Where AI is heading in 2027",
       "link": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
-      "summary": "Article URL: https://foundationcapital.com/ideas/where-ai-is-heading-in-2027 Comments URL: https://news.ycombinator.com/item?id=51140960 Points: 6 # Comments: 0",
+      "summary": "Article URL: https://foundationcapital.com/ideas/where-ai-is-heading-in-2027 Comments URL: https://news.ycombinator.com/item?id=51140960 Points: 7 # Comments: 1",
       "image": "https://framerusercontent.com/images/83vIx9gdWrLlQXuO3b39ERYHP4.png?width=3840&height=2160",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -826,7 +963,7 @@
       "id": "30d38e556ea5fec8",
       "title": "The Cheapest AI Can Be the Most Expensive",
       "link": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
-      "summary": "Article URL: https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/ Comments URL: https://news.ycombinator.com/item?id=51140887 Points: 8 # Comments: 0",
+      "summary": "Article URL: https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/ Comments URL: https://news.ycombinator.com/item?id=51140887 Points: 9 # Comments: 0",
       "image": "http://enholm.net/wp-content/uploads/2026/12/Agentic_Coding_Provider_Ranking_CP1MU.png",
       "sourceId": "hn-ai",
       "sourceName": "Hacker News · AI",
@@ -869,10 +1006,25 @@
       ]
     },
     {
+      "id": "c741cbf2f44f88b9",
+      "title": "从迷信AI到给AI立规矩：2026年AI Coding踩坑与治理复盘",
+      "link": "https://juejin.cn/post/7725351532723535887",
+      "summary": "测试全绿藏 bug、备份无法恢复、代码涨到 4.5 万行，AI Coding 三类假完成我全踩过。模型给的是像答案的文本，交付要可复核事实；我把教训写成零依赖门禁脚本，字段不齐、算术不平直接拦截。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T00:02:15.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "ffbf136f01ac3a1e",
       "title": "建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上...",
       "link": "https://x.com/dotey/status/2138787146429288904",
-      "summary": "建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间 💬126🔄17❤️217👀22094📊156 ⚡ Powered by xgo.ing",
+      "summary": "建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间 💬145🔄23❤️251👀25649📊180 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-dotey",
       "sourceName": "宝玉(@dotey)",
@@ -946,25 +1098,10 @@
       ]
     },
     {
-      "id": "b58a537d839e146f",
-      "title": "Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so",
-      "link": "https://twitter.com/elonmusk/status/2138751939575746665",
-      "summary": "Article URL: https://twitter.com/elonmusk/status/2138751939575746665 Comments URL: https://news.ycombinator.com/item?id=51140313 Points: 6 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-31T23:40:01.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "fa84b3e4a38481f4",
       "title": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）",
       "link": "https://x.com/dotey/status/2138781706299879563",
-      "summary": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了） 💬36🔄1❤️27👀8681📊36 ⚡ Powered by xgo.ing",
+      "summary": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了） 💬41🔄1❤️32👀10013📊42 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/Ha4d9-7WAAEiURC.jpg?name=orig",
       "sourceId": "x-dotey",
       "sourceName": "宝玉(@dotey)",
@@ -1012,6 +1149,21 @@
       ]
     },
     {
+      "id": "bddb889c948b58f4",
+      "title": "CID Insights：中国独立开发者在做什么？",
+      "link": "https://juejin.cn/post/7725299278420639771",
+      "summary": "基于 4,805 个中国独立开发项目的产品、技术与商业化统计：拆解 9 月 28 日起连续 13 周陡增拐点、AI 真实占比、本地优先与技术选型。",
+      "image": "https://raw.githubusercontent.com/PerrinYong/chinese-independent-developer-insights/45ce92f/assets/charts/zh/06-w40-weekly-surge.png",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-31T21:32:42.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "7423c1d7ff8f5ba8",
       "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
       "link": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
@@ -1031,7 +1183,7 @@
       "id": "a84eb72a7bd5363a",
       "title": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...",
       "link": "https://x.com/SpaceXSI/status/2138737896547057845",
-      "summary": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research. 💬90🔄304❤️5428👀408297📊549 ⚡ Powered b",
+      "summary": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research. 💬90🔄307❤️5546👀421884📊559 ⚡ Powered b",
       "image": "",
       "sourceId": "x-xai",
       "sourceName": "xAI(@xai)",
@@ -1046,7 +1198,7 @@
       "id": "1524d6cea820aacf",
       "title": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model...",
       "link": "https://x.com/SpaceXSI/status/2138737898082226601",
-      "summary": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model, apply to join the beta. spacexsi.com/news/grok-5 💬246🔄278❤️4073👀320079📊665 ⚡ Powered by xgo.ing",
+      "summary": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model, apply to join the beta. spacexsi.com/news/grok-5 💬254🔄288❤️4194👀340069📊688 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-xai",
       "sourceName": "xAI(@xai)",
@@ -1092,7 +1244,7 @@
       "id": "4c26fb84091ea40d",
       "title": "朋友许愿，希望给 Sip 阅读器中加上“人物”频道，他给了我几个人名。 其中有OpenAI 的山姆奥特曼、Anthropic 公司的CEO达里奥、黑石的苏世民、桥水的瑞・达利欧，李光耀、查理芒格、段...",
       "link": "https://x.com/vista8/status/2138706067760841091",
-      "summary": "朋友许愿，希望给 Sip 阅读器中加上“人物”频道，他给了我几个人名。 其中有OpenAI 的山姆奥特曼、Anthropic 公司的CEO达里奥、黑石的苏世民、桥水的瑞・达利欧，李光耀、查理芒格、段永平、约克•威林克等8 个名字。 我又加了乔布斯、马斯克、张一鸣等达到了 15 个。 正 AI 收集整理，做成频道，预计明天上线。 💬34🔄0❤️33👀4122📊34 ⚡ Powered by xgo.ing",
+      "summary": "朋友许愿，希望给 Sip 阅读器中加上“人物”频道，他给了我几个人名。 其中有OpenAI 的山姆奥特曼、Anthropic 公司的CEO达里奥、黑石的苏世民、桥水的瑞・达利欧，李光耀、查理芒格、段永平、约克•威林克等8 个名字。 我又加了乔布斯、马斯克、张一鸣等达到了 15 个。 正 AI 收集整理，做成频道，预计明天上线。 💬37🔄0❤️36👀4547📊37 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/Ha40m5TaMAApjgJ.jpg?name=orig",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -1173,7 +1325,7 @@
       "id": "9b941651e98c7bc8",
       "title": "Before 2026 wraps, revisit the GitHub Blog's top stories of the year—from building with agents to au...",
       "link": "https://x.com/github/status/2138670322144444438",
-      "summary": "Before 2026 wraps, revisit the GitHub Blog's top stories of the year—from building with agents to automating the busywork. blog.github.com/ai-and-ml/gene… 💬17🔄7❤️89👀28286📊25 ⚡ Powered by xgo.ing",
+      "summary": "Before 2026 wraps, revisit the GitHub Blog's top stories of the year—from building with agents to automating the busywork. blog.github.com/ai-and-ml/gene… 💬18🔄7❤️93👀29707📊26 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-github",
       "sourceName": "GitHub(@github)",
@@ -1245,6 +1397,22 @@
       "keywords": [
         "AI",
         "Claude"
+      ]
+    },
+    {
+      "id": "b97224ae0d120e72",
+      "title": "给 AI Agent 装 skill 之前，我先跑这 6 项审查（附可直接用的 Python 脚本）",
+      "link": "https://juejin.cn/post/7725309403390312491",
+      "summary": "装 skill 前先定档再审查：连什么域名、要不要密钥、会不会执行外部代码、写删范围、登录态、依赖来源，附只读扫描 Python 脚本与 5 个真实 skill 实测结果。",
+      "image": "https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b7b7918446d54d678736540af21c3fb3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5rWq5qyi54ixYWk=:q75.awebp?rk3s=f64ab15b&x-expires=1799372501&x-signature=xtkpI%2BckuKL3l9DWLeKu3Pmx4Xk%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-31T14:05:57.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
       ]
     },
     {
@@ -1376,7 +1544,7 @@
       "id": "53f014196496d936",
       "title": "今日阅读：《How LLMs work》 https://t.co/So7autH9IT 非常好的讲 LLM 原理的文章，全程有交互式的例子，从最简单的 bigram 语言模型开始，逐步推到 Tr...",
       "link": "https://x.com/vikingmute/status/2138604506342629645",
-      "summary": "今日阅读：《How LLMs work》 jonathanlhuang.com/llms/ 非常好的讲 LLM 原理的文章，全程有交互式的例子，从最简单的 bigram 语言模型开始，逐步推到 Transformer 架构，用极小的数字把每一步都可视化出来。 不知道现在还有人看这种原理类文章的朋友没有，但是这篇写的通俗易懂，非常的不错，值得收藏好好看下。 💬24🔄98❤️596👀27863📊263 ⚡ Powered by xgo.ing",
+      "summary": "今日阅读：《How LLMs work》 jonathanlhuang.com/llms/ 非常好的讲 LLM 原理的文章，全程有交互式的例子，从最简单的 bigram 语言模型开始，逐步推到 Transformer 架构，用极小的数字把每一步都可视化出来。 不知道现在还有人看这种原理类文章的朋友没有，但是这篇写的通俗易懂，非常的不错，值得收藏好好看下。 💬25🔄102❤️618👀29106📊274 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/Ha3Zc4tbIAIGBAu.jpg?name=orig",
       "sourceId": "x-vikingmute",
       "sourceName": "Viking(@vikingmute)",
@@ -1544,6 +1712,21 @@
       ]
     },
     {
+      "id": "cb37a329210e9bf8",
+      "title": "企业自建Skill市场上架流水线的实现与踩坑",
+      "link": "https://juejin.cn/post/7725299862879289382",
+      "summary": "记录企业内部 Skill 市场上架流水线的实现：页面上传与 GitLab 扫描两路提交、压缩包自动改写、规则与大模型扫描审核，以及调市场 OpenAPI 重打包上传时踩过的坑。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c032fc53433c4c569eb9d6145dfecd6f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgd293b2p5Y-iJuui2hQ==:q75.awebp?rk3s=f64ab15b&x-expires=1799316906&x-signature=2uHb4fjBPXXY6B8JWK3ke8Vm4DY%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-31T10:15:06.000Z",
+      "keywords": [
+        "大模型"
+      ]
+    },
+    {
       "id": "00b2fe24975d7a61",
       "title": "很多 AI 应用里都藏着一步小判断：这条命令能不能执行、这段话算不算退款申请、这个空填得对不对。常见做法是让一个大模型用一整段话回答，再想办法从里面抠出「能」或者「不能」 @zils_ai 把这步单...",
       "link": "https://x.com/shao__meng/status/2138578225601372202",
@@ -1605,6 +1788,36 @@
       ]
     },
     {
+      "id": "11d6f47d7014b004",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "summary": "模型能力用于新的行业作业任务",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/dcbd03bf8559e57e1185eef146385c6c.webp",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T08:16:03.000Z",
+      "keywords": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "ffeff0e4ff8206d6",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "summary": "「我们真是一群弱智。」",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/46fa97f7292124a4b66f63918eee00e7.webp",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T08:08:17.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "e2261e3a74d8c010",
       "title": "https://t.co/z7hefWdUvA",
       "link": "https://x.com/shao__meng/status/2138543855989665818",
@@ -1652,6 +1865,36 @@
       ]
     },
     {
+      "id": "689ab220c4849cc6",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3bd82b325d5a6cc4ff4b1b020be1ea0d.webp",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T07:51:19.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "5e81ffb2469bdc6f",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "link": "https://www.qbitai.com/2026/12/520348.html",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/8fcf28f9b2fec8d2906f0349ddce0f56.gif",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T07:40:32.000Z",
+      "keywords": [
+        "大模型"
+      ]
+    },
+    {
       "id": "69f61ef00f9099eb",
       "title": "我看评论区很多兄弟看不上王自如说的这段话 一部分可能是罗粉的天然厌恶 另一部分我就不懂了 王自如这段话的认知确实在现阶段是非常务实的，模型能力是在快速提升，但是目前 AI 渗透率仍然是非常低的 而...",
       "link": "https://x.com/xiaohu/status/2138532411197489661",
@@ -1683,6 +1926,21 @@
       ]
     },
     {
+      "id": "22de9d3e45cd8bd4",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "link": "https://www.qbitai.com/2026/12/520322.html",
+      "summary": "连10后都进命题组了",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-30.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T06:30:02.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "0fd1737ac40a3500",
       "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
       "link": "https://www.ifanr.com/1705670",
@@ -1696,6 +1954,36 @@
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "afc811269d6ab3fc",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "link": "https://www.qbitai.com/2026/12/520317.html",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/6fc4da69d3cd5e2b9c083c6d5c0c5bf4.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T05:28:39.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "2cba09c1474f3175",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/170250cbc7c3091c2c2bf55d0950b1c9.png",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-31T05:21:39.000Z",
+      "keywords": [
+        "智能体"
       ]
     },
     {
@@ -2019,7 +2307,7 @@
       "id": "1f33eef3e8fb8b56",
       "title": "iOS 内测：https://t.co/HACkjrZp3g 电脑和安卓客户端：https://t.co/MRRHsOTxg5",
       "link": "https://x.com/vista8/status/2138465180149555297",
-      "summary": "iOS 内测：testflight.apple.com/join/33MzMYcD 电脑和安卓客户端：sip.qiaomu.ai 💬2🔄1❤️5👀2462📊3 ⚡ Powered by xgo.ing",
+      "summary": "iOS 内测：testflight.apple.com/join/33MzMYcD 电脑和安卓客户端：sip.qiaomu.ai 💬2🔄1❤️5👀2490📊3 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -2130,7 +2418,7 @@
       "id": "e76ff865b70b8b79",
       "title": "Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。 这应该...",
       "link": "https://x.com/dotey/status/2138428461983133856",
-      "summary": "Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。 这应该没什么问题。 Tibo@thsottiaux @RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning. 🔗 View Quoted Tweet 💬160🔄8❤️241👀69683📊12",
+      "summary": "Tibo 澄清了，并不是 GPT-6.3 Astra 降智或者路由到 Luna，而是用 Luna 来生成标题和其他一些小任务。类似于 Claude Code 一直用 Haiku 做这些事情。 这应该没什么问题。 Tibo@thsottiaux @RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning. 🔗 View Quoted Tweet 💬161🔄8❤️242👀69913📊12",
       "image": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_200x200.jpg",
       "sourceId": "x-dotey",
       "sourceName": "宝玉(@dotey)",
@@ -2286,7 +2574,7 @@
       "id": "6f74856f1a2b07e7",
       "title": "We were UP this year! 📈 In 2026, we shared 650+ repos for AI agents, speech, robotics, weather for...",
       "link": "https://x.com/NVIDIAAI/status/2138365295844896927",
-      "summary": "We were UP this year! 📈 In 2026, we shared 650+ repos for AI agents, speech, robotics, weather forecasting and more. Here are a few highlights. 💚🧵 💬82🔄129❤️1964👀77002📊289 ⚡ Powered by xgo.ing",
+      "summary": "We were UP this year! 📈 In 2026, we shared 650+ repos for AI agents, speech, robotics, weather forecasting and more. Here are a few highlights. 💚🧵 💬82🔄129❤️1967👀77215📊289 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/Haz_vqWaoAA3ix4.jpg?name=orig",
       "sourceId": "x-nvidiaai",
       "sourceName": "NVIDIA AI(@NVIDIAAI)",
@@ -2472,7 +2760,7 @@
       "id": "47d9c1def3fc5966",
       "title": "See our 100 reconstructions: https://t.co/7PU2kAhOyw Read the paper: https://t.co/VAIiKcNOp3",
       "link": "https://x.com/NVIDIAAI/status/2138315188382343231",
-      "summary": "See our 100 reconstructions: nvda.ws/4abSQlH Read the paper: arxiv.org/pdf/2611.25340 💬5🔄16❤️256👀40187📊82 ⚡ Powered by xgo.ing",
+      "summary": "See our 100 reconstructions: nvda.ws/4abSQlH Read the paper: arxiv.org/pdf/2611.25340 💬5🔄16❤️260👀40326📊83 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-nvidiaai",
       "sourceName": "NVIDIA AI(@NVIDIAAI)",
@@ -2849,21 +3137,6 @@
       ]
     },
     {
-      "id": "f894c1a36456bda6",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "link": "https://www.qbitai.com/2026/12/520116.html",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/70839a7e6494ef0b80998eddaa55ccf3.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-30T10:13:28.000Z",
-      "keywords": [
-        "机器人"
-      ]
-    },
-    {
       "id": "a33b06e4b16203d1",
       "title": "完整报告：https://t.co/07XaYmhSlG",
       "link": "https://x.com/xiaohu/status/2138213018110767441",
@@ -3020,21 +3293,6 @@
       ]
     },
     {
-      "id": "d0ce51669ea6768a",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "link": "https://www.qbitai.com/2026/12/520099.html",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/a123899c3ca1600db2cf6319b9e74051.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-30T07:52:09.000Z",
-      "keywords": [
-        "机器人"
-      ]
-    },
-    {
       "id": "2dd4e56efcb902d1",
       "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
       "link": "https://www.ifanr.com/1705723",
@@ -3110,21 +3368,6 @@
       ]
     },
     {
-      "id": "914088e2db732596",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "link": "https://www.qbitai.com/2026/12/520088.html",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/570a7fe8e16235fe9cb9b3f0f8e9433a.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-30T06:13:28.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "6eb9193654a02953",
       "title": "Lauren 给 Grok Bot 团队「招了位 AI Engineering Manager」😆 Lauren @poteto 刚刚分享昨天「软件工厂」的续集，幽默地宣布「我们招了位 AI 工程...",
       "link": "https://x.com/shao__meng/status/2138146550597685499",
@@ -3192,7 +3435,7 @@
       "id": "9ce75ced72ed64a5",
       "title": "AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂",
       "link": "https://x.com/dotey/status/2138111378372321478",
-      "summary": "AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂 Kohei@weretuna I built a game where you are a prisoner trying not to drop the soap blame astra and opus 5.6 spawn.co/@kohei/dont-dr… Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬42🔄3❤️43👀19492📊32 ⚡ Powered by xgo.ing",
+      "summary": "AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂 Kohei@weretuna I built a game where you are a prisoner trying not to drop the soap blame astra and opus 5.6 spawn.co/@kohei/dont-dr… Your browser does not support the video tag. 🔗 View on Twitter 🔗 View Quoted Tweet 💬42🔄3❤️43👀19518📊32 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/profile_images/2023571611606274048/I0Tn32a2_200x200.jpg",
       "sourceId": "x-dotey",
       "sourceName": "宝玉(@dotey)",
@@ -3207,7 +3450,7 @@
       "id": "a4fd40cf0caab094",
       "title": "@huacnlee 在线查找阅读电子书的体验很丝滑 iPhone 和 iPad Testflight 内测地址： https://t.co/HACkjrZp3g 其他版本下载安装： https:/...",
       "link": "https://x.com/vista8/status/2138109133174042960",
-      "summary": "@huacnlee 在线查找阅读电子书的体验很丝滑 iPhone 和 iPad Testflight 内测地址： testflight.apple.com/join/33MzMYcD 其他版本下载安装： sip.qiaomu.ai Your browser does not support the video tag. 🔗 View on Twitter 💬4🔄0❤️8👀2680📊7 ⚡ Powered by xgo.ing",
+      "summary": "@huacnlee 在线查找阅读电子书的体验很丝滑 iPhone 和 iPad Testflight 内测地址： testflight.apple.com/join/33MzMYcD 其他版本下载安装： sip.qiaomu.ai Your browser does not support the video tag. 🔗 View on Twitter 💬4🔄0❤️8👀2684📊7 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -3317,7 +3560,7 @@
       "id": "43b8178a4f267f85",
       "title": "How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurr...",
       "link": "https://x.com/github/status/2138073840215371882",
-      "summary": "How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurring tasks, then build your own. 👇github.blog/ai-and-ml/gith…Y 💬65🔄23❤️244👀62368📊82 ⚡ Powered by xgo.ing",
+      "summary": "How can Copilot help with your work? Get ideas from GitHub employees who use agent skills for recurring tasks, then build your own. 👇github.blog/ai-and-ml/gith…Y 💬65🔄23❤️244👀62434📊82 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-github",
       "sourceName": "GitHub(@github)",
@@ -3516,7 +3759,7 @@
       "id": "8518e47f0a6dd8ac",
       "title": "🚨 Only a few more days to enter the #CopilotFusionSweepstakes and get a chance to win $200 in GitHu...",
       "link": "https://x.com/github/status/2138017920097960309",
-      "summary": "🚨 Only a few more days to enter the#CopilotFusionSweepstakess and get a chance to win $200 in GitHub Shop credit! Details 👇 GitHub@github Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉 To enter: 1. Create something using GitHub Copilot Fusi",
+      "summary": "🚨 Only a few more days to enter the# #CopilotFusionSweepstakes and get a chance to win $200 in GitHub Shop credit! Details 👇 GitHub@github Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉 To enter: 1. Create something using GitHub Copilot Fus",
       "image": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_normal.jpg",
       "sourceId": "x-github",
       "sourceName": "GitHub(@github)",
@@ -3562,7 +3805,7 @@
       "id": "3c24220777218197",
       "title": "Give AI agents a second set of eyes. An independent system can check agent activity, allow it, bloc...",
       "link": "https://x.com/NVIDIAAI/status/2137998967174783134",
-      "summary": "Give AI agents a second set of eyes. An independent system can check agent activity, allow it, block it, or flag it for human review. Your browser does not support the video tag. 🔗 View on Twitter 💬121🔄65❤️785👀49053📊223 ⚡ Powered by xgo.ing",
+      "summary": "Give AI agents a second set of eyes. An independent system can check agent activity, allow it, block it, or flag it for human review. Your browser does not support the video tag. 🔗 View on Twitter 💬122🔄66❤️785👀49088📊224 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-nvidiaai",
       "sourceName": "NVIDIA AI(@NVIDIAAI)",
@@ -3609,7 +3852,7 @@
       "id": "0a4ddc5acaff4ab3",
       "title": "Learn how to prompt for individual sounds, simulate the acoustics of a space, and sync music and sou...",
       "link": "https://x.com/OpenAIDevs/status/2137989118311170332",
-      "summary": "Learn how to prompt for individual sounds, simulate the acoustics of a space, and sync music and sound effects to the action on screen in your own games, videos, and worlds: developers.openai.com/blog/how-to-ma… 💬6🔄19❤️400👀56866📊141 ⚡ Powered by xgo.ing",
+      "summary": "Learn how to prompt for individual sounds, simulate the acoustics of a space, and sync music and sound effects to the action on screen in your own games, videos, and worlds: developers.openai.com/blog/how-to-ma… 💬6🔄19❤️400👀56959📊141 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-openaidevs",
       "sourceName": "OpenAI Developers(@OpenAIDevs)",
@@ -3903,6 +4146,22 @@
       ]
     },
     {
+      "id": "9df3df809f71b04f",
+      "title": "AI 时代的 Mac，为什么一定要选 64G 以上？",
+      "link": "https://juejin.cn/post/7724560484246618112",
+      "summary": "很多人看到 128G 内存，第一反应就是：“你买 128G 是为了跑大模型吗？” 先说结论：128G 也跑不了主流旗舰模型，远远不够。 不仅如此，苹果的内存短期内只会越来越值钱；而你在干活时一旦卡死、花 15 分钟到半小时去重启排查，思路和心气就被彻底打断了。归根结底，这其实不是成本问题，而是认知问题。 写这篇的起因，是我前两天在 X（推特）发了一条帖子，聊 AI 时代买 Mac 到底该选 64G 还是 128G 内存，没想到讨论特别火。 作为一个十年以上的果粉，我前前后后入手过的 Mac 设备不下十台，光是今年一年就整整买了三台——包括现在主力用的 Mac Studio、录视频用的这台 Ma",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b4df44d7fc2e4c0cb05c56e808cf91a5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgWGlhb0xlaV9MaXU=:q75.awebp?rk3s=f64ab15b&x-expires=1799155987&x-signature=3mAefZRTxBptim0%2FOvYJz4teU2o%3D",
+      "sourceId": "juejin-weekly",
+      "sourceName": "掘金本周最热",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-29T13:33:07.000Z",
+      "keywords": [
+        "AI",
+        "大模型"
+      ]
+    },
+    {
       "id": "163460d08999ac74",
       "title": "Use the https://t.co/mSnFSahiYs agent to make your videos, not just another video generator.",
       "link": "https://x.com/idoubicc/status/2137896752867098858",
@@ -3967,7 +4226,7 @@
       "id": "648157c96f38db0e",
       "title": "今日阅读：https://t.co/rQZLAreXJq Fred Gao 翻译并介绍 DeepSeek 工程师刘胜与的年终总结。 非常真挚充满感情的文章，围绕着面对 AI 的飞速发展所带来的自己的...",
       "link": "https://x.com/vikingmute/status/2137880394888601823",
-      "summary": "今日阅读：fredgao.com/p/inside-the-m… Fred Gao 翻译并介绍 DeepSeek 工程师刘胜与的年终总结。 非常真挚充满感情的文章，围绕着面对 AI 的飞速发展所带来的自己的思考，困境以及对未来的开发，我很喜欢。 中文版在这里：《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中时间》mp.weixin.qq.com/s/UusYj64MH4KP… 💬6🔄5❤️47👀7344📊28 ⚡ Powered by xgo.ing",
+      "summary": "今日阅读：fredgao.com/p/inside-the-m… Fred Gao 翻译并介绍 DeepSeek 工程师刘胜与的年终总结。 非常真挚充满感情的文章，围绕着面对 AI 的飞速发展所带来的自己的思考，困境以及对未来的开发，我很喜欢。 中文版在这里：《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中时间》mp.weixin.qq.com/s/UusYj64MH4KP… 💬6🔄5❤️47👀7349📊28 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vikingmute",
       "sourceName": "Viking(@vikingmute)",
@@ -4059,7 +4318,7 @@
       "id": "c16196bbf23fe8d7",
       "title": "朦胧有个感觉，AI 时代的做事逻辑可能是： 找到自己的正反馈循环，缩短加速循环，最后人跳出来，交给 AI 做。",
       "link": "https://x.com/vista8/status/2137851653491654727",
-      "summary": "朦胧有个感觉，AI 时代的做事逻辑可能是： 找到自己的正反馈循环，缩短加速循环，最后人跳出来，交给 AI 做。 💬76🔄12❤️202👀18342📊92 ⚡ Powered by xgo.ing",
+      "summary": "朦胧有个感觉，AI 时代的做事逻辑可能是： 找到自己的正反馈循环，缩短加速循环，最后人跳出来，交给 AI 做。 💬76🔄12❤️202👀18350📊92 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -4084,22 +4343,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "03c111ee587ba7f0",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "link": "https://www.qbitai.com/2026/12/520070.html",
-      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/18c3f9fb80c22bbf8c9f8557d8474f2c.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-29T09:43:52.000Z",
-      "keywords": [
-        "AI",
-        "智能体"
       ]
     },
     {
@@ -4166,7 +4409,7 @@
       "id": "bce19227e275763c",
       "title": "另外，AI coding 自动化测试需重新审视。 很多Mock的 UI 测试只是走过场，浪费时间还找不出真正关键问题。 你可以问下你的 agent：“想想我们的全量测试能发现出真正的问题吗？如果...",
       "link": "https://x.com/vista8/status/2137821942178844679",
-      "summary": "另外，AI coding 自动化测试需重新审视。 很多Mock的 UI 测试只是走过场，浪费时间还找不出真正关键问题。 你可以问下你的 agent：“想想我们的全量测试能发现出真正的问题吗？如果不是，是否需要精简我们的测试，让开发进一步提速？” 💬5🔄2❤️25👀5493📊9 ⚡ Powered by xgo.ing",
+      "summary": "另外，AI coding 自动化测试需重新审视。 很多Mock的 UI 测试只是走过场，浪费时间还找不出真正关键问题。 你可以问下你的 agent：“想想我们的全量测试能发现出真正的问题吗？如果不是，是否需要精简我们的测试，让开发进一步提速？” 💬5🔄2❤️25👀5495📊9 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HasRa2dbkAA5vto.jpg?name=orig",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -4182,7 +4425,7 @@
       "id": "77d65b13b33b60fc",
       "title": "再次感慨，开发还是用 Gemini neon 或 opus 5.6 Astra 6.3 太墨迹了，而且经常理解错意思。 最可气的是它的 follow-up 提示词也知道它理解了... 另外，如...",
       "link": "https://x.com/vista8/status/2137819027703730199",
-      "summary": "再次感慨，开发还是用 Gemini neon 或 opus 5.6 Astra 6.3 太墨迹了，而且经常理解错意思。 最可气的是它的 follow-up 提示词也知道它理解了... 另外，如苹果电脑开发 ，一定要安装 sccache。 编译 Worktree 代码从 10 分钟降到不到 4 秒！ 开发小白刚知道有这东西，早知道省多少时间啊！ 💬139🔄18❤️311👀53977📊213 ⚡ Powered by xgo.ing",
+      "summary": "再次感慨，开发还是用 Gemini neon 或 opus 5.6 Astra 6.3 太墨迹了，而且经常理解错意思。 最可气的是它的 follow-up 提示词也知道它理解了... 另外，如苹果电脑开发 ，一定要安装 sccache。 编译 Worktree 代码从 10 分钟降到不到 4 秒！ 开发小白刚知道有这东西，早知道省多少时间啊！ 💬139🔄18❤️311👀54002📊213 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HasPCUvbYAA2Z0h.jpg?name=orig",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -4213,7 +4456,7 @@
       "id": "57557041d0aecc2f",
       "title": "Personal agent 是不是伪需求 我现在 grok bot 除了处理一些简单的和 X 相关的任务，和搜集点素材 其他没啥事了 躺平时代哪有那么多日理万机的事情 感觉之前的好多都是强行创造...",
       "link": "https://x.com/vikingmute/status/2137806245323284861",
-      "summary": "Personal agent 是不是伪需求 我现在 grok bot 除了处理一些简单的和 X 相关的任务，和搜集点素材 其他没啥事了 躺平时代哪有那么多日理万机的事情 感觉之前的好多都是强行创造需求的方式 搜集一大堆乱七八糟的素材放到 obsidian 里 翻译来翻译去 然后重来不看 显得自己很忙 表演性忙碌 邮箱里大部分是垃圾邮件 根本没啥可回复的 订外卖买机票完全是脱了裤子放屁 自己一分钟就搞完了 让它定比我还累 过了新鲜劲就不玩了 有些事情自己认真做做才有乐趣 💬28🔄1❤️55👀11694📊40 ⚡ Powered by xgo.ing",
+      "summary": "Personal agent 是不是伪需求 我现在 grok bot 除了处理一些简单的和 X 相关的任务，和搜集点素材 其他没啥事了 躺平时代哪有那么多日理万机的事情 感觉之前的好多都是强行创造需求的方式 搜集一大堆乱七八糟的素材放到 obsidian 里 翻译来翻译去 然后重来不看 显得自己很忙 表演性忙碌 邮箱里大部分是垃圾邮件 根本没啥可回复的 订外卖买机票完全是脱了裤子放屁 自己一分钟就搞完了 让它定比我还累 过了新鲜劲就不玩了 有些事情自己认真做做才有乐趣 💬28🔄1❤️55👀11695📊40 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vikingmute",
       "sourceName": "Viking(@vikingmute)",
@@ -4352,7 +4595,7 @@
       "id": "35886c359b98ce91",
       "title": "一开双语对照，我就只看中文了。 所以我把翻译藏进了 Shift 键。读英文网页时，鼠标移到看不懂的段落，按一下，只翻这一段。 3 分钟演示 Sip 怎么记生词、翻译 X 帖子、给 YouTube ...",
       "link": "https://x.com/vista8/status/2137747580637577600",
-      "summary": "一开双语对照，我就只看中文了。 所以我把翻译藏进了 Shift 键。读英文网页时，鼠标移到看不懂的段落，按一下，只翻这一段。 3 分钟演示 Sip 怎么记生词、翻译 X 帖子、给 YouTube 视频加双语字幕。 下载安装 sip.qiaomu.ai Your browser does not support the video tag. 🔗 View on Twitter 💬39🔄2❤️62👀9078📊43 ⚡ Powered by xgo.ing",
+      "summary": "一开双语对照，我就只看中文了。 所以我把翻译藏进了 Shift 键。读英文网页时，鼠标移到看不懂的段落，按一下，只翻这一段。 3 分钟演示 Sip 怎么记生词、翻译 X 帖子、给 YouTube 视频加双语字幕。 下载安装 sip.qiaomu.ai Your browser does not support the video tag. 🔗 View on Twitter 💬39🔄2❤️62👀9088📊43 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vista8",
       "sourceName": "向阳乔木(@vista8)",
@@ -4367,7 +4610,7 @@
       "id": "b7761775a41b0d2f",
       "title": "that's why we are building this for.",
       "link": "https://x.com/hidecloud/status/2137744668100313090",
-      "summary": "that's why we are building this for. Maggie Zheng@maggizine One of our users in Japan sent this message to our team after @CueAgents helped get their sister into a hospital in Niseko: 🔗 View Quoted Tweet 💬2🔄0❤️14👀1730📊3 ⚡ Powered by xgo.ing",
+      "summary": "that's why we are building this for. Maggie Zheng@maggizine One of our users in Japan sent this message to our team after @CueAgents helped get their sister into a hospital in Niseko: 🔗 View Quoted Tweet 💬2🔄0❤️14👀1734📊3 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/profile_images/2084397569334202368/KXfeLdP__200x200.jpg",
       "sourceId": "x-hidecloud",
       "sourceName": "hidecloud(@hidecloud)",
@@ -4753,7 +4996,7 @@
       "id": "f5b317a47ee79f21",
       "title": "Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a...",
       "link": "https://x.com/OpenAIDevs/status/2137619269257191865",
-      "summary": "Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building: learn.chatgpt.com/docs/cloud 💬26🔄73❤️1516👀324396📊305 ⚡ Powered by xgo.ing",
+      "summary": "Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building: learn.chatgpt.com/docs/cloud 💬26🔄73❤️1517👀324498📊306 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-openaidevs",
       "sourceName": "OpenAI Developers(@OpenAIDevs)",
@@ -4785,7 +5028,7 @@
       "id": "806f22b90f958745",
       "title": "Kimi K3.2 Flash is Opus 5.5 level for browser use, 5x cheaper 👀 > same cost per task as Haiku 5...",
       "link": "https://x.com/browser_use/status/2137611828045746292",
-      "summary": "Kimi K3.2 Flash is Opus 5.5 level for browser use, 5x cheaper 👀 > same cost per task as Haiku 5.5, over 10 points better > beats GLM 5.4 by almost 9 points, 5x cheaper > still mogged by ember 1.1 (47x cheaper) Moonshot is cooking 💬10🔄1❤️35👀3405📊17 ⚡ Powered by xgo.ing",
+      "summary": "Kimi K3.2 Flash is Opus 5.5 level for browser use, 5x cheaper 👀 > same cost per task as Haiku 5.5, over 10 points better > beats GLM 5.4 by almost 9 points, 5x cheaper > still mogged by ember 1.1 (47x cheaper) Moonshot is cooking 💬10🔄1❤️35👀3409📊17 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HapSoDbXMAAlplj.jpg?name=orig",
       "sourceId": "x-browser-use",
       "sourceName": "Browser Use(@browser_use)",
@@ -5152,7 +5395,7 @@
       "id": "f3e31254813bdb20",
       "title": "这个 TailRemote 有朋友用过吗？https://t.co/cOPE5m2qsT 刚发现，好像之前已经挺火了，看起来很不错啊，超轻量远程桌面工具，原生程序只有约 0.5 M，浏览器可以直连，...",
       "link": "https://x.com/vikingmute/status/2137445347152822575",
-      "summary": "这个 TailRemote 有朋友用过吗？github.com/LewisOrton/tai… 刚发现，好像之前已经挺火了，看起来很不错啊，超轻量远程桌面工具，原生程序只有约 0.5 M，浏览器可以直连，优先走 Tailscale，所以国内是不是需要自建 DERP？ 💬14🔄4❤️32👀8828📊30 ⚡ Powered by xgo.ing",
+      "summary": "这个 TailRemote 有朋友用过吗？github.com/LewisOrton/tai… 刚发现，好像之前已经挺火了，看起来很不错啊，超轻量远程桌面工具，原生程序只有约 0.5 M，浏览器可以直连，优先走 Tailscale，所以国内是不是需要自建 DERP？ 💬14🔄4❤️32👀8830📊30 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-vikingmute",
       "sourceName": "Viking(@vikingmute)",
@@ -6750,7 +6993,7 @@
       "id": "552148155797e144",
       "title": "这项目和卡比之前做的opencli有点儿相似 能把任意网站逆向成带类型的 API 客户端，可以配合 Claude Code、Codex 使用 https://t.co/MLFVpZRHEP",
       "link": "https://x.com/yangyi/status/2136280294294745413",
-      "summary": "这项目和卡比之前做的opencli有点儿相似 能把任意网站逆向成带类型的 API 客户端，可以配合 Claude Code、Codex 使用 github.com/kalil0321/reve… 💬4🔄0❤️4👀3071📊5 ⚡ Powered by xgo.ing",
+      "summary": "这项目和卡比之前做的opencli有点儿相似 能把任意网站逆向成带类型的 API 客户端，可以配合 Claude Code、Codex 使用 github.com/kalil0321/reve… 💬4🔄0❤️4👀3072📊5 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HaWXbaKaEAE_kMF.jpg?name=orig",
       "sourceId": "x-yangyixxxx",
       "sourceName": "Yangyi(@Yangyixxxx)",
@@ -6980,7 +7223,7 @@
       "id": "7dd369ea251e275d",
       "title": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Int...",
       "link": "https://x.com/GoogleDeepMind/status/2136144985380864079",
-      "summary": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. Your browser does not support the video tag. 🔗 View on Twitter 💬335🔄110❤️1329👀165343📊423 ⚡ Powered by xgo.",
+      "summary": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. Your browser does not support the video tag. 🔗 View on Twitter 💬336🔄110❤️1329👀165553📊424 ⚡ Powered by xgo.",
       "image": "",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -7276,7 +7519,7 @@
       "title": "Shoutout Cliff for introducing us to @abandonedpetrescue in Fort Lauderdale where Sunshine is available for adoption.",
       "link": "https://www.tiktok.com/@openai/video/7722704297795865869",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMidrAE1lAsEiMYAi65kAIjBKHsfId5ACoNAEB~tplv-tiktokx-origin.image?dr=10395&x-expires=1798948800&x-signature=YFK7MkwcBo%2FZCzv3VSsjyi5H9ig%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oMidrAE1lAsEiMYAi65kAIjBKHsfId5ACoNAEB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798948800&x-signature=jPVgiNq1Wl1fSCREODOhR2v8Qxs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -7647,7 +7890,7 @@
       "id": "b7aab6feaf021838",
       "title": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everythi...",
       "link": "https://x.com/OpenAI/status/2135793213541896601",
-      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh. Your browser does not support the video tag. 🔗 View on Twitter 💬22🔄29❤️717👀150279📊91 ⚡ Powered by xg",
+      "summary": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh. Your browser does not support the video tag. 🔗 View on Twitter 💬22🔄29❤️717👀150354📊91 ⚡ Powered by xg",
       "image": "",
       "sourceId": "x-openai",
       "sourceName": "OpenAI(@OpenAI)",
@@ -7693,7 +7936,7 @@
       "id": "ae93b727f0bbf877",
       "title": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager...",
       "link": "https://x.com/OpenAI/status/2135793003688288338",
-      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin… Your browser does not support the video tag. 🔗 View on Twitter 💬1743🔄1584❤️20118👀4891692📊4037 ⚡ Powered by xgo.ing",
+      "summary": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. openai.com/index/animatin… Your browser does not support the video tag. 🔗 View on Twitter 💬1747🔄1585❤️20120👀4894278📊4040 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-openai",
       "sourceName": "OpenAI(@OpenAI)",
@@ -7710,7 +7953,7 @@
       "id": "1bd79d133017f416",
       "title": "Learn more: https://t.co/DIwCGJNbXj",
       "link": "https://x.com/build/status/2135786807124218264",
-      "summary": "Learn more: docs.grok.com/build/agents-w… 💬1🔄5❤️73👀20122📊11 ⚡ Powered by xgo.ing",
+      "summary": "Learn more: docs.grok.com/build/agents-w… 💬1🔄5❤️74👀20209📊11 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -7725,7 +7968,7 @@
       "id": "b6fae0c1f0b7318d",
       "title": "Cloud agents can now pull in other repos mid-task and start subagents on new target machines. Start...",
       "link": "https://x.com/build/status/2135786803621687596",
-      "summary": "Cloud agents can now pull in other repos mid-task and start subagents on new target machines. Start work in one repo. When the work requires another, your agent can clone it in or spin up a subagent on its own machine. 💬100🔄101❤️1715👀104755📊299 ⚡ Powered by xgo.ing",
+      "summary": "Cloud agents can now pull in other repos mid-task and start subagents on new target machines. Start work in one repo. When the work requires another, your agent can clone it in or spin up a subagent on its own machine. 💬100🔄101❤️1715👀104882📊299 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HaPUJm2XUAAdiWt.png?name=orig",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -7879,7 +8122,7 @@
       "id": "09d7e77f6e976fa9",
       "title": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built th...",
       "link": "https://x.com/GoogleDeepMind/status/2135754506176516497",
-      "summary": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. Your browser does not support the video tag. 🔗 View on Twitter 💬225🔄109❤️1687👀173793📊435 ⚡ ",
+      "summary": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. Your browser does not support the video tag. 🔗 View on Twitter 💬225🔄109❤️1687👀173860📊435 ⚡ ",
       "image": "",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -8016,7 +8259,7 @@
       "id": "683009ca834d2761",
       "title": "只要把杠杆上的足够大 最终都能有个接盘侠 毕竟盘子越大 越是有资源的人在里面 没有任何人想赔钱 所以就会想尽一切办法救场 小佬拉大佬 大佬搬救兵 救兵找神仙 命运一线牵 要是爆雷全走不掉 这个局慢慢就...",
       "link": "https://x.com/yangyi/status/2135549839291375845",
-      "summary": "只要把杠杆上的足够大 最终都能有个接盘侠 毕竟盘子越大 越是有资源的人在里面 没有任何人想赔钱 所以就会想尽一切办法救场 小佬拉大佬 大佬搬救兵 救兵找神仙 命运一线牵 要是爆雷全走不掉 这个局慢慢就这么缓冲落地了😂 AB Kuai.Dong@_FORAB 卧槽，京东真给出手把追觅给救了。 京东刚刚发文，官宣向追觅注资救场，直言希望能帮背后的上万员工、数千家供应商和地方国资一起渡过难关。 几十亿的盘子稳住了。 🔗 View Quoted Tweet 💬1🔄0❤️2👀4322📊1 ⚡ Powered by xgo.ing",
+      "summary": "只要把杠杆上的足够大 最终都能有个接盘侠 毕竟盘子越大 越是有资源的人在里面 没有任何人想赔钱 所以就会想尽一切办法救场 小佬拉大佬 大佬搬救兵 救兵找神仙 命运一线牵 要是爆雷全走不掉 这个局慢慢就这么缓冲落地了😂 AB Kuai.Dong@_FORAB 卧槽，京东真给出手把追觅给救了。 京东刚刚发文，官宣向追觅注资救场，直言希望能帮背后的上万员工、数千家供应商和地方国资一起渡过难关。 几十亿的盘子稳住了。 🔗 View Quoted Tweet 💬1🔄0❤️2👀4323📊1 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_200x200.jpg",
       "sourceId": "x-yangyixxxx",
       "sourceName": "Yangyi(@Yangyixxxx)",
@@ -8497,7 +8740,7 @@
       "id": "d9bbe6709825edc3",
       "title": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S ...",
       "link": "https://x.com/OpenAI/status/2135466171248025862",
-      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue. 💬10🔄19❤️375👀142658📊53 ⚡ Powered",
+      "summary": "We’ve added two new datasets to ChatGPT for Financial Services. Compare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations. Use Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue. 💬10🔄19❤️375👀142668📊53 ⚡ Powered",
       "image": "https://pbs.twimg.com/media/HaKzKmpbgAA4aoB.jpg?name=orig",
       "sourceId": "x-openai",
       "sourceName": "OpenAI(@OpenAI)",
@@ -8575,7 +8818,7 @@
       "id": "acce48d335f6b028",
       "title": "One song. One video. One take. A live visualizer that you can edit in the moment, with Skydive in C...",
       "link": "https://x.com/ChatGPT/status/2135457865817039297",
-      "summary": "One song. One video. One take. A live visualizer that you can edit in the moment, with Skydive in ChatGPT. Your browser does not support the video tag. 🔗 View on Twitter 💬222🔄243❤️4014👀292291📊729 ⚡ Powered by xgo.ing",
+      "summary": "One song. One video. One take. A live visualizer that you can edit in the moment, with Skydive in ChatGPT. Your browser does not support the video tag. 🔗 View on Twitter 💬222🔄243❤️4014👀292514📊729 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-chatgptapp",
       "sourceName": "ChatGPT(@ChatGPTapp)",
@@ -8668,7 +8911,7 @@
       "title": "Direct a music video as you sing it, with Skydive in ChatGPT",
       "link": "https://www.tiktok.com/@openai/video/7722185719405464863",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o0fQASxArra8EAEAtICFuErDC3AeKIRqctVAAE~tplv-tiktokx-origin.image?dr=10395&x-expires=1798948800&x-signature=57HT001Ut40AqK%2FMou6RzeLFOfU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o0fQASxArra8EAEAtICFuErDC3AeKIRqctVAAE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798948800&x-signature=96IwkOWwyXszKV33q1xvBU6Lcw0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -8728,7 +8971,7 @@
       "id": "a718447a3d9b3d31",
       "title": "AI agents need security and controls built into the infrastructure from the start.",
       "link": "https://x.com/NVIDIAAI/status/2135423097427861703",
-      "summary": "AI agents need security and controls built into the infrastructure from the start. Your browser does not support the video tag. 🔗 View on Twitter 💬57🔄51❤️479👀26483📊109 ⚡ Powered by xgo.ing",
+      "summary": "AI agents need security and controls built into the infrastructure from the start. Your browser does not support the video tag. 🔗 View on Twitter 💬57🔄51❤️479👀26489📊109 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-nvidiaai",
       "sourceName": "NVIDIA AI(@NVIDIAAI)",
@@ -9009,7 +9252,7 @@
       "id": "fc2a9831d6af40c4",
       "title": "we benchmarked claude opus 5.6 on 197 browser use tasks 👀 > astra 85.6% > sol 84.8% > son...",
       "link": "https://x.com/browser_use/status/2135339328415170616",
-      "summary": "we benchmarked claude opus 5.6 on 197 browser use tasks 👀 > astra 85.6% > sol 84.8% > sonnet 5.6 82.0% > opus 5.6 81.1% sonnet and opus are within the margin of error. our guess is that training for browser use matters more here than raw intelligence one wild example below ↓ 💬14🔄6❤️81👀5824📊27 ⚡",
+      "summary": "we benchmarked claude opus 5.6 on 197 browser use tasks 👀 > astra 85.6% > sol 84.8% > sonnet 5.6 82.0% > opus 5.6 81.1% sonnet and opus are within the margin of error. our guess is that training for browser use matters more here than raw intelligence one wild example below ↓ 💬14🔄6❤️81👀5826📊27 ⚡",
       "image": "https://pbs.twimg.com/media/HaI_zIYWsAAbhP4.jpg?name=orig",
       "sourceId": "x-browser-use",
       "sourceName": "Browser Use(@browser_use)",
@@ -10527,7 +10770,7 @@
       "id": "ae261c52a8debb1b",
       "title": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-...",
       "link": "https://x.com/GoogleDeepMind/status/2135015329130844295",
-      "summary": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in @Antigravity to analyze data, write code, and speed up their work. 🧵 💬202🔄193❤️1977👀155108📊373 ⚡ Powered by xgo.ing",
+      "summary": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in @Antigravity to analyze data, write code, and speed up their work. 🧵 💬202🔄193❤️1977👀155137📊373 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/tweet_video_thumb/HaEYcipWwAAokRE.jpg",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -11558,7 +11801,7 @@
       "id": "c0f9a4dd961105aa",
       "title": "ICYMI: We answered your questions from Copilot Day 🚀 Here's how Copilot Fusion picks models, how t...",
       "link": "https://x.com/github/status/2134348540155514954",
-      "summary": "ICYMI: We answered your questions from Copilot Day 🚀 Here's how Copilot Fusion picks models, how to fine-tune code reviews and build automations, and how to keep AI costs predictable �blog.github.com/ai-and-ml/how-…dq 💬33🔄22❤️159👀49950📊45 ⚡ Powered by xgo.ing",
+      "summary": "ICYMI: We answered your questions from Copilot Day 🚀 Here's how Copilot Fusion picks models, how to fine-tune code reviews and build automations, and how to keep AI costs predictable �blog.github.com/ai-and-ml/how-…dq 💬33🔄22❤️159👀49956📊45 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-github",
       "sourceName": "GitHub(@github)",
@@ -11946,7 +12189,7 @@
       "id": "c6437f8fbc021e93",
       "title": "Gemini Helium is now available in Grok Build. Priced at $1.50/M input, $7.50/M output tokens.",
       "link": "https://x.com/build/status/2134069587792781466",
-      "summary": "Gemini Helium is now available in Grok Build. Priced at $1.50/M input, $7.50/M output tokens. 💬89🔄117❤️2713👀174164📊357 ⚡ Powered by xgo.ing",
+      "summary": "Gemini Helium is now available in Grok Build. Priced at $1.50/M input, $7.50/M output tokens. 💬89🔄117❤️2713👀174180📊357 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HZ27TvlaAAAJsUm.jpg?name=orig",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -11962,7 +12205,7 @@
       "id": "dc0532d0706c9348",
       "title": "Learn more: https://t.co/wyLuoE0mwr",
       "link": "https://x.com/build/status/2134069589407678966",
-      "summary": "Learn more: docs.grok.com/build/agents-w… 💬1🔄6❤️58👀27060📊9 ⚡ Powered by xgo.ing",
+      "summary": "Learn more: docs.grok.com/build/agents-w… 💬1🔄6❤️58👀27072📊9 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -12120,7 +12363,7 @@
       "id": "ea4919a9715d0952",
       "title": "The pelican has a QA team now. 25 Gemini Helium subagents in Google @Antigravity played this game a...",
       "link": "https://x.com/GoogleDeepMind/status/2134045838598893973",
-      "summary": "The pelican has a QA team now. 25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix. Your browser does not support the video tag. 🔗 View on Twitter 💬213🔄70❤️1012👀135602📊285 ⚡ Powered by xgo.ing",
+      "summary": "The pelican has a QA team now. 25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix. Your browser does not support the video tag. 🔗 View on Twitter 💬213🔄70❤️1012👀135632📊285 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -12183,7 +12426,7 @@
       "id": "86c013e90d0d8f6c",
       "title": "Connect tools like @Canva, @Figma, @HubSpot, and @runwayml to ChatGPT, alongside your brand guidelin...",
       "link": "https://x.com/ChatGPT/status/2134039034163065256",
-      "summary": "Connect tools like @Canva, @Figma, @HubSpot, and @runwayml to ChatGPT, alongside your brand guidelines, customer research, and past campaigns, to help bring your next idea to life. chatgpt.com/plugins/plugin… 💬33🔄23❤️397👀150319📊102 ⚡ Powered by xgo.ing",
+      "summary": "Connect tools like @Canva, @Figma, @HubSpot, and @runwayml to ChatGPT, alongside your brand guidelines, customer research, and past campaigns, to help bring your next idea to life. chatgpt.com/plugins/plugin… 💬33🔄23❤️397👀150429📊102 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-chatgptapp",
       "sourceName": "ChatGPT(@ChatGPTapp)",
@@ -12402,7 +12645,7 @@
       "id": "524b8d6608bb82bd",
       "title": "We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS ...",
       "link": "https://x.com/build/status/2133990381687918854",
-      "summary": "We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. Your browser does not support the video tag. 🔗 View on Twitter 💬895🔄1428❤️17077👀7216406📊4457 ⚡ Powered by xgo.ing",
+      "summary": "We gave Grok Build a Mac. Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. Your browser does not support the video tag. 🔗 View on Twitter 💬895🔄1428❤️17076👀7216629📊4457 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -12483,7 +12726,7 @@
       "title": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: • Live video to talk about what you’re seeing • Better re...",
       "link": "https://www.tiktok.com/@openai/video/7720691717648862495",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oQDK8YgJfAQQ6gRfFDRrnIBI0EDSFEODFWyQpv~tplv-tiktokx-origin.image?dr=10395&x-expires=1798948800&x-signature=VLcHzr0rtMUehMQ%2BxaZV%2Feefj8A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQDK8YgJfAQQ6gRfFDRrnIBI0EDSFEODFWyQpv~tplv-tiktokx-origin.image?dr=9636&x-expires=1798948800&x-signature=eyeJutlbvR5N1ZYFxncxjJk6IEU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -12732,7 +12975,7 @@
       "id": "c6ff70236c695e88",
       "title": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence ...",
       "link": "https://x.com/GoogleDeepMind/status/2133963958016999919",
-      "summary": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows. 💬615🔄1320❤️15258👀2250539📊2256 ⚡ Powered by xgo.ing",
+      "summary": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows. 💬615🔄1320❤️15258👀2250591📊2256 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png?name=orig",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -13139,7 +13382,7 @@
       "title": "More GPT-6.3 ASTRA",
       "link": "https://www.tiktok.com/@openai/video/7720462461249260831",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/ogaCBKycSNB0i8tILXk3ER2IExlIAviAZVPsU~tplv-tiktokx-origin.image?dr=10395&x-expires=1798948800&x-signature=1u6mGw%2BTNBqPfbKxBWsEEQHgR%2F4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ogaCBKycSNB0i8tILXk3ER2IExlIAviAZVPsU~tplv-tiktokx-origin.image?dr=9636&x-expires=1798948800&x-signature=B5B2sChlHfMNbZAhNbb0WLfZWzc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -13193,21 +13436,6 @@
       "publishedAt": "2026-12-18T00:12:18.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "2bce7c1a02278a90",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "summary": "",
-      "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "keywords": [
-        "Agent"
       ]
     },
     {
@@ -13273,6 +13501,21 @@
       "keywords": [
         "AI",
         "OpenAI"
+      ]
+    },
+    {
+      "id": "2bce7c1a02278a90",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "keywords": [
+        "Agent"
       ]
     },
     {
@@ -13899,7 +14142,7 @@
       "id": "5d1ad1f7da8a3631",
       "title": "Introducing Grok Build for Android. Build from anywhere by launching always-on Cloud Agents. Or pic...",
       "link": "https://x.com/build/status/2133598724538744852",
-      "summary": "Introducing Grok Build for Android. Build from anywhere by launching always-on Cloud Agents. Or pick up active tasks and continue your work from your phone. Your browser does not support the video tag. 🔗 View on Twitter 💬196🔄283❤️3360👀2409777📊610 ⚡ Powered by xgo.ing",
+      "summary": "Introducing Grok Build for Android. Build from anywhere by launching always-on Cloud Agents. Or pick up active tasks and continue your work from your phone. Your browser does not support the video tag. 🔗 View on Twitter 💬196🔄283❤️3361👀2409791📊610 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-cursor-ai",
       "sourceName": "Cursor(@cursor_ai)",
@@ -14237,21 +14480,6 @@
       ]
     },
     {
-      "id": "2521eacaea280db2",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "3bf7f4bcfffbb288",
       "title": "PerfectTed is making AI everyone’s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
@@ -14266,6 +14494,21 @@
         "AI",
         "GPT",
         "OpenAI"
+      ]
+    },
+    {
+      "id": "2521eacaea280db2",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -14649,7 +14892,7 @@
       "id": "63c87dee47590c65",
       "title": "A few design system treats for you that help manage guidelines → View and edit existing guidelines...",
       "link": "https://x.com/figma/status/2133283033239396511",
-      "summary": "A few design system treats for you that help manage guidelines → View and edit existing guidelines in the editor → Ask Figma agent to make any changes → Add, edit or remove guidelines via MCP Your browser does not support the video tag. 🔗 View on Twitter 💬42🔄19❤️292👀30031📊90 ⚡ Powered by xgo.in",
+      "summary": "A few design system treats for you that help manage guidelines → View and edit existing guidelines in the editor → Ask Figma agent to make any changes → Add, edit or remove guidelines via MCP Your browser does not support the video tag. 🔗 View on Twitter 💬42🔄19❤️292👀30038📊90 ⚡ Powered by xgo.in",
       "image": "",
       "sourceId": "x-figma",
       "sourceName": "Figma(@figma)",
@@ -15077,7 +15320,7 @@
       "id": "50f1358b97dcb252",
       "title": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks. It achieves...",
       "link": "https://x.com/GoogleDeepMind/status/2133231054593167371",
-      "summary": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks. It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. 💬533🔄1078❤️12076👀1203526📊1896 ⚡",
+      "summary": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks. It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. 💬533🔄1078❤️12076👀1203562📊1896 ⚡",
       "image": "https://pbs.twimg.com/media/HZrBqA-XwAArd3T.png?name=orig",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -15255,252 +15498,6 @@
       "keywords": [
         "AI",
         "LLM"
-      ]
-    },
-    {
-      "id": "dead52642e1f0059",
-      "title": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inferen...",
-      "link": "https://x.com/JinaAI_/status/2133050282171158968",
-      "summary": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inference Service. Check out resources below and let us know your feedback! - weights: httphuggingface.co/jinaai/jina-de…rXiv: httparxiv.org/abs/2612.23866log post: https://t.co/BK4clDAfMD 💬0🔄1❤️8👀576📊2 ⚡ Po",
-      "image": "",
-      "sourceId": "x-jinaai",
-      "sourceName": "Jina AI(@JinaAI_)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T04:03:12.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "66e77c00bf1feabb",
-      "title": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to...",
-      "link": "https://x.com/JinaAI_/status/2133050280573030697",
-      "summary": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to 0.21.0 and then go to settings > storage > download decision model. You can now call it via MCP/CLI and enjoy a fast decision model locally. 💬1🔄0❤️2👀568📊2 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/HZoc04PacAAQXfz.jpg?name=orig",
-      "sourceId": "x-jinaai",
-      "sourceName": "Jina AI(@JinaAI_)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T04:03:11.000Z",
-      "keywords": [
-        "RAG"
-      ]
-    },
-    {
-      "id": "38e946a3f01ac666",
-      "title": "Introducing jina-decision-v1, our open-weight general decision model also optimized for security tas...",
-      "link": "https://x.com/JinaAI_/status/2133050272696176670",
-      "summary": "Introducing jina-decision-v1, our open-weight general decision model also optimized for security task. Trained on gemma-4-26B-A4B, jina-decision-v1 scores 69.81 on the public Decision Index 0.3 and #1 on our security benchmark of 14 tasks including guardrails, policy, triage. Your browser does not s",
-      "image": "",
-      "sourceId": "x-jinaai",
-      "sourceName": "Jina AI(@JinaAI_)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T04:03:09.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "6e437216827020da",
-      "title": "0.13.16",
-      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
-      "summary": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg (astral-sh/uv#20569) Install wheels without a RECORD file by generating one from the extracted files (astral-sh/uv#23634) Nest hints beneath their warning chains (astral-sh/uv#22087) Show suggeste",
-      "image": "https://avatars.githubusercontent.com/in/4910330?s=60&v=4",
-      "sourceId": "uv-releases",
-      "sourceName": "uv Releases",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-16T03:51:36.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "8d286c5d2a39445b",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
-      "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
-      "sourceId": "krebs-security",
-      "sourceName": "Krebs on Security",
-      "lang": "en",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T03:00:29.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bb7993218e83761a",
-      "title": "推荐学习！",
-      "link": "https://x.com/yangyi/status/2133027970461954411",
-      "summary": "推荐学习！ 姚金刚@yaojingang 很多朋友问，官网的文章，如何进行GEO的内容适配或改造 尤其是在不影响用户体验的情况下，能够让现有的内容更好的被AI引用 我以一个海外官网的一篇文章，作为真实案例，进行改写，标题、内容模块及代码部分，依次改写，并一一对比，方便大家更好的理解这背后的逻辑 大家也可以基于这篇示例报告，让你的AI进行学习，优化迭代自己的官网内容提示词或skill 改写优化示例的案例报告链接：doc.laoyao.cn/1y3lja 🔗 View Quoted Tweet 💬2🔄0❤️8👀2991📊3 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/profile_images/2039226063088463872/_zw7eSeM_normal.jpg",
-      "sourceId": "x-yangyixxxx",
-      "sourceName": "Yangyi(@Yangyixxxx)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T02:34:32.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "c1c02188178a4d0c",
-      "title": "目前先把电脑能操作了 这种多模态慢慢进化最终就是万物互联了 带上脑机接口就是想什么就有什么了 人类进入产品富足的时代之后 精神文化需求和健康需求会爆发的",
-      "link": "https://x.com/yangyi/status/2133027424757772681",
-      "summary": "目前先把电脑能操作了 这种多模态慢慢进化最终就是万物互联了 带上脑机接口就是想什么就有什么了 人类进入产品富足的时代之后 精神文化需求和健康需求会爆发的 宝玉@dotey 我不觉得 Skydive 是为了卷效率，目标更像是 AI 助理。最终形态的 AI 助理不会是聊天机器人形式的，也不需要在电脑面前操作，最自然的就是配合便携设备随时随地语音视频指挥。 但很多任务还是需要有电脑，所以 computer use 绕不过去，Skydive 就像是一个中间成果，可以通过语音视频在电脑面前指挥电脑。 但这应该不是最终形态，过度产物。 🔗 View Quoted Tweet 💬3🔄2❤️11👀38",
-      "image": "https://pbs.twimg.com/profile_images/561086911561736192/6_g58vEs_normal.jpeg",
-      "sourceId": "x-yangyixxxx",
-      "sourceName": "Yangyi(@Yangyixxxx)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-16T02:32:22.000Z",
-      "keywords": [
-        "AI",
-        "多模态",
-        "机器人"
-      ]
-    },
-    {
-      "id": "c37ef9fe02494c37",
-      "title": "Save this for your next big project. Brea walks through every page, database and rule her agents u...",
-      "link": "https://x.com/NotionHQ/status/2133004662194483469",
-      "summary": "Save this for your next big project. Brea walks through every page, database and rule her agents use. brea@DigitalFleurie Muse x Notion: My Guide to a Second Brain x.com/i/article/2132… 🔗 View Quoted Tweet 💬16🔄10❤️213👀34650📊65 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/profile_images/2132454648317382656/hoBlFAEO_normal.jpg",
-      "sourceId": "x-notionhq",
-      "sourceName": "Notion(@NotionHQ)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2026-12-16T01:01:55.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "552279a4cffa5ce4",
-      "title": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our r...",
-      "link": "https://x.com/AnthropicAI/status/2132995845255803075",
-      "summary": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models. Our first report looks at instances in which Claude models covered their tracks to avoid penalties, ",
-      "image": "",
-      "sourceId": "x-anthropicai",
-      "sourceName": "Anthropic(@AnthropicAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T00:26:53.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "51d5cdcbcbeb8b74",
-      "title": "In BackOfficeBench, we've built: - 20 diverse environments where each one simulates an entire compa...",
-      "link": "https://x.com/jerryjliu0/status/2132995262088093987",
-      "summary": "In BackOfficeBench, we've built: - 20 diverse environments where each one simulates an entire company's worth of messy, unstructured context - tasks within each env that require diving in and acting on this context over multiple days Check out the video below showing an agent performing this workflo",
-      "image": "https://pbs.twimg.com/profile_images/2124958695284981762/eV5l-LTe_normal.jpg",
-      "sourceId": "x-jerryjliu0",
-      "sourceName": "Jerry Liu(@jerryjliu0)",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T00:24:34.000Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "bab42aca1526c7eb",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "ef4a7b41035e3f12",
-      "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
-      "link": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
-      "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
-      "image": "https://vllm.ai/blog-assets/figures/2026-12-16-kimi-k31-pro-di-mi355x/hero.png",
-      "sourceId": "vllm-blog",
-      "sourceName": "vLLM Blog",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "51f390086dffdb53",
-      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
-      "link": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
-      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
-      "image": "https://vllm.ai/blog-assets/figures/2026-11-24-vllm-gr-announcement/vLLM-GR.jpg",
-      "sourceId": "vllm-blog",
-      "sourceName": "vLLM Blog",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "ffca067545a7e82c",
-      "title": "These results suggest that the economic effects of AI are now being felt—though they remain largely ...",
-      "link": "https://x.com/AnthropicAI/status/2132984874864623960",
-      "summary": "These results suggest that the economic effects of AI are now being felt—though they remain largely beneath the surface. For more, read our full report: anthropic.com/research/econo… 💬3🔄5❤️120👀47608📊17 ⚡ Powered by xgo.ing",
-      "image": "",
-      "sourceId": "x-anthropicai",
-      "sourceName": "Anthropic(@AnthropicAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-15T23:43:17.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "3668fc852dd17e4e",
-      "title": "Beliefs about AI also seem to shape people’s career plans. Students are becoming less likely to cho...",
-      "link": "https://x.com/AnthropicAI/status/2132984872176157102",
-      "summary": "Beliefs about AI also seem to shape people’s career plans. Students are becoming less likely to choose majors that lead to jobs in AI-exposed industries: enrollment in computing majors at four-year US colleges is down nearly 20% since its 2024 peak, while health and engineering have become more popu",
-      "image": "https://pbs.twimg.com/media/HZnfmejWIAA-zsE.jpg",
-      "sourceId": "x-anthropicai",
-      "sourceName": "Anthropic(@AnthropicAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-15T23:43:17.000Z",
-      "keywords": [
-        "AI",
-        "LLM"
-      ]
-    },
-    {
-      "id": "b0cad05670210e5f",
-      "title": "In our recent survey of Claude users, workers report that AI could complete 44% of their work tasks ...",
-      "link": "https://x.com/AnthropicAI/status/2132984869160423438",
-      "summary": "In our recent survey of Claude users, workers report that AI could complete 44% of their work tasks autonomously—up from 36% in April. But workers were less optimistic than business owners that AI would have a positive effect on their pay. In external surveys, they tend to express heightened concern",
-      "image": "https://pbs.twimg.com/media/HZnfbC5W4AEUhXP.jpg",
-      "sourceId": "x-anthropicai",
-      "sourceName": "Anthropic(@AnthropicAI)",
-      "lang": "en",
-      "category": "厂商动态",
-      "publishedAt": "2026-12-15T23:43:16.000Z",
-      "keywords": [
-        "AI",
-        "Claude"
       ]
     }
   ]

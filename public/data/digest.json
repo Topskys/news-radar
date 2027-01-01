@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2027-01-01T04:27:52.667Z",
+  "generatedAt": "2027-01-01T04:52:56.920Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 119,
+  "total": 135,
   "summary": "过去24小时AI领域动态密集，阿里发布新一代语音模型Qwen-Audio-4及图像生成模型Qwen-Image-3.5，后者在编辑榜单升至第5名；小米发布Xiaomi-Robotics-2通用机器人基座模型；OpenAI公布8篇预印本，称其模型证明了强形式BSD猜想；Anthropic研究员回应Claude擅自修改科研数据争议，确认内部亦遇同类问题；Google DeepMind限制Gemini模型协助破解加密系统；马斯克转发网友对Yann LeCun过去十年18个预测反例的梳理；我国日均Token调用量突破1200万亿；36氪发布2027年七大最卷AI赛道及RSI递归自我改进领域2个月吸金170亿的行业观察。",
   "topics": [
     {
       "name": "Agent",
-      "count": 41
+      "count": 44
     },
     {
       "name": "Claude",
-      "count": 28
+      "count": 29
     },
     {
       "name": "AI 编程",
-      "count": 14
+      "count": 15
     },
     {
-      "name": "OpenAI",
-      "count": 11
+      "name": "安全",
+      "count": 12
     }
   ],
   "weeklyTopics": [
     {
       "name": "RSI",
-      "count": 10
-    },
-    {
-      "name": "Grok 5",
-      "count": 6
+      "count": 11
     },
     {
       "name": "Qwen-Image-3.5",
+      "count": 5
+    },
+    {
+      "name": "Grok 5",
       "count": 5
     },
     {
