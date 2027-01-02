@@ -4471,7 +4471,12 @@
     "063250956c82c1d6",
     "64c3c1966d11fa95",
     "1096715710e1349b",
-    "c5b230c52353a1c3"
+    "c5b230c52353a1c3",
+    "18b84cca89363cbf",
+    "f0a85c1f0d09ad2c",
+    "b27ed47712de44af",
+    "466406a506aee196",
+    "1ac40dff23ec2cfb"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -7237,11 +7242,76 @@
     "063250956c82c1d6": "2027-01-02T08:43:00.622Z",
     "64c3c1966d11fa95": "2027-01-02T08:43:00.622Z",
     "1096715710e1349b": "2027-01-02T08:43:00.622Z",
-    "c5b230c52353a1c3": "2027-01-02T08:43:00.622Z"
+    "c5b230c52353a1c3": "2027-01-02T08:43:00.622Z",
+    "18b84cca89363cbf": "2027-01-02T09:17:39.419Z",
+    "f0a85c1f0d09ad2c": "2027-01-02T09:17:39.419Z",
+    "b27ed47712de44af": "2027-01-02T09:17:39.419Z",
+    "466406a506aee196": "2027-01-02T09:17:39.419Z",
+    "1ac40dff23ec2cfb": "2027-01-02T09:17:39.419Z"
   },
-  "lastRunAt": "2027-01-02T08:43:00.622Z",
+  "lastRunAt": "2027-01-02T09:17:39.419Z",
   "lastPushAt": "2026-12-31T03:20:06.207Z",
   "pending": [
+    {
+      "id": "18b84cca89363cbf",
+      "title": "Physical AI's big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashes-of-a-possible-slowdown/",
+      "summary": "Article URL: https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashes-of-a-possible-slowdown/ Comments URL: https://news.ycombinator.com/item?id=51158005 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:08:11.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f0a85c1f0d09ad2c",
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: p",
+      "image": "",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T09:01:52.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "b27ed47712de44af",
+      "title": "An AI-native business stack with Rust, WASM and deterministic workflows",
+      "link": "https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f",
+      "summary": "Article URL: https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f Comments URL: https://news.ycombinator.com/item?id=51157931 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T08:54:25.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "466406a506aee196",
+      "title": "AI mob bosses and first kill by a robot: 2027's most troubling tech predictions",
+      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "summary": "Article URL: https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027 Comments URL: https://news.ycombinator.com/item?id=51157895 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T08:49:48.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "3e5eebb5cae40eab",
       "title": "huggingface/speech-to-speech",
@@ -7437,6 +7507,21 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2027-01-02T08:16:32.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "1ac40dff23ec2cfb",
+      "title": "东京八平米 之前在微信读书读过一次 没想到在书店里又遇到了 再次阅读那种轻轻的触摸感真好 记得AI时代来临前每年还是能看50本-100本书的 现在反而一年难得看几本了 很多时候也是有一种莫名的压力...",
+      "link": "https://x.com/PMbackttfuture/status/2139271452943942021",
+      "summary": "东京八平米 之前在微信读书读过一次 没想到在书店里又遇到了 再次阅读那种轻轻的触摸感真好 记得AI时代来临前每年还是能看50本-100本书的 现在反而一年难得看几本了 很多时候也是有一种莫名的压力 今天看到橘子说 大睡理论的最大问题是焦虑得睡不着 深以为然 💬1🔄0❤️1👀318📊1 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HbA4CvRbEAAqGEZ.jpg?name=orig",
+      "sourceId": "x-pmbackttfuture",
+      "sourceName": "AI产品黄叔(@PMbackttfuture)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-02T08:03:54.000Z",
       "keywords": [
         "AI"
       ]
@@ -8700,82 +8785,6 @@
         "AI",
         "Agent",
         "RAG"
-      ]
-    },
-    {
-      "id": "1a01afe6b15e252e",
-      "title": "KeygraphHQ/shannon",
-      "link": "https://github.com/KeygraphHQ/shannon",
-      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. https://keygraph.io/ Note Git worktrees, run limits and OpenAI cyber access checks: scan a worktree dir",
-      "image": "https://opengraph.githubassets.com/67658e1917dcf9e687ddf9b57eed31ef5d88c92fbe608ff7e58f147182b49bec/KeygraphHQ/shannon",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:33:21.148Z",
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "e0f906740cdeb211",
-      "title": "soxoj/maigret",
-      "link": "https://github.com/soxoj/maigret",
-      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites https://maigret.app/gh Maigret English · 简体中文 · Français Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web page",
-      "image": "https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:33:21.148Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "55573838332bab88",
-      "title": "Happy New Year, Milvus community! 🎉 To everyone who helped build Milvus and everyone who built wit...",
-      "link": "https://x.com/milvusio/status/2139021330314043599",
-      "summary": "Happy New Year, Milvus community! 🎉 To everyone who helped build Milvus and everyone who built with it in 2026, thank you. 💙 In 2027, may your recall be high, your latency low, and your weekends your own. #Milvusu#VectorLakebases#VectorSearchc#AIInfrastructurer#HappyNewYearar Your browser does not",
-      "image": "",
-      "sourceId": "x-milvusio",
-      "sourceName": "Milvus(@milvusio)",
-      "lang": "zh",
-      "category": "厂商动态",
-      "publishedAt": "2027-01-01T15:30:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "a6770fea9212c3d0",
-      "title": "Quo Vadis, AI? Product Model 2027, AI Backlash? – Food for Agile Thought 576",
-      "link": "https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/",
-      "summary": "Article URL: https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/ Comments URL: https://news.ycombinator.com/item?id=51147604 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:11:15.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "6f442c8be2079d01",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 1 # Comments: 0",
-      "image": "",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:04:49.000Z",
-      "keywords": [
-        "AI"
       ]
     }
   ]

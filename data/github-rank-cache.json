@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:43:00.622Z",
+  "updatedAt": "2027-01-02T09:17:39.419Z",
   "repos": {
     "alexsjones/llmfit": {
       "metadata": {
@@ -62,8 +62,8 @@
       "metadata": {
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 228219,
-        "forks": 11917,
+        "stars": 228722,
+        "forks": 11944,
         "topics": [
           "ai",
           "ai-agents",
@@ -79,7 +79,7 @@
           "scraping"
         ],
         "htmlUrl": "https://github.com/firecrawl/firecrawl",
-        "fetchedAt": "2027-01-01T21:07:48.964Z"
+        "fetchedAt": "2027-01-02T09:17:39.419Z"
       }
     },
     "google/osv-scanner": {
@@ -227,11 +227,11 @@
       "metadata": {
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 364612,
-        "forks": 30832,
+        "stars": 365368,
+        "forks": 30882,
         "topics": [],
         "htmlUrl": "https://github.com/mattpocock/skills",
-        "fetchedAt": "2027-01-01T21:07:48.964Z"
+        "fetchedAt": "2027-01-02T09:17:39.419Z"
       }
     },
     "nvidia/skillevaluator": {
@@ -287,8 +287,8 @@
       "metadata": {
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
-        "stars": 9303,
-        "forks": 632,
+        "stars": 10166,
+        "forks": 675,
         "topics": [
           "ad10x",
           "ada",
@@ -304,7 +304,7 @@
           "tpc"
         ],
         "htmlUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-        "fetchedAt": "2027-01-01T21:07:48.964Z"
+        "fetchedAt": "2027-01-02T09:17:39.419Z"
       },
       "summary": {
         "text": "面向 NVIDIA GPU 的 UEFI 前置驱动解锁工具，支持 Windows、Linux 与 Hackintosh 等 EFI 可启动系统。基于 Rust，已在多款 RTX 20/30/40 与 GTX 16 系列显卡上验证。",

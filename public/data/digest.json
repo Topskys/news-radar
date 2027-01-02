@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-02T08:43:00.622Z",
+  "generatedAt": "2027-01-02T09:17:39.419Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 101,
-  "summary": "过去24小时，阿里Qwen团队发布图像生成与编辑模型Qwen-Image-3.5，支持文生图、图生图及多轮编辑，单次请求支持最多10张参考图，并在Artificial Analysis图像编辑榜单升至第5；马斯克转发网友对Yann LeCun过去十年AI预测争议的梳理，指出其18个公开判断反例；OpenAI首款AI硬件产品或为智能笔，富士康代工；马斯克xAI为Grok推图像编辑功能引争议，官方修复防护疏漏；DeepSeek元旦发布mHC架构论文，解决大模型训练超连接稳定性问题；通义千问开源图像生成模型Qwen-Image-2512；OpenAI员工人均股票薪酬150万美元，创科技初创企业纪录；腾讯云携手多家金融机构，将AI大模型落地超百个金融业务场景；夸克AI眼镜OTA升级",
+  "total": 90,
+  "summary": "今日 AI 领域动态聚焦于工程化落地与多模态能力升级。阿里发布支持多轮编辑的 Qwen-Image-3.5 图像模型，字节跳动 Seedance 2.6 及快手可灵 4.5 预览版将视频生成时长提升至 45 秒，行业竞争指标正从代码生成率转向软件交付成本。同时，递归自我改进（RSI）成为资本与技术热点，无涯智远、基元律动等企业密集完成融资，Anthropic 数据显示 AI 主导的研发工作流占比已逼近 50%，OpenAI 发布的 GPT Ada 在软件工程与科学发现中展现颠覆性能力，标志着 AI 正从单点工具加速向系统化基础设施转型。",
   "topics": [
     {
       "name": "Agent",
-      "count": 24
+      "count": 20
     },
     {
       "name": "开源",
-      "count": 17
+      "count": 13
     },
     {
       "name": "AI 编程",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Claude",
-      "count": 11
+      "count": 9
     }
   ],
   "weeklyTopics": [
@@ -30,39 +30,39 @@
       "count": 4
     },
     {
-      "name": "AI硬件",
+      "name": "Seedance 2.6",
       "count": 1
     },
     {
-      "name": "Grok图像编辑",
+      "name": "递归自我改进",
       "count": 1
     },
     {
-      "name": "mHC架构",
+      "name": "GPT Ada",
       "count": 1
     },
     {
-      "name": "通义千问",
+      "name": "AI 工程化落地",
       "count": 1
     },
     {
-      "name": "OpenAI薪酬",
+      "name": "具身智能",
       "count": 1
     },
     {
-      "name": "腾讯云AI",
+      "name": "AI 编程智能体",
       "count": 1
     },
     {
-      "name": "夸克AI眼镜",
+      "name": "OpenClaw",
       "count": 1
     },
     {
-      "name": "xAI数据中心",
+      "name": "HappyWan",
       "count": 1
     },
     {
-      "name": "Chatterbox Turbo",
+      "name": "AI 4S",
       "count": 1
     }
   ]
