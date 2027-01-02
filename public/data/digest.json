@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2027-01-01T21:07:48.964Z",
+  "generatedAt": "2027-01-02T08:43:00.622Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 115,
-  "summary": "今日AI领域焦点集中在模型发布与行业预测。xAI发布Grok 5 beta，主打工程与编程，被曝使用Claude数据训练引发争议；Anthropic将安全列为新年首要任务，OpenAI宣称证明强形式BSD猜想；我国日均Token调用量突破1200万亿；多位大佬预测2027年AI加速十倍，超级智能或超越人类，网络安全风险激增；2026年近190家新独角兽诞生，Nvidia投资OpenAI等巨头。",
+  "total": 101,
+  "summary": "过去24小时，阿里Qwen团队发布图像生成与编辑模型Qwen-Image-3.5，支持文生图、图生图及多轮编辑，单次请求支持最多10张参考图，并在Artificial Analysis图像编辑榜单升至第5；马斯克转发网友对Yann LeCun过去十年AI预测争议的梳理，指出其18个公开判断反例；OpenAI首款AI硬件产品或为智能笔，富士康代工；马斯克xAI为Grok推图像编辑功能引争议，官方修复防护疏漏；DeepSeek元旦发布mHC架构论文，解决大模型训练超连接稳定性问题；通义千问开源图像生成模型Qwen-Image-2512；OpenAI员工人均股票薪酬150万美元，创科技初创企业纪录；腾讯云携手多家金融机构，将AI大模型落地超百个金融业务场景；夸克AI眼镜OTA升级",
   "topics": [
     {
       "name": "Agent",
-      "count": 35
-    },
-    {
-      "name": "Claude",
-      "count": 16
+      "count": 24
     },
     {
       "name": "开源",
-      "count": 16
+      "count": 17
     },
     {
-      "name": "大模型",
-      "count": 9
+      "name": "AI 编程",
+      "count": 12
+    },
+    {
+      "name": "Claude",
+      "count": 11
     }
   ],
   "weeklyTopics": [
     {
-      "name": "Claude",
-      "count": 54
+      "name": "Qwen-Image-3.5",
+      "count": 4
     },
     {
-      "name": "Anthropic",
-      "count": 28
-    },
-    {
-      "name": "OpenAI",
-      "count": 26
-    },
-    {
-      "name": "Token",
-      "count": 16
-    },
-    {
-      "name": "Grok 5",
-      "count": 5
-    },
-    {
-      "name": "xAI",
-      "count": 2
-    },
-    {
-      "name": "网络安全",
-      "count": 2
-    },
-    {
-      "name": "AI视频",
-      "count": 2
-    },
-    {
-      "name": "超级智能",
+      "name": "AI硬件",
       "count": 1
     },
     {
-      "name": "具身智能",
+      "name": "Grok图像编辑",
+      "count": 1
+    },
+    {
+      "name": "mHC架构",
+      "count": 1
+    },
+    {
+      "name": "通义千问",
+      "count": 1
+    },
+    {
+      "name": "OpenAI薪酬",
+      "count": 1
+    },
+    {
+      "name": "腾讯云AI",
+      "count": 1
+    },
+    {
+      "name": "夸克AI眼镜",
+      "count": 1
+    },
+    {
+      "name": "xAI数据中心",
+      "count": 1
+    },
+    {
+      "name": "Chatterbox Turbo",
       "count": 1
     }
   ]

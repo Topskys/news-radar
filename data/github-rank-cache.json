@@ -1,67 +1,54 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:07:48.964Z",
+  "updatedAt": "2027-01-02T08:43:00.622Z",
   "repos": {
-    "0x0funky/agent-sprite-forge": {
+    "alexsjones/llmfit": {
+      "metadata": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": 42603,
+        "forks": 2816,
+        "topics": ["gguf", "llm", "localai", "mlx", "skill", "unsloth"],
+        "htmlUrl": "https://github.com/AlexsJones/llmfit",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
       "summary": {
-        "text": "Agent Sprite Forge 是一个面向 Claude Code、Codex、Grok 等 AI 代理的 2D 游戏资产生成工具，支持生成像素角色、精灵图、动画、地图及可在浏览器运行的完整游戏，并可导出至 Godot、Unity 与 Tiled。",
+        "text": "llmfit 是一款 Rust 编写的命令行工具，可检测 CPU、内存、GPU 及加速器配置，帮助用户从数百种模型与提供商中找出适合本地硬件运行的大语言模型。",
         "provider": "openrouter",
         "model": "nvidia/nemotron-3.5-super-vl:free",
-        "fingerprint": "b2ee67a2313c8c3b",
-        "updatedAt": "2027-01-01T21:07:48.964Z"
-      },
-      "metadata": {
-        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
-        "language": "Python",
-        "stars": 16641,
-        "forks": 1347,
-        "topics": [
-          "2d-game",
-          "agent-skills",
-          "antigravity",
-          "claude-code",
-          "claude-skills",
-          "codex",
-          "game-assets",
-          "game-development",
-          "gamedev",
-          "gemini",
-          "godot",
-          "grok"
-        ],
-        "htmlUrl": "https://github.com/0x0funky/agent-sprite-forge",
-        "fetchedAt": "2027-01-01T21:07:48.964Z"
+        "fingerprint": "01fffa5d3e1ca431",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
       }
     },
-    "bytedance/deer-flow": {
+    "davidhdev/react-bits": {
       "metadata": {
-        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "language": "Python",
-        "stars": 88533,
-        "forks": 12688,
+        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "language": "JavaScript",
+        "stars": 56995,
+        "forks": 2971,
         "topics": [
-          "agent",
-          "agentic",
-          "agentic-framework",
-          "agentic-workflow",
-          "ai",
-          "ai-agents",
-          "deep-research",
-          "harness",
-          "langchain",
-          "langgraph",
-          "langmanus",
-          "llm"
+          "3d",
+          "animations",
+          "component-library",
+          "components",
+          "components-library",
+          "components-react",
+          "css-animations",
+          "javascript",
+          "react",
+          "react-components",
+          "reactjs",
+          "tailwind"
         ],
-        "htmlUrl": "https://github.com/bytedance/deer-flow",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
+        "htmlUrl": "https://github.com/DavidHDev/react-bits",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
       },
       "summary": {
-        "text": "Deer-Flow 是字节跳动开源的长时程 SuperAgent 框架，利用沙箱、记忆、工具、子代理和消息网关处理研究、编码与创作任务，任务耗时可从分钟到小时不等。",
+        "text": "react-bits 是一个面向 React 与 Next.js 的开源动画组件库，提供 220 多个可交互、可定制的组件，旨在帮助开发者和 AI 代理构建出色的 Web 产品与体验。",
         "provider": "openrouter",
         "model": "nvidia/nemotron-3.5-super-vl:free",
-        "fingerprint": "0ea30f1e17f6495b",
-        "updatedAt": "2027-01-01T15:33:07.005Z"
+        "fingerprint": "fb94ebc99c8ef689",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
       }
     },
     "firecrawl/firecrawl": {
@@ -95,12 +82,38 @@
         "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
+    "google/osv-scanner": {
+      "metadata": {
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "stars": 12760,
+        "forks": 986,
+        "topics": [
+          "osv",
+          "osv-scanner",
+          "osv-schema",
+          "scanner",
+          "security-audit",
+          "security-tools",
+          "vulnerability-scanner"
+        ],
+        "htmlUrl": "https://github.com/google/osv-scanner",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "OSV-Scanner 是 Google 开发的 Go 语言漏洞扫描工具，基于 osv.dev 提供的漏洞数据，用于检测项目依赖中存在的安全问题，并作为 OSV 数据的官方前端界面。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "8b9dfb875510bba6",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
+      }
+    },
     "hatchet-dev/hatchet": {
       "metadata": {
         "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "language": "Go",
-        "stars": 8978,
-        "forks": 613,
+        "stars": 9242,
+        "forks": 627,
         "topics": [
           "concurrency",
           "dag",
@@ -116,7 +129,7 @@
           "typescript"
         ],
         "htmlUrl": "https://github.com/hatchet-dev/hatchet",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
       },
       "summary": {
         "text": "Hatchet 是用 Go 编写的后台任务、AI 代理和持久工作流编排引擎。面向分布式系统，支持事件驱动与持久执行，适用于后台任务调度与工作流编排。",
@@ -126,12 +139,40 @@
         "updatedAt": "2027-01-01T15:33:07.005Z"
       }
     },
+    "huggingface/speech-to-speech": {
+      "metadata": {
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "stars": 14919,
+        "forks": 1822,
+        "topics": [
+          "ai",
+          "assistant",
+          "language-model",
+          "machine-learning",
+          "python",
+          "speech",
+          "speech-synthesis",
+          "speech-to-text",
+          "speech-translation"
+        ],
+        "htmlUrl": "https://github.com/huggingface/speech-to-speech",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "该项目基于开源模型构建低延迟语音代理，可完全在本地运行，无需 API 密钥或云服务，一条命令即可启动对话，默认流程涵盖语音识别与合成。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "1dc434fbe69d200a",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
+      }
+    },
     "keygraphhq/shannon": {
       "metadata": {
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
-        "stars": 56259,
-        "forks": 6637,
+        "stars": 56599,
+        "forks": 6664,
         "topics": [
           "ai-penetration-testing",
           "ai-security",
@@ -147,7 +188,7 @@
           "pentesting"
         ],
         "htmlUrl": "https://github.com/KeygraphHQ/shannon",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
       },
       "summary": {
         "text": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具，基于 TypeScript 开发。它可分析源代码、识别攻击向量并执行真实漏洞利用，在代码到达生产环境前验证安全问题。",
@@ -155,6 +196,24 @@
         "model": "nvidia/nemotron-3.5-super-vl:free",
         "fingerprint": "689424f9fe43cf8c",
         "updatedAt": "2027-01-01T15:33:07.005Z"
+      }
+    },
+    "ladybirdbrowser/ladybird": {
+      "metadata": {
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "stars": 73732,
+        "forks": 3566,
+        "topics": ["browser", "browser-engine"],
+        "htmlUrl": "https://github.com/LadybirdBrowser/ladybird",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "Ladybird 是一款真正独立的网页浏览器，采用基于 Web 标准的全新浏览器引擎开发，目前仍处于 Alpha 阶段，部分网站可能无法正常运行或出现崩溃。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "2348af3973e40334",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
       }
     },
     "mattpocock/skills": {
@@ -175,15 +234,46 @@
         "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
+    "nvidia/skillevaluator": {
+      "metadata": {
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "stars": 6090,
+        "forks": 533,
+        "topics": [
+          "agent-evaluation",
+          "agent-plugins",
+          "agent-security",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "benchmark",
+          "ci-templates",
+          "claude-code",
+          "codex",
+          "evaluation",
+          "github-actions"
+        ],
+        "htmlUrl": "https://github.com/NVIDIA/SkillEvaluator",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "NVIDIA SkillEvaluator 是一个多层 AI 代理技能与插件评估框架，提供质量门禁、安全扫描、语义重叠检测、合成数据集生成及实时代理评估，并附带可复用的 CI 模板。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "8aa9226e692e7363",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
+      }
+    },
     "openbmb/minicpm-o": {
       "metadata": {
         "description": "See, listen, and speak while thinking and acting.",
         "language": "Python",
-        "stars": 28246,
-        "forks": 2223,
+        "stars": 28453,
+        "forks": 2236,
         "topics": ["minicpm", "minicpm-o", "minicpm-v", "multi-modal"],
         "htmlUrl": "https://github.com/OpenBMB/MiniCPM-o",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
       },
       "summary": {
         "text": "MiniCPM-o 是 OpenBMB 开源的多模态模型，支持看、听、说、思考与行动。基于 Python 开发，适用于多模态交互场景。",
@@ -191,37 +281,6 @@
         "model": "nvidia/nemotron-3.5-super-vl:free",
         "fingerprint": "de72f4ffed668672",
         "updatedAt": "2027-01-01T15:33:07.005Z"
-      }
-    },
-    "opendatalab/mineru": {
-      "summary": {
-        "text": "将 PDF 与 Office 等复杂文档转换为 LLM 可用的 Markdown/JSON，适配 Agentic 工作流。基于 Python，支持布局分析、OCR 与多种文档格式解析。",
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-super-vl:free",
-        "fingerprint": "f47a69d421d260f1",
-        "updatedAt": "2026-12-31T16:06:56.986Z"
-      },
-      "metadata": {
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "stars": 90981,
-        "forks": 7305,
-        "topics": [
-          "ai4science",
-          "document-analysis",
-          "docx",
-          "extract-data",
-          "iwork",
-          "layout-analysis",
-          "ocr",
-          "parser",
-          "pdf",
-          "pdf-converter",
-          "pdf-extractor-llm",
-          "pdf-extractor-pretrain"
-        ],
-        "htmlUrl": "https://github.com/opendatalab/MinerU",
-        "fetchedAt": "2027-01-01T21:07:48.964Z"
       }
     },
     "physicsdolphin/nv-uefi-unlocker": {
@@ -255,43 +314,12 @@
         "updatedAt": "2026-12-31T16:06:56.986Z"
       }
     },
-    "shinyobjectz/raea": {
-      "metadata": {
-        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "language": "TypeScript",
-        "stars": 10136,
-        "forks": 718,
-        "topics": [
-          "3d",
-          "agent-skills",
-          "ai-agents",
-          "ai-video",
-          "bevy",
-          "claude-code",
-          "game-engine",
-          "gpu",
-          "linux",
-          "macos",
-          "motion-design",
-          "motion-graphics"
-        ],
-        "htmlUrl": "https://github.com/shinyobjectz/raea",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
-      },
-      "summary": {
-        "text": "Render Anything Engine 是基于 TypeScript、Solid 和 Three.js 的 AI 渲染引擎，可在本地 GPU 上生成视频、动态图形、3D 内容和游戏，支持 macOS、Linux 和 Windows。",
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-super-vl:free",
-        "fingerprint": "420eae5583f88fb9",
-        "updatedAt": "2027-01-01T15:33:07.005Z"
-      }
-    },
     "soxoj/maigret": {
       "metadata": {
         "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
-        "stars": 43435,
-        "forks": 3610,
+        "stars": 43991,
+        "forks": 3642,
         "topics": [
           "cli",
           "cybersecurity",
@@ -307,7 +335,7 @@
           "python"
         ],
         "htmlUrl": "https://github.com/soxoj/maigret",
-        "fetchedAt": "2027-01-01T15:33:07.005Z"
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
       },
       "summary": {
         "text": "Maigret 是一款基于 Python 的 OSINT 调查工具，可通过用户名从 3 万多个网站收集目标人员档案。支持命令行使用，适合信息收集与身份识别场景。",
@@ -315,6 +343,68 @@
         "model": "nvidia/nemotron-3.5-super-vl:free",
         "fingerprint": "bfa3691c4aa0511f",
         "updatedAt": "2027-01-01T15:33:07.005Z"
+      }
+    },
+    "t8y2/motty": {
+      "metadata": {
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "stars": 7137,
+        "forks": 646,
+        "topics": [
+          "ai-assistant",
+          "docker",
+          "golang",
+          "homelab",
+          "nas",
+          "native",
+          "port-forwarding",
+          "rdp",
+          "self-hosted",
+          "sftp",
+          "ssh",
+          "ssh-client"
+        ],
+        "htmlUrl": "https://github.com/t8y2/motty",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "Motty 是一款基于 Go 与 Viva 构建的原生桌面应用，无需 Webview，可在单一窗口中整合 SSH、SFTP、端口转发、VNC/RDP 及 AI 助手与 MCP 功能，同时也支持通过 Docker 在浏览器中运行。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "70da1f5452983fa9",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
+      }
+    },
+    "unslothai/unsloth": {
+      "metadata": {
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": 86724,
+        "forks": 8140,
+        "topics": [
+          "agent",
+          "ai",
+          "chatgpt",
+          "deepseek",
+          "fine-tuning",
+          "gemma",
+          "image-generation",
+          "llama",
+          "llm",
+          "llms",
+          "openai",
+          "python"
+        ],
+        "htmlUrl": "https://github.com/unslothai/unsloth",
+        "fetchedAt": "2027-01-02T08:43:00.622Z"
+      },
+      "summary": {
+        "text": "Unsloth 是一款本地运行与训练大语言模型及扩散模型的桌面应用，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等多种模型格式。",
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "fingerprint": "68f46150d15b5010",
+        "updatedAt": "2027-01-02T08:43:00.622Z"
       }
     }
   }
