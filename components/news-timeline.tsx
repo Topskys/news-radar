@@ -58,9 +58,6 @@ function TimelineEntry({ item }: { item: NewsItem }) {
               />
               <span className="truncate">{item.sourceName}</span>
             </span>
-            {item.category && (
-              <span className="rounded bg-fd-secondary px-1 py-0.5">{item.category}</span>
-            )}
             {video && (
               <span className="rounded bg-fd-primary/10 px-1 py-0.5 text-fd-primary">视频</span>
             )}
@@ -249,28 +246,40 @@ export default function NewsTimeline() {
                     )}
                   </div>
                   <div className="flex items-center gap-1.5 text-[11px] text-fd-muted-foreground">
-                    {day.categories.map((category) => (
-                      <span
-                        key={category}
-                        className="hidden items-center gap-1 rounded bg-fd-secondary px-1.5 py-0.5 sm:inline-flex"
-                      >
-                        <span
-                          className={`size-1.5 rounded-full ${getCategoryDotClass(category)}`}
-                          aria-hidden="true"
-                        />
-                        {category}
-                      </span>
-                    ))}
                     <span className="tabular-nums">
                       {day.items.length} 条 · {day.sourceCount} 个来源
                     </span>
                   </div>
                 </div>
-                <ol className="relative mt-3 before:absolute before:bottom-2 before:left-[3px] before:top-2 before:w-px before:bg-fd-border">
-                  {day.items.map((item) => (
-                    <TimelineEntry key={item.id} item={item} />
-                  ))}
-                </ol>
+                <div className="mt-3 space-y-4">
+                  {day.categoryGroups.map((group, groupIndex) => {
+                    const headingId = `day-${day.dateKey}-category-${groupIndex}`;
+                    return (
+                      <section key={group.category} aria-labelledby={headingId}>
+                        <div className="flex items-center justify-between gap-2">
+                          <h3
+                            id={headingId}
+                            className="flex items-center gap-1.5 text-xs font-semibold tracking-tight text-fd-foreground"
+                          >
+                            <span
+                              className={`size-1.5 rounded-full ${getCategoryDotClass(group.category)}`}
+                              aria-hidden="true"
+                            />
+                            {group.category}
+                          </h3>
+                          <span className="text-[11px] tabular-nums text-fd-muted-foreground">
+                            {group.items.length} 条
+                          </span>
+                        </div>
+                        <ol className="relative mt-2 before:absolute before:bottom-2 before:left-[3px] before:top-2 before:w-px before:bg-fd-border">
+                          {group.items.map((item) => (
+                            <TimelineEntry key={item.id} item={item} />
+                          ))}
+                        </ol>
+                      </section>
+                    );
+                  })}
+                </div>
               </section>
             ))}
           </div>
