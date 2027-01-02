@@ -222,49 +222,51 @@ export default function NewsTimeline() {
                 aria-labelledby={`day-heading-${day.dateKey}`}
                 className="scroll-mt-20 rounded-xl border border-fd-border bg-fd-card p-4 sm:p-5"
               >
-                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 border-b border-fd-border pb-3">
-                  <div className="flex min-w-0 items-center gap-2">
-                    <h2
-                      id={`day-heading-${day.dateKey}`}
-                      className="text-sm font-semibold tracking-tight sm:text-[15px]"
-                    >
-                      {isUnknownDateKey(day.dateKey)
-                        ? '时间未知'
-                        : formatHistoryDate(day.items[0].publishedAt, new Date(now))}
-                    </h2>
-                    {!isUnknownDateKey(day.dateKey) && (
-                      <span className="text-xs text-fd-muted-foreground">
-                        {formatWeekday(day.dateKey)}
+                <div className="flex flex-col gap-2 border-b border-fd-border pb-3">
+                  <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5">
+                    <div className="flex min-w-0 items-center gap-2">
+                      <h2
+                        id={`day-heading-${day.dateKey}`}
+                        className="text-sm font-semibold tracking-tight sm:text-[15px]"
+                      >
+                        {isUnknownDateKey(day.dateKey)
+                          ? '时间未知'
+                          : formatHistoryDate(day.items[0].publishedAt, new Date(now))}
+                      </h2>
+                      {!isUnknownDateKey(day.dateKey) && (
+                        <span className="text-xs text-fd-muted-foreground">
+                          {formatWeekday(day.dateKey)}
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-1.5 text-[11px] text-fd-muted-foreground">
+                      <span className="tabular-nums">
+                        {day.items.length} 条 · {day.sourceCount} 个来源
                       </span>
-                    )}
+                    </div>
                   </div>
-                  <div className="flex items-center gap-1.5 text-[11px] text-fd-muted-foreground">
-                    <span className="tabular-nums">
-                      {day.items.length} 条 · {day.sourceCount} 个来源
-                    </span>
+                  <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-fd-muted-foreground">
+                    {day.categoryGroups.map((group) => (
+                      <span
+                        key={group.category}
+                        className="inline-flex items-center gap-1 rounded bg-fd-secondary px-1.5 py-0.5"
+                      >
+                        <span
+                          className={`size-1.5 rounded-full ${getCategoryDotClass(group.category)}`}
+                          aria-hidden="true"
+                        />
+                        <span>{group.category}</span>
+                        <span className="tabular-nums opacity-60">{group.items.length}</span>
+                      </span>
+                    ))}
                   </div>
                 </div>
                 <div className="mt-3 space-y-4">
                   {day.categoryGroups.map((group, groupIndex) => {
                     const headingId = `day-${day.dateKey}-category-${groupIndex}`;
                     return (
-                      <section key={group.category} aria-labelledby={headingId}>
-                        <div className="flex items-center justify-between gap-2">
-                          <h3
-                            id={headingId}
-                            className="flex items-center gap-1.5 text-xs font-semibold tracking-tight text-fd-foreground"
-                          >
-                            <span
-                              className={`size-1.5 rounded-full ${getCategoryDotClass(group.category)}`}
-                              aria-hidden="true"
-                            />
-                            {group.category}
-                          </h3>
-                          <span className="text-[11px] tabular-nums text-fd-muted-foreground">
-                            {group.items.length} 条
-                          </span>
-                        </div>
-                        <div className="mt-2 space-y-2.5">
+                      <section key={group.category} aria-label={group.category}>
+                        <div className="space-y-2.5">
                           {group.sourceGroups.map((sourceGroup, sourceIndex) => {
                             const sourceHeadingId = `${headingId}-source-${sourceIndex}`;
                             return (
