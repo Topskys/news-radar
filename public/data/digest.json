@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T09:27:30.182Z",
+  "generatedAt": "2027-01-02T09:36:46.199Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 90,
+  "total": 94,
   "summary": "今日 AI 领域动态聚焦于工程化落地与多模态能力升级。阿里发布支持多轮编辑的 Qwen-Image-3.5 图像模型，字节跳动 Seedance 2.6 及快手可灵 4.5 预览版将视频生成时长提升至 45 秒，行业竞争指标正从代码生成率转向软件交付成本。同时，递归自我改进（RSI）成为资本与技术热点，无涯智远、基元律动等企业密集完成融资，Anthropic 数据显示 AI 主导的研发工作流占比已逼近 50%，OpenAI 发布的 GPT Ada 在软件工程与科学发现中展现颠覆性能力，标志着 AI 正从单点工具加速向系统化基础设施转型。",
   "topics": [
     {
       "name": "Agent",
-      "count": 20
+      "count": 24
     },
     {
       "name": "开源",
@@ -17,7 +17,7 @@
     },
     {
       "name": "AI 编程",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Claude",

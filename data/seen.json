@@ -4481,7 +4481,8 @@
     "c0a8865f17fc8a99",
     "011289b601fff659",
     "5bbe8ae470e0ea3c",
-    "03bd369e3060678d"
+    "03bd369e3060678d",
+    "364acf6d8cfd2009"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -7257,11 +7258,27 @@
     "c0a8865f17fc8a99": "2027-01-02T09:24:55.454Z",
     "011289b601fff659": "2027-01-02T09:24:55.454Z",
     "5bbe8ae470e0ea3c": "2027-01-02T09:24:55.454Z",
-    "03bd369e3060678d": "2027-01-02T09:24:55.454Z"
+    "03bd369e3060678d": "2027-01-02T09:24:55.454Z",
+    "364acf6d8cfd2009": "2027-01-02T09:36:46.199Z"
   },
-  "lastRunAt": "2027-01-02T09:27:30.182Z",
+  "lastRunAt": "2027-01-02T09:36:46.199Z",
   "lastPushAt": "2026-12-31T03:20:06.207Z",
   "pending": [
+    {
+      "id": "364acf6d8cfd2009",
+      "title": "a16z Frontier 2027 年 25 个前沿判断 a16z Frontier 团队发布了 2027 年 25 个前沿判断，覆盖多 Agent 协作、企业组织变革、商业硬件、形式化验证与安全...",
+      "link": "https://x.com/shao__meng/status/2139290020171432142",
+      "summary": "a16z Frontier 2027 年 25 个前沿判断 a16z Frontier 团队发布了 2027 年 25 个前沿判断，覆盖多 Agent 协作、企业组织变革、商业硬件、形式化验证与安全、科学发现，以及创作与人类自身优化六个板块。 a16zfrontier.com/posts/article/… 一、当 Agent 相遇（1–5） 1. Agent 需要劳动力市场：真正的协作需要差异化分工（不同模型、Harness 与上下文），2027 年将出现跨模型匹配任务的 Agent 市场，催生任务定价、Agent 身份信誉、机器间即时支付与质量仲裁基础设施。 2. 给 Agent 设计「茶",
+      "image": "https://pbs.twimg.com/media/HbBI6x7aMAAd6Ez.jpg?name=orig",
+      "sourceId": "x-shao-meng",
+      "sourceName": "meng shao(@shao__meng)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2027-01-02T09:17:41.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
     {
       "id": "18b84cca89363cbf",
       "title": "Physical AI's big year came with warning signs of a possible slowdown",
@@ -8779,21 +8796,6 @@
       "keywords": [
         "AI",
         "Llama"
-      ]
-    },
-    {
-      "id": "063250956c82c1d6",
-      "title": "马斯克新年第一炸：Grok 5五折造曼哈顿！",
-      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753865&idx=1&sn=789bfd178d6f20a3e12d5c5a90c87a0f",
-      "summary": "2027年新年第一天，马斯克甩出开年王炸 Grok 5 Beta。 老马在X上激动喊话：RSI能力最强，绝对没被阉割。 先看硬核成绩单，Grok 5彻底杀回第一梯队。 AA智力指数狂飙25分冲到60分，跻身全球前三；自家拿手的火箭工程测试，直接从33.1%飙到94.8%，算是专业对口了。 虽说高难度综合问答（HLE-Diamond）拿60.2%还有点偏科，妥妥一枚「动手能力爆表的工科战神」，但人家价格香到没朋友啊！ 编程测试干翻Claude Opus 5.6，但成本只有它的27%；知识工作，成本只有Fable 5.2 的 八分之一！原本每百万Token输入2美元、输出6美元就已经够狠了，Bet",
-      "image": "https://wechat2rss.xlab.app/img-proxy/?k=b2f8beab&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FRvq8Ow69CYWNLIOia1Wt1icu3iaQ1QI4YzK82uEPD4zSG4fbicMSqry8VEj8gKKjNoqgK7xLhibNXu3D5m8hulfluxTaFqNZy40fYCib0DtvHe5vk%2F0%3Fwx_fmt%3Djpeg",
-      "sourceId": "xinzhiyuan-wechat",
-      "sourceName": "新智元",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T15:45:00.000Z",
-      "keywords": [
-        "Claude"
       ]
     }
   ]
