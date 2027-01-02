@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T09:51:44.433Z",
+  "generatedAt": "2027-01-02T09:54:16.642Z",
   "source": "ai",
   "model": "Tavily",
   "scope": "rolling",
   "windowHours": 24,
-  "total": 98,
+  "total": 94,
   "summary": "今日AI领域聚焦于工程化落地与前沿预测。阿里发布Qwen-Image-3.5，支持多轮编辑及透明图生成，图像编辑榜单升至第5；腾讯混元开源Hypa，月之暗面上线Kimi K3.2Flash API，智谱开源GLM-5.4。行业热议RSI（递归自我改进）赛道，超衍智能、无涯智远等初创企业获巨额融资，基元律动发布180B参数模型NeoHorse-1.6-Flash。同时，Jack Clark、Elad Gil等预测2027年AI将呈十倍加速，马斯克预言数字超级智能将超越人类，而Hinton则警告网络安全风险可能达到切尔诺贝利级别，Gary Marcus坚持认为AGI在2027年仍不会实现。",
   "topics": [
     {
       "name": "Agent",
-      "count": 23
+      "count": 20
     },
     {
       "name": "开源",
@@ -27,7 +27,7 @@
   "weeklyTopics": [
     {
       "name": "AI Agent",
-      "count": 22
+      "count": 21
     },
     {
       "name": "RSI",
