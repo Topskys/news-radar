@@ -433,7 +433,7 @@ export default function NewsFeed() {
               </svg>
             </button>
             <a
-              href={`${BASE_PATH}/timeline/`}
+              href={`${BASE_PATH}/docs/timeline/`}
               aria-label="资讯时间线"
               title="资讯时间线"
               className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"

@@ -17,7 +17,7 @@ News Radar 每天定时抓取中英文 AI 资讯源，经过清洗、过滤、�
 - **内容处理**：清洗 HTML 与追踪参数、中英文关键词过滤、URL 规范化去重、按发布时间排序；支持单源限流、单源关键词覆盖与备用订阅地址。抖音 AI 技术视频最多保留 10 条并置顶。
 - **内容增强**：抓取原文 AI 摘要与封面图，按文章 `id` 缓存并定期清理；生成「今日摘要 / 本周热词」，配置 Tavily 时由模型生成，失败或未配置时自动回退为规则摘要。
 - **GitHub 仓库排行榜**：聚合流程根据 GitHub Trending Daily 自动生成 `/docs/github-ranking` 页面，展示热榜仓库、语言、Stars、Forks 与 AI 生成的中文简介；仓库元数据来自 GitHub API 并缓存，AI 简介复用免费模型，失败时回退为仓库原始描述。
-- **站点体验**：首页提供今日摘要、本周热词、今日头条、精选推荐与全部资讯流；支持按语言、分类、来源筛选及关键词搜索；`Ctrl+K` 集成站内搜索与 Tavily AI 问答；收藏与阅读历史保存在浏览器本地；另提供 `/timeline` 资讯时间线与 `/stats` 数据统计页。
+- **站点体验**：首页提供今日摘要、本周热词、今日头条、精选推荐与全部资讯流；支持按语言、分类、来源筛选及关键词搜索；`Ctrl+K` 集成站内搜索与 Tavily AI 问答；收藏与阅读历史保存在浏览器本地；另在文档区提供 `/docs/timeline` 资讯时间线，并提供 `/stats` 数据统计页。
 - **消息推送**：新增资讯先进入待推送队列（最多 100 条），每天北京时间 10:00 汇总发送至 Telegram 与邮箱，渠道之间相互独立；22:00 轮只抓取聚合与积累队列。
 - **News Radar Daily**：邮件日报固定每天北京时间 10:00 推送。从待推送队列中用动态选择的 OpenRouter / NVIDIA 免费模型挑选最重要的最多 `pushLimit` 条，生成每篇中文摘要与推荐理由，并按文章 `id` 缓存摘要；支持深色标题链接、原生有序列表、纯文本版本、SMTP 超时重试与测试邮件模式。
 - **工程化**：Next.js 16 静态导出 + Fumadocs 16 文档站；ESLint、Prettier、TypeScript 类型检查、Husky、Commitlint 与自动生成的 CHANGELOG；GitHub Actions 每天两次聚合、构建并部署。
@@ -178,7 +178,7 @@ checkout → pnpm run check → pnpm run aggregate → pnpm run build
 
 ```text
 .
-├── app/                     # Next.js 路由：首页、/timeline、/stats、/docs、API 与 OG 资源
+├── app/                     # Next.js 路由：首页、/stats、/docs、API 与 OG 资源
 ├── components/              # 资讯卡片、摘要、筛选搜索、时间线、统计、历史等 UI 组件
 ├── lib/                     # 前端数据、筛选、Tavily 搜索、本地存储与时间线工具
 ├── scripts/

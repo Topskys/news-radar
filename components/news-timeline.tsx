@@ -149,40 +149,37 @@ export default function NewsTimeline() {
   }, [days.length, dayCount]);
 
   return (
-    <main className="mx-auto w-full min-w-0 max-w-4xl px-4 py-6">
-      <header className="flex flex-col">
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">资讯时间线</h1>
-        <div className="mt-2 flex items-center justify-between gap-2">
-          {loading ? (
-            <span className="skeleton-shimmer block h-3.5 w-40 rounded" aria-hidden="true" />
-          ) : (
-            <p className="min-w-0 text-xs text-fd-muted-foreground sm:text-sm">
-              共 {data.items.length} 条 · {days.length} 天
-              {videoCount > 0 ? ` · 视频 ${videoCount} 条` : ''}
-              {data.updatedAt ? ` · 更新于 ${formatRelativeTime(data.updatedAt, now)}` : ''}
-            </p>
-          )}
-          <a
-            href={`${BASE_PATH}/`}
-            aria-label="返回资讯"
-            title="返回资讯"
-            className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+    <div className="not-prose">
+      <div className="flex items-center justify-between gap-2">
+        {loading ? (
+          <span className="skeleton-shimmer block h-3.5 w-40 rounded" aria-hidden="true" />
+        ) : (
+          <p className="min-w-0 text-xs text-fd-muted-foreground sm:text-sm">
+            共 {data.items.length} 条 · {days.length} 天
+            {videoCount > 0 ? ` · 视频 ${videoCount} 条` : ''}
+            {data.updatedAt ? ` · 更新于 ${formatRelativeTime(data.updatedAt, now)}` : ''}
+          </p>
+        )}
+        <a
+          href={`${BASE_PATH}/`}
+          aria-label="返回资讯"
+          title="返回资讯"
+          className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg text-fd-muted-foreground transition-colors hover:bg-fd-secondary hover:text-fd-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-primary/40"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="size-4"
+            aria-hidden="true"
           >
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="size-4"
-              aria-hidden="true"
-            >
-              <path d="m15 18-6-6 6-6" />
-            </svg>
-          </a>
-        </div>
-      </header>
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </a>
+      </div>
 
       {error && (
         <p className="mt-6 rounded-lg border border-red-500/40 bg-red-500/10 p-4 text-sm text-red-500">
@@ -294,6 +291,6 @@ export default function NewsTimeline() {
           </p>
         </>
       )}
-    </main>
+    </div>
   );
 }

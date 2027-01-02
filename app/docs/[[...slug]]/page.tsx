@@ -8,7 +8,9 @@ import {
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/spacious/page';
 import { notFound } from 'next/navigation';
+import { preload } from 'react-dom';
 import { getMDXComponents } from '@/components/mdx';
+import { BASE_PATH } from '@/lib/news-data';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
@@ -17,6 +19,10 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const params = await props.params;
   const page = source.getPage(params.slug);
   if (!page) notFound();
+
+  if (page.path === 'timeline.mdx') {
+    preload(`${BASE_PATH}/data/news.json`, { as: 'fetch', crossOrigin: 'anonymous' });
+  }
 
   const { body: MDX, toc } = await page.data.load();
   const markdownUrl = `/llms.mdx${page.url}.md`;
