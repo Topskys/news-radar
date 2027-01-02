@@ -17,7 +17,7 @@ export function baseOptions({
       ? [
           {
             text: 'Document',
-            url: '/docs/github-ranking',
+            url: '/docs',
           },
         ]
       : [],
