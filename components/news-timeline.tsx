@@ -50,18 +50,11 @@ function TimelineEntry({ item }: { item: NewsItem }) {
           >
             {item.title}
           </a>
-          <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-fd-muted-foreground">
-            <span className="inline-flex min-w-0 items-center gap-1">
-              <span
-                className={`size-1.5 shrink-0 rounded-full ${getCategoryDotClass(item.category)}`}
-                aria-hidden="true"
-              />
-              <span className="truncate">{item.sourceName}</span>
-            </span>
-            {video && (
+          {video && (
+            <div className="mt-1 text-[11px]">
               <span className="rounded bg-fd-primary/10 px-1 py-0.5 text-fd-primary">视频</span>
-            )}
-          </div>
+            </div>
+          )}
         </div>
       </div>
     </li>
@@ -271,11 +264,39 @@ export default function NewsTimeline() {
                             {group.items.length} 条
                           </span>
                         </div>
-                        <ol className="relative mt-2 before:absolute before:bottom-2 before:left-[3px] before:top-2 before:w-px before:bg-fd-border">
-                          {group.items.map((item) => (
-                            <TimelineEntry key={item.id} item={item} />
-                          ))}
-                        </ol>
+                        <div className="mt-2 space-y-2.5">
+                          {group.sourceGroups.map((sourceGroup, sourceIndex) => {
+                            const sourceHeadingId = `${headingId}-source-${sourceIndex}`;
+                            return (
+                              <section
+                                key={sourceGroup.sourceKey}
+                                aria-labelledby={sourceHeadingId}
+                                className="rounded-lg border border-fd-border/70 bg-fd-background/50 px-3 py-2.5"
+                              >
+                                <div className="flex items-center justify-between gap-2">
+                                  <h4
+                                    id={sourceHeadingId}
+                                    className="flex min-w-0 items-center gap-1.5 text-[11px] font-medium text-fd-muted-foreground"
+                                  >
+                                    <span
+                                      className={`size-1.5 shrink-0 rounded-full ${getCategoryDotClass(group.category)}`}
+                                      aria-hidden="true"
+                                    />
+                                    <span className="truncate">{sourceGroup.sourceName}</span>
+                                  </h4>
+                                  <span className="shrink-0 text-[11px] tabular-nums text-fd-muted-foreground">
+                                    {sourceGroup.items.length} 条
+                                  </span>
+                                </div>
+                                <ol className="relative mt-2 before:absolute before:bottom-2 before:left-[3px] before:top-2 before:w-px before:bg-fd-border">
+                                  {sourceGroup.items.map((item) => (
+                                    <TimelineEntry key={item.id} item={item} />
+                                  ))}
+                                </ol>
+                              </section>
+                            );
+                          })}
+                        </div>
                       </section>
                     );
                   })}

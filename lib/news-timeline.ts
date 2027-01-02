@@ -1,8 +1,15 @@
 import { getShanghaiDateKey, type NewsItem } from './news-data';
 
+export type TimelineSourceGroup = {
+  sourceKey: string;
+  sourceName: string;
+  items: NewsItem[];
+};
+
 export type TimelineCategoryGroup = {
   category: string;
   items: NewsItem[];
+  sourceGroups: TimelineSourceGroup[];
 };
 
 export type TimelineDay = {
@@ -26,7 +33,20 @@ function categoryRank(category: string) {
   return index === -1 ? CATEGORY_ORDER.length : index;
 }
 
-/** 同一天内按大分类合并资讯组，组内保持发布时间倒序。 */
+/** 同一大分类内按来源（小分类）合并资讯组，保持资讯原有时间顺序。 */
+export function groupItemsBySource(items: NewsItem[]): TimelineSourceGroup[] {
+  const buckets = new Map<string, TimelineSourceGroup>();
+  for (const item of items) {
+    const sourceName = item.sourceName || '未知来源';
+    const sourceKey = item.sourceId || sourceName;
+    const bucket = buckets.get(sourceKey);
+    if (bucket) bucket.items.push(item);
+    else buckets.set(sourceKey, { sourceKey, sourceName, items: [item] });
+  }
+  return [...buckets.values()];
+}
+
+/** 同一天内按大分类合并资讯组，大分类内再按来源小分类合并，组内保持发布时间倒序。 */
 export function groupItemsByCategory(items: NewsItem[]): TimelineCategoryGroup[] {
   const buckets = new Map<string, NewsItem[]>();
   for (const item of items) {
@@ -37,7 +57,11 @@ export function groupItemsByCategory(items: NewsItem[]): TimelineCategoryGroup[]
   }
 
   return [...buckets.entries()]
-    .map(([category, groupItems]) => ({ category, items: groupItems }))
+    .map(([category, groupItems]) => ({
+      category,
+      items: groupItems,
+      sourceGroups: groupItemsBySource(groupItems),
+    }))
     .sort(
       (a, b) =>
         categoryRank(a.category) - categoryRank(b.category) ||
