@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2027-01-02T09:17:39.419Z",
+  "updatedAt": "2027-01-02T09:24:55.454Z",
   "items": [
-    {
-      "id": "3e5eebb5cae40eab",
-      "title": "huggingface/speech-to-speech",
-      "link": "https://github.com/huggingface/speech-to-speech",
-      "summary": "Build voice agents with open-source models Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default pipeline is Silero VAD → Parakeet",
-      "image": "https://opengraph.githubassets.com/7110b503e622ee4cb665bf39d2e37e3006e9b23cfe52e763f0082e0eb34f2638/huggingface/speech-to-speech",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.769Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
-    {
-      "id": "d512158a087cea98",
-      "title": "hatchet-dev/hatchet",
-      "link": "https://github.com/hatchet-dev/hatchet",
-      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows https://hatchet.run An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background ta",
-      "image": "https://opengraph.githubassets.com/f20bccd1003a63725b3c5a6781f5aee847320f85a54d2e9167a99acd7c2d32ce/hatchet-dev/hatchet",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.769Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
     {
       "id": "3781448153b0315f",
       "title": "NVIDIA/SkillEvaluator",
@@ -42,7 +11,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.769Z",
+      "publishedAt": "2027-01-02T09:25:10.827Z",
       "keywords": [
         "AI",
         "Agent"
@@ -58,7 +27,38 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.769Z",
+      "publishedAt": "2027-01-02T09:25:10.827Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "3e5eebb5cae40eab",
+      "title": "huggingface/speech-to-speech",
+      "link": "https://github.com/huggingface/speech-to-speech",
+      "summary": "Build voice agents with open-source models Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default pipeline is Silero VAD → Parakeet",
+      "image": "https://opengraph.githubassets.com/7110b503e622ee4cb665bf39d2e37e3006e9b23cfe52e763f0082e0eb34f2638/huggingface/speech-to-speech",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:25:10.826Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "d512158a087cea98",
+      "title": "hatchet-dev/hatchet",
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows https://hatchet.run An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background ta",
+      "image": "https://opengraph.githubassets.com/f20bccd1003a63725b3c5a6781f5aee847320f85a54d2e9167a99acd7c2d32ce/hatchet-dev/hatchet",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:25:10.826Z",
       "keywords": [
         "AI",
         "Agent"
@@ -74,40 +74,10 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.768Z",
+      "publishedAt": "2027-01-02T09:25:10.825Z",
       "keywords": [
         "AI",
         "LLM"
-      ]
-    },
-    {
-      "id": "9eb0b2fa15a14778",
-      "title": "AlexsJones/llmfit",
-      "link": "https://github.com/AlexsJones/llmfit",
-      "summary": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommen",
-      "image": "https://opengraph.githubassets.com/1348c197b5652c9f700338743d8ad4727662c2eb0265c0efebb66e13257ba6eb/AlexsJones/llmfit",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.767Z",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "cff4856f78e71c55",
-      "title": "OpenBMB/MiniCPM-o",
-      "link": "https://github.com/OpenBMB/MiniCPM-o",
-      "summary": "See, listen, and speak while thinking and acting. MiniCPM-o 5.5 MiniCPM-V 4.7 Blog · Try It Live · API · SKILL · Desktop APP | 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! See released resources. 2026-12-23 📢📢📢 We releas",
-      "image": "https://opengraph.githubassets.com/14624c98e1a6487b19a8e818df5012b0c950a82255890d2c6a9591aa671372e4/OpenBMB/MiniCPM-o",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.767Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -120,7 +90,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.767Z",
+      "publishedAt": "2027-01-02T09:25:10.824Z",
       "keywords": [
         "AI",
         "OpenAI"
@@ -136,7 +106,52 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.767Z",
+      "publishedAt": "2027-01-02T09:25:10.824Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "da12b857cd5b1f4f",
+      "title": "t8y2/motty",
+      "link": "https://github.com/t8y2/motty",
+      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. https://motty.page English | 简体中文 | 日本語 | Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same",
+      "image": "https://opengraph.githubassets.com/50efd3c86f2cec34483c38db682717994e914195a372e58ea8913e575281576c/t8y2/motty",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:25:10.823Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "9eb0b2fa15a14778",
+      "title": "AlexsJones/llmfit",
+      "link": "https://github.com/AlexsJones/llmfit",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommen",
+      "image": "https://opengraph.githubassets.com/1348c197b5652c9f700338743d8ad4727662c2eb0265c0efebb66e13257ba6eb/AlexsJones/llmfit",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:25:10.823Z",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "cff4856f78e71c55",
+      "title": "OpenBMB/MiniCPM-o",
+      "link": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": "See, listen, and speak while thinking and acting. MiniCPM-o 5.5 MiniCPM-V 4.7 Blog · Try It Live · API · SKILL · Desktop APP | 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! See released resources. 2026-12-23 📢📢📢 We releas",
+      "image": "https://opengraph.githubassets.com/14624c98e1a6487b19a8e818df5012b0c950a82255890d2c6a9591aa671372e4/OpenBMB/MiniCPM-o",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:25:10.823Z",
       "keywords": [
         "AI"
       ]
@@ -151,7 +166,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.766Z",
+      "publishedAt": "2027-01-02T09:25:10.822Z",
       "keywords": [
         "AI",
         "Agent"
@@ -167,24 +182,9 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.766Z",
+      "publishedAt": "2027-01-02T09:25:10.822Z",
       "keywords": [
         "Agent"
-      ]
-    },
-    {
-      "id": "da12b857cd5b1f4f",
-      "title": "t8y2/motty",
-      "link": "https://github.com/t8y2/motty",
-      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. https://motty.page English | 简体中文 | 日本語 | Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same",
-      "image": "https://opengraph.githubassets.com/50efd3c86f2cec34483c38db682717994e914195a372e58ea8913e575281576c/t8y2/motty",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:18:05.766Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -197,7 +197,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "AI",
         "Agent"
@@ -213,7 +213,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "Agent"
       ]
@@ -228,7 +228,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "AI",
         "Agent"
@@ -244,7 +244,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "AI",
         "Agent"
@@ -260,7 +260,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "智能体",
         "多模态"
@@ -276,7 +276,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:18:05.722Z",
+      "publishedAt": "2027-01-02T09:25:10.749Z",
       "keywords": [
         "AI"
       ]
@@ -285,13 +285,13 @@
       "id": "a163bf124056f4ab",
       "title": "AI检查人类数学证明可信吗",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%A3%80%E6%9F%A5%E4%BA%BA%E7%B1%BB%E6%95%B0%E5%AD%A6%E8%AF%81%E6%98%8E%E5%8F%AF%E4%BF%A1%E5%90%97",
-      "summary": "Bilibili 热搜第 16 位 · 热度 757833",
+      "summary": "Bilibili 热搜第 17 位 · 热度 860162",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
+      "publishedAt": "2027-01-02T09:24:59.194Z",
       "keywords": [
         "AI"
       ]
@@ -300,13 +300,13 @@
       "id": "ac61abfac3b06ca0",
       "title": "耗时一年用AI制作动画版炎拳",
       "link": "https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3",
-      "summary": "Bilibili 热搜第 29 位 · 热度 514825",
+      "summary": "Bilibili 热搜第 31 位 · 热度 519030",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
+      "publishedAt": "2027-01-02T09:24:59.194Z",
       "keywords": [
         "AI"
       ]
@@ -315,13 +315,13 @@
       "id": "22700608ac9c2d7e",
       "title": "AI抄袭游戏爆火暴露哪些隐患",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%8A%84%E8%A2%AD%E6%B8%B8%E6%88%8F%E7%88%86%E7%81%AB%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%9A%90%E6%82%A3",
-      "summary": "Bilibili 热搜第 36 位 · 热度 404795",
+      "summary": "Bilibili 热搜第 33 位 · 热度 509027",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
+      "publishedAt": "2027-01-02T09:24:59.194Z",
       "keywords": [
         "AI"
       ]
@@ -330,58 +330,13 @@
       "id": "bd16f71cfdbc51e2",
       "title": "AI数学成果年度总结",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
-      "summary": "Bilibili 热搜第 40 位 · 热度 368812",
+      "summary": "Bilibili 热搜第 43 位 · 热度 389394",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "2a5671926226a278",
-      "title": "Gemini开年额度全部重置",
-      "link": "https://search.bilibili.com/all?keyword=Gemini%E5%BC%80%E5%B9%B4%E9%A2%9D%E5%BA%A6%E5%85%A8%E9%83%A8%E9%87%8D%E7%BD%AE",
-      "summary": "Bilibili 热搜第 47 位 · 热度 289776",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
-      "keywords": [
-        "Gemini"
-      ]
-    },
-    {
-      "id": "d5b8870eb704657a",
-      "title": "AI重制版复仇者联盟4",
-      "link": "https://search.bilibili.com/all?keyword=AI%E9%87%8D%E5%88%B6%E7%89%88%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F4",
-      "summary": "Bilibili 热搜第 48 位 · 热度 288475",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "bdd8c8a2499f50fd",
-      "title": "AI动画末日丧尸拍卖行",
-      "link": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C",
-      "summary": "Bilibili 热搜第 50 位 · 热度 274572",
-      "image": "",
-      "sourceId": "bilibili-hot",
-      "sourceName": "Bilibili 热搜",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:17:43.047Z",
+      "publishedAt": "2027-01-02T09:24:59.194Z",
       "keywords": [
         "AI"
       ]
@@ -594,6 +549,22 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2027-01-02T07:08:46.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "81aca91c62334b06",
+      "title": "XXL-AI v2.2.0 发布｜AI应用开发平台（Computer/Browser Use、定时任务、缓存命中率提升）",
+      "link": "https://juejin.cn/post/7725654789254512675",
+      "summary": "XXL-AI 是一个「云本结合」的 AI Agent 开发平台，提供两种品牌同源、能力互补的交付形态，可按使用场景灵活组合选用。现已开放源代码并接入多家公司线上产品线，开箱即用。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4c4ac1ed0c5e45c9acd9403d668f17bf~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6K646Zuq6YeM:q75.awebp?rk3s=f64ab15b&x-expires=1799477841&x-signature=Kl%2FDWdW5R6npGfxOjvOQSH%2FYy%2B8%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T06:57:21.000Z",
       "keywords": [
         "AI",
         "Agent"
@@ -847,6 +818,37 @@
       ]
     },
     {
+      "id": "c0a8865f17fc8a99",
+      "title": "Python 3 实测 5 类弱随机防伪码 vs 80-bit CSPRNG：20 万组碰撞、卡方与信息熵排雷指南",
+      "link": "https://juejin.cn/post/7725640620459049010",
+      "summary": "纯Python 3标准库实跑20万组一物一码唯一性与随机性检测，实测流水号、时间戳、16位LCG、偏斜字符集与18位短熵池5类弱码全FAIL，对比80-bit CSPRNG全绿PASS。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T03:22:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "011289b601fff659",
+      "title": "老周的 2026 年终总结",
+      "link": "https://juejin.cn/post/7725668761034833946",
+      "summary": "元宵节和乔老师对稿对到凌晨，七月份换了个大场地，结果还是坐不下。年底翻了下自己的分享记录，发现老周兜兜转转，又讲起了消息中间件。顺便聊聊 Agent 评测、多智能体和 FDE。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3216082a24ae4877beb3d9a3c69f2cf9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6ICB5ZGo6IGK5p625p6E:q75.awebp?rk3s=f64ab15b&x-expires=1799464227&x-signature=yBqC0bPsskR34cDRUI1IS5UBiWM%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T03:10:28.000Z",
+      "keywords": [
+        "Agent",
+        "智能体"
+      ]
+    },
+    {
       "id": "885ce793d9ccc1a7",
       "title": "Passively Detecting Airplanes with Weather Radar",
       "link": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
@@ -904,6 +906,21 @@
       "publishedAt": "2027-01-02T02:36:52.000Z",
       "keywords": [
         "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "id": "5bbe8ae470e0ea3c",
+      "title": "Agent 改 1 行，diff 红了 2000 行",
+      "link": "https://juejin.cn/post/7725573452879134755",
+      "summary": "Agent 改 1 行，diff 记 2000 增 2000 删。实测换行、GBK、BOM、尾行四类 diff 膨胀。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T02:23:50.000Z",
+      "keywords": [
         "Agent"
       ]
     },
@@ -1399,6 +1416,22 @@
       ]
     },
     {
+      "id": "03bd369e3060678d",
+      "title": "本地沙盒实测 87 款 AI Agent 命令行工具：6 组 o200k_base 输出压缩基准与开源 CLI 征集",
+      "link": "https://juejin.cn/post/7725440102508347419",
+      "summary": "基于本地隔离沙盒实测 87 款 AI Agent 命令行工具，公开 6 组 o200k_base 输出压缩基准与 5 类无人值守暗坑，并面向国内开源 CLI 开发者发起公开征集。",
+      "image": "https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/814c224f1d1248cfa1ad2d406d1f765c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgUGVycmluWW9uZw==:q75.awebp?rk3s=f64ab15b&x-expires=1799421701&x-signature=Pk6eiX2b8Ldomy5KGyD1K17Tyns%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-01T15:21:41.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "799c57286ecedc4c",
       "title": "Enjoy our limited-time New Year offer on Kling 4.5 Preview 1080p, available across Kling AI web and ...",
       "link": "https://x.com/Kling_ai/status/2139013781112193156",
@@ -1441,22 +1474,6 @@
       "publishedAt": "2027-01-01T14:37:46.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "64c3c1966d11fa95",
-      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
-      "link": "https://www.qbitai.com/2027/01/520632.html",
-      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/d292e906db872421b0b712f90707b145.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T14:33:22.000Z",
-      "keywords": [
-        "AI",
-        "大模型"
       ]
     },
     {
@@ -1659,36 +1676,6 @@
       ]
     },
     {
-      "id": "1096715710e1349b",
-      "title": "把AI训疯的研究，顶会ICLR给全满分",
-      "link": "https://www.qbitai.com/2027/01/520618.html",
-      "summary": "岁月静好的数据也能训出“降临派”AI。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/article-image-1.jpg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T08:24:00.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "3a43b6eb319feac1",
-      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
-      "link": "https://www.qbitai.com/2027/01/520603.html",
-      "summary": "16张卡单月抠出10万利润",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/article-image-1-1.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T08:22:55.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "dc3b2e8f675ee687",
       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
       "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
@@ -1701,53 +1688,6 @@
       "publishedAt": "2027-01-01T08:01:11.000Z",
       "keywords": [
         "Claude"
-      ]
-    },
-    {
-      "id": "4a539015f6b39baf",
-      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
-      "link": "https://www.qbitai.com/2027/01/520542.html",
-      "summary": "刚道歉又翻车了……",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/77d3d1affcf4334bf084367db3f591dc.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T07:36:24.000Z",
-      "keywords": [
-        "Claude"
-      ]
-    },
-    {
-      "id": "3baba07858fc321e",
-      "title": "OpenAI也在偷偷回传用户隐私数据……",
-      "link": "https://www.qbitai.com/2027/01/520518.html",
-      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/d50951223f9f41bcdf9ff39c77866faa.png",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T07:35:00.000Z",
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "ec72259a41ce02d8",
-      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
-      "link": "https://www.qbitai.com/2027/01/520456.html",
-      "summary": "Siri这下怕是真要提前退休了。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2027/01/4b279979fd82d42433b87c97204db359.jpeg",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T07:31:09.000Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -2748,36 +2688,6 @@
       ]
     },
     {
-      "id": "11d6f47d7014b004",
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "link": "https://www.qbitai.com/2026/12/520408.html",
-      "summary": "模型能力用于新的行业作业任务",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/dcbd03bf8559e57e1185eef146385c6c.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-31T08:16:03.000Z",
-      "keywords": [
-        "大模型"
-      ]
-    },
-    {
-      "id": "ffeff0e4ff8206d6",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "link": "https://www.qbitai.com/2026/12/520409.html",
-      "summary": "「我们真是一群弱智。」",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/46fa97f7292124a4b66f63918eee00e7.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-31T08:08:17.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "e2261e3a74d8c010",
       "title": "https://t.co/z7hefWdUvA",
       "link": "https://x.com/shao__meng/status/2138543855989665818",
@@ -2822,21 +2732,6 @@
       "keywords": [
         "AI",
         "Agent"
-      ]
-    },
-    {
-      "id": "689ab220c4849cc6",
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "link": "https://www.qbitai.com/2026/12/520392.html",
-      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "image": "https://i.qbitai.com/wp-content/uploads/2026/12/3bd82b325d5a6cc4ff4b1b020be1ea0d.webp",
-      "sourceId": "qbitai",
-      "sourceName": "量子位",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2026-12-31T07:51:19.000Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -3918,7 +3813,7 @@
       "id": "a33b06e4b16203d1",
       "title": "完整报告：https://t.co/07XaYmhSlG",
       "link": "https://x.com/xiaohu/status/2138213018110767441",
-      "summary": "完整报告：xiaohu.ai/article/mem0-s… 💬0🔄0❤️2👀2119📊1 ⚡ Powered by xgo.ing",
+      "summary": "完整报告：xiaohu.ai/article/mem0-s… 💬0🔄0❤️2👀2121📊1 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-imxiaohu",
       "sourceName": "小互(@imxiaohu)",
@@ -4165,7 +4060,7 @@
       "id": "cfbad571e122df1d",
       "title": "谁用得上 用得上：做电商、定价、销量预测的算法团队，还有研究表格 AI 的人 暂时用不上：普通用户 代码在这👇️ https://t.co/nvUt1dBXND",
       "link": "https://x.com/xiaohu/status/2138132662628073511",
-      "summary": "谁用得上 用得上：做电商、定价、销量预测的算法团队，还有研究表格 AI 的人 暂时用不上：普通用户 代码在这👇️github.com/yandex-researc…D 💬1🔄0❤️4👀2666📊3 ⚡ Powered by xgo.ing",
+      "summary": "谁用得上 用得上：做电商、定价、销量预测的算法团队，还有研究表格 AI 的人 暂时用不上：普通用户 代码在这👇️github.com/yandex-researc…D 💬1🔄0❤️4👀2667📊3 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-imxiaohu",
       "sourceName": "小互(@imxiaohu)",
@@ -5878,6 +5773,22 @@
       ]
     },
     {
+      "id": "f2e2a473d1ca85d4",
+      "title": "Performance Prompts",
+      "link": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of talks about this, including some of my prompts for perforance a",
+      "image": "https://www.brendangregg.com/Images/booksgiving2021.jpg",
+      "sourceId": "brendan-gregg",
+      "sourceName": "Brendan Gregg",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "565b7078c679024c",
       "title": "《权利的游戏》著名穿帮场景，龙妈桌前摆了一杯星巴克，哈哈哈！ Flova Koda 拿这个梗做演示，一句话去掉视频中的杯子，效果相当不赖！ 做视频后期都知道，从图片里擦掉一个杯子很简单。 但从一...",
       "link": "https://x.com/vista8/status/2137533536404181021",
@@ -6256,21 +6167,6 @@
       "publishedAt": "2026-12-27T16:04:55.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "7ae5d5093d752f77",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "keywords": [
-        "Gemini"
       ]
     },
     {
@@ -7798,7 +7694,7 @@
       "title": "Shoutout Cliff for introducing us to @abandonedpetrescue in Fort Lauderdale where Sunshine is available for adoption.",
       "link": "https://www.tiktok.com/@openai/video/7722704297795865869",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMidrAE1lAsEiMYAi65kAIjBKHsfId5ACoNAEB~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=syx%2Fq9zRaQr7NgC%2Bc1Xa4JtjKvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oMidrAE1lAsEiMYAi65kAIjBKHsfId5ACoNAEB~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=VjeW6R3Zg7E6ys3T06Y7PeEULfU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -9190,7 +9086,7 @@
       "title": "Direct a music video as you sing it, with Skydive in ChatGPT",
       "link": "https://www.tiktok.com/@openai/video/7722185719405464863",
       "summary": "",
-      "image": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o0fQASxArra8EAEAtICFuErDC3AeKIRqctVAAE~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=5qzd8QcRpVzHFOfU2d3vssEDxAU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o0fQASxArra8EAEAtICFuErDC3AeKIRqctVAAE~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=ppC6JDLPjN0LiQ%2BITUKKJCKK7r0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -9490,22 +9386,6 @@
       "lang": "en",
       "category": "厂商动态",
       "publishedAt": "2026-12-22T14:18:10.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "f3e7113f70edab9f",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
       "keywords": [
         "AI",
         "Agent"
@@ -10476,7 +10356,7 @@
       "id": "11c9f1fdea28b78b",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, anal...",
       "link": "https://x.com/claudeai/status/2135097185549070631",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4207🔄10112❤️102768👀17677854📊16699 ⚡ Powered by xgo.ing",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4207🔄10112❤️102768👀17678155📊16699 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-claudeai",
       "sourceName": "Claude(@claudeai)",
@@ -12825,7 +12705,7 @@
       "title": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: • Live video to talk about what you’re seeing • Better re...",
       "link": "https://www.tiktok.com/@openai/video/7720691717648862495",
       "summary": "",
-      "image": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oQDK8YgJfAQQ6gRfFDRrnIBI0EDSFEODFWyQpv~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=Mm7wj6yrEqc%2FMFndWyIpx5e8FWY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+      "image": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oQDK8YgJfAQQ6gRfFDRrnIBI0EDSFEODFWyQpv~tplv-tiktokx-origin.image?dr=10395&x-expires=1799053200&x-signature=fPO8gXfw6%2FDbvEKG7DkesBPEWuM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
       "sourceId": "tiktok-openai",
       "sourceName": "TikTok · OpenAI",
       "lang": "en",
@@ -13074,7 +12954,7 @@
       "id": "c6ff70236c695e88",
       "title": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence ...",
       "link": "https://x.com/GoogleDeepMind/status/2133963958016999919",
-      "summary": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows. 💬615🔄1320❤️15256👀2253621📊2256 ⚡ Powered by xgo.ing",
+      "summary": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows. 💬615🔄1320❤️15256👀2253645📊2256 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png?name=orig",
       "sourceId": "x-googledeepmind",
       "sourceName": "Google DeepMind(@GoogleDeepMind)",
@@ -13538,6 +13418,21 @@
       ]
     },
     {
+      "id": "2bce7c1a02278a90",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
       "id": "d0c14dbf5a76a849",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "link": "https://openai.com/business/customer-stories/qodo",
@@ -13600,21 +13495,6 @@
       "keywords": [
         "AI",
         "OpenAI"
-      ]
-    },
-    {
-      "id": "2bce7c1a02278a90",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "summary": "",
-      "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "keywords": [
-        "Agent"
       ]
     },
     {
@@ -14564,6 +14444,21 @@
       ]
     },
     {
+      "id": "2521eacaea280db2",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "id": "3bf7f4bcfffbb288",
       "title": "PerfectTed is making AI everyone’s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
@@ -14578,21 +14473,6 @@
         "AI",
         "GPT",
         "OpenAI"
-      ]
-    },
-    {
-      "id": "2521eacaea280db2",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -14845,21 +14725,6 @@
       "keywords": [
         "Gemini",
         "Agent"
-      ]
-    },
-    {
-      "id": "1b0d3f6ab7d7354b",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "keywords": [
-        "Gemini"
       ]
     },
     {
@@ -15416,16 +15281,16 @@
       ]
     },
     {
-      "id": "486cd75f8f63632e",
+      "id": "49d14c1f92e54aec",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI Blog",
       "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
       "keywords": [
         "Gemini"
       ]
@@ -15473,6 +15338,145 @@
       "publishedAt": "2026-12-16T14:29:04.000Z",
       "keywords": [
         "AI"
+      ]
+    },
+    {
+      "id": "cae0bbd1e356afa8",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica AI",
+      "lang": "en",
+      "category": "技术前沿",
+      "publishedAt": "2026-12-16T12:15:53.000Z",
+      "keywords": [
+        "AI",
+        "GPT"
+      ]
+    },
+    {
+      "id": "13da42a7382497b3",
+      "title": "准备开始好好做露脸的AI爆款视频 结果第一次尝试 Opus给我剪成这样🌚",
+      "link": "https://x.com/PMbackttfuture/status/2133165057626509692",
+      "summary": "准备开始好好做露脸的AI爆款视频 结果第一次尝试 Opus给我剪成这样🌚 💬6🔄0❤️9👀2348📊7 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZqGTonaQAAaEC4.jpg?name=orig",
+      "sourceId": "x-pmbackttfuture",
+      "sourceName": "AI产品黄叔(@PMbackttfuture)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T11:39:16.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "f138d64b0eb72c02",
+      "title": "Gemini 4 Neon/GPT 6.3 Astra和Opus 5.5是如何看视频的 起因是前阵子用Opus参考视频的时候发现丢失大量细节",
+      "link": "https://x.com/PMbackttfuture/status/2133155541061153254",
+      "summary": "Gemini 4 Neon/GPT 6.3 Astra和Opus 5.5是如何看视频的 起因是前阵子用Opus参考视频的时候发现丢失大量细节 Your browser does not support the video tag. 🔗 View on Twitter 💬0🔄2❤️7👀1706📊3 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-pmbackttfuture",
+      "sourceName": "AI产品黄叔(@PMbackttfuture)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T11:01:27.000Z",
+      "keywords": [
+        "GPT",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "17cfd7224117fbdb",
+      "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron https://t.co...",
+      "link": "https://x.com/NVIDIAAI/status/2133140316567781526",
+      "summary": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron x.com/i/broadcasts/2… 💬11🔄13❤️108👀12668📊26 ⚡ Powered by xgo.ing",
+      "image": "",
+      "sourceId": "x-nvidiaai",
+      "sourceName": "NVIDIA AI(@NVIDIAAI)",
+      "lang": "en",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T10:00:57.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "abf89d7119e4cd7e",
+      "title": "Kling 4.5 Preview is now officially available to all creators worldwide! Jump into Kling on the web...",
+      "link": "https://x.com/Kling_ai/status/2133128956073120079",
+      "summary": "Kling 4.5 Preview is now officially available to all creators worldwide! Jump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further. Coming soon to the Kling mobile app. Stay tuned! Plus, enjoy up to 50%",
+      "image": "",
+      "sourceId": "x-kling-ai",
+      "sourceName": "Kling AI(@Kling_ai)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T09:15:49.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "07a553441498d193",
+      "title": "今天在上海参加火山引擎原动力大会 早上的发布有几个点印象非常深刻 1. 几个很牛的数字 豆包大模型日均消耗Tokens 超400万亿，同比增长6倍 字节大模型业务ARR突破500亿元 豆包工作D...",
+      "link": "https://x.com/PMbackttfuture/status/2133121214151610554",
+      "summary": "今天在上海参加火山引擎原动力大会 早上的发布有几个点印象非常深刻 1. 几个很牛的数字 豆包大模型日均消耗Tokens 超400万亿，同比增长6倍 字节大模型业务ARR突破500亿元 豆包工作DAU 突破 1200万 与飞书的企业客户ARR合计超65亿元 另外，之前广传的字节超过70%Token都是Seedance也被“辟谣”了 梁汝波说仅占推理总量的 1.4% 这个还是大大出乎我意料的 2. Seedance 2.6发布，效果非常惊艳，比2.5又全面变强了 3. 还有AIVA汽车和豆包的联合发布 字节的生态确实一年比一年更强大，厉害啊 💬2🔄0❤️3👀2116📊3 ⚡ Powered",
+      "image": "https://pbs.twimg.com/media/HZpeY3sbgAA_61f.jpg?name=orig",
+      "sourceId": "x-pmbackttfuture",
+      "sourceName": "AI产品黄叔(@PMbackttfuture)",
+      "lang": "zh",
+      "category": "行业资讯",
+      "publishedAt": "2026-12-16T08:45:03.000Z",
+      "keywords": [
+        "AI",
+        "大模型"
+      ]
+    },
+    {
+      "id": "4a68b438cdc86eb6",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "link": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "summary": "Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "image": "https://avatars.githubusercontent.com/u/25862682?s=60&v=4",
+      "sourceId": "vllm-releases",
+      "sourceName": "vLLM Releases",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T07:44:31.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "dead52642e1f0059",
+      "title": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inferen...",
+      "link": "https://x.com/JinaAI_/status/2133050282171158968",
+      "summary": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inference Service. Check out resources below and let us know your feedback! - weights: httphuggingface.co/jinaai/jina-de…rXiv: httparxiv.org/abs/2612.23866log post: https://t.co/BK4clDAfMD 💬0🔄1❤️8👀578📊2 ⚡ Po",
+      "image": "",
+      "sourceId": "x-jinaai",
+      "sourceName": "Jina AI(@JinaAI_)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T04:03:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "66e77c00bf1feabb",
+      "title": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to...",
+      "link": "https://x.com/JinaAI_/status/2133050280573030697",
+      "summary": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to 0.21.0 and then go to settings > storage > download decision model. You can now call it via MCP/CLI and enjoy a fast decision model locally. 💬1🔄0❤️2👀569📊2 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZoc04PacAAQXfz.jpg?name=orig",
+      "sourceId": "x-jinaai",
+      "sourceName": "Jina AI(@JinaAI_)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T04:03:11.000Z",
+      "keywords": [
+        "RAG"
       ]
     }
   ]

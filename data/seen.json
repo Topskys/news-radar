@@ -4476,7 +4476,12 @@
     "f0a85c1f0d09ad2c",
     "b27ed47712de44af",
     "466406a506aee196",
-    "1ac40dff23ec2cfb"
+    "1ac40dff23ec2cfb",
+    "81aca91c62334b06",
+    "c0a8865f17fc8a99",
+    "011289b601fff659",
+    "5bbe8ae470e0ea3c",
+    "03bd369e3060678d"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -7247,9 +7252,14 @@
     "f0a85c1f0d09ad2c": "2027-01-02T09:17:39.419Z",
     "b27ed47712de44af": "2027-01-02T09:17:39.419Z",
     "466406a506aee196": "2027-01-02T09:17:39.419Z",
-    "1ac40dff23ec2cfb": "2027-01-02T09:17:39.419Z"
+    "1ac40dff23ec2cfb": "2027-01-02T09:17:39.419Z",
+    "81aca91c62334b06": "2027-01-02T09:24:55.454Z",
+    "c0a8865f17fc8a99": "2027-01-02T09:24:55.454Z",
+    "011289b601fff659": "2027-01-02T09:24:55.454Z",
+    "5bbe8ae470e0ea3c": "2027-01-02T09:24:55.454Z",
+    "03bd369e3060678d": "2027-01-02T09:24:55.454Z"
   },
-  "lastRunAt": "2027-01-02T09:17:39.419Z",
+  "lastRunAt": "2027-01-02T09:24:55.454Z",
   "lastPushAt": "2026-12-31T03:20:06.207Z",
   "pending": [
     {
@@ -7619,6 +7629,22 @@
       ]
     },
     {
+      "id": "81aca91c62334b06",
+      "title": "XXL-AI v2.2.0 发布｜AI应用开发平台（Computer/Browser Use、定时任务、缓存命中率提升）",
+      "link": "https://juejin.cn/post/7725654789254512675",
+      "summary": "XXL-AI 是一个「云本结合」的 AI Agent 开发平台，提供两种品牌同源、能力互补的交付形态，可按使用场景灵活组合选用。现已开放源代码并接入多家公司线上产品线，开箱即用。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4c4ac1ed0c5e45c9acd9403d668f17bf~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6K646Zuq6YeM:q75.awebp?rk3s=f64ab15b&x-expires=1799477841&x-signature=Kl%2FDWdW5R6npGfxOjvOQSH%2FYy%2B8%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T06:57:21.000Z",
+      "keywords": [
+        "AI",
+        "Agent"
+      ]
+    },
+    {
       "id": "4dc8dce94ed24d5d",
       "title": "Show HN: PetCall – Turn a spare iPad/phone into an on-device AI pet monitor",
       "link": "https://orangestudiogo.pages.dev/petcall",
@@ -7911,6 +7937,37 @@
       ]
     },
     {
+      "id": "c0a8865f17fc8a99",
+      "title": "Python 3 实测 5 类弱随机防伪码 vs 80-bit CSPRNG：20 万组碰撞、卡方与信息熵排雷指南",
+      "link": "https://juejin.cn/post/7725640620459049010",
+      "summary": "纯Python 3标准库实跑20万组一物一码唯一性与随机性检测，实测流水号、时间戳、16位LCG、偏斜字符集与18位短熵池5类弱码全FAIL，对比80-bit CSPRNG全绿PASS。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T03:22:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "011289b601fff659",
+      "title": "老周的 2026 年终总结",
+      "link": "https://juejin.cn/post/7725668761034833946",
+      "summary": "元宵节和乔老师对稿对到凌晨，七月份换了个大场地，结果还是坐不下。年底翻了下自己的分享记录，发现老周兜兜转转，又讲起了消息中间件。顺便聊聊 Agent 评测、多智能体和 FDE。",
+      "image": "https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3216082a24ae4877beb3d9a3c69f2cf9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6ICB5ZGo6IGK5p625p6E:q75.awebp?rk3s=f64ab15b&x-expires=1799464227&x-signature=yBqC0bPsskR34cDRUI1IS5UBiWM%3D",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T03:10:28.000Z",
+      "keywords": [
+        "Agent",
+        "智能体"
+      ]
+    },
+    {
       "id": "885ce793d9ccc1a7",
       "title": "Passively Detecting Airplanes with Weather Radar",
       "link": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
@@ -7968,6 +8025,21 @@
       "publishedAt": "2027-01-02T02:36:52.000Z",
       "keywords": [
         "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "id": "5bbe8ae470e0ea3c",
+      "title": "Agent 改 1 行，diff 红了 2000 行",
+      "link": "https://juejin.cn/post/7725573452879134755",
+      "summary": "Agent 改 1 行，diff 记 2000 增 2000 删。实测换行、GBK、BOM、尾行四类 diff 膨胀。",
+      "image": "",
+      "sourceId": "juejin",
+      "sourceName": "稀土掘金",
+      "lang": "zh",
+      "category": "技术前沿",
+      "publishedAt": "2027-01-02T02:23:50.000Z",
+      "keywords": [
         "Agent"
       ]
     },
@@ -8722,69 +8794,6 @@
       "publishedAt": "2027-01-01T15:45:00.000Z",
       "keywords": [
         "Claude"
-      ]
-    },
-    {
-      "id": "352e6f912ca32d05",
-      "title": "知道为啥当时 Codex 要给我这个 Skill 取名叫营造了 我还以为他随便取的，原来是因为给的古建多，从梁思成和林徽因所在的营造学社拿了两个字 营造二字取自宋李诫所著《营造法式》，刚好看到 B...",
-      "link": "https://x.com/op7418/status/2139024376817447119",
-      "summary": "知道为啥当时 Codex 要给我这个 Skill 取名叫营造了 我还以为他随便取的，原来是因为给的古建多，从梁思成和林徽因所在的营造学社拿了两个字 营造二字取自宋李诫所著《营造法式》，刚好看到 B 站跨年晚会栋梁这个舞台剧 歸藏(guizang.ai)@op7418 x.com/i/article/2095… 🔗 View Quoted Tweet 💬8🔄1❤️21👀4124📊10 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/Ha9WyBMbcAAEwgZ.jpg?name=orig",
-      "sourceId": "x-op7418",
-      "sourceName": "歸藏(guizang.ai)(@op7418)",
-      "lang": "zh",
-      "category": "行业资讯",
-      "publishedAt": "2027-01-01T15:42:07.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "cff4856f78e71c55",
-      "title": "OpenBMB/MiniCPM-o",
-      "link": "https://github.com/OpenBMB/MiniCPM-o",
-      "summary": "See, listen, and speak while thinking and acting. MiniCPM-o 5.5 MiniCPM-V 4.7 Blog · Try It Live · API · SKILL · Desktop APP | 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! See released resources. 2026-12-23 📢📢📢 We releas",
-      "image": "https://opengraph.githubassets.com/8b80bc3cc17c01b7a30ce89f9afb5bdbfe816418aae9783b61e73749d05e67a9/OpenBMB/MiniCPM-o",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:33:21.150Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "d512158a087cea98",
-      "title": "hatchet-dev/hatchet",
-      "link": "https://github.com/hatchet-dev/hatchet",
-      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows https://hatchet.run An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background ta",
-      "image": "https://opengraph.githubassets.com/70fc95718d6f78888193ce02ba41f3088de9fbf0066a32debbc664d6b7fafb12/hatchet-dev/hatchet",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:33:21.149Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "ab15f474a2763269",
-      "title": "bytedance/deer-flow",
-      "link": "https://github.com/bytedance/deer-flow",
-      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. https://deerflow.tech English | 中文 | 日本語 | Français | Русский ",
-      "image": "https://opengraph.githubassets.com/c16113d62cab2b5caed181c3a00cbf720596e17563d56686d8e6c54a8a4a3808/bytedance/deer-flow",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-01T15:33:21.149Z",
-      "keywords": [
-        "AI",
-        "Agent",
-        "RAG"
       ]
     }
   ]
