@@ -4482,7 +4482,8 @@
     "011289b601fff659",
     "5bbe8ae470e0ea3c",
     "03bd369e3060678d",
-    "364acf6d8cfd2009"
+    "364acf6d8cfd2009",
+    "699b3bb07fa57ae5"
   ],
   "firstSeen": {
     "041ada2bd628323e": "2026-12-23T14:37:18.143Z",
@@ -7259,11 +7260,27 @@
     "011289b601fff659": "2027-01-02T09:24:55.454Z",
     "5bbe8ae470e0ea3c": "2027-01-02T09:24:55.454Z",
     "03bd369e3060678d": "2027-01-02T09:24:55.454Z",
-    "364acf6d8cfd2009": "2027-01-02T09:36:46.199Z"
+    "364acf6d8cfd2009": "2027-01-02T09:36:46.199Z",
+    "699b3bb07fa57ae5": "2027-01-02T09:40:09.237Z"
   },
-  "lastRunAt": "2027-01-02T09:36:46.199Z",
+  "lastRunAt": "2027-01-02T09:40:09.237Z",
   "lastPushAt": "2026-12-31T03:20:06.207Z",
   "pending": [
+    {
+      "id": "699b3bb07fa57ae5",
+      "title": "Top Predictions for AI in 2027",
+      "link": "https://news.ycombinator.com/item?id=51158134",
+      "summary": "They say this will be the most momentous year yet. What changes do you expect? Comments URL: https://news.ycombinator.com/item?id=51158134 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:30:10.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
     {
       "id": "364acf6d8cfd2009",
       "title": "a16z Frontier 2027 年 25 个前沿判断 a16z Frontier 团队发布了 2027 年 25 个前沿判断，覆盖多 Agent 协作、企业组织变革、商业硬件、形式化验证与安全...",
@@ -8780,22 +8797,6 @@
       "keywords": [
         "AI",
         "Claude"
-      ]
-    },
-    {
-      "id": "1c8d7b5e59ccb8d1",
-      "title": "Happy New Year from team LlamaIndex! 🎆 We're excited for an even bigger 2027 :)",
-      "link": "https://x.com/llama_index/status/2139036442823168318",
-      "summary": "Happy New Year from team LlamaIndex! 🎆 We're excited for an even bigger 2027 :) 💬4🔄3❤️12👀1893📊5 ⚡ Powered by xgo.ing",
-      "image": "https://pbs.twimg.com/media/Ha9iTqiXMAAJHGW.jpg?name=orig",
-      "sourceId": "x-llama-index",
-      "sourceName": "LlamaIndex(@llama_index)",
-      "lang": "en",
-      "category": "产品应用",
-      "publishedAt": "2027-01-01T16:30:04.000Z",
-      "keywords": [
-        "AI",
-        "Llama"
       ]
     }
   ]

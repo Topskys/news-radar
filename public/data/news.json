@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2027-01-02T09:36:46.199Z",
+  "updatedAt": "2027-01-02T09:40:09.237Z",
   "items": [
-    {
-      "id": "3e5eebb5cae40eab",
-      "title": "huggingface/speech-to-speech",
-      "link": "https://github.com/huggingface/speech-to-speech",
-      "summary": "Build voice agents with open-source models Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default pipeline is Silero VAD → Parakeet",
-      "image": "https://opengraph.githubassets.com/7110b503e622ee4cb665bf39d2e37e3006e9b23cfe52e763f0082e0eb34f2638/huggingface/speech-to-speech",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.524Z",
-      "keywords": [
-        "Agent"
-      ]
-    },
     {
       "id": "d512158a087cea98",
       "title": "hatchet-dev/hatchet",
@@ -26,7 +11,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.524Z",
+      "publishedAt": "2027-01-02T09:40:24.602Z",
       "keywords": [
         "AI",
         "Agent"
@@ -42,7 +27,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.524Z",
+      "publishedAt": "2027-01-02T09:40:24.602Z",
       "keywords": [
         "AI",
         "Agent"
@@ -58,10 +43,56 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.524Z",
+      "publishedAt": "2027-01-02T09:40:24.602Z",
       "keywords": [
         "AI",
         "Agent"
+      ]
+    },
+    {
+      "id": "b01295803dfe9891",
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for ",
+      "image": "https://opengraph.githubassets.com/a212e041cb8c8d7c3990db45335fc410e4660bf19bd16616dc33e0ed79671a08/unslothai/unsloth",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:40:24.601Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "3e5eebb5cae40eab",
+      "title": "huggingface/speech-to-speech",
+      "link": "https://github.com/huggingface/speech-to-speech",
+      "summary": "Build voice agents with open-source models Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default pipeline is Silero VAD → Parakeet",
+      "image": "https://opengraph.githubassets.com/7110b503e622ee4cb665bf39d2e37e3006e9b23cfe52e763f0082e0eb34f2638/huggingface/speech-to-speech",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:40:24.601Z",
+      "keywords": [
+        "Agent"
+      ]
+    },
+    {
+      "id": "da12b857cd5b1f4f",
+      "title": "t8y2/motty",
+      "link": "https://github.com/t8y2/motty",
+      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. https://motty.page English | 简体中文 | 日本語 | Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same",
+      "image": "https://opengraph.githubassets.com/50efd3c86f2cec34483c38db682717994e914195a372e58ea8913e575281576c/t8y2/motty",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending - Daily",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:40:24.600Z",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -74,7 +105,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.523Z",
+      "publishedAt": "2027-01-02T09:40:24.600Z",
       "keywords": [
         "LLM"
       ]
@@ -89,7 +120,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.523Z",
+      "publishedAt": "2027-01-02T09:40:24.600Z",
       "keywords": [
         "AI"
       ]
@@ -104,7 +135,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.523Z",
+      "publishedAt": "2027-01-02T09:40:24.600Z",
       "keywords": [
         "AI",
         "OpenAI"
@@ -120,25 +151,9 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.523Z",
+      "publishedAt": "2027-01-02T09:40:24.600Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "b01295803dfe9891",
-      "title": "unslothai/unsloth",
-      "link": "https://github.com/unslothai/unsloth",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for ",
-      "image": "https://opengraph.githubassets.com/a212e041cb8c8d7c3990db45335fc410e4660bf19bd16616dc33e0ed79671a08/unslothai/unsloth",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.523Z",
-      "keywords": [
-        "AI",
-        "LLM"
       ]
     },
     {
@@ -151,7 +166,7 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.522Z",
+      "publishedAt": "2027-01-02T09:40:24.599Z",
       "keywords": [
         "AI",
         "Agent"
@@ -167,24 +182,9 @@
       "sourceName": "GitHub Trending - Daily",
       "lang": "en",
       "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.522Z",
+      "publishedAt": "2027-01-02T09:40:24.599Z",
       "keywords": [
         "Agent"
-      ]
-    },
-    {
-      "id": "da12b857cd5b1f4f",
-      "title": "t8y2/motty",
-      "link": "https://github.com/t8y2/motty",
-      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. https://motty.page English | 简体中文 | 日本語 | Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same",
-      "image": "https://opengraph.githubassets.com/50efd3c86f2cec34483c38db682717994e914195a372e58ea8913e575281576c/t8y2/motty",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending - Daily",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T09:37:01.522Z",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -197,7 +197,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "AI",
         "Agent"
@@ -213,7 +213,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "Agent"
       ]
@@ -228,7 +228,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "AI",
         "Agent"
@@ -244,7 +244,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "AI",
         "Agent"
@@ -260,7 +260,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "智能体",
         "多模态"
@@ -276,7 +276,7 @@
       "sourceName": "美团技术团队",
       "lang": "zh",
       "category": "技术前沿",
-      "publishedAt": "2027-01-02T09:37:01.460Z",
+      "publishedAt": "2027-01-02T09:40:24.555Z",
       "keywords": [
         "AI"
       ]
@@ -291,7 +291,7 @@
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:36:50.116Z",
+      "publishedAt": "2027-01-02T09:40:13.700Z",
       "keywords": [
         "AI"
       ]
@@ -306,7 +306,7 @@
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:36:50.116Z",
+      "publishedAt": "2027-01-02T09:40:13.700Z",
       "keywords": [
         "AI"
       ]
@@ -315,13 +315,13 @@
       "id": "22700608ac9c2d7e",
       "title": "AI抄袭游戏爆火暴露哪些隐患",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%8A%84%E8%A2%AD%E6%B8%B8%E6%88%8F%E7%88%86%E7%81%AB%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%9A%90%E6%82%A3",
-      "summary": "Bilibili 热搜第 33 位 · 热度 508732",
+      "summary": "Bilibili 热搜第 33 位 · 热度 508521",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:36:50.116Z",
+      "publishedAt": "2027-01-02T09:40:13.700Z",
       "keywords": [
         "AI"
       ]
@@ -330,13 +330,13 @@
       "id": "bd16f71cfdbc51e2",
       "title": "AI数学成果年度总结",
       "link": "https://search.bilibili.com/all?keyword=AI%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
-      "summary": "Bilibili 热搜第 47 位 · 热度 338599",
+      "summary": "Bilibili 热搜第 47 位 · 热度 338420",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:36:50.116Z",
+      "publishedAt": "2027-01-02T09:40:13.700Z",
       "keywords": [
         "AI"
       ]
@@ -345,13 +345,28 @@
       "id": "d5b8870eb704657a",
       "title": "AI重制版复仇者联盟4",
       "link": "https://search.bilibili.com/all?keyword=AI%E9%87%8D%E5%88%B6%E7%89%88%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F4",
-      "summary": "Bilibili 热搜第 50 位 · 热度 300890",
+      "summary": "Bilibili 热搜第 50 位 · 热度 306205",
       "image": "",
       "sourceId": "bilibili-hot",
       "sourceName": "Bilibili 热搜",
       "lang": "zh",
       "category": "行业资讯",
-      "publishedAt": "2027-01-02T09:36:50.116Z",
+      "publishedAt": "2027-01-02T09:40:13.700Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "699b3bb07fa57ae5",
+      "title": "Top Predictions for AI in 2027",
+      "link": "https://news.ycombinator.com/item?id=51158134",
+      "summary": "They say this will be the most momentous year yet. What changes do you expect? Comments URL: https://news.ycombinator.com/item?id=51158134 Points: 1 # Comments: 0",
+      "image": "",
+      "sourceId": "hn-ai",
+      "sourceName": "Hacker News · AI",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2027-01-02T09:30:10.000Z",
       "keywords": [
         "AI"
       ]
@@ -542,7 +557,7 @@
       "title": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
       "link": "https://www.tmtpost.com/8260324.html",
       "summary": "让韦神坐不住的，是一篇连作者都没看懂的AI论文。",
-      "image": "https://images.tmtpost.com/uploads/images/2027/01/542cb6132d1b6c28c196c8f88c371c5d_1798874357.png",
+      "image": "https://images.tmtpost.com/uploads/images/2023/tkrss/25y46ujyhrtgr3.png",
       "sourceId": "tmtpost",
       "sourceName": "钛媒体",
       "lang": "zh",
@@ -796,21 +811,6 @@
       "lang": "en",
       "category": "开源社区",
       "publishedAt": "2027-01-02T05:19:20.000Z",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "c3ffbf0350bea5f1",
-      "title": "My framework for AI-free game dev",
-      "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-      "summary": "Article URL: https://www.joelotter.com/posts/2026/12/ai-free-dev/#fnref:1 Comments URL: https://news.ycombinator.com/item?id=51156575 Points: 1 # Comments: 0",
-      "image": "https://www.joelotter.com/img/2026/12/carbon.jpg",
-      "sourceId": "hn-ai",
-      "sourceName": "Hacker News · AI",
-      "lang": "en",
-      "category": "开源社区",
-      "publishedAt": "2027-01-02T05:17:31.000Z",
       "keywords": [
         "AI"
       ]
@@ -3615,7 +3615,7 @@
       "id": "9be6f5b57b1d4c3e",
       "title": "2026 was the year we began to rebuild Hy. Hy 2027, time to ship bigger. Happy New Year ! 🥳 👉H...",
       "link": "https://x.com/TencentHunyuan/status/2138274143573529039",
-      "summary": "2026 was the year we began to rebuild Hy. Hy 2027, time to ship bigger. Happy New Year ! 🥳 👉Hy Research Blohy.tencent.ai/researchCU Your browser does not support the video tag. 🔗 View on Twitter 💬38🔄30❤️511👀31370📊111 ⚡ Powered by xgo.ing",
+      "summary": "2026 was the year we began to rebuild Hy. Hy 2027, time to ship bigger. Happy New Year ! 🥳 👉Hy Research Blohy.tencent.ai/researchCU Your browser does not support the video tag. 🔗 View on Twitter 💬38🔄30❤️511👀31389📊111 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-txhunyuan",
       "sourceName": "Hunyuan(@TXhunyuan)",
@@ -3735,7 +3735,7 @@
       "id": "e542c4e124ecd1af",
       "title": "翻到了 2022 年，甚至在 AI 没有来的时候写的，大环境不好情况下如何苟着，当时想着过几年就好了，没想到的是远比想的长，不过好在我的心态一直很好。 想起当时那句话，为什么有人过得不开心，因为他的...",
       "link": "https://x.com/HiTw93/status/2138230443619348503",
-      "summary": "翻到了 2022 年，甚至在 AI 没有来的时候写的，大环境不好情况下如何苟着，当时想着过几年就好了，没想到的是远比想的长，不过好在我的心态一直很好。 想起当时那句话，为什么有人过得不开心，因为他的摆烂和努力都不够纯粹，所以痛苦。 欢迎大伙现在来看看，可能有帮助～ tw93.fun/2022-07-01/gou 💬27🔄2❤️101👀15920📊38 ⚡ Powered by xgo.ing",
+      "summary": "翻到了 2022 年，甚至在 AI 没有来的时候写的，大环境不好情况下如何苟着，当时想着过几年就好了，没想到的是远比想的长，不过好在我的心态一直很好。 想起当时那句话，为什么有人过得不开心，因为他的摆烂和努力都不够纯粹，所以痛苦。 欢迎大伙现在来看看，可能有帮助～ tw93.fun/2022-07-01/gou 💬27🔄2❤️101👀15933📊38 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HayFQO_bkAAqNfJ.jpg?name=orig",
       "sourceId": "x-hitw93",
       "sourceName": "Tw93(@HiTw93)",
@@ -5683,7 +5683,7 @@
       "id": "066db42e5c9ebe46",
       "title": "Can skills transfer to a different robot? We trained on fixed-base, dual-arm tabletop tasks. RoboCa...",
       "link": "https://x.com/TencentHunyuan/status/2137539273897422889",
-      "summary": "Can skills transfer to a different robot? We trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen robot we never trained on. Hy4 → Hy4-Hypa 50 atomic tasks: 36% → 66% 50 composite tasks: 10% → 26% Overall: 23% → 46% 💬2🔄1❤️12👀2514📊4 ⚡ Powered by xgo.ing",
+      "summary": "Can skills transfer to a different robot? We trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen robot we never trained on. Hy4 → Hy4-Hypa 50 atomic tasks: 36% → 66% 50 composite tasks: 10% → 26% Overall: 23% → 46% 💬2🔄1❤️12👀2515📊4 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HaoPB1IbkAA-NQG.jpg?name=orig",
       "sourceId": "x-txhunyuan",
       "sourceName": "Hunyuan(@TXhunyuan)",
@@ -5698,7 +5698,7 @@
       "id": "74e4134d8db6d7f5",
       "title": "What if the agent can’t run code? On RoboDojo, we removed camera calibration and depth maps, then d...",
       "link": "https://x.com/TencentHunyuan/status/2137539276317606139",
-      "summary": "What if the agent can’t run code? On RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead over DeepSeek V4.1 Flash grew from 5.5 to 16.1 percentage points. Next up: testing on real robots. 💬0🔄1❤️15👀2486📊3 ⚡ Powered by xgo.ing",
+      "summary": "What if the agent can’t run code? On RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead over DeepSeek V4.1 Flash grew from 5.5 to 16.1 percentage points. Next up: testing on real robots. 💬0🔄1❤️15👀2487📊3 ⚡ Powered by xgo.ing",
       "image": "https://pbs.twimg.com/media/HaoPIlZbwAAqULR.jpg?name=orig",
       "sourceId": "x-txhunyuan",
       "sourceName": "Hunyuan(@TXhunyuan)",
@@ -6165,21 +6165,6 @@
       "publishedAt": "2026-12-27T16:04:55.000Z",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "7ae5d5093d752f77",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "summary": "",
-      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "keywords": [
-        "Gemini"
       ]
     },
     {
@@ -9405,22 +9390,6 @@
       ]
     },
     {
-      "id": "f3e7113f70edab9f",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "keywords": [
-        "AI",
-        "Agent"
-      ]
-    },
-    {
       "id": "c0efd3bb69fc754a",
       "title": "An update on OpenAI’s approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update",
@@ -10385,7 +10354,7 @@
       "id": "11c9f1fdea28b78b",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, anal...",
       "link": "https://x.com/claudeai/status/2135097185549070631",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4207🔄10112❤️102769👀17678470📊16699 ⚡ Powered by xgo.ing",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Your browser does not support the video tag. 🔗 View on Twitter 💬4207🔄10112❤️102768👀17678517📊16699 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-claudeai",
       "sourceName": "Claude(@claudeai)",
@@ -13283,7 +13252,7 @@
       "id": "5805b5145b02847a",
       "title": "just a comment on how much ai is smarter than before. also feel sad about its causing societal issue...",
       "link": "https://x.com/JustinLin610/status/2133802051515900047",
-      "summary": "just a comment on how much ai is smarter than before. also feel sad about its causing societal issues 💬2🔄1❤️26👀5132📊5 ⚡ Powered by xgo.ing",
+      "summary": "just a comment on how much ai is smarter than before. also feel sad about its causing societal issues 💬2🔄1❤️26👀5133📊5 ⚡ Powered by xgo.ing",
       "image": "",
       "sourceId": "x-justinlin610",
       "sourceName": "Junyang Lin(@JustinLin610)",
@@ -14757,21 +14726,6 @@
       ]
     },
     {
-      "id": "1b0d3f6ab7d7354b",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "keywords": [
-        "Gemini"
-      ]
-    },
-    {
       "id": "6ded086d38f98f65",
       "title": "Here’s what’s new: 🔵 Live Duplex 1: Brainstorm out loud or share your camera and screen – it chime...",
       "link": "https://x.com/GoogleDeepMind/status/2133291650625757339",
@@ -15325,16 +15279,16 @@
       ]
     },
     {
-      "id": "486cd75f8f63632e",
+      "id": "49d14c1f92e54aec",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI Blog",
       "lang": "en",
-      "category": "技术前沿",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
       "keywords": [
         "Gemini"
       ]
@@ -15475,6 +15429,52 @@
       "keywords": [
         "AI",
         "大模型"
+      ]
+    },
+    {
+      "id": "4a68b438cdc86eb6",
+      "title": "proto-v0.7.0: vllm-proto 0.7.0",
+      "link": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+      "summary": "Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "image": "https://avatars.githubusercontent.com/u/25862682?s=60&v=4",
+      "sourceId": "vllm-releases",
+      "sourceName": "vLLM Releases",
+      "lang": "en",
+      "category": "开源社区",
+      "publishedAt": "2026-12-16T07:44:31.000Z",
+      "keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "dead52642e1f0059",
+      "title": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inferen...",
+      "link": "https://x.com/JinaAI_/status/2133050282171158968",
+      "summary": "jina-decision-v1 is now available on Huggingface, Jina API & MCP, omni-macos and Elastic Inference Service. Check out resources below and let us know your feedback! - weights: httphuggingface.co/jinaai/jina-de…rXiv: httparxiv.org/abs/2612.23866log post: https://t.co/BK4clDAfMD 💬0🔄1❤️8👀578📊2 ⚡ Po",
+      "image": "",
+      "sourceId": "x-jinaai",
+      "sourceName": "Jina AI(@JinaAI_)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T04:03:12.000Z",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "66e77c00bf1feabb",
+      "title": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to...",
+      "link": "https://x.com/JinaAI_/status/2133050280573030697",
+      "summary": "For omni-macOS users, we provide a quantized version with high precision, just upgrade omni-macos to 0.21.0 and then go to settings > storage > download decision model. You can now call it via MCP/CLI and enjoy a fast decision model locally. 💬1🔄0❤️2👀569📊2 ⚡ Powered by xgo.ing",
+      "image": "https://pbs.twimg.com/media/HZoc04PacAAQXfz.jpg?name=orig",
+      "sourceId": "x-jinaai",
+      "sourceName": "Jina AI(@JinaAI_)",
+      "lang": "zh",
+      "category": "厂商动态",
+      "publishedAt": "2026-12-16T04:03:11.000Z",
+      "keywords": [
+        "RAG"
       ]
     }
   ]
